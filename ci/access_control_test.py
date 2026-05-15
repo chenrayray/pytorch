@@ -140,6 +140,9 @@ if __name__ == "__main__":
         test_mgr.load_inductor_a5_ut()
     elif os.path.exists(cur_modify_files):
         test_mgr.load(cur_modify_files, world_size=options.world_size)
+        if test_mgr.is_doc_only():
+            print("Only documentation files modified, skipping UT tests.")
+            sys.exit(0)
         test_mgr.analyze()
     else:
         test_mgr.load_core_ut()

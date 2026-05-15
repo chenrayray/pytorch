@@ -39,6 +39,16 @@ class TestMgr:
                 line = line.strip()
                 self.modify_files.append(line)
 
+    def is_doc_only(self):
+        if not self.modify_files:
+            return False
+        for modify_file in self.modify_files:
+            is_under_docs = str(Path(modify_file).parts[0]) == 'docs'
+            is_md_file = modify_file.endswith('.md')
+            if not (is_under_docs or is_md_file):
+                return False
+        return True
+
     def analyze(self):
         for modify_file in self.modify_files:
             self.test_files['ut_files'] += TestFileStrategy().identify(modify_file)
