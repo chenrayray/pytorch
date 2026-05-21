@@ -188,6 +188,55 @@ git diff --name-only HEAD | xargs lintrunner
 
 更多执行命令可参照[lintrunner wiki](https://github.com/pytorch/pytorch/wiki/lintrunner)。
 
+## AI辅助研发
+
+PyTorch NPU 项目鼓励使用 AI 辅助研发与文档开发，以提升贡献效率。我们提供了昇腾官方的 agent-skills 仓库，其中包含一系列适用于昇腾生态的 AI Agent Skill 配置，可帮助您在开发中更好地利用 AI 编码助手。
+
+- **agent-skills 仓库**：[https://gitcode.com/Ascend/agent-skills](https://gitcode.com/Ascend/agent-skills)
+- 该仓库提供了昇腾芯片场景下常用的 Skill 模板和工具，可用于代码生成、问题诊断、性能分析等场景。
+- 仓库中的 skills 持续更新中，同时欢迎贡献新的 Skill 或对现有 Skill 提出改进建议。
+
+使用 AI 辅助研发时请注意：
+- AI 生成的代码仍需人工审查，确保代码质量、安全性和正确性。
+- 遵循项目的[代码规范](#代码规范)和[单元测试指南](#代码规范)。
+- 提交的代码需通过门禁检查（编译、静态检查、UT 测试等）。
+
+## 文档开发说明
+
+### 文档承载方式
+
+本项目的文档采用 Markdown 格式，存放于仓库的 `docs/zh/` 目录下，随代码一同托管在 GitCode 平台。文档主要包含以下类目：
+
+- **安装指南**（`installation_guide/`）：环境准备、源码编译、pip 安装等说明。
+- **快速入门**（`quick_start/`）：快速上手教程。
+- **原生 API 文档**（`native_apis/`）：各版本 PyTorch 原生 API 支持情况。
+- **框架特性指南**（`framework_feature_guide_pytorch/`）：NPU 图模式、Inductor、内存优化等特性说明。
+- **环境变量参考**（`environment_variable_reference/`）：NPU 相关环境变量说明。
+- **故障排除**（`troubleshooting/`）：常见问题及错误码分析。
+- **安全声明**（`SECURITYNOTE.md`）：安全相关说明。
+- **贡献指南**（`CONTRIBUTING.md`）：本文档。
+
+### 如何提交文档
+
+文档的提交流程与代码提交一致，请参考[贡献流程](#贡献流程)：
+
+1. Fork 仓库并在本地创建分支。
+2. 在 `docs/zh/` 目录下新增或修改对应的 Markdown 文件。
+3. 编写文档时注意：
+   - 使用清晰、准确的中文表述。
+   - 代码示例需确保可运行。
+   - 遵循现有文档的格式和风格。
+4. 提交 Pull Request，并在 PR 描述中说明文档变更内容。
+
+### CI 文档检查
+
+提交文档的 Pull Request 后，CI 门禁会自动对变更的 Markdown 文件进行以下检查：
+
+- **换行符检查（NEWLINE）**：确保文件末尾有且仅有一个换行符，且文件不包含多余的空行。
+- **尾随空格检查（SPACES）**：确保每行末尾没有多余的空格。
+- **制表符检查（TABS）**：确保文件中使用空格缩进而非制表符（Tab）。
+- **拼写检查（CODESPELL）**：通过 codespell 工具检查英文拼写错误。
+
 ## 社区准则
 
 ### 行为准则
