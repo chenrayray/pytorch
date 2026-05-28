@@ -12,3 +12,45 @@
 **是否支持**：是
 
 **限制与说明**：当前仅支持推理场景，不支持训练场景
+## capture_begin
+
+**NPU接口**：torch.npu.NPUGraph.capture_begin
+
+**是否支持**：是
+
+**限制与说明**：当前仅支持推理场景，不支持训练场景
+## capture_end
+
+**NPU接口**：torch.npu.NPUGraph.capture_end
+
+**是否支持**：是
+
+**限制与说明**：当前仅支持推理场景，不支持训练场景
+## debug_dump
+
+**NPU接口**：torch.npu.NPUGraph.debug_dump
+
+**是否支持**：是
+
+**限制与说明**：当前仅支持推理场景，不支持训练场景<br>导出文件内容为json格式
+## pool
+
+**NPU接口**：torch.npu.NPUGraph.pool
+
+**是否支持**：是
+
+**限制与说明**：当前仅支持推理场景，不支持训练场景
+## replay
+
+**NPU接口**：torch.npu.NPUGraph.replay
+
+**是否支持**：是
+
+**限制与说明**：当前仅支持推理场景，不支持训练场景
+## reset
+
+**NPU接口**：torch.npu.NPUGraph.reset
+
+**是否支持**：是
+
+**限制与说明**：当前仅支持推理场景，不支持训练场景

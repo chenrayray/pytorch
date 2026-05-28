@@ -7,6 +7,68 @@
 > `torch.cuda.current_device` --> `torch_npu.npu.current_device`<br>
 > `torch.cuda.current_device` --> `torch.npu.current_device`
 
+## Random Number Generator
+
+| API | NPU接口 | 是否支持 | 备注 |
+|-----|---------|:-------:|------|
+| [torch.cuda.get_rng_state](torch-cuda-get_rng_state.md) | torch_npu.npu.get_rng_state | 是 | - |
+| [torch.cuda.set_rng_state](torch-cuda-set_rng_state.md) | torch_npu.npu.set_rng_state | 是 | - |
+| [torch.cuda.set_rng_state_all](torch-cuda-set_rng_state_all.md) | torch_npu.npu.set_rng_state_all | 是 | - |
+| [torch.cuda.manual_seed](torch-cuda-manual_seed.md) | torch_npu.npu.manual_seed | 是 | - |
+| [torch.cuda.manual_seed_all](torch-cuda-manual_seed_all.md) | torch_npu.npu.manual_seed_all | 是 | - |
+| [torch.cuda.seed](torch-cuda-seed.md) | torch_npu.npu.seed | 是 | - |
+| [torch.cuda.seed_all](torch-cuda-seed_all.md) | torch_npu.npu.seed_all | 是 | - |
+| [torch.cuda.initial_seed](torch-cuda-initial_seed.md) | torch_npu.npu.initial_seed | 是 | - |
+
+## Communication collectives
+
+| API | NPU接口 | 是否支持 | 备注 |
+|-----|---------|:-------:|------|
+| [torch.cuda.comm.scatter](torch-cuda-comm-scatter.md) | - | 否 | - |
+| [torch.cuda.comm.gather](torch-cuda-comm-gather.md) | - | 否 | - |
+
+## Streams and events
+
+| API | NPU接口 | 是否支持 | 备注 |
+|-----|---------|:-------:|------|
+| [torch.cuda.Stream](torch-cuda-Stream.md) | torch_npu.npu.Stream | 是 | - |
+| [torch.cuda.Stream.wait_stream](torch-cuda-Stream.md#wait_stream) | torch_npu.npu.Stream.wait_stream | 是 | - |
+| [torch.cuda.Event](torch-cuda-Event.md) | torch_npu.npu.Event | 是 | - |
+| [torch.cuda.Event.elapsed_time](torch-cuda-Event.md#elapsed_time) | torch_npu.npu.Event.elapsed_time | 是 | - |
+| [torch.cuda.Event.from_ipc_handle](torch-cuda-Event.md#from_ipc_handle) | torch_npu.npu.Event.from_ipc_handle | 是 | - |
+| [torch.cuda.Event.ipc_handle](torch-cuda-Event.md#ipc_handle) | torch_npu.npu.Event.ipc_handle | 是 | - |
+| [torch.cuda.Event.query](torch-cuda-Event.md#query) | torch_npu.npu.Event.query | 是 | - |
+| [torch.cuda.Event.wait](torch-cuda-Event.md#wait) | torch_npu.npu.Event.wait | 是 | - |
+
+## Memory management
+
+| API | NPU接口 | 是否支持 | 备注 |
+|-----|---------|:-------:|------|
+| [torch.cuda.empty_cache](torch-cuda-empty_cache.md) | torch_npu.npu.empty_cache | 是 | - |
+| [torch.cuda.mem_get_info](torch-cuda-mem_get_info.md) | torch_npu.npu.mem_get_info | 是 | - |
+| [torch.cuda.memory_stats](torch-cuda-memory_stats.md) | torch_npu.npu.memory_stats | 是 | - |
+| [torch.cuda.memory_summary](torch-cuda-memory_summary.md) | torch_npu.npu.memory_summary | 是 | - |
+| [torch.cuda.memory_allocated](torch-cuda-memory_allocated.md) | torch_npu.npu.memory_allocated | 是 | - |
+| [torch.cuda.max_memory_allocated](torch-cuda-max_memory_allocated.md) | torch_npu.npu.max_memory_allocated | 是 | - |
+| [torch.cuda.reset_max_memory_allocated](torch-cuda-reset_max_memory_allocated.md) | torch_npu.npu.reset_max_memory_allocated | 是 | - |
+| [torch.cuda.memory_reserved](torch-cuda-memory_reserved.md) | torch_npu.npu.memory_reserved | 是 | - |
+| [torch.cuda.max_memory_reserved](torch-cuda-max_memory_reserved.md) | torch_npu.npu.max_memory_reserved | 是 | - |
+| [torch.cuda.set_per_process_memory_fraction](torch-cuda-set_per_process_memory_fraction.md) | torch_npu.npu.set_per_process_memory_fraction | 是 | - |
+| [torch.cuda.memory_cached](torch-cuda-memory_cached.md) | torch_npu.npu.memory_cached | 是 | - |
+| [torch.cuda.max_memory_cached](torch-cuda-max_memory_cached.md) | torch_npu.npu.max_memory_cached | 是 | - |
+| [torch.cuda.reset_max_memory_cached](torch-cuda-reset_max_memory_cached.md) | torch_npu.npu.reset_max_memory_cached | 是 | - |
+| [torch.cuda.reset_peak_memory_stats](torch-cuda-reset_peak_memory_stats.md) | torch_npu.npu.reset_peak_memory_stats | 是 | - |
+| [torch.cuda.caching_allocator_alloc](torch-cuda-caching_allocator_alloc.md) | torch_npu.npu.caching_allocator_alloc | 是 | - |
+| [torch.cuda.caching_allocator_delete](torch-cuda-caching_allocator_delete.md) | torch_npu.npu.caching_allocator_delete | 是 | - |
+| [torch.cuda.get_allocator_backend](torch-cuda-get_allocator_backend.md) | torch_npu.npu.get_allocator_backend | 是 | - |
+| [torch.cuda.CUDAPluggableAllocator](torch-cuda-CUDAPluggableAllocator.md) | torch_npu.npu.NPUPluggableAllocator | 是 | 该接口涉及高危操作，使用请参考《Ascend Extension for PyTorch 自定义 API参考》中的“[torch_npu.npu.NPUPluggableAllocator](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-NPUPluggableAllocator.md)”章节。 |
+| [torch.cuda.change_current_allocator](torch-cuda-change_current_allocator.md) | torch_npu.npu.change_current_allocator | 是 | 该接口涉及高危操作，使用请参考《Ascend Extension for PyTorch 自定义 API参考》中的“[torch_npu.npu.change_current_allocator](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-change_current_allocator.md)”章节。 |
+| [torch.cuda._sanitizer.enable_cuda_sanitizer](torch-cuda-_sanitizer-enable_cuda_sanitizer.md) | torch_npu.npu._sanitizer.enable_npu_sanitizer | 是 | - |
+| [torch.cuda.reset_accumulated_host_memory_stats](torch-cuda-reset_accumulated_host_memory_stats.md) | torch_npu.npu.reset_accumulated_host_memory_stats | 是 | - |
+| [torch.cuda.reset_peak_host_memory_stats](torch-cuda-reset_peak_host_memory_stats.md) | torch_npu.npu.reset_peak_host_memory_stats | 是 | - |
+| [torch.cuda.host_memory_stats_as_nested_dict](torch-cuda-host_memory_stats_as_nested_dict.md) | torch_npu.npu.host_memory_stats_as_nested_dict | 是 | - |
+| [torch.cuda.host_memory_stats](torch-cuda-host_memory_stats.md) | torch_npu.npu.host_memory_stats | 是 | - |
+
 ## CUDA API
 
 | API | NPU接口 | 是否支持 | 备注 |
@@ -38,40 +100,7 @@
 | [torch.cuda.is_current_stream_capturing](torch-cuda-is_current_stream_capturing.md) | torch.npu.is_current_stream_capturing | 是 | - |
 | [torch.cuda.make_graphed_callables](torch-cuda-make_graphed_callables.md) | torch.npu.make_graphed_callables | 是 | 当前仅支持推理场景，不支持训练场景 |
 
-## Random Number Generator
-
-| API | NPU接口 | 是否支持 | 备注 |
-|-----|---------|:-------:|------|
-| [torch.cuda.get_rng_state](torch-cuda-get_rng_state.md) | torch_npu.npu.get_rng_state | 是 | - |
-| [torch.cuda.set_rng_state](torch-cuda-set_rng_state.md) | torch_npu.npu.set_rng_state | 是 | - |
-| [torch.cuda.set_rng_state_all](torch-cuda-set_rng_state_all.md) | torch_npu.npu.set_rng_state_all | 是 | - |
-| [torch.cuda.manual_seed](torch-cuda-manual_seed.md) | torch_npu.npu.manual_seed | 是 | - |
-| [torch.cuda.manual_seed_all](torch-cuda-manual_seed_all.md) | torch_npu.npu.manual_seed_all | 是 | - |
-| [torch.cuda.seed](torch-cuda-seed.md) | torch_npu.npu.seed | 是 | - |
-| [torch.cuda.seed_all](torch-cuda-seed_all.md) | torch_npu.npu.seed_all | 是 | - |
-| [torch.cuda.initial_seed](torch-cuda-initial_seed.md) | torch_npu.npu.initial_seed | 是 | - |
-
-## Streams and events
-
-| API | NPU接口 | 是否支持 | 备注 |
-|-----|---------|:-------:|------|
-| [torch.cuda.Stream](torch-cuda-Stream.md) | torch_npu.npu.Stream | 是 | - |
-| [torch.cuda.Stream.wait_stream](torch-cuda-Stream.md#wait_stream) | torch_npu.npu.Stream.wait_stream | 是 | - |
-| [torch.cuda.Event](torch-cuda-Event.md) | torch_npu.npu.Event | 是 | - |
-| [torch.cuda.Event.elapsed_time](torch-cuda-Event.md#elapsed_time) | torch_npu.npu.Event.elapsed_time | 是 | - |
-| [torch.cuda.Event.from_ipc_handle](torch-cuda-Event.md#from_ipc_handle) | torch_npu.npu.Event.from_ipc_handle | 是 | - |
-| [torch.cuda.Event.ipc_handle](torch-cuda-Event.md#ipc_handle) | torch_npu.npu.Event.ipc_handle | 是 | - |
-| [torch.cuda.Event.query](torch-cuda-Event.md#query) | torch_npu.npu.Event.query | 是 | - |
-| [torch.cuda.Event.wait](torch-cuda-Event.md#wait) | torch_npu.npu.Event.wait | 是 | - |
-
-## Communication
-
-| API | NPU接口 | 是否支持 | 备注 |
-|-----|---------|:-------:|------|
-| [torch.cuda.comm.scatter](torch-cuda-comm-scatter.md) | - | 否 | - |
-| [torch.cuda.comm.gather](torch-cuda-comm-gather.md) | - | 否 | - |
-
-## CUDA Graphs
+## Graphs
 
 | API | NPU接口 | 是否支持 | 备注 |
 |-----|---------|:-------:|------|
@@ -84,32 +113,3 @@
 | [torch.cuda.CUDAGraph.replay](torch-cuda-CUDAGraph.md#replay) | torch.npu.NPUGraph.replay | 是 | 当前仅支持推理场景，不支持训练场景 |
 | [torch.cuda.CUDAGraph.reset](torch-cuda-CUDAGraph.md#reset) | torch.npu.NPUGraph.reset | 是 | 当前仅支持推理场景，不支持训练场景 |
 | [torch.cuda.graph](torch-cuda-graph.md) | torch.npu.graph | 是 | 当前仅支持推理场景，不支持训练场景 |
-
-## Memory management
-
-| API | NPU接口 | 是否支持 | 备注 |
-|-----|---------|:-------:|------|
-| [torch.cuda.empty_cache](torch-cuda-empty_cache.md) | torch_npu.npu.empty_cache | 是 | - |
-| [torch.cuda.mem_get_info](torch-cuda-mem_get_info.md) | torch_npu.npu.mem_get_info | 是 | - |
-| [torch.cuda.memory_stats](torch-cuda-memory_stats.md) | torch_npu.npu.memory_stats | 是 | - |
-| [torch.cuda.memory_summary](torch-cuda-memory_summary.md) | torch_npu.npu.memory_summary | 是 | - |
-| [torch.cuda.memory_allocated](torch-cuda-memory_allocated.md) | torch_npu.npu.memory_allocated | 是 | - |
-| [torch.cuda.max_memory_allocated](torch-cuda-max_memory_allocated.md) | torch_npu.npu.max_memory_allocated | 是 | - |
-| [torch.cuda.reset_max_memory_allocated](torch-cuda-reset_max_memory_allocated.md) | torch_npu.npu.reset_max_memory_allocated | 是 | - |
-| [torch.cuda.memory_reserved](torch-cuda-memory_reserved.md) | torch_npu.npu.memory_reserved | 是 | - |
-| [torch.cuda.max_memory_reserved](torch-cuda-max_memory_reserved.md) | torch_npu.npu.max_memory_reserved | 是 | - |
-| [torch.cuda.set_per_process_memory_fraction](torch-cuda-set_per_process_memory_fraction.md) | torch_npu.npu.set_per_process_memory_fraction | 是 | - |
-| [torch.cuda.memory_cached](torch-cuda-memory_cached.md) | torch_npu.npu.memory_cached | 是 | - |
-| [torch.cuda.max_memory_cached](torch-cuda-max_memory_cached.md) | torch_npu.npu.max_memory_cached | 是 | - |
-| [torch.cuda.reset_max_memory_cached](torch-cuda-reset_max_memory_cached.md) | torch_npu.npu.reset_max_memory_cached | 是 | - |
-| [torch.cuda.reset_peak_memory_stats](torch-cuda-reset_peak_memory_stats.md) | torch_npu.npu.reset_peak_memory_stats | 是 | - |
-| [torch.cuda.caching_allocator_alloc](torch-cuda-caching_allocator_alloc.md) | torch_npu.npu.caching_allocator_alloc | 是 | - |
-| [torch.cuda.caching_allocator_delete](torch-cuda-caching_allocator_delete.md) | torch_npu.npu.caching_allocator_delete | 是 | - |
-| [torch.cuda.get_allocator_backend](torch-cuda-get_allocator_backend.md) | torch_npu.npu.get_allocator_backend | 是 | - |
-| [torch.cuda.CUDAPluggableAllocator](torch-cuda-CUDAPluggableAllocator.md) | torch_npu.npu.NPUPluggableAllocator | 是 | 该接口涉及高危操作，使用请参考《Ascend Extension for PyTorch 自定义 API参考》中的“[torch_npu.npu.NPUPluggableAllocator](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-NPUPluggableAllocator.md)”章节。 |
-| [torch.cuda.change_current_allocator](torch-cuda-change_current_allocator.md) | torch_npu.npu.change_current_allocator | 是 | 该接口涉及高危操作，使用请参考《Ascend Extension for PyTorch 自定义 API参考》中的“[torch_npu.npu.change_current_allocator](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-change_current_allocator.md)”章节。 |
-| [torch.cuda._sanitizer.enable_cuda_sanitizer](torch-cuda-_sanitizer-enable_cuda_sanitizer.md) | torch_npu.npu._sanitizer.enable_npu_sanitizer | 是 | - |
-| [torch.cuda.reset_accumulated_host_memory_stats](torch-cuda-reset_accumulated_host_memory_stats.md) | torch_npu.npu.reset_accumulated_host_memory_stats | 是 | - |
-| [torch.cuda.reset_peak_host_memory_stats](torch-cuda-reset_peak_host_memory_stats.md) | torch_npu.npu.reset_peak_host_memory_stats | 是 | - |
-| [torch.cuda.host_memory_stats_as_nested_dict](torch-cuda-host_memory_stats_as_nested_dict.md) | torch_npu.npu.host_memory_stats_as_nested_dict | 是 | - |
-| [torch.cuda.host_memory_stats](torch-cuda-host_memory_stats.md) | torch_npu.npu.host_memory_stats | 是 | - |

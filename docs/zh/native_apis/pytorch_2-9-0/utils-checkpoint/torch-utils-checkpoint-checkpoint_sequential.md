@@ -1,12 +1,10 @@
 # torch.utils.checkpoint.checkpoint_sequential
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 >
 > 原生文档：[torch.utils.checkpoint.checkpoint_sequential](https://pytorch.org/docs/2.9/checkpoint.html#torch.utils.checkpoint.checkpoint_sequential)
 
-**NPU接口**：
+**是否支持**：是
 
-**是否支持**：：是
-
-**限制与说明**：：支持fp32
+**限制与说明**：支持fp32

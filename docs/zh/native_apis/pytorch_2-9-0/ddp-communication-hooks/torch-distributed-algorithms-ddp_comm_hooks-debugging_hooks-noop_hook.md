@@ -1,12 +1,10 @@
 # torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 >
 > 原生文档：[torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook](https://pytorch.org/docs/2.9/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook)
 
-**NPU接口**：
+**是否支持**：是
 
-**是否支持**：：是
-
-**限制与说明**：：支持fp32
+**限制与说明**：支持fp32

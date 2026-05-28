@@ -1,6 +1,6 @@
 # torch.distributed.pipelining
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 | API | 是否支持 | 备注 |
@@ -19,7 +19,7 @@
 | [torch.distributed.pipelining.schedules.ScheduleInterleaved1F1B](torch-distributed-pipelining-schedules-ScheduleInterleaved1F1B.md) | 是 | - |
 | [torch.distributed.pipelining.schedules.ScheduleLoopedBFS](torch-distributed-pipelining-schedules-ScheduleLoopedBFS.md) | 是 | - |
 | [torch.distributed.pipelining.schedules.PipelineScheduleSingle](torch-distributed-pipelining-schedules-PipelineScheduleSingle.md) | 是 | - |
-| [torch.distributed.pipelining.schedules.PipelineScheduleSingle.step](torch-distributed-pipelining-schedules-PipelineScheduleSingle-step.md) | 是 | - |
+| [torch.distributed.pipelining.schedules.PipelineScheduleSingle.step](torch-distributed-pipelining-schedules-PipelineScheduleSingle.md#step) | 是 | - |
 | [torch.distributed.pipelining.schedules.PipelineScheduleMulti](torch-distributed-pipelining-schedules-PipelineScheduleMulti.md) | 是 | - |
-| [torch.distributed.pipelining.schedules.PipelineScheduleMulti.step](torch-distributed-pipelining-schedules-PipelineScheduleMulti-step.md) | 是 | - |
+| [torch.distributed.pipelining.schedules.PipelineScheduleMulti.step](torch-distributed-pipelining-schedules-PipelineScheduleMulti.md#step) | 是 | - |
 | [torch.distributed.pipelining.schedules.ScheduleInterleavedZeroBubble](torch-distributed-pipelining-schedules-ScheduleInterleavedZeroBubble.md) | 是 | - |

@@ -1,6 +1,6 @@
 # torch.profiler
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## Profiler API
@@ -32,17 +32,17 @@
 | [torch.profiler.itt.range_push](torch-profiler-itt-range_push.md) | 否 | - |
 | [torch.profiler.itt.range_pop](torch-profiler-itt-range_pop.md) | 否 | - |
 
-## 其他
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.profiler._KinetoProfile](torch-profiler-_KinetoProfile.md) | 是 | - |
-| [torch.profiler._KinetoProfile.add_metadata](torch-profiler-_KinetoProfile-add_metadata.md) | 是 | - |
-| [torch.profiler._KinetoProfile.add_metadata_json](torch-profiler-_KinetoProfile-add_metadata_json.md) | 是 | - |
-| [torch.profiler._KinetoProfile.events](torch-profiler-_KinetoProfile-events.md) | 否 | - |
-| [torch.profiler._KinetoProfile.export_chrome_trace](torch-profiler-_KinetoProfile-export_chrome_trace.md) | 是 | - |
-| [torch.profiler._KinetoProfile.export_memory_timeline](torch-profiler-_KinetoProfile-export_memory_timeline.md) | 是 | - |
-| [torch.profiler._KinetoProfile.export_stacks](torch-profiler-_KinetoProfile-export_stacks.md) | 是 | - |
-| [torch.profiler._KinetoProfile.key_averages](torch-profiler-_KinetoProfile-key_averages.md) | 否 | - |
+| [torch.profiler._KinetoProfile.add_metadata](torch-profiler-_KinetoProfile.md#add_metadata) | 是 | - |
+| [torch.profiler._KinetoProfile.add_metadata_json](torch-profiler-_KinetoProfile.md#add_metadata_json) | 是 | - |
+| [torch.profiler._KinetoProfile.events](torch-profiler-_KinetoProfile.md#events) | 否 | - |
+| [torch.profiler._KinetoProfile.export_chrome_trace](torch-profiler-_KinetoProfile.md#export_chrome_trace) | 是 | - |
+| [torch.profiler._KinetoProfile.export_memory_timeline](torch-profiler-_KinetoProfile.md#export_memory_timeline) | 是 | - |
+| [torch.profiler._KinetoProfile.export_stacks](torch-profiler-_KinetoProfile.md#export_stacks) | 是 | - |
+| [torch.profiler._KinetoProfile.key_averages](torch-profiler-_KinetoProfile.md#key_averages) | 否 | - |
 | [torch.profiler.ProfilerActivity](torch-profiler-ProfilerActivity.md) | 是 | - |
-| [torch.profiler.ProfilerActivity.name](torch-profiler-ProfilerActivity-name.md) | 是 | - |
+| [torch.profiler.ProfilerActivity.name](torch-profiler-ProfilerActivity.md#name) | 是 | - |

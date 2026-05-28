@@ -1,107 +1,7 @@
 # torch
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
-
-## Creation Ops
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.tensor](torch-tensor.md) | 是 | - |
-| [torch.sparse_coo_tensor](torch-sparse_coo_tensor.md) | 是 | indices支持int32，int64<br>values支持fp16，fp32，int32<br>dtype参数与values的dtype保持一致 |
-| [torch.sparse_csr_tensor](torch-sparse_csr_tensor.md) | 否 | - |
-| [torch.sparse_csc_tensor](torch-sparse_csc_tensor.md) | 否 | - |
-| [torch.sparse_bsr_tensor](torch-sparse_bsr_tensor.md) | 否 | - |
-| [torch.sparse_bsc_tensor](torch-sparse_bsc_tensor.md) | 否 | - |
-| [torch.asarray](torch-asarray.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.as_tensor](torch-as_tensor.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.as_strided](torch-as_strided.md) | 是 | 支持fp32 |
-| [torch.from_numpy](torch-from_numpy.md) | 是 | 支持输出fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.from_dlpack](torch-from_dlpack.md) | 否 | - |
-| [torch.frombuffer](torch-frombuffer.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.zeros](torch-zeros.md) | 是 | - |
-| [torch.zeros_like](torch-zeros_like.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.ones](torch-ones.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.ones_like](torch-ones_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.arange](torch-arange.md) | 是 | 支持bf16，fp16，fp32，fp64，int32，int64 |
-| [torch.range](torch-range.md) | 是 | - |
-| [torch.linspace](torch-linspace.md) | 是 | 支持bf16，fp16，fp32，fp64，int16，int32，int64，bool，complex64，complex128<br>创建序列大小为steps的1维向量 |
-| [torch.eye](torch-eye.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool |
-| [torch.empty](torch-empty.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.empty_like](torch-empty_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.empty_strided](torch-empty_strided.md) | 是 | - |
-| [torch.full](torch-full.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.full_like](torch-full_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.quantize_per_tensor](torch-quantize_per_tensor.md) | 否 | - |
-| [torch.quantize_per_channel](torch-quantize_per_channel.md) | 否 | - |
-| [torch.dequantize](torch-dequantize.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.complex](torch-complex.md) | 是 | - |
-| [torch.polar](torch-polar.md) | 是 | 支持fp32<br>入参abs和angle的维度需相等 |
-| [torch.heaviside](torch-heaviside.md) | 否 | - |
-| [torch.bernoulli](torch-bernoulli.md) | 是 | 支持fp16，fp32，fp64 |
-| [torch.multinomial](torch-multinomial.md) | 是 | 支持fp16，fp32 |
-| [torch.normal](torch-normal.md) | 是 | 支持fp16，fp32 |
-| [torch.poisson](torch-poisson.md) | 否 | - |
-| [torch.rand](torch-rand.md) | 是 | - |
-| [torch.rand_like](torch-rand_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64<br>遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：如果需要输出全True，可以采用torch.bernoulli(input, 1)。如果需要输出均匀分布的bool类型，则采用torch.bernoulli(input, 0.5) |
-| [torch.randint](torch-randint.md) | 是 | - |
-| [torch.randint_like](torch-randint_like.md) | 是 | 支持fp16，fp32，int64 |
-| [torch.randn](torch-randn.md) | 是 | - |
-| [torch.randn_like](torch-randn_like.md) | 是 | 支持fp32 |
-| [torch.randperm](torch-randperm.md) | 是 | - |
-
-## Indexing, Slicing, Joining, Mutating Ops
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.cat](torch-cat.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.concat](torch-concat.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64 |
-| [torch.conj](torch-conj.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool |
-| [torch.chunk](torch-chunk.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.dstack](torch-dstack.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64 |
-| [torch.gather](torch-gather.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool<br>index维度需与input维度一致 |
-| [torch.hstack](torch-hstack.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64 |
-| [torch.index_add](torch-index_add.md) | 是 | 支持fp16，fp32，int64，bool |
-| [torch.index_copy](torch-index_copy.md) | 是 | 支持fp32 |
-| [torch.index_reduce](torch-index_reduce.md) | 是 | 可能回退至CPU执行 |
-| [torch.index_select](torch-index_select.md) | 是 | 支持bf16，fp16，fp32，int16，int32，int64，bool |
-| [torch.masked_select](torch-masked_select.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool |
-| [torch.movedim](torch-movedim.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.moveaxis](torch-moveaxis.md) | 是 | 支持fp32，int64，complex128 |
-| [torch.narrow](torch-narrow.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.narrow_copy](torch-narrow_copy.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>可能回退至CPU执行 |
-| [torch.nonzero](torch-nonzero.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool |
-| [torch.permute](torch-permute.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.reshape](torch-reshape.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.row_stack](torch-row_stack.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64 |
-| [torch.scatter](torch-scatter.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br>可能回退至CPU执行 |
-| [torch.scatter_reduce](torch-scatter_reduce.md) | 否 | - |
-| [torch.split](torch-split.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.squeeze](torch-squeeze.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.stack](torch-stack.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.swapaxes](torch-swapaxes.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.swapdims](torch-swapdims.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.t](torch-t.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.take](torch-take.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool |
-| [torch.take_along_dim](torch-take_along_dim.md) | 是 | 支持fp32 |
-| [torch.tensor_split](torch-tensor_split.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.tile](torch-tile.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br>若入参dims的长度小于input.shape的长度，则会在dims前自动补全1，使其长度与 input.shape对齐。补全后的dims，需要满足如下限制：<br>- 当需要对第一根轴进行重复时，最多允许同时对4个维度进行重复操作（即dims中大于1的元素个数 ≤ 4），例如：不支持torch.tile(input, [2, 3, 4, 5, 6]) ，支持torch.tile(input, [2, 3, 1, 5, 6])<br>- 当不需要对第一根轴进行重复时，最多允许同时对3个维度进行重复操作（即dims中大于1的元素个数 ≤ 3），例如：不支持torch.tile(input, [1, 3, 4, 5, 6]) ，支持torch.tile(input, [1, 3, 1, 5, 6])<br>- 若执行反向计算，输入Tensor的维度数与入参dims中大于1的元素个数之和不得超过8 |
-| [torch.transpose](torch-transpose.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.unsqueeze](torch-unsqueeze.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.vstack](torch-vstack.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64 |
-| [torch.where](torch-where.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>不支持8维度的shape |
-| [torch.diag](torch-diag.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64 |
-| [torch.diag_embed](torch-diag_embed.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.diagonal](torch-diagonal.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.flatten](torch-flatten.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.flip](torch-flip.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.fliplr](torch-fliplr.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.flipud](torch-flipud.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.meshgrid](torch-meshgrid.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.ravel](torch-ravel.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.repeat_interleave](torch-repeat_interleave.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool<br>输入张量在重复后得到输出，输出中元素个数需小于$2^{22}$ |
-| [torch.resolve_conj](torch-resolve_conj.md) | 是 | 支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.resolve_neg](torch-resolve_neg.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
 
 ## Generators
 
@@ -336,6 +236,106 @@
 | [torch.is_warn_always_enabled](torch-is_warn_always_enabled.md) | 是 | - |
 | [torch._assert](torch-_assert.md) | 是 | - |
 
+## Creation Ops
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.tensor](torch-tensor.md) | 是 | - |
+| [torch.sparse_coo_tensor](torch-sparse_coo_tensor.md) | 是 | indices支持int32，int64<br>values支持fp16，fp32，int32<br>dtype参数与values的dtype保持一致 |
+| [torch.sparse_csr_tensor](torch-sparse_csr_tensor.md) | 否 | - |
+| [torch.sparse_csc_tensor](torch-sparse_csc_tensor.md) | 否 | - |
+| [torch.sparse_bsr_tensor](torch-sparse_bsr_tensor.md) | 否 | - |
+| [torch.sparse_bsc_tensor](torch-sparse_bsc_tensor.md) | 否 | - |
+| [torch.asarray](torch-asarray.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.as_tensor](torch-as_tensor.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.as_strided](torch-as_strided.md) | 是 | 支持fp32 |
+| [torch.from_numpy](torch-from_numpy.md) | 是 | 支持输出fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.from_dlpack](torch-from_dlpack.md) | 否 | - |
+| [torch.frombuffer](torch-frombuffer.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.zeros](torch-zeros.md) | 是 | - |
+| [torch.zeros_like](torch-zeros_like.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.ones](torch-ones.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.ones_like](torch-ones_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.arange](torch-arange.md) | 是 | 支持bf16，fp16，fp32，fp64，int32，int64 |
+| [torch.range](torch-range.md) | 是 | - |
+| [torch.linspace](torch-linspace.md) | 是 | 支持bf16，fp16，fp32，fp64，int16，int32，int64，bool，complex64，complex128<br>创建序列大小为steps的1维向量 |
+| [torch.eye](torch-eye.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool |
+| [torch.empty](torch-empty.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.empty_like](torch-empty_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.empty_strided](torch-empty_strided.md) | 是 | - |
+| [torch.full](torch-full.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.full_like](torch-full_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.quantize_per_tensor](torch-quantize_per_tensor.md) | 否 | - |
+| [torch.quantize_per_channel](torch-quantize_per_channel.md) | 否 | - |
+| [torch.dequantize](torch-dequantize.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.complex](torch-complex.md) | 是 | - |
+| [torch.polar](torch-polar.md) | 是 | 支持fp32<br>入参abs和angle的维度需相等 |
+| [torch.heaviside](torch-heaviside.md) | 否 | - |
+| [torch.bernoulli](torch-bernoulli.md) | 是 | 支持fp16，fp32，fp64 |
+| [torch.multinomial](torch-multinomial.md) | 是 | 支持fp16，fp32 |
+| [torch.normal](torch-normal.md) | 是 | 支持fp16，fp32 |
+| [torch.poisson](torch-poisson.md) | 否 | - |
+| [torch.rand](torch-rand.md) | 是 | - |
+| [torch.rand_like](torch-rand_like.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64<br>遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：如果需要输出全True，可以采用torch.bernoulli(input, 1)。如果需要输出均匀分布的bool类型，则采用torch.bernoulli(input, 0.5) |
+| [torch.randint](torch-randint.md) | 是 | - |
+| [torch.randint_like](torch-randint_like.md) | 是 | 支持fp16，fp32，int64 |
+| [torch.randn](torch-randn.md) | 是 | - |
+| [torch.randn_like](torch-randn_like.md) | 是 | 支持fp32 |
+| [torch.randperm](torch-randperm.md) | 是 | - |
+
+## Indexing, Slicing, Joining, Mutating Ops
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.cat](torch-cat.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.concat](torch-concat.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64 |
+| [torch.conj](torch-conj.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool |
+| [torch.chunk](torch-chunk.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.dstack](torch-dstack.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64 |
+| [torch.gather](torch-gather.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool<br>index维度需与input维度一致 |
+| [torch.hstack](torch-hstack.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64 |
+| [torch.index_add](torch-index_add.md) | 是 | 支持fp16，fp32，int64，bool |
+| [torch.index_copy](torch-index_copy.md) | 是 | 支持fp32 |
+| [torch.index_reduce](torch-index_reduce.md) | 是 | 可能回退至CPU执行 |
+| [torch.index_select](torch-index_select.md) | 是 | 支持bf16，fp16，fp32，int16，int32，int64，bool |
+| [torch.masked_select](torch-masked_select.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool |
+| [torch.movedim](torch-movedim.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.moveaxis](torch-moveaxis.md) | 是 | 支持fp32，int64，complex128 |
+| [torch.narrow](torch-narrow.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.narrow_copy](torch-narrow_copy.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>可能回退至CPU执行 |
+| [torch.nonzero](torch-nonzero.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool |
+| [torch.permute](torch-permute.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.reshape](torch-reshape.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.row_stack](torch-row_stack.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64 |
+| [torch.scatter](torch-scatter.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br>可能回退至CPU执行 |
+| [torch.scatter_reduce](torch-scatter_reduce.md) | 否 | - |
+| [torch.split](torch-split.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.squeeze](torch-squeeze.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.stack](torch-stack.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.swapaxes](torch-swapaxes.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.swapdims](torch-swapdims.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.t](torch-t.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.take](torch-take.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool |
+| [torch.take_along_dim](torch-take_along_dim.md) | 是 | 支持fp32 |
+| [torch.tensor_split](torch-tensor_split.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.tile](torch-tile.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br>若入参dims的长度小于input.shape的长度，则会在dims前自动补全1，使其长度与 input.shape对齐。补全后的dims，需要满足如下限制：<br>- 当需要对第一根轴进行重复时，最多允许同时对4个维度进行重复操作（即dims中大于1的元素个数 ≤ 4），例如：不支持torch.tile(input, [2, 3, 4, 5, 6]) ，支持torch.tile(input, [2, 3, 1, 5, 6])<br>- 当不需要对第一根轴进行重复时，最多允许同时对3个维度进行重复操作（即dims中大于1的元素个数 ≤ 3），例如：不支持torch.tile(input, [1, 3, 4, 5, 6]) ，支持torch.tile(input, [1, 3, 1, 5, 6])<br>- 若执行反向计算，输入Tensor的维度数与入参dims中大于1的元素个数之和不得超过8 |
+| [torch.transpose](torch-transpose.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.unsqueeze](torch-unsqueeze.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.vstack](torch-vstack.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64 |
+| [torch.where](torch-where.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>不支持8维度的shape |
+| [torch.diag](torch-diag.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64 |
+| [torch.diag_embed](torch-diag_embed.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.diagonal](torch-diagonal.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.flatten](torch-flatten.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.flip](torch-flip.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.fliplr](torch-fliplr.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.flipud](torch-flipud.md) | 是 | 支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.meshgrid](torch-meshgrid.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.ravel](torch-ravel.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.repeat_interleave](torch-repeat_interleave.md) | 是 | 支持fp16，fp32，int16，int32，int64，bool<br>输入张量在重复后得到输出，输出中元素个数需小于$2^{22}$ |
+| [torch.resolve_conj](torch-resolve_conj.md) | 是 | 支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.resolve_neg](torch-resolve_neg.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+
 ## Reduction Ops
 
 | API | 是否支持 | 备注 |
@@ -366,7 +366,7 @@
 |-----|:-------:|------|
 | [torch.broadcast_shapes](torch-broadcast_shapes.md) | 是 | - |
 
-## 其他
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
@@ -423,7 +423,7 @@
 | [torch.sym_min](torch-sym_min.md) | 是 | 支持fp32 |
 | [torch.sym_not](torch-sym_not.md) | 是 | 支持fp32 |
 | [torch.compile](torch-compile.md) | 是 | backend可支持npugraphs，整体功能与backend="cudagraphs"一致 |
-| [torch.quasirandom.SobolEngine.draw](torch-quasirandom-SobolEngine-draw.md) | 是 | 支持fp32，fp64 |
+| [torch.quasirandom.SobolEngine.draw](torch-quasirandom-SobolEngine.md#draw) | 是 | 支持fp32，fp64 |
 | [torch._foreach_sqrt](torch-_foreach_sqrt.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
 | [torch._foreach_asin](torch-_foreach_asin.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool |
-| [torch.\_foreach\_neg\_](torch-\_foreach\_neg\_.md) | 是 | 支持bf16，fp16，fp32，int8，int32，int64 |
+| [torch._foreach_neg_](torch-_foreach_neg_.md) | 是 | 支持bf16，fp16，fp32，int8，int32，int64 |

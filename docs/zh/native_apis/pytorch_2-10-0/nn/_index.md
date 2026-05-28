@@ -1,6 +1,6 @@
 ﻿# torch.nn
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## Containers
@@ -235,7 +235,7 @@
 | [torch.nn.LSTM](torch-nn-LSTM.md) | 是 | 支持fp32<br>不支持proj_size参数<br>不支持dropout参数<br>入参input不支持2维 |
 | [torch.nn.GRU](torch-nn-GRU.md) | 否 | - |
 | [torch.nn.RNNCell](torch-nn-RNNCell.md) | 否 | - |
-| [torch.nn.LSTMCell](torch-nn-LSTMCell.md) | 是 | 接口暂不支持jit_compile=False，需要在该模式下使用时请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../example_of_adding_a_binary_blocklist.md) |
+| [torch.nn.LSTMCell](torch-nn-LSTMCell.md) | 是 | 接口暂不支持jit_compile=False，需要在该模式下使用时请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../../example_of_adding_a_binary_blocklist.md) |
 | [torch.nn.GRUCell](torch-nn-GRUCell.md) | 是 | 支持fp16，fp32 |
 
 ## Transformer Layers

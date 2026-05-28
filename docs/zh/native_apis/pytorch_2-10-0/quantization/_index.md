@@ -1,6 +1,6 @@
 # Quantization
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## Eager Mode Quantization
@@ -18,13 +18,13 @@
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.ao.quantization.qconfig_mapping.QConfigMapping](torch-ao-quantization-qconfig_mapping-QConfigMapping.md) | 是 | - |
-| [torch.ao.quantization.qconfig_mapping.QConfigMapping.from_dict](torch-ao-quantization-qconfig_mapping-QConfigMapping-from_dict.md) | 是 | - |
-| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_global](torch-ao-quantization-qconfig_mapping-QConfigMapping-set_global.md) | 是 | - |
-| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name](torch-ao-quantization-qconfig_mapping-QConfigMapping-set_module_name.md) | 是 | - |
-| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_object_type_order](torch-ao-quantization-qconfig_mapping-QConfigMapping-set_module_name_object_type_order.md) | 是 | - |
-| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_regex](torch-ao-quantization-qconfig_mapping-QConfigMapping-set_module_name_regex.md) | 是 | - |
-| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_object_type](torch-ao-quantization-qconfig_mapping-QConfigMapping-set_object_type.md) | 是 | - |
-| [torch.ao.quantization.qconfig_mapping.QConfigMapping.to_dict](torch-ao-quantization-qconfig_mapping-QConfigMapping-to_dict.md) | 是 | - |
+| [torch.ao.quantization.qconfig_mapping.QConfigMapping.from_dict](torch-ao-quantization-qconfig_mapping-QConfigMapping.md#from_dict) | 是 | - |
+| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_global](torch-ao-quantization-qconfig_mapping-QConfigMapping.md#set_global) | 是 | - |
+| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name](torch-ao-quantization-qconfig_mapping-QConfigMapping.md#set_module_name) | 是 | - |
+| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_object_type_order](torch-ao-quantization-qconfig_mapping-QConfigMapping.md#set_module_name_object_type_order) | 是 | - |
+| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_regex](torch-ao-quantization-qconfig_mapping-QConfigMapping.md#set_module_name_regex) | 是 | - |
+| [torch.ao.quantization.qconfig_mapping.QConfigMapping.set_object_type](torch-ao-quantization-qconfig_mapping-QConfigMapping.md#set_object_type) | 是 | - |
+| [torch.ao.quantization.qconfig_mapping.QConfigMapping.to_dict](torch-ao-quantization-qconfig_mapping-QConfigMapping.md#to_dict) | 是 | - |
 | [torch.ao.quantization.qconfig_mapping.get_default_qconfig_mapping](torch-ao-quantization-qconfig_mapping-get_default_qconfig_mapping.md) | 是 | - |
 | [torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping](torch-ao-quantization-qconfig_mapping-get_default_qat_qconfig_mapping.md) | 是 | - |
 
@@ -33,57 +33,57 @@
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.ao.quantization.backend_config.BackendConfig](torch-ao-quantization-backend_config-BackendConfig.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendConfig.configs](torch-ao-quantization-backend_config-BackendConfig-configs.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendConfig.from_dict](torch-ao-quantization-backend_config-BackendConfig-from_dict.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_config](torch-ao-quantization-backend_config-BackendConfig-set_backend_pattern_config.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_configs](torch-ao-quantization-backend_config-BackendConfig-set_backend_pattern_configs.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendConfig.set_name](torch-ao-quantization-backend_config-BackendConfig-set_name.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendConfig.to_dict](torch-ao-quantization-backend_config-BackendConfig-to_dict.md) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendConfig.configs](torch-ao-quantization-backend_config-BackendConfig.md#configs) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendConfig.from_dict](torch-ao-quantization-backend_config-BackendConfig.md#from_dict) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_config](torch-ao-quantization-backend_config-BackendConfig.md#set_backend_pattern_config) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_configs](torch-ao-quantization-backend_config-BackendConfig.md#set_backend_pattern_configs) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendConfig.set_name](torch-ao-quantization-backend_config-BackendConfig.md#set_name) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendConfig.to_dict](torch-ao-quantization-backend_config-BackendConfig.md#to_dict) | 是 | - |
 | [torch.ao.quantization.backend_config.BackendPatternConfig](torch-ao-quantization-backend_config-BackendPatternConfig.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.add_dtype_config](torch-ao-quantization-backend_config-BackendPatternConfig-add_dtype_config.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.from_dict](torch-ao-quantization-backend_config-BackendPatternConfig-from_dict.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_dtype_configs](torch-ao-quantization-backend_config-BackendPatternConfig-set_dtype_configs.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_fused_module](torch-ao-quantization-backend_config-BackendPatternConfig-set_fused_module.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_fuser_method](torch-ao-quantization-backend_config-BackendPatternConfig-set_fuser_method.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_observation_type](torch-ao-quantization-backend_config-BackendPatternConfig-set_observation_type.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_pattern](torch-ao-quantization-backend_config-BackendPatternConfig-set_pattern.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_qat_module](torch-ao-quantization-backend_config-BackendPatternConfig-set_qat_module.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_reference_quantized_module](torch-ao-quantization-backend_config-BackendPatternConfig-set_reference_quantized_module.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.set_root_module](torch-ao-quantization-backend_config-BackendPatternConfig-set_root_module.md) | 是 | - |
-| [torch.ao.quantization.backend_config.BackendPatternConfig.to_dict](torch-ao-quantization-backend_config-BackendPatternConfig-to_dict.md) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.add_dtype_config](torch-ao-quantization-backend_config-BackendPatternConfig.md#add_dtype_config) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.from_dict](torch-ao-quantization-backend_config-BackendPatternConfig.md#from_dict) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_dtype_configs](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_dtype_configs) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_fused_module](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_fused_module) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_fuser_method](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_fuser_method) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_observation_type](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_observation_type) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_pattern](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_pattern) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_qat_module](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_qat_module) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_reference_quantized_module](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_reference_quantized_module) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.set_root_module](torch-ao-quantization-backend_config-BackendPatternConfig.md#set_root_module) | 是 | - |
+| [torch.ao.quantization.backend_config.BackendPatternConfig.to_dict](torch-ao-quantization-backend_config-BackendPatternConfig.md#to_dict) | 是 | - |
 | [torch.ao.quantization.backend_config.DTypeConfig](torch-ao-quantization-backend_config-DTypeConfig.md) | 是 | - |
-| [torch.ao.quantization.backend_config.DTypeConfig.from_dict](torch-ao-quantization-backend_config-DTypeConfig-from_dict.md) | 是 | - |
-| [torch.ao.quantization.backend_config.DTypeConfig.to_dict](torch-ao-quantization-backend_config-DTypeConfig-to_dict.md) | 是 | - |
+| [torch.ao.quantization.backend_config.DTypeConfig.from_dict](torch-ao-quantization-backend_config-DTypeConfig.md#from_dict) | 是 | - |
+| [torch.ao.quantization.backend_config.DTypeConfig.to_dict](torch-ao-quantization-backend_config-DTypeConfig.md#to_dict) | 是 | - |
 | [torch.ao.quantization.backend_config.DTypeWithConstraints](torch-ao-quantization-backend_config-DTypeWithConstraints.md) | 是 | - |
 | [torch.ao.quantization.backend_config.ObservationType](torch-ao-quantization-backend_config-ObservationType.md) | 是 | - |
-| [torch.ao.quantization.backend_config.ObservationType.INPUT_OUTPUT_NOT_OBSERVED](torch-ao-quantization-backend_config-ObservationType-INPUT_OUTPUT_NOT_OBSERVED.md) | 是 | - |
-| [torch.ao.quantization.backend_config.ObservationType.OUTPUT_SHARE_OBSERVER_WITH_INPUT](torch-ao-quantization-backend_config-ObservationType-OUTPUT_SHARE_OBSERVER_WITH_INPUT.md) | 是 | - |
-| [torch.ao.quantization.backend_config.ObservationType.OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT](torch-ao-quantization-backend_config-ObservationType-OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT.md) | 是 | - |
+| [torch.ao.quantization.backend_config.ObservationType.INPUT_OUTPUT_NOT_OBSERVED](torch-ao-quantization-backend_config-ObservationType.md#INPUT_OUTPUT_NOT_OBSERVED) | 是 | - |
+| [torch.ao.quantization.backend_config.ObservationType.OUTPUT_SHARE_OBSERVER_WITH_INPUT](torch-ao-quantization-backend_config-ObservationType.md#OUTPUT_SHARE_OBSERVER_WITH_INPUT) | 是 | - |
+| [torch.ao.quantization.backend_config.ObservationType.OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT](torch-ao-quantization-backend_config-ObservationType.md#OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT) | 是 | - |
 
 ## FX Graph Mode Quantization
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.ao.quantization.fx.custom_config.FuseCustomConfig](torch-ao-quantization-fx-custom_config-FuseCustomConfig.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.FuseCustomConfig.from_dict](torch-ao-quantization-fx-custom_config-FuseCustomConfig-from_dict.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.FuseCustomConfig.set_preserved_attributes](torch-ao-quantization-fx-custom_config-FuseCustomConfig-set_preserved_attributes.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.FuseCustomConfig.to_dict](torch-ao-quantization-fx-custom_config-FuseCustomConfig-to_dict.md) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.FuseCustomConfig.from_dict](torch-ao-quantization-fx-custom_config-FuseCustomConfig.md#from_dict) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.FuseCustomConfig.set_preserved_attributes](torch-ao-quantization-fx-custom_config-FuseCustomConfig.md#set_preserved_attributes) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.FuseCustomConfig.to_dict](torch-ao-quantization-fx-custom_config-FuseCustomConfig.md#to_dict) | 是 | - |
 | [torch.ao.quantization.fx.custom_config.PrepareCustomConfig](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.from_dict](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-from_dict.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_float_to_observed_mapping](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_float_to_observed_mapping.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_input_quantized_indexes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_input_quantized_indexes.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_classes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_non_traceable_module_classes.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_names](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_non_traceable_module_names.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_output_quantized_indexes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_output_quantized_indexes.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_preserved_attributes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_preserved_attributes.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_class](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_standalone_module_class.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_name](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-set_standalone_module_name.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.to_dict](torch-ao-quantization-fx-custom_config-PrepareCustomConfig-to_dict.md) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.from_dict](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#from_dict) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_float_to_observed_mapping](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_float_to_observed_mapping) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_input_quantized_indexes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_input_quantized_indexes) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_classes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_non_traceable_module_classes) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_names](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_non_traceable_module_names) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_output_quantized_indexes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_output_quantized_indexes) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_preserved_attributes](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_preserved_attributes) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_class](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_standalone_module_class) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_name](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#set_standalone_module_name) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.PrepareCustomConfig.to_dict](torch-ao-quantization-fx-custom_config-PrepareCustomConfig.md#to_dict) | 是 | - |
 | [torch.ao.quantization.fx.custom_config.ConvertCustomConfig](torch-ao-quantization-fx-custom_config-ConvertCustomConfig.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.from_dict](torch-ao-quantization-fx-custom_config-ConvertCustomConfig-from_dict.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_observed_to_quantized_mapping](torch-ao-quantization-fx-custom_config-ConvertCustomConfig-set_observed_to_quantized_mapping.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_preserved_attributes](torch-ao-quantization-fx-custom_config-ConvertCustomConfig-set_preserved_attributes.md) | 是 | - |
-| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.to_dict](torch-ao-quantization-fx-custom_config-ConvertCustomConfig-to_dict.md) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.from_dict](torch-ao-quantization-fx-custom_config-ConvertCustomConfig.md#from_dict) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_observed_to_quantized_mapping](torch-ao-quantization-fx-custom_config-ConvertCustomConfig.md#set_observed_to_quantized_mapping) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_preserved_attributes](torch-ao-quantization-fx-custom_config-ConvertCustomConfig.md#set_preserved_attributes) | 是 | - |
+| [torch.ao.quantization.fx.custom_config.ConvertCustomConfig.to_dict](torch-ao-quantization-fx-custom_config-ConvertCustomConfig.md#to_dict) | 是 | - |
 | [torch.ao.quantization.fx.custom_config.StandaloneModuleConfigEntry](torch-ao-quantization-fx-custom_config-StandaloneModuleConfigEntry.md) | 是 | - |
 
 ## Observers
@@ -91,15 +91,15 @@
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.ao.quantization.observer.ObserverBase](torch-ao-quantization-observer-ObserverBase.md) | 是 | - |
-| [torch.ao.quantization.observer.ObserverBase.with_args](torch-ao-quantization-observer-ObserverBase-with_args.md) | 是 | - |
-| [torch.ao.quantization.observer.ObserverBase.with_callable_args](torch-ao-quantization-observer-ObserverBase-with_callable_args.md) | 是 | - |
+| [torch.ao.quantization.observer.ObserverBase.with_args](torch-ao-quantization-observer-ObserverBase.md#with_args) | 是 | - |
+| [torch.ao.quantization.observer.ObserverBase.with_callable_args](torch-ao-quantization-observer-ObserverBase.md#with_callable_args) | 是 | - |
 | [torch.ao.quantization.observer.MinMaxObserver](torch-ao-quantization-observer-MinMaxObserver.md) | 是 | - |
-| [torch.ao.quantization.observer.MinMaxObserver.calculate_qparams](torch-ao-quantization-observer-MinMaxObserver-calculate_qparams.md) | 是 | - |
-| [torch.ao.quantization.observer.MinMaxObserver.forward](torch-ao-quantization-observer-MinMaxObserver-forward.md) | 是 | - |
-| [torch.ao.quantization.observer.MinMaxObserver.reset_min_max_vals](torch-ao-quantization-observer-MinMaxObserver-reset_min_max_vals.md) | 是 | - |
+| [torch.ao.quantization.observer.MinMaxObserver.calculate_qparams](torch-ao-quantization-observer-MinMaxObserver.md#calculate_qparams) | 是 | - |
+| [torch.ao.quantization.observer.MinMaxObserver.forward](torch-ao-quantization-observer-MinMaxObserver.md#forward) | 是 | - |
+| [torch.ao.quantization.observer.MinMaxObserver.reset_min_max_vals](torch-ao-quantization-observer-MinMaxObserver.md#reset_min_max_vals) | 是 | - |
 | [torch.ao.quantization.observer.MovingAverageMinMaxObserver](torch-ao-quantization-observer-MovingAverageMinMaxObserver.md) | 是 | - |
 | [torch.ao.quantization.observer.PerChannelMinMaxObserver](torch-ao-quantization-observer-PerChannelMinMaxObserver.md) | 是 | - |
-| [torch.ao.quantization.observer.PerChannelMinMaxObserver.reset_min_max_vals](torch-ao-quantization-observer-PerChannelMinMaxObserver-reset_min_max_vals.md) | 是 | - |
+| [torch.ao.quantization.observer.PerChannelMinMaxObserver.reset_min_max_vals](torch-ao-quantization-observer-PerChannelMinMaxObserver.md#reset_min_max_vals) | 是 | - |
 | [torch.ao.quantization.observer.MovingAveragePerChannelMinMaxObserver](torch-ao-quantization-observer-MovingAveragePerChannelMinMaxObserver.md) | 是 | - |
 | [torch.ao.quantization.observer.HistogramObserver](torch-ao-quantization-observer-HistogramObserver.md) | 是 | - |
 | [torch.ao.quantization.observer.PlaceholderObserver](torch-ao-quantization-observer-PlaceholderObserver.md) | 是 | - |

@@ -1,12 +1,10 @@
 # torch.utils.data.StackDataset
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 >
 > 原生文档：[torch.utils.data.StackDataset](https://pytorch.org/docs/2.9/data.html#torch.utils.data.StackDataset)
 
-**NPU接口**：
+**是否支持**：是
 
-**是否支持**：：是
-
-**限制与说明**：：-
+**限制与说明**：-

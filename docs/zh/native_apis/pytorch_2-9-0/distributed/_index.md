@@ -1,7 +1,14 @@
 # torch.distributed
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
+
+## Backends
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.distributed.Backend](torch-distributed-Backend.md) | 是 | - |
+| [torch.distributed.Backend.register_backend](torch-distributed-Backend.md#register_backend) | 是 | - |
 
 ## Basics
 
@@ -18,14 +25,14 @@
 | [torch.distributed.get_world_size](torch-distributed-get_world_size.md) | 是 | - |
 | [torch.distributed.device_mesh.DeviceMesh.get_rank](torch-distributed-device_mesh-DeviceMesh.md#get_rank) | 是 | - |
 
-## Backends
+## Point-to-point communication
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
-| [torch.distributed.Backend](torch-distributed-Backend.md) | 是 | - |
-| [torch.distributed.Backend.register_backend](torch-distributed-Backend.md#register_backend) | 是 | - |
+| [torch.distributed.batch_isend_irecv](torch-distributed-batch_isend_irecv.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.distributed.P2POp](torch-distributed-P2POp.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
 
-## Collective Communication
+## Collective functions
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
@@ -47,14 +54,13 @@
 | [torch.distributed.all_to_all](torch-distributed-all_to_all.md) | 是 | 支持fp32<br>通过设置torch_npu.npu.use_compatible_impl(True)，torch.distributed.all_to_all切换至与原生实现保持一致 |
 | [torch.distributed.barrier](torch-distributed-barrier.md) | 是 | - |
 
-## P2P Communication
+## Profiling Collective Communication
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
-| [torch.distributed.batch_isend_irecv](torch-distributed-batch_isend_irecv.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.distributed.P2POp](torch-distributed-P2POp.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.distributed.monitored_barrier](torch-distributed-monitored_barrier.md) | 是 | - |
 
-## Multi-GPU
+## Multi-GPU collective functions
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
@@ -62,13 +68,7 @@
 | [torch.distributed.new_group](torch-distributed-new_group.md) | 是 | 当pg_options函数传入类型为torch_npu._C._distributed_c10d.ProcessGroupHCCL.Options()时，配置该变量属性hccl_config可控制HCCL通信域缓存区大小。具体示例可参考《PyTorch 训练模型迁移调优指南》的“[hccl_buffer_size](https://gitcode.com/Ascend/docs/blob/master/FrameworkPTAdapter/26.0.0/zh/pytorch_model_migration_fine_tuning/hccl_buffer_size.md)”章节。配置变量属性hccl_config的group_name字段可以设置HCCL通信域的通信组自定义名称，取值为长度不超过32的字符串。 |
 | [torch.distributed.get_process_group_ranks](torch-distributed-get_process_group_ranks.md) | 是 | - |
 
-## Profiling/Tracing
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.distributed.monitored_barrier](torch-distributed-monitored_barrier.md) | 是 | - |
-
-## 其他
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|

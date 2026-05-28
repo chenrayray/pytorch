@@ -1,6 +1,6 @@
 # Distributed RPC Framework
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## RPC
@@ -18,8 +18,8 @@
 | [torch.distributed.rpc.BackendType](torch-distributed-rpc-BackendType.md) | 是 | - |
 | [torch.distributed.rpc.RpcBackendOptions](torch-distributed-rpc-RpcBackendOptions.md) | 是 | - |
 | [torch.distributed.rpc.TensorPipeRpcBackendOptions](torch-distributed-rpc-TensorPipeRpcBackendOptions.md) | 是 | 建议使用已适配的torch.distributed.rpc.NPUTensorPipeRpcBackendOptions |
-| [torch.distributed.rpc.TensorPipeRpcBackendOptions.set_device_map](torch-distributed-rpc-TensorPipeRpcBackendOptions-set_device_map.md) | 是 | 建议使用已适配的torch.distributed.rpc.NPUTensorPipeRpcBackendOptions.set_device_map |
-| [torch.distributed.rpc.TensorPipeRpcBackendOptions.set_devices](torch-distributed-rpc-TensorPipeRpcBackendOptions-set_devices.md) | 是 | 建议使用已适配的torch.distributed.rpc.NPUTensorPipeRpcBackendOptions.set_devices |
+| [torch.distributed.rpc.TensorPipeRpcBackendOptions.set_device_map](torch-distributed-rpc-TensorPipeRpcBackendOptions.md#set_device_map) | 是 | 建议使用已适配的torch.distributed.rpc.NPUTensorPipeRpcBackendOptions.set_device_map |
+| [torch.distributed.rpc.TensorPipeRpcBackendOptions.set_devices](torch-distributed-rpc-TensorPipeRpcBackendOptions.md#set_devices) | 是 | 建议使用已适配的torch.distributed.rpc.NPUTensorPipeRpcBackendOptions.set_devices |
 | [torch.distributed.rpc.PyRRef](torch-distributed-rpc-PyRRef.md) | 是 | - |
 
 ## Remote Module
@@ -27,8 +27,8 @@
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.distributed.nn.api.remote_module.RemoteModule](torch-distributed-nn-api-remote_module-RemoteModule.md) | 是 | - |
-| [torch.distributed.nn.api.remote_module.RemoteModule.get_module_rref](torch-distributed-nn-api-remote_module-RemoteModule-get_module_rref.md) | 是 | - |
-| [torch.distributed.nn.api.remote_module.RemoteModule.remote_parameters](torch-distributed-nn-api-remote_module-RemoteModule-remote_parameters.md) | 是 | - |
+| [torch.distributed.nn.api.remote_module.RemoteModule.get_module_rref](torch-distributed-nn-api-remote_module-RemoteModule.md#get_module_rref) | 是 | - |
+| [torch.distributed.nn.api.remote_module.RemoteModule.remote_parameters](torch-distributed-nn-api-remote_module-RemoteModule.md#remote_parameters) | 是 | - |
 
 ## Distributed Autograd
 
