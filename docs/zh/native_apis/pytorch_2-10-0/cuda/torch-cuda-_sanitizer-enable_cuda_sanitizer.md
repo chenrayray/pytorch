@@ -7,7 +7,7 @@
 > `torch.cuda.current_device` --> `torch_npu.npu.current_device`<br>
 > `torch.cuda.current_device` --> `torch.npu.current_device`
 >
-> 原生文档：[torch.cuda._sanitizer.enable_cuda_sanitizer](https://pytorch.org/docs/2.10/cuda.html#torch.cuda._sanitizer.enable_cuda_sanitizer)
+> 原生文档：[torch.cuda._sanitizer.enable_cuda_sanitizer](https://pytorch.org/docs/2.10/cuda._sanitizer.html#torch.cuda._sanitizer.enable_cuda_sanitizer)
 
 **NPU接口**：torch_npu.npu._sanitizer.enable_npu_sanitizer
 
