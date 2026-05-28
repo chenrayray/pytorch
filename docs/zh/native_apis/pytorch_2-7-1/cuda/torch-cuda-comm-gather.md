@@ -7,8 +7,8 @@
 >
 > 原生文档：[torch.cuda.comm.gather](https://pytorch.org/docs/2.7/generated/torch.cuda.comm.gather.html)
 
-**NPU接口**：torch_npu.npu.comm.gather
+**NPU接口**：-
 
-**是否支持**：是
+**是否支持**：否
 
 **限制与说明**：-

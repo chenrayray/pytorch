@@ -11,4 +11,4 @@
 
 **是否支持**：是
 
-**限制与说明**：-
+**限制与说明**：仅支持name、total_memory、L2_cache_size、cube_core_num和vector_core_num属性，原cuda上支持的其余属性均返回空字段

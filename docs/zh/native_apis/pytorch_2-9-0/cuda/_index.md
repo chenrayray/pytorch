@@ -68,8 +68,8 @@
 
 | API | NPU接口 | 是否支持 | 备注 |
 |-----|---------|:-------:|------|
-| [torch.cuda.comm.scatter](torch-cuda-comm.md#scatter) | - | 否 | - |
-| [torch.cuda.comm.gather](torch-cuda-comm.md#gather) | - | 否 | - |
+| [torch.cuda.comm.scatter](torch-cuda-comm-scatter.md) | - | 否 | - |
+| [torch.cuda.comm.gather](torch-cuda-comm-gather.md) | - | 否 | - |
 
 ## CUDA Graphs
 
@@ -108,7 +108,7 @@
 | [torch.cuda.get_allocator_backend](torch-cuda-get_allocator_backend.md) | torch_npu.npu.get_allocator_backend | 是 | - |
 | [torch.cuda.CUDAPluggableAllocator](torch-cuda-CUDAPluggableAllocator.md) | torch_npu.npu.NPUPluggableAllocator | 是 | 该接口涉及高危操作，使用请参考《Ascend Extension for PyTorch 自定义 API参考》中的“[torch_npu.npu.NPUPluggableAllocator](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-NPUPluggableAllocator.md)”章节。 |
 | [torch.cuda.change_current_allocator](torch-cuda-change_current_allocator.md) | torch_npu.npu.change_current_allocator | 是 | 该接口涉及高危操作，使用请参考《Ascend Extension for PyTorch 自定义 API参考》中的“[torch_npu.npu.change_current_allocator](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-change_current_allocator.md)”章节。 |
-| [torch.cuda._sanitizer.enable_cuda_sanitizer](torch-cuda-_sanitizer.md#enable_cuda_sanitizer) | torch_npu.npu._sanitizer.enable_npu_sanitizer | 是 | - |
+| [torch.cuda._sanitizer.enable_cuda_sanitizer](torch-cuda-_sanitizer-enable_cuda_sanitizer.md) | torch_npu.npu._sanitizer.enable_npu_sanitizer | 是 | - |
 | [torch.cuda.reset_accumulated_host_memory_stats](torch-cuda-reset_accumulated_host_memory_stats.md) | torch_npu.npu.reset_accumulated_host_memory_stats | 是 | - |
 | [torch.cuda.reset_peak_host_memory_stats](torch-cuda-reset_peak_host_memory_stats.md) | torch_npu.npu.reset_peak_host_memory_stats | 是 | - |
 | [torch.cuda.host_memory_stats_as_nested_dict](torch-cuda-host_memory_stats_as_nested_dict.md) | torch_npu.npu.host_memory_stats_as_nested_dict | 是 | - |

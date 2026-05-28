@@ -5,6 +5,7 @@
 >
 > 原生文档：[torch.backends.cpu.get_cpu_capability](https://pytorch.org/docs/2.7/backends.html#torch.backends.cpu.get_cpu_capability)
 
+**NPU接口**：-
 **是否支持**：是
 
 **限制与说明**：-

@@ -5,6 +5,8 @@
 >
 > 原生文档：[torch.backends.cuda.mem_efficient_sdp_enabled](https://pytorch.org/docs/2.7/backends.html#torch.backends.cuda.mem_efficient_sdp_enabled)
 
-**是否支持**：是
+**NPU接口**：-
+
+**是否支持**：否
 
 **限制与说明**：-

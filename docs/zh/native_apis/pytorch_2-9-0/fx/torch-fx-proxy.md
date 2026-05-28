@@ -1,16 +1,12 @@
-# torch.fx.proxy
+# torch.fx.Proxy
 
-> [!NOTE]
+> [!NOTE]   
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 >
-> 原生文档：[torch.fx.proxy](https://pytorch.org/docs/2.9/fx.html#torch.fx.proxy)
+> 原生文档：[torch.fx.Proxy](https://pytorch.org/docs/2.9/fx.html#torch.fx.Proxy)
 
-**是否支持**：是
+**NPU接口**：
 
-**限制与说明**：-
+**是否支持**：：是
 
-## ParameterProxy
-
-**是否支持**：是
-
-**限制与说明**：-
+**限制与说明**：：-

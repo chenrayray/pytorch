@@ -5,6 +5,7 @@
 >
 > 原生文档：[torch.backends.mps.is_built](https://pytorch.org/docs/2.7/backends.html#torch.backends.mps.is_built)
 
+**NPU接口**：-
 **是否支持**：是
 
 **限制与说明**：-

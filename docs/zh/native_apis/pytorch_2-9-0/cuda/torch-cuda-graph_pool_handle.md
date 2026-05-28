@@ -5,10 +5,10 @@
 >
 > 在使用支持的cuda接口时，需要将API名称中的cuda替换为NPU形式才能使用：torch.cuda.替换为torch_npu.npu.或torch.npu.。torch_npu.npu.和torch.npu.两种调用方式，功能一致。
 >
-> 原生文档：[torch.cuda.graph_pool_handle](https://pytorch.org/docs/2.9/generated/torch.cuda.graph.html_pool_handle)
+> 原生文档：[torch.cuda.graph_pool_handle](https://pytorch.org/docs/2.7/generated/torch.cuda.graph.html_pool_handle)
 
 **NPU接口**：torch.npu.graph_pool_handle
 
 **是否支持**：是
 
-**限制与说明**：-
+**限制与说明**：当前仅支持推理场景，不支持训练场景

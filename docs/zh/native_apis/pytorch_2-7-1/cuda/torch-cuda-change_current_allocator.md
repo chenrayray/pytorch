@@ -11,4 +11,4 @@
 
 **是否支持**：是
 
-**限制与说明**：-
+**限制与说明**：该接口涉及高危操作，使用请参考《Ascend Extension for PyTorch 自定义 API参考》中的“[torch_npu.npu.change_...

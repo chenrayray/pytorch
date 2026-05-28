@@ -5,6 +5,8 @@
 >
 > 原生文档：[torch.backends.openmp.is_available](https://pytorch.org/docs/2.7/backends.html#torch.backends.openmp.is_available)
 
+**NPU接口**：-
+
 **是否支持**：是
 
-**限制与说明**：-
+**限制与说明**：支持fp32

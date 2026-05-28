@@ -5,6 +5,8 @@
 >
 > 原生文档：[torch.backends.opt_einsum.enabled](https://pytorch.org/docs/2.7/backends.html#torch.backends.opt_einsum.enabled)
 
-**是否支持**：是
+**NPU接口**：-
+
+**是否支持**：否
 
 **限制与说明**：-

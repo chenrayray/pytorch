@@ -5,6 +5,7 @@
 >
 > 原生文档：[torch.backends.mkl.verbose](https://pytorch.org/docs/2.7/backends.html#torch.backends.mkl.verbose)
 
+**NPU接口**：-
 **是否支持**：是
 
 **限制与说明**：-

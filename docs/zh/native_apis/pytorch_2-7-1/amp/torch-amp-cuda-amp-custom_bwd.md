@@ -5,6 +5,7 @@
 >
 > 原生文档：[torch.cuda.amp.custom_bwd](https://pytorch.org/docs/2.7/cuda.html#torch.cuda.amp.custom_bwd)
 
+**NPU接口**：torch_npu.npu.amp.custom_bwd
 **是否支持**：是
 
 **限制与说明**：-

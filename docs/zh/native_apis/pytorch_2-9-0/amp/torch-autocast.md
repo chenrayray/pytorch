@@ -5,6 +5,8 @@
 >
 > 原生文档：[torch.autocast](https://pytorch.org/docs/2.9/amp.html#torch.autocast)
 
-**是否支持**：torch.autocast
+**NPU接口**：torch.autocast
 
-**限制与说明**：是
+**是否支持**：是
+
+**限制与说明**：-

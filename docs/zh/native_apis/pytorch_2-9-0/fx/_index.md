@@ -138,9 +138,9 @@
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
-| [torch.fx.proxy.ParameterProxy](torch-fx-proxy.md#ParameterProxy) | 是 | - |
-| [torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings](torch-fx-experimental-symbolic_shapes.md#compute_unbacked_bindings) | 是 | - |
-| [torch.fx.experimental.symbolic_shapes.constrain_range](torch-fx-experimental-symbolic_shapes.md#constrain_range) | 是 | 需通过torch.compile获取SymInt |
-| [torch.fx.experimental.symbolic_shapes.constrain_unify](torch-fx-experimental-symbolic_shapes.md#constrain_unify) | 是 | 需通过torch.compile获取SymInt |
+| [torch.fx.proxy.ParameterProxy](torch-fx-proxy-ParameterProxy.md) | 是 | - |
+| [torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings](torch-fx-experimental-symbolic_shapes-compute_unbacked_bindings.md) | 是 | - |
+| [torch.fx.experimental.symbolic_shapes.constrain_range](torch-fx-experimental-symbolic_shapes-constrain_range.md) | 是 | 需通过torch.compile获取SymInt |
+| [torch.fx.experimental.symbolic_shapes.constrain_unify](torch-fx-experimental-symbolic_shapes-constrain_unify.md) | 是 | 需通过torch.compile获取SymInt |
 | [torch.fx.experimental.symbolic_shapes.ConvertIntKey](torch-fx-experimental-symbolic_shapes-ConvertIntKey.md) | 是 | - |
 | [torch.fx.experimental.symbolic_shapes.ConvertIntKey.get](torch-fx-experimental-symbolic_shapes-ConvertIntKey.md#get) | 是 | - |

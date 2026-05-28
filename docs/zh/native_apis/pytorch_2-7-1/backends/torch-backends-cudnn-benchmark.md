@@ -5,6 +5,8 @@
 >
 > 原生文档：[torch.backends.cudnn.benchmark](https://pytorch.org/docs/2.7/backends.html#torch.backends.cudnn.benchmark)
 
+**NPU接口**：-
+
 **是否支持**：是
 
-**限制与说明**：-
+**限制与说明**：支持fp32

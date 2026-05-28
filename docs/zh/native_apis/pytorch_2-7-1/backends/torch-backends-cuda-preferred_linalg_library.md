@@ -5,6 +5,8 @@
 >
 > 原生文档：[torch.backends.cuda.preferred_linalg_library](https://pytorch.org/docs/2.7/backends.html#torch.backends.cuda.preferred_linalg_library)
 
-**是否支持**：是
+**NPU接口**：-
+
+**是否支持**：否
 
 **限制与说明**：-

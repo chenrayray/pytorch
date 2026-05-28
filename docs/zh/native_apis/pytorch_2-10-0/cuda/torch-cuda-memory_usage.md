@@ -7,8 +7,8 @@
 >
 > 原生文档：[torch.cuda.memory_usage](https://pytorch.org/docs/2.10/generated/torch.cuda.memory_usage.html)
 
-**NPU接口**：torch_npu.npu.memory_usage
+**NPU接口**：-
 
-**是否支持**：-
+**是否支持**：否
 
-**限制与说明**：否
+**限制与说明**：-

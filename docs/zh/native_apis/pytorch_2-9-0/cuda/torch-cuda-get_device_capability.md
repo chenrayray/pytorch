@@ -11,4 +11,4 @@
 
 **是否支持**：是
 
-**限制与说明**：-
+**限制与说明**：通过环境变量TORCH_NPU_DEVICE_CAPABILITY配置`torch_npu.npu.get_device_capability()`的返回值，仅用于兼容原生PyTorch，不代表NPU硬件实际能力

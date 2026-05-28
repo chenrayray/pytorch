@@ -5,6 +5,7 @@
 >
 > 原生文档：[torch.backends.cudnn.deterministic](https://pytorch.org/docs/2.7/backends.html#torch.backends.cudnn.deterministic)
 
+**NPU接口**：-
 **是否支持**：是
 
 **限制与说明**：-
