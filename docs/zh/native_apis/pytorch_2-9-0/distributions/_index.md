@@ -1,7 +1,49 @@
 # torch.distributions
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
+
+## KL Divergence
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.distributions.kl.kl_divergence](torch-distributions-kl-kl_divergence.md) | 是 | - |
+
+## Transforms
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.distributions.transforms.AbsTransform](torch-distributions-transforms-AbsTransform.md) | 是 | - |
+| [torch.distributions.transforms.AffineTransform](torch-distributions-transforms-AffineTransform.md) | 是 | - |
+| [torch.distributions.transforms.CatTransform](torch-distributions-transforms-CatTransform.md) | 是 | - |
+| [torch.distributions.transforms.CorrCholeskyTransform](torch-distributions-transforms-CorrCholeskyTransform.md) | 是 | - |
+| [torch.distributions.transforms.ExpTransform](torch-distributions-transforms-ExpTransform.md) | 是 | - |
+| [torch.distributions.transforms.LowerCholeskyTransform](torch-distributions-transforms-LowerCholeskyTransform.md) | 是 | - |
+| [torch.distributions.transforms.PositiveDefiniteTransform](torch-distributions-transforms-PositiveDefiniteTransform.md) | 是 | - |
+| [torch.distributions.transforms.PowerTransform](torch-distributions-transforms-PowerTransform.md) | 是 | - |
+| [torch.distributions.transforms.ReshapeTransform](torch-distributions-transforms-ReshapeTransform.md) | 是 | - |
+| [torch.distributions.transforms.SigmoidTransform](torch-distributions-transforms-SigmoidTransform.md) | 是 | - |
+| [torch.distributions.transforms.SoftplusTransform](torch-distributions-transforms-SoftplusTransform.md) | 是 | - |
+| [torch.distributions.transforms.TanhTransform](torch-distributions-transforms-TanhTransform.md) | 是 | - |
+| [torch.distributions.transforms.SoftmaxTransform](torch-distributions-transforms-SoftmaxTransform.md) | 是 | - |
+| [torch.distributions.transforms.StackTransform](torch-distributions-transforms-StackTransform.md) | 是 | - |
+| [torch.distributions.transforms.StickBreakingTransform](torch-distributions-transforms-StickBreakingTransform.md) | 是 | - |
+| [torch.distributions.transforms.Transform.inv](torch-distributions-transforms-Transform-inv.md) | 是 | - |
+| [torch.distributions.transforms.Transform.sign](torch-distributions-transforms-Transform-sign.md) | 是 | - |
+| [torch.distributions.transforms.Transform.log_abs_det_jacobian](torch-distributions-transforms-Transform-log_abs_det_jacobian.md) | 是 | - |
+| [torch.distributions.transforms.Transform.forward_shape](torch-distributions-transforms-Transform-forward_shape.md) | 是 | - |
+| [torch.distributions.transforms.Transform.inverse_shape](torch-distributions-transforms-Transform-inverse_shape.md) | 是 | - |
+
+## Constraints
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.distributions.constraints.cat](torch-distributions-constraints-cat.md) | 是 | - |
+| [torch.distributions.constraints.dependent_property](torch-distributions-constraints-dependent_property.md) | 是 | - |
+| [torch.distributions.constraints.greater_than](torch-distributions-constraints-greater_than.md) | 是 | - |
+| [torch.distributions.constraints.less_than](torch-distributions-constraints-less_than.md) | 是 | - |
+| [torch.distributions.constraints.multinomial](torch-distributions-constraints-multinomial.md) | 是 | - |
+| [torch.distributions.constraints.stack](torch-distributions-constraints-stack.md) | 是 | - |
 
 ## Distribution Classes
 
@@ -432,49 +474,7 @@
 | [torch.distributions.constraint_registry.ConstraintRegistry](torch-distributions-constraint_registry-ConstraintRegistry.md) | 是 | - |
 | [torch.distributions.constraint_registry.ConstraintRegistry.register](torch-distributions-constraint_registry-ConstraintRegistry-register.md) | 是 | - |
 
-## KL Divergence
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.distributions.kl.kl_divergence](torch-distributions-kl-kl_divergence.md) | 是 | - |
-
-## Transforms
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.distributions.transforms.AbsTransform](torch-distributions-transforms-AbsTransform.md) | 是 | - |
-| [torch.distributions.transforms.AffineTransform](torch-distributions-transforms-AffineTransform.md) | 是 | - |
-| [torch.distributions.transforms.CatTransform](torch-distributions-transforms-CatTransform.md) | 是 | - |
-| [torch.distributions.transforms.CorrCholeskyTransform](torch-distributions-transforms-CorrCholeskyTransform.md) | 是 | - |
-| [torch.distributions.transforms.ExpTransform](torch-distributions-transforms-ExpTransform.md) | 是 | - |
-| [torch.distributions.transforms.LowerCholeskyTransform](torch-distributions-transforms-LowerCholeskyTransform.md) | 是 | - |
-| [torch.distributions.transforms.PositiveDefiniteTransform](torch-distributions-transforms-PositiveDefiniteTransform.md) | 是 | - |
-| [torch.distributions.transforms.PowerTransform](torch-distributions-transforms-PowerTransform.md) | 是 | - |
-| [torch.distributions.transforms.ReshapeTransform](torch-distributions-transforms-ReshapeTransform.md) | 是 | - |
-| [torch.distributions.transforms.SigmoidTransform](torch-distributions-transforms-SigmoidTransform.md) | 是 | - |
-| [torch.distributions.transforms.SoftplusTransform](torch-distributions-transforms-SoftplusTransform.md) | 是 | - |
-| [torch.distributions.transforms.TanhTransform](torch-distributions-transforms-TanhTransform.md) | 是 | - |
-| [torch.distributions.transforms.SoftmaxTransform](torch-distributions-transforms-SoftmaxTransform.md) | 是 | - |
-| [torch.distributions.transforms.StackTransform](torch-distributions-transforms-StackTransform.md) | 是 | - |
-| [torch.distributions.transforms.StickBreakingTransform](torch-distributions-transforms-StickBreakingTransform.md) | 是 | - |
-| [torch.distributions.transforms.Transform.inv](torch-distributions-transforms-Transform-inv.md) | 是 | - |
-| [torch.distributions.transforms.Transform.sign](torch-distributions-transforms-Transform-sign.md) | 是 | - |
-| [torch.distributions.transforms.Transform.log_abs_det_jacobian](torch-distributions-transforms-Transform-log_abs_det_jacobian.md) | 是 | - |
-| [torch.distributions.transforms.Transform.forward_shape](torch-distributions-transforms-Transform-forward_shape.md) | 是 | - |
-| [torch.distributions.transforms.Transform.inverse_shape](torch-distributions-transforms-Transform-inverse_shape.md) | 是 | - |
-
-## Constraints
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.distributions.constraints.cat](torch-distributions-constraints-cat.md) | 是 | - |
-| [torch.distributions.constraints.dependent_property](torch-distributions-constraints-dependent_property.md) | 是 | - |
-| [torch.distributions.constraints.greater_than](torch-distributions-constraints-greater_than.md) | 是 | - |
-| [torch.distributions.constraints.less_than](torch-distributions-constraints-less_than.md) | 是 | - |
-| [torch.distributions.constraints.multinomial](torch-distributions-constraints-multinomial.md) | 是 | - |
-| [torch.distributions.constraints.stack](torch-distributions-constraints-stack.md) | 是 | - |
-
-## 其他
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|

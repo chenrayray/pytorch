@@ -1,6 +1,6 @@
 # torch.nn.init
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## Initialization
@@ -9,7 +9,7 @@
 |-----|:-------:|------|
 | [torch.nn.init.calculate_gain](torch-nn-init-calculate_gain.md) | 是 | - |
 
-## 其他
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|

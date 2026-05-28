@@ -1,6 +1,6 @@
 # torch.nn.functional
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## Convolution functions
@@ -73,15 +73,6 @@
 | [torch.nn.functional.silu](torch-nn-functional-silu.md) | 是 | 支持fp16，fp32 |
 | [torch.nn.functional.mish](torch-nn-functional-mish.md) | 是 | 支持fp16，fp32 |
 
-## Normalization functions
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.nn.functional.batch_norm](torch-nn-functional-batch_norm.md) | 是 | 支持fp16，fp32<br>weight和bias仅支持一维场景<br>bias的shape为1维，长度与input入参中channel轴的长度相等 |
-| [torch.nn.functional.group_norm](torch-nn-functional-group_norm.md) | 是 | 支持bf16，fp16，fp32<br>该API仅支持2维及以上的输入input<br>eps参数需大于0 |
-| [torch.nn.functional.layer_norm](torch-nn-functional-layer_norm.md) | 是 | 支持bf16，fp16，fp32 |
-| [torch.nn.functional.normalize](torch-nn-functional-normalize.md) | 是 | 支持bf16，fp16，fp32，fp64 |
-
 ## Linear functions
 
 | API | 是否支持 | 备注 |
@@ -152,7 +143,16 @@
 |-----|:-------:|------|
 | [torch.nn.parallel.data_parallel](torch-nn-parallel-data_parallel.md) | 否 | - |
 
-## 其他
+## Normalization functions
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.nn.functional.batch_norm](torch-nn-functional-batch_norm.md) | 是 | 支持fp16，fp32<br>weight和bias仅支持一维场景<br>bias的shape为1维，长度与input入参中channel轴的长度相等 |
+| [torch.nn.functional.group_norm](torch-nn-functional-group_norm.md) | 是 | 支持bf16，fp16，fp32<br>该API仅支持2维及以上的输入input<br>eps参数需大于0 |
+| [torch.nn.functional.layer_norm](torch-nn-functional-layer_norm.md) | 是 | 支持bf16，fp16，fp32 |
+| [torch.nn.functional.normalize](torch-nn-functional-normalize.md) | 是 | 支持bf16，fp16，fp32，fp64 |
+
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|

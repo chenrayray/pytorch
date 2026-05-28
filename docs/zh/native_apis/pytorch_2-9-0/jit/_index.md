@@ -1,6 +1,6 @@
 # torch.jit
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## Scripting
@@ -94,7 +94,7 @@
 | [torch.jit.Attribute.value](torch-jit-Attribute-value.md) | 否 | - |
 | [torch.jit.annotate](torch-jit-annotate.md) | 是 | 支持fp32 |
 
-## 其他
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|

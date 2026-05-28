@@ -1,6 +1,6 @@
 # torch.backends.opt_einsum.enabled
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 >
 > 原生文档：[torch.backends.opt_einsum.enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.enabled)

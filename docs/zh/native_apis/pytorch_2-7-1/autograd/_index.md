@@ -1,6 +1,6 @@
 # torch.autograd
 
-> [!NOTE]   
+> [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 
 ## Default gradient layouts
@@ -17,15 +17,6 @@
 | [torch.autograd.grad](torch-autograd-grad.md) | 是 | - |
 | [torch.autograd.Function.backward](torch-autograd-Function-backward.md) | 是 | - |
 
-## Function
-
-| API | 是否支持 | 备注 |
-|-----|:-------:|------|
-| [torch.autograd.Function](torch-autograd-Function.md) | 是 | - |
-| [torch.autograd.Function.forward](torch-autograd-Function-forward.md) | 是 | - |
-| [torch.autograd.Function.jvp](torch-autograd-Function-jvp.md) | 是 | - |
-| [torch.autograd.Function.vmap](torch-autograd-Function-vmap.md) | 是 | - |
-
 ## Context method mixins
 
 | API | 是否支持 | 备注 |
@@ -35,12 +26,14 @@
 | [torch.autograd.function.FunctionCtx.save_for_backward](torch-autograd-FunctionCtx-save_for_backward.md) | 是 | - |
 | [torch.autograd.function.FunctionCtx.set_materialize_grads](torch-autograd-FunctionCtx-set_materialize_grads.md) | 是 | - |
 
-## Numerical gradient checking
+## Custom Function utilities
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
-| [torch.autograd.gradcheck.gradcheck](torch-autograd-gradcheck-gradcheck.md) | 是 | - |
-| [torch.autograd.gradcheck.gradgradcheck](torch-autograd-gradcheck-gradgradcheck.md) | 是 | - |
+| [torch.autograd.Function](torch-autograd-Function.md) | 是 | - |
+| [torch.autograd.Function.forward](torch-autograd-Function-forward.md) | 是 | - |
+| [torch.autograd.Function.jvp](torch-autograd-Function-jvp.md) | 是 | - |
+| [torch.autograd.Function.vmap](torch-autograd-Function-vmap.md) | 是 | - |
 
 ## Profiler
 
@@ -55,12 +48,19 @@
 | [torch.autograd.profiler.profile.total_average](torch-autograd-profiler-profile-total_average.md) | 是 | - |
 | [torch.autograd.profiler.load_nvprof](torch-autograd-profiler-load_nvprof.md) | 否 | - |
 
-## Anomaly detection
+## Debugging and anomaly detection
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.autograd.detect_anomaly](torch-autograd-detect_anomaly.md) | 是 | - |
 | [torch.autograd.set_detect_anomaly](torch-autograd-set_detect_anomaly.md) | 是 | - |
+
+## Gradcheck mechanics
+
+| API | 是否支持 | 备注 |
+|-----|:-------:|------|
+| [torch.autograd.gradcheck.gradcheck](torch-autograd-gradcheck-gradcheck.md) | 是 | - |
+| [torch.autograd.gradcheck.gradgradcheck](torch-autograd-gradcheck-gradgradcheck.md) | 是 | - |
 
 ## Saved tensors default hooks
 
@@ -77,7 +77,7 @@
 | [torch.autograd.graph.Node.register_hook](torch-autograd-graph-Node-register_hook.md) | 是 | - |
 | [torch.autograd.graph.Node.register_prehook](torch-autograd-graph-Node-register_prehook.md) | 是 | - |
 
-## 其他
+## Other
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
