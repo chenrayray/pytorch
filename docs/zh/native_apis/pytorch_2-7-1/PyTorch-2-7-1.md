@@ -114,4 +114,4 @@
 
 - **[Named Tensors](named-tensors/_index.md)**  
 
-- **[torch.\_\_config\_\_](--config--/_index.md)**
+- **[torch.\_\_config\_\_](__config__/_index.md)**
