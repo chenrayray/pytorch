@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.jit.onednn_fusion_enabled](https://pytorch.org/docs/2.7/jit.html#torch.jit.onednn_fusion_enabled)
+- [torch.jit.onednn_fusion_enabled](https://pytorch.org/docs/2.7/generated/torch.jit.onednn_fusion_enabled.html)
 
 ## 是否支持
 

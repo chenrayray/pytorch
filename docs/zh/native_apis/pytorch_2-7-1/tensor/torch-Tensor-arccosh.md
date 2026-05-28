@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.arccosh](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.arccosh)
+- [torch.Tensor.arccosh](https://pytorch.org/docs/2.7/generated/torch.Tensor.arccos.htmlh)
 
 ## 是否支持
 

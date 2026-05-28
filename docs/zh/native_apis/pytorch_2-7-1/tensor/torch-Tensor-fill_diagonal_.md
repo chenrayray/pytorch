@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.fill_diagonal_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.fill_diagonal_)
+- [torch.Tensor.fill_diagonal_](https://pytorch.org/docs/2.7/generated/torch.Tensor.fill_.htmldiagonal_)
 
 ## 是否支持
 

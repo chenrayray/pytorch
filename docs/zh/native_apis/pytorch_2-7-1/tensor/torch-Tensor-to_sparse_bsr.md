@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.to_sparse_bsr](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.to_sparse_bsr)
+- [torch.Tensor.to_sparse_bsr](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlo_sparse_bsr)
 
 ## 是否支持
 

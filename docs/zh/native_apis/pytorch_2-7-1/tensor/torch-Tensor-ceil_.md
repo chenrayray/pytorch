@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.ceil_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.ceil_)
+- [torch.Tensor.ceil_](https://pytorch.org/docs/2.7/generated/torch.Tensor.ceil.html_)
 
 ## 是否支持
 

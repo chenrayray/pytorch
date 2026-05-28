@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.diag](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.diag)
+- [torch.Tensor.diag](https://pytorch.org/docs/2.7/generated/torch.Tensor.diag.html)
 
 ## 是否支持
 

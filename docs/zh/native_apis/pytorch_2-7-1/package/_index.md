@@ -8,7 +8,7 @@
 | [torch.package.PackagingError](torch-package-PackagingError.md) | 是 | - |
 | [torch.package.EmptyMatchError](torch-package-EmptyMatchError.md) | 是 | - |
 | [torch.package.PackageExporter](torch-package-PackageExporter.md) | 是 | - |
-| [torch.package.PackageExporter.__init__](torch-package-PackageExporter-__init__.md) | 是 | - |
+| [torch.package.PackageExporter.\_\_init\_\_](torch-package-PackageExporter-__init__.md) | 是 | - |
 | [torch.package.PackageExporter.add_dependency](torch-package-PackageExporter-add_dependency.md) | 是 | - |
 | [torch.package.PackageExporter.all_paths](torch-package-PackageExporter-all_paths.md) | 是 | - |
 | [torch.package.PackageExporter.close](torch-package-PackageExporter-close.md) | 是 | - |
@@ -33,7 +33,7 @@
 | [torch.package.PackageExporter.save_source_string](torch-package-PackageExporter-save_source_string.md) | 是 | - |
 | [torch.package.PackageExporter.save_text](torch-package-PackageExporter-save_text.md) | 是 | - |
 | [torch.package.PackageImporter](torch-package-PackageImporter.md) | 是 | - |
-| [torch.package.PackageImporter.__init__](torch-package-PackageImporter-__init__.md) | 是 | - |
+| [torch.package.PackageImporter.\_\_init\_\_](torch-package-PackageImporter-__init__.md) | 是 | - |
 | [torch.package.PackageImporter.file_structure](torch-package-PackageImporter-file_structure.md) | 是 | - |
 | [torch.package.PackageImporter.id](torch-package-PackageImporter-id.md) | 是 | - |
 | [torch.package.PackageImporter.import_module](torch-package-PackageImporter-import_module.md) | 是 | - |

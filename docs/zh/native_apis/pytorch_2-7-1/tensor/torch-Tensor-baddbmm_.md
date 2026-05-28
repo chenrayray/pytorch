@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.baddbmm_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.baddbmm_)
+- [torch.Tensor.baddbmm_](https://pytorch.org/docs/2.7/generated/torch.Tensor.baddbmm.html_)
 
 ## 是否支持
 

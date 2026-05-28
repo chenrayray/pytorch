@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.asin_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.asin_)
+- [torch.Tensor.asin_](https://pytorch.org/docs/2.7/generated/torch.Tensor.asin.html_)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.isneginf](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.isneginf)
+- [torch.Tensor.isneginf](https://pytorch.org/docs/2.7/generated/torch.Tensor.isneginf.html)
 
 ## 是否支持
 

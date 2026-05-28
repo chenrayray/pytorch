@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.reciprocal](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.reciprocal)
+- [torch.Tensor.reciprocal](https://pytorch.org/docs/2.7/generated/torch.Tensor.reciprocal.html)
 
 ## 是否支持
 

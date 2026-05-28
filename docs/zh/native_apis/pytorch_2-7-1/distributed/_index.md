@@ -77,7 +77,7 @@
 | [torch.distributed.HashStore](torch-distributed-HashStore.md) | 是 | - |
 | [torch.distributed.FileStore](torch-distributed-FileStore.md) | 是 | - |
 | [torch.distributed.PrefixStore](torch-distributed-PrefixStore.md) | 是 | - |
-| [torch.distributed.Store.__init__](torch-distributed-Store-__init__.md) | 是 | - |
+| [torch.distributed.Store.\_\_init\_\_](torch-distributed-Store-__init__.md) | 是 | - |
 | [torch.distributed.Store.set](torch-distributed-Store-set.md) | 是 | - |
 | [torch.distributed.Store.get](torch-distributed-Store-get.md) | 是 | - |
 | [torch.distributed.Store.add](torch-distributed-Store-add.md) | 是 | - |
@@ -92,14 +92,14 @@
 | [torch.distributed.Store.multi_set](torch-distributed-Store-multi_set.md) | 是 | - |
 | [torch.distributed.Store.multi_get](torch-distributed-Store-multi_get.md) | 是 | - |
 | [torch.distributed.Store.timeout](torch-distributed-Store-timeout.md) | 是 | - |
-| [torch.distributed.TCPStore.__init__](torch-distributed-TCPStore-__init__.md) | 是 | - |
+| [torch.distributed.TCPStore.\_\_init\_\_](torch-distributed-TCPStore-__init__.md) | 是 | - |
 | [torch.distributed.TCPStore.host](torch-distributed-TCPStore-host.md) | 是 | - |
 | [torch.distributed.TCPStore.libuvBackend](torch-distributed-TCPStore-libuvBackend.md) | 是 | - |
 | [torch.distributed.TCPStore.port](torch-distributed-TCPStore-port.md) | 是 | - |
-| [torch.distributed.HashStore.__init__](torch-distributed-HashStore-__init__.md) | 是 | - |
-| [torch.distributed.FileStore.__init__](torch-distributed-FileStore-__init__.md) | 是 | - |
+| [torch.distributed.HashStore.\_\_init\_\_](torch-distributed-HashStore-__init__.md) | 是 | - |
+| [torch.distributed.FileStore.\_\_init\_\_](torch-distributed-FileStore-__init__.md) | 是 | - |
 | [torch.distributed.FileStore.path](torch-distributed-FileStore-path.md) | 是 | - |
-| [torch.distributed.PrefixStore.__init__](torch-distributed-PrefixStore-__init__.md) | 是 | - |
+| [torch.distributed.PrefixStore.\_\_init\_\_](torch-distributed-PrefixStore-__init__.md) | 是 | - |
 | [torch.distributed.PrefixStore.underlying_store](torch-distributed-PrefixStore-underlying_store.md) | 是 | - |
 | [torch.distributed.get_group_rank](torch-distributed-get_group_rank.md) | 是 | - |
 | [torch.distributed.get_global_rank](torch-distributed-get_global_rank.md) | 是 | - |

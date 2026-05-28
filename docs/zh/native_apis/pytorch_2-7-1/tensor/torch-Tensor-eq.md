@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.eq](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.eq)
+- [torch.Tensor.eq](https://pytorch.org/docs/2.7/generated/torch.Tensor.eq.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.multinomial](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.multinomial)
+- [torch.Tensor.multinomial](https://pytorch.org/docs/2.7/generated/torch.Tensor.mul.htmltinomial)
 
 ## 是否支持
 

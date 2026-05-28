@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.bool](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.bool)
+- [torch.Tensor.bool](https://pytorch.org/docs/2.7/generated/torch.Tensor.bool.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.addmm_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.addmm_)
+- [torch.Tensor.addmm_](https://pytorch.org/docs/2.7/generated/torch.Tensor.add.htmlmm_)
 
 ## 是否支持
 

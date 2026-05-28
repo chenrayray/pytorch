@@ -8,7 +8,7 @@
 |torch.fx.symbolic_trace|是|支持fp32|
 |torch.fx.wrap|是|支持fp32|
 |torch.fx.GraphModule|是|支持fp32|
-|torch.fx.GraphModule.__init__|是|支持fp32|
+|torch.fx.GraphModule.\_\_init\_\_|是|支持fp32|
 |torch.fx.GraphModule.add_submodule|是|支持fp32|
 |torch.fx.GraphModule.code|否|-|
 |torch.fx.GraphModule.delete_all_unused_submodules|是|支持fp32|
@@ -18,7 +18,7 @@
 |torch.fx.GraphModule.recompile|是|-|
 |torch.fx.GraphModule.to_folder|是|支持fp32|
 |torch.fx.Graph|是|-|
-|torch.fx.Graph.__init__|是|-|
+|torch.fx.Graph.\_\_init\_\_|是|-|
 |torch.fx.Graph.call_function|是|-|
 |torch.fx.Graph.call_method|是|-|
 |torch.fx.Graph.call_module|是|-|

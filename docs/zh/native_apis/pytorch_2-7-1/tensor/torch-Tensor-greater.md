@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.greater](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.greater)
+- [torch.Tensor.greater](https://pytorch.org/docs/2.7/generated/torch.Tensor.greater.html)
 
 ## 是否支持
 

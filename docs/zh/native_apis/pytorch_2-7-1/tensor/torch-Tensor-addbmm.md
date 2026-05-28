@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.addbmm](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.addbmm)
+- [torch.Tensor.addbmm](https://pytorch.org/docs/2.7/generated/torch.Tensor.add.htmlbmm)
 
 ## 是否支持
 

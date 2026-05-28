@@ -2,12 +2,12 @@
 
 ## 原生文档
 
-- [torch.ao.quantization.observer.load_observer_state_dict](https://pytorch.org/docs/2.7/quantization.html#torch.ao.quantization.observer.load_observer_state_dict)
+- [torch.ao.quantization.observer.load_observer_state_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.load_observer_state_dict.html)
 
-## 是否支持
+## �否支�
 
 �?
 
-## 限制与说�?
+## 限制与��?
 
 -

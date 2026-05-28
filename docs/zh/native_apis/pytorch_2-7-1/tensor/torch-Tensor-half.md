@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.half](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.half)
+- [torch.Tensor.half](https://pytorch.org/docs/2.7/generated/torch.Tensor.half.html)
 
 ## 是否支持
 

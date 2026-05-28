@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.outer](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.outer)
+- [torch.Tensor.outer](https://pytorch.org/docs/2.7/generated/torch.Tensor.outer.html)
 
 ## 是否支持
 

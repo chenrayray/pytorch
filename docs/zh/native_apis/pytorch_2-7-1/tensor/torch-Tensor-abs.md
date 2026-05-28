@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.abs](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.abs)
+- [torch.Tensor.abs](https://pytorch.org/docs/2.7/generated/torch.Tensor.abs.html)
 
 ## 是否支持
 

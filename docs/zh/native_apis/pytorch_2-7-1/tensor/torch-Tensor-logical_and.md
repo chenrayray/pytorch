@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.logical_and](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.logical_and)
+- [torch.Tensor.logical_and](https://pytorch.org/docs/2.7/generated/torch.Tensor.log.htmlical_and)
 
 ## 是否支持
 

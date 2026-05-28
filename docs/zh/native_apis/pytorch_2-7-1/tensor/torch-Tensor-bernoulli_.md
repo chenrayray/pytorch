@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.bernoulli_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.bernoulli_)
+- [torch.Tensor.bernoulli_](https://pytorch.org/docs/2.7/generated/torch.Tensor.bernoulli_.html)
 
 ## 是否支持
 

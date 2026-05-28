@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.fmod_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.fmod_)
+- [torch.Tensor.fmod_](https://pytorch.org/docs/2.7/generated/torch.Tensor.fmod_.html)
 
 ## 是否支持
 

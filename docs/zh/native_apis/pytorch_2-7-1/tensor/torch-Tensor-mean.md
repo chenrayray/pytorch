@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.mean](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.mean)
+- [torch.Tensor.mean](https://pytorch.org/docs/2.7/generated/torch.Tensor.mean.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.tolist](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.tolist)
+- [torch.Tensor.tolist](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlolist)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.squeeze_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.squeeze_)
+- [torch.Tensor.squeeze_](https://pytorch.org/docs/2.7/generated/torch.Tensor.squeeze.html_)
 
 ## 是否支持
 

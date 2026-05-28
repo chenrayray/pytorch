@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.trunc](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.trunc)
+- [torch.Tensor.trunc](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlrunc)
 
 ## 是否支持
 

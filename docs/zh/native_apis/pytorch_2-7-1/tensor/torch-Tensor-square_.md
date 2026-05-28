@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.square_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.square_)
+- [torch.Tensor.square_](https://pytorch.org/docs/2.7/generated/torch.Tensor.square.html_)
 
 ## 是否支持
 

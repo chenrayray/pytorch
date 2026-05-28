@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.onnx.JitScalarType.from_value](https://pytorch.org/docs/2.7/onnx.html#torch.onnx.JitScalarType.from_value)
+- [torch.onnx.JitScalarType.from_value](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html.from_value)
 
 ## 是否支持
 

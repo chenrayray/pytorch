@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.record_stream](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.record_stream)
+- [torch.Tensor.record_stream](https://pytorch.org/docs/2.7/generated/torch.Tensor.record_stream.html)
 
 ## 是否支持
 

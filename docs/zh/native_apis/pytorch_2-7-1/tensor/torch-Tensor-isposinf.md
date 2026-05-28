@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.isposinf](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.isposinf)
+- [torch.Tensor.isposinf](https://pytorch.org/docs/2.7/generated/torch.Tensor.isposinf.html)
 
 ## 是否支持
 

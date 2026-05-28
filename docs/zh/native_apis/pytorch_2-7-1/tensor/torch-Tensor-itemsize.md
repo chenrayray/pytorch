@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.itemsize](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.itemsize)
+- [torch.Tensor.itemsize](https://pytorch.org/docs/2.7/generated/torch.Tensor.itemsize.html)
 
 ## 是否支持
 

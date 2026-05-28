@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.nonzero](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.nonzero)
+- [torch.Tensor.nonzero](https://pytorch.org/docs/2.7/generated/torch.Tensor.nonzero.html)
 
 ## 是否支持
 

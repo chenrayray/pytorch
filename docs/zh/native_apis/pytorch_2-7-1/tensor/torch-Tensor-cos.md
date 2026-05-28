@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.cos](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.cos)
+- [torch.Tensor.cos](https://pytorch.org/docs/2.7/generated/torch.Tensor.cos.html)
 
 ## 是否支持
 

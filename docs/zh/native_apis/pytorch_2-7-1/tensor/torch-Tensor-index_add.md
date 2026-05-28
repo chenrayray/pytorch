@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.index_add](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.index_add)
+- [torch.Tensor.index_add](https://pytorch.org/docs/2.7/generated/torch.Tensor.index_add.html)
 
 ## 是否支持
 

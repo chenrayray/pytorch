@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.long](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.long)
+- [torch.Tensor.long](https://pytorch.org/docs/2.7/generated/torch.Tensor.long.html)
 
 ## 是否支持
 

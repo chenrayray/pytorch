@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.not_equal](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.not_equal)
+- [torch.Tensor.not_equal](https://pytorch.org/docs/2.7/generated/torch.Tensor.not_equal.html)
 
 ## 是否支持
 

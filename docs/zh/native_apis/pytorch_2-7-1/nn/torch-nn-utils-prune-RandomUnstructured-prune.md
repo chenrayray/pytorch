@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.nn.utils.prune.RandomUnstructured.prune](https://pytorch.org/docs/2.7/nn.html#torch.nn.utils.prune.RandomUnstructured.prune)
+- [torch.nn.utils.prune.RandomUnstructured.prune](https://pytorch.org/docs/2.7/generated/torch.nn.utils.prune.RandomUnstructured.html.prune)
 
 ## 是否支持
 

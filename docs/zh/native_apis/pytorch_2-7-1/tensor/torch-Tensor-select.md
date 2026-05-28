@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.select](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.select)
+- [torch.Tensor.select](https://pytorch.org/docs/2.7/generated/torch.Tensor.select.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.aminmax](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.aminmax)
+- [torch.Tensor.aminmax](https://pytorch.org/docs/2.7/generated/torch.Tensor.aminmax.html)
 
 ## 是否支持
 

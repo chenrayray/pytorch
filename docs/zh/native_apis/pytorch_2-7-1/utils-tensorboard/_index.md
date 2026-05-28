@@ -6,7 +6,7 @@
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.utils.tensorboard.writer.SummaryWriter](torch-utils-tensorboard-writer-SummaryWriter.md) | 是 | - |
-| [torch.utils.tensorboard.writer.SummaryWriter.__init__](torch-utils-tensorboard-writer-SummaryWriter-__init__.md) | 是 | - |
+| [torch.utils.tensorboard.writer.SummaryWriter.\_\_init\_\_](torch-utils-tensorboard-writer-SummaryWriter-__init__.md) | 是 | - |
 | [torch.utils.tensorboard.writer.SummaryWriter.add_scalar](torch-utils-tensorboard-writer-SummaryWriter-add_scalar.md) | 是 | - |
 | [torch.utils.tensorboard.writer.SummaryWriter.add_scalars](torch-utils-tensorboard-writer-SummaryWriter-add_scalars.md) | 是 | - |
 | [torch.utils.tensorboard.writer.SummaryWriter.add_histogram](torch-utils-tensorboard-writer-SummaryWriter-add_histogram.md) | 是 | - |

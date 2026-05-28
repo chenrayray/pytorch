@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.qscheme](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.qscheme)
+- [torch.Tensor.qscheme](https://pytorch.org/docs/2.7/generated/torch.Tensor.qscheme.html)
 
 ## 是否支持
 

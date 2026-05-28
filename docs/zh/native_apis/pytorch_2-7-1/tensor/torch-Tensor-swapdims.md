@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.swapdims](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.swapdims)
+- [torch.Tensor.swapdims](https://pytorch.org/docs/2.7/generated/torch.Tensor.swapdims.html)
 
 ## 是否支持
 

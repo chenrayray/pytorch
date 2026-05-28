@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.floor_divide_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.floor_divide_)
+- [torch.Tensor.floor_divide_](https://pytorch.org/docs/2.7/generated/torch.Tensor.floor_divide_.html)
 
 ## 是否支持
 

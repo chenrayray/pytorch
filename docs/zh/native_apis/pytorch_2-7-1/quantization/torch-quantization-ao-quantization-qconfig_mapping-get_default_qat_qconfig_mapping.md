@@ -2,12 +2,12 @@
 
 ## 原生文档
 
-- [torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping](https://pytorch.org/docs/2.7/quantization.html#torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping)
+- [torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping.html)
 
-## 是否支持
+## �否支�
 
 �?
 
-## 限制与说�?
+## 限制与��?
 
 -

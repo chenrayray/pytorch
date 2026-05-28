@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.matmul](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.matmul)
+- [torch.Tensor.matmul](https://pytorch.org/docs/2.7/generated/torch.Tensor.matmul.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.type](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.type)
+- [torch.Tensor.type](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlype)
 
 ## 是否支持
 

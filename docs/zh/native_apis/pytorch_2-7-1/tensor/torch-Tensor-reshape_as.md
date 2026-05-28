@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.reshape_as](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.reshape_as)
+- [torch.Tensor.reshape_as](https://pytorch.org/docs/2.7/generated/torch.Tensor.reshape_as.html)
 
 ## 是否支持
 

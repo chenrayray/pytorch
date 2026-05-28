@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.quantile](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.quantile)
+- [torch.Tensor.quantile](https://pytorch.org/docs/2.7/generated/torch.Tensor.quantile.html)
 
 ## 是否支持
 

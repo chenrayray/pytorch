@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.scatter_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.scatter_)
+- [torch.Tensor.scatter_](https://pytorch.org/docs/2.7/generated/torch.Tensor.scatter_.html)
 
 ## 是否支持
 

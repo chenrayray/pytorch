@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.numel](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.numel)
+- [torch.Tensor.numel](https://pytorch.org/docs/2.7/generated/torch.Tensor.numel.html)
 
 ## 是否支持
 

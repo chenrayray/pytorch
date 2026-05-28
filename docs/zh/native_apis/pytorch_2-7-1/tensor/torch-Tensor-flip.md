@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.flip](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.flip)
+- [torch.Tensor.flip](https://pytorch.org/docs/2.7/generated/torch.Tensor.flip.html)
 
 ## 是否支持
 

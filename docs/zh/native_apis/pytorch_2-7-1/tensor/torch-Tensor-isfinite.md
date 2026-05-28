@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.isfinite](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.isfinite)
+- [torch.Tensor.isfinite](https://pytorch.org/docs/2.7/generated/torch.Tensor.isfinite.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.narrow](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.narrow)
+- [torch.Tensor.narrow](https://pytorch.org/docs/2.7/generated/torch.Tensor.narrow.html)
 
 ## 是否支持
 

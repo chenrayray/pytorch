@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.masked_scatter](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.masked_scatter)
+- [torch.Tensor.masked_scatter](https://pytorch.org/docs/2.7/generated/torch.Tensor.masked_scatter.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.nanmean](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.nanmean)
+- [torch.Tensor.nanmean](https://pytorch.org/docs/2.7/generated/torch.Tensor.nanmean.html)
 
 ## 是否支持
 

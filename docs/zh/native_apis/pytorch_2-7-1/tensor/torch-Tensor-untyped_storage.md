@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.untyped_storage](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.untyped_storage)
+- [torch.Tensor.untyped_storage](https://pytorch.org/docs/2.7/generated/torch.Tensor.untyped_storage.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.deg2rad](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.deg2rad)
+- [torch.Tensor.deg2rad](https://pytorch.org/docs/2.7/generated/torch.Tensor.deg2rad.html)
 
 ## 是否支持
 

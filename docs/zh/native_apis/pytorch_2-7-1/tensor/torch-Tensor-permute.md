@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.permute](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.permute)
+- [torch.Tensor.permute](https://pytorch.org/docs/2.7/generated/torch.Tensor.permute.html)
 
 ## 是否支持
 

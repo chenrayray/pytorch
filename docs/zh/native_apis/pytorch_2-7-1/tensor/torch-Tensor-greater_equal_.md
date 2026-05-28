@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.greater_equal_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.greater_equal_)
+- [torch.Tensor.greater_equal_](https://pytorch.org/docs/2.7/generated/torch.Tensor.greater.html_equal_)
 
 ## 是否支持
 

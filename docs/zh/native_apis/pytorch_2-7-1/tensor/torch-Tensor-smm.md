@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.smm](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.smm)
+- [torch.Tensor.smm](https://pytorch.org/docs/2.7/generated/torch.Tensor.smm.html)
 
 ## 是否支持
 

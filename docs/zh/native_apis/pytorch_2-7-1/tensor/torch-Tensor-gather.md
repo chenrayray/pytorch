@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.gather](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.gather)
+- [torch.Tensor.gather](https://pytorch.org/docs/2.7/generated/torch.Tensor.gather.html)
 
 ## 是否支持
 

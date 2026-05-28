@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.hsplit](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.hsplit)
+- [torch.Tensor.hsplit](https://pytorch.org/docs/2.7/generated/torch.Tensor.hsplit.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.xlogy_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.xlogy_)
+- [torch.Tensor.xlogy_](https://pytorch.org/docs/2.7/generated/torch.Tensor.xlogy_.html)
 
 ## 是否支持
 

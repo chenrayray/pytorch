@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.roll](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.roll)
+- [torch.Tensor.roll](https://pytorch.org/docs/2.7/generated/torch.Tensor.roll.html)
 
 ## 是否支持
 

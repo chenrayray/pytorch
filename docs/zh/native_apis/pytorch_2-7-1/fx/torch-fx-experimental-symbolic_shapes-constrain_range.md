@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.fx.experimental.symbolic_shapes.constrain_range](https://pytorch.org/docs/2.7/fx.html#torch.fx.experimental.symbolic_shapes.constrain_range)
+- [torch.fx.experimental.symbolic_shapes.constrain_range](https://pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.constrain_range.html)
 
 ## 是否支持
 

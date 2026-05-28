@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.clip](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.clip)
+- [torch.Tensor.clip](https://pytorch.org/docs/2.7/generated/torch.Tensor.clip.html)
 
 ## 是否支持
 

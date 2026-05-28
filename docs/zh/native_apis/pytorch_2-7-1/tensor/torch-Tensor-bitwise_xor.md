@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.bitwise_xor](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.bitwise_xor)
+- [torch.Tensor.bitwise_xor](https://pytorch.org/docs/2.7/generated/torch.Tensor.bitwise_xor.html)
 
 ## 是否支持
 

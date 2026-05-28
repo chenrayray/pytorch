@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.floor_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.floor_)
+- [torch.Tensor.floor_](https://pytorch.org/docs/2.7/generated/torch.Tensor.floor_.html)
 
 ## 是否支持
 

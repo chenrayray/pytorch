@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.diff](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.diff)
+- [torch.Tensor.diff](https://pytorch.org/docs/2.7/generated/torch.Tensor.diff.html)
 
 ## 是否支持
 

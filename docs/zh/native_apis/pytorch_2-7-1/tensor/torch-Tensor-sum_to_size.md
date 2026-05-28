@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.sum_to_size](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.sum_to_size)
+- [torch.Tensor.sum_to_size](https://pytorch.org/docs/2.7/generated/torch.Tensor.sum_to_size.html)
 
 ## 是否支持
 

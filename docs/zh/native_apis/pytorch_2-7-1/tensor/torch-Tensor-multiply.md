@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.multiply](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.multiply)
+- [torch.Tensor.multiply](https://pytorch.org/docs/2.7/generated/torch.Tensor.mul.htmltiply)
 
 ## 是否支持
 

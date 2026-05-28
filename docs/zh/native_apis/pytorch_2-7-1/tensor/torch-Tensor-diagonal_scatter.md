@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.diagonal_scatter](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.diagonal_scatter)
+- [torch.Tensor.diagonal_scatter](https://pytorch.org/docs/2.7/generated/torch.Tensor.diag.htmlonal_scatter)
 
 ## 是否支持
 

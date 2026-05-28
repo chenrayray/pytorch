@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.masked_fill](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.masked_fill)
+- [torch.Tensor.masked_fill](https://pytorch.org/docs/2.7/generated/torch.Tensor.masked_fill.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.allclose](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.allclose)
+- [torch.Tensor.allclose](https://pytorch.org/docs/2.7/generated/torch.Tensor.all.htmlclose)
 
 ## 是否支持
 

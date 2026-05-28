@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.slogdet](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.slogdet)
+- [torch.Tensor.slogdet](https://pytorch.org/docs/2.7/generated/torch.Tensor.slogdet.html)
 
 ## 是否支持
 

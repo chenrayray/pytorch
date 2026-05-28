@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.absolute_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.absolute_)
+- [torch.Tensor.absolute_](https://pytorch.org/docs/2.7/generated/torch.Tensor.abs.htmlolute_)
 
 ## 是否支持
 

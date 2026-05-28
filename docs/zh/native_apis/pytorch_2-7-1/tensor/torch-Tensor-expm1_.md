@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.expm1_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.expm1_)
+- [torch.Tensor.expm1_](https://pytorch.org/docs/2.7/generated/torch.Tensor.exp.htmlm1_)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.put_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.put_)
+- [torch.Tensor.put_](https://pytorch.org/docs/2.7/generated/torch.Tensor.put_.html)
 
 ## 是否支持
 

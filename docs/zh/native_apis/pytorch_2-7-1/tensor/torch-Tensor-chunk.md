@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.chunk](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.chunk)
+- [torch.Tensor.chunk](https://pytorch.org/docs/2.7/generated/torch.Tensor.chunk.html)
 
 ## 是否支持
 

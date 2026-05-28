@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.topk](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.topk)
+- [torch.Tensor.topk](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlopk)
 
 ## 是否支持
 

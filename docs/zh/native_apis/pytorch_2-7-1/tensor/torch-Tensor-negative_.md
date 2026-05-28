@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.negative_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.negative_)
+- [torch.Tensor.negative_](https://pytorch.org/docs/2.7/generated/torch.Tensor.negative_.html)
 
 ## 是否支持
 

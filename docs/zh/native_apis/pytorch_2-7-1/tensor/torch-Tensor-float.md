@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.float](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.float)
+- [torch.Tensor.float](https://pytorch.org/docs/2.7/generated/torch.Tensor.float.html)
 
 ## 是否支持
 

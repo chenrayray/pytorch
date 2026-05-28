@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.mul](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.mul)
+- [torch.Tensor.mul](https://pytorch.org/docs/2.7/generated/torch.Tensor.mul.html)
 
 ## 是否支持
 

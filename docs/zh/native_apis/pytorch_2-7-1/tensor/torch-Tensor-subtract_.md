@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.subtract_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.subtract_)
+- [torch.Tensor.subtract_](https://pytorch.org/docs/2.7/generated/torch.Tensor.sub.htmltract_)
 
 ## 是否支持
 

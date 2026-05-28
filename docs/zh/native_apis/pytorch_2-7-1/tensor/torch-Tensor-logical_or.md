@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.logical_or](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.logical_or)
+- [torch.Tensor.logical_or](https://pytorch.org/docs/2.7/generated/torch.Tensor.log.htmlical_or)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.softmax](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.softmax)
+- [torch.Tensor.softmax](https://pytorch.org/docs/2.7/generated/torch.Tensor.softmax.html)
 
 ## 是否支持
 

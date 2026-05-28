@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.cuda](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.cuda)
+- [torch.Tensor.cuda](https://pytorch.org/docs/2.7/generated/torch.Tensor.cuda.html)
 
 ## 是否支持
 

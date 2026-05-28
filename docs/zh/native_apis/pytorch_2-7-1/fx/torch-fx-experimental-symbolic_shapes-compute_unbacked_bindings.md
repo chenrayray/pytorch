@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings](https://pytorch.org/docs/2.7/fx.html#torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings)
+- [torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings](https://pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings.html)
 
 ## 是否支持
 

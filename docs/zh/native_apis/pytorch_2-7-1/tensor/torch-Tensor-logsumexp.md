@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.logsumexp](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.logsumexp)
+- [torch.Tensor.logsumexp](https://pytorch.org/docs/2.7/generated/torch.Tensor.log.htmlsumexp)
 
 ## 是否支持
 

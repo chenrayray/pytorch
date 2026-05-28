@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.frac_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.frac_)
+- [torch.Tensor.frac_](https://pytorch.org/docs/2.7/generated/torch.Tensor.frac.html_)
 
 ## 是否支持
 

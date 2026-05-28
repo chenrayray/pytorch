@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.unbind](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.unbind)
+- [torch.Tensor.unbind](https://pytorch.org/docs/2.7/generated/torch.Tensor.unbind.html)
 
 ## 是否支持
 

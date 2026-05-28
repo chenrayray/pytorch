@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.norm](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.norm)
+- [torch.Tensor.norm](https://pytorch.org/docs/2.7/generated/torch.Tensor.norm.html)
 
 ## 是否支持
 

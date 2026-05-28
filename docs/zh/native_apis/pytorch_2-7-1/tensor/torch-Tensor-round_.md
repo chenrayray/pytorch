@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.round_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.round_)
+- [torch.Tensor.round_](https://pytorch.org/docs/2.7/generated/torch.Tensor.round.html_)
 
 ## 是否支持
 

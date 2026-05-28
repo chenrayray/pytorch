@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.jit.fork](https://pytorch.org/docs/2.7/jit.html#torch.jit.fork)
+- [torch.jit.fork](https://pytorch.org/docs/2.7/generated/torch.jit.fork.html)
 
 ## 是否支持
 

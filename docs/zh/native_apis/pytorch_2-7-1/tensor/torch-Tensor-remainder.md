@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.remainder](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.remainder)
+- [torch.Tensor.remainder](https://pytorch.org/docs/2.7/generated/torch.Tensor.remainder.html)
 
 ## 是否支持
 

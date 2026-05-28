@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.detach_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.detach_)
+- [torch.Tensor.detach_](https://pytorch.org/docs/2.7/generated/torch.Tensor.detach_.html)
 
 ## 是否支持
 

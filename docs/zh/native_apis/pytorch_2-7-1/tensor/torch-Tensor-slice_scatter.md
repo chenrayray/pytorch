@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.slice_scatter](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.slice_scatter)
+- [torch.Tensor.slice_scatter](https://pytorch.org/docs/2.7/generated/torch.Tensor.slice_scatter.html)
 
 ## 是否支持
 

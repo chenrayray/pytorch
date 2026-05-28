@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.arcsinh_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.arcsinh_)
+- [torch.Tensor.arcsinh_](https://pytorch.org/docs/2.7/generated/torch.Tensor.arcsin.htmlh_)
 
 ## 是否支持
 

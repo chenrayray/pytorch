@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.movedim](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.movedim)
+- [torch.Tensor.movedim](https://pytorch.org/docs/2.7/generated/torch.Tensor.movedim.html)
 
 ## 是否支持
 

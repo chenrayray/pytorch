@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.apply_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.apply_)
+- [torch.Tensor.apply_](https://pytorch.org/docs/2.7/generated/torch.Tensor.apply_.html)
 
 ## 是否支持
 

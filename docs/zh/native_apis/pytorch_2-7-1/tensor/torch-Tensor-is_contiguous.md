@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.is_contiguous](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.is_contiguous)
+- [torch.Tensor.is_contiguous](https://pytorch.org/docs/2.7/generated/torch.Tensor.is_contiguous.html)
 
 ## 是否支持
 

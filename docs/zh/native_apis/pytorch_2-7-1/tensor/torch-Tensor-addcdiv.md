@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.addcdiv](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.addcdiv)
+- [torch.Tensor.addcdiv](https://pytorch.org/docs/2.7/generated/torch.Tensor.add.htmlcdiv)
 
 ## 是否支持
 

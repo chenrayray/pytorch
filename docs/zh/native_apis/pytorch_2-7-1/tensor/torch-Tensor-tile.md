@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.tile](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.tile)
+- [torch.Tensor.tile](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlile)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.isclose](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.isclose)
+- [torch.Tensor.isclose](https://pytorch.org/docs/2.7/generated/torch.Tensor.isclose.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.argsort](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.argsort)
+- [torch.Tensor.argsort](https://pytorch.org/docs/2.7/generated/torch.Tensor.argsort.html)
 
 ## 是否支持
 

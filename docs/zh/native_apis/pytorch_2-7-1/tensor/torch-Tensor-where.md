@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.where](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.where)
+- [torch.Tensor.where](https://pytorch.org/docs/2.7/generated/torch.Tensor.where.html)
 
 ## 是否支持
 

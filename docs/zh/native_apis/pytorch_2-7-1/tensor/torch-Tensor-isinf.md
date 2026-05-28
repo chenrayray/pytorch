@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.isinf](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.isinf)
+- [torch.Tensor.isinf](https://pytorch.org/docs/2.7/generated/torch.Tensor.isinf.html)
 
 ## 是否支持
 

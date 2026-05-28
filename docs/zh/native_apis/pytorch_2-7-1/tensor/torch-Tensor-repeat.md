@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.repeat](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.repeat)
+- [torch.Tensor.repeat](https://pytorch.org/docs/2.7/generated/torch.Tensor.repeat.html)
 
 ## 是否支持
 

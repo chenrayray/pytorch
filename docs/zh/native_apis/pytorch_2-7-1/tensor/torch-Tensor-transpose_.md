@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.transpose_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.transpose_)
+- [torch.Tensor.transpose_](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlranspose_)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.share_memory_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.share_memory_)
+- [torch.Tensor.share_memory_](https://pytorch.org/docs/2.7/generated/torch.Tensor.share_memory_.html)
 
 ## 是否支持
 

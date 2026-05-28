@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.copy_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.copy_)
+- [torch.Tensor.copy_](https://pytorch.org/docs/2.7/generated/torch.Tensor.copy_.html)
 
 ## 是否支持
 

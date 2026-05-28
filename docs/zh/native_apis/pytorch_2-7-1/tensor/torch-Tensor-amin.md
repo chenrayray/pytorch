@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.amin](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.amin)
+- [torch.Tensor.amin](https://pytorch.org/docs/2.7/generated/torch.Tensor.amin.html)
 
 ## 是否支持
 

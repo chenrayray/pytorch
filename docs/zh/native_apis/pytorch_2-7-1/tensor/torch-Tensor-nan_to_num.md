@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.nan_to_num](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.nan_to_num)
+- [torch.Tensor.nan_to_num](https://pytorch.org/docs/2.7/generated/torch.Tensor.nan_to_num.html)
 
 ## 是否支持
 

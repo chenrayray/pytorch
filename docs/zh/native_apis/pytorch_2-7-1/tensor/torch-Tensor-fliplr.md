@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.fliplr](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.fliplr)
+- [torch.Tensor.fliplr](https://pytorch.org/docs/2.7/generated/torch.Tensor.fliplr.html)
 
 ## 是否支持
 

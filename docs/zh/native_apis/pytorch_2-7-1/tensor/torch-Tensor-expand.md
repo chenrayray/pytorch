@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.expand](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.expand)
+- [torch.Tensor.expand](https://pytorch.org/docs/2.7/generated/torch.Tensor.exp.htmland)
 
 ## 是否支持
 

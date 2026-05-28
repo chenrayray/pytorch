@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.heaviside](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.heaviside)
+- [torch.Tensor.heaviside](https://pytorch.org/docs/2.7/generated/torch.Tensor.heaviside.html)
 
 ## 是否支持
 

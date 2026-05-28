@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.resize_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.resize_)
+- [torch.Tensor.resize_](https://pytorch.org/docs/2.7/generated/torch.Tensor.resize_.html)
 
 ## 是否支持
 

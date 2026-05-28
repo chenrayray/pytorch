@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.jit.wait](https://pytorch.org/docs/2.7/jit.html#torch.jit.wait)
+- [torch.jit.wait](https://pytorch.org/docs/2.7/generated/torch.jit.wait.html)
 
 ## 是否支持
 

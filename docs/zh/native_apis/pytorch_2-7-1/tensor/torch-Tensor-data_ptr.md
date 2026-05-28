@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.data_ptr](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.data_ptr)
+- [torch.Tensor.data_ptr](https://pytorch.org/docs/2.7/generated/torch.Tensor.data_ptr.html)
 
 ## 是否支持
 

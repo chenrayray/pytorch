@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.nn.utils.prune.LnStructured](https://pytorch.org/docs/2.7/nn.html#torch.nn.utils.prune.LnStructured)
+- [torch.nn.utils.prune.LnStructured](https://pytorch.org/docs/2.7/generated/torch.nn.utils.prune.LnStructured.html)
 
 ## 是否支持
 

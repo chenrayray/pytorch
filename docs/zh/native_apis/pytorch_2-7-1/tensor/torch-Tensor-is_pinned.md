@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.is_pinned](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.is_pinned)
+- [torch.Tensor.is_pinned](https://pytorch.org/docs/2.7/generated/torch.Tensor.is_pinned.html)
 
 ## 是否支持
 

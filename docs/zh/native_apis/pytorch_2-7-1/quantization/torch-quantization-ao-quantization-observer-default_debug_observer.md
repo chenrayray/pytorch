@@ -2,12 +2,12 @@
 
 ## 原生文档
 
-- [torch.ao.quantization.observer.default_debug_observer](https://pytorch.org/docs/2.7/quantization.html#torch.ao.quantization.observer.default_debug_observer)
+- [torch.ao.quantization.observer.default_debug_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_debug_observer.html)
 
-## 是否支持
+## �否支�
 
 �?
 
-## 限制与说�?
+## 限制与��?
 
 -

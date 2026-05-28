@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.sort](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.sort)
+- [torch.Tensor.sort](https://pytorch.org/docs/2.7/generated/torch.Tensor.sort.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.select_scatter](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.select_scatter)
+- [torch.Tensor.select_scatter](https://pytorch.org/docs/2.7/generated/torch.Tensor.select.html_scatter)
 
 ## 是否支持
 

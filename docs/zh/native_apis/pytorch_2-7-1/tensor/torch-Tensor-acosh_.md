@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.acosh_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.acosh_)
+- [torch.Tensor.acosh_](https://pytorch.org/docs/2.7/generated/torch.Tensor.acos.htmlh_)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.is_leaf](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.is_leaf)
+- [torch.Tensor.is_leaf](https://pytorch.org/docs/2.7/generated/torch.Tensor.is_leaf.html)
 
 ## 是否支持
 

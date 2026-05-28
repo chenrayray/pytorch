@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.is_floating_point](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.is_floating_point)
+- [torch.Tensor.is_floating_point](https://pytorch.org/docs/2.7/generated/torch.Tensor.is_floating_point.html)
 
 ## 是否支持
 

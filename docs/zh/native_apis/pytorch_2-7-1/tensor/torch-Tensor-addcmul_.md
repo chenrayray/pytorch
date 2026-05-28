@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.addcmul_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.addcmul_)
+- [torch.Tensor.addcmul_](https://pytorch.org/docs/2.7/generated/torch.Tensor.add.htmlcmul_)
 
 ## 是否支持
 

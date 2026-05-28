@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.fill_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.fill_)
+- [torch.Tensor.fill_](https://pytorch.org/docs/2.7/generated/torch.Tensor.fill_.html)
 
 ## 是否支持
 

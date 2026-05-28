@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.index_reduce_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.index_reduce_)
+- [torch.Tensor.index_reduce_](https://pytorch.org/docs/2.7/generated/torch.Tensor.index_reduce.html_)
 
 ## 是否支持
 

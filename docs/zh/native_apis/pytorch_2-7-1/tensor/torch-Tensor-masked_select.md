@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.masked_select](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.masked_select)
+- [torch.Tensor.masked_select](https://pytorch.org/docs/2.7/generated/torch.Tensor.masked_select.html)
 
 ## 是否支持
 

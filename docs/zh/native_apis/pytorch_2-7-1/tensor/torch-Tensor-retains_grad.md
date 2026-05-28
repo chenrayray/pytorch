@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.retains_grad](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.retains_grad)
+- [torch.Tensor.retains_grad](https://pytorch.org/docs/2.7/generated/torch.Tensor.retains_grad.html)
 
 ## 是否支持
 

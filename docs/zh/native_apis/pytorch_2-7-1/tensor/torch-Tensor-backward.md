@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.backward](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.backward)
+- [torch.Tensor.backward](https://pytorch.org/docs/2.7/generated/torch.Tensor.backward.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.repeat_interleave](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.repeat_interleave)
+- [torch.Tensor.repeat_interleave](https://pytorch.org/docs/2.7/generated/torch.Tensor.repeat.html_interleave)
 
 ## 是否支持
 

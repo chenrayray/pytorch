@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.true_divide](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.true_divide)
+- [torch.Tensor.true_divide](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlrue_divide)
 
 ## 是否支持
 

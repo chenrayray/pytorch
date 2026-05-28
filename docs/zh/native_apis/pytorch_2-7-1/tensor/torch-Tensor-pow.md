@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.pow](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.pow)
+- [torch.Tensor.pow](https://pytorch.org/docs/2.7/generated/torch.Tensor.pow.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.nbytes](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.nbytes)
+- [torch.Tensor.nbytes](https://pytorch.org/docs/2.7/generated/torch.Tensor.nbytes.html)
 
 ## 是否支持
 

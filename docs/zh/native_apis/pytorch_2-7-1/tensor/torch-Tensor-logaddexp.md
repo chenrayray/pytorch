@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.logaddexp](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.logaddexp)
+- [torch.Tensor.logaddexp](https://pytorch.org/docs/2.7/generated/torch.Tensor.logaddexp.html)
 
 ## 是否支持
 

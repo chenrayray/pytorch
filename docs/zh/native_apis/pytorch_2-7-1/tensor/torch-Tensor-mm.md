@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.mm](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.mm)
+- [torch.Tensor.mm](https://pytorch.org/docs/2.7/generated/torch.Tensor.mm.html)
 
 ## 是否支持
 

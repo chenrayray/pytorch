@@ -2,12 +2,12 @@
 
 ## 原生文档
 
-- [torch.ao.nn.intrinsic.qat.update_bn_stats](https://pytorch.org/docs/2.7/quantization.html#torch.ao.nn.intrinsic.qat.update_bn_stats)
+- [torch.ao.nn.intrinsic.qat.update_bn_stats](https://pytorch.org/docs/2.7/generated/torch.ao.nn.intrinsic.qat.update_bn_stats.html)
 
-## 是否支持
+## �否支�
 
 �?
 
-## 限制与说�?
+## 限制与��?
 
 -

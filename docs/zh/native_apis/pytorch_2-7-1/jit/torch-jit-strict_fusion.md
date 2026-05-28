@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.jit.strict_fusion](https://pytorch.org/docs/2.7/jit.html#torch.jit.strict_fusion)
+- [torch.jit.strict_fusion](https://pytorch.org/docs/2.7/generated/torch.jit.strict_fusion.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.logical_not](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.logical_not)
+- [torch.Tensor.logical_not](https://pytorch.org/docs/2.7/generated/torch.Tensor.logical_not.html)
 
 ## 是否支持
 

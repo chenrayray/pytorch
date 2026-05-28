@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.nn.utils.prune.PruningContainer.remove](https://pytorch.org/docs/2.7/nn.html#torch.nn.utils.prune.PruningContainer.remove)
+- [torch.nn.utils.prune.PruningContainer.remove](https://pytorch.org/docs/2.7/generated/torch.nn.utils.prune.PruningContainer.html.remove)
 
 ## 是否支持
 

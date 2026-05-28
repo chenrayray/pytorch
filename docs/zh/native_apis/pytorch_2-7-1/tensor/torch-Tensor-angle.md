@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.angle](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.angle)
+- [torch.Tensor.angle](https://pytorch.org/docs/2.7/generated/torch.Tensor.angle.html)
 
 ## 是否支持
 

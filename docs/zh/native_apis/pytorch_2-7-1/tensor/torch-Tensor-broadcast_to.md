@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.broadcast_to](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.broadcast_to)
+- [torch.Tensor.broadcast_to](https://pytorch.org/docs/2.7/generated/torch.Tensor.broadcast_to.html)
 
 ## 是否支持
 

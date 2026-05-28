@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.histc](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.histc)
+- [torch.Tensor.histc](https://pytorch.org/docs/2.7/generated/torch.Tensor.histc.html)
 
 ## 是否支持
 

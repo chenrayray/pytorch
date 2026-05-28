@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.minimum](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.minimum)
+- [torch.Tensor.minimum](https://pytorch.org/docs/2.7/generated/torch.Tensor.minimum.html)
 
 ## 是否支持
 

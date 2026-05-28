@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.ne](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.ne)
+- [torch.Tensor.ne](https://pytorch.org/docs/2.7/generated/torch.Tensor.ne.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.sqrt_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.sqrt_)
+- [torch.Tensor.sqrt_](https://pytorch.org/docs/2.7/generated/torch.Tensor.sqrt.html_)
 
 ## 是否支持
 

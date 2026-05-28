@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.addmv_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.addmv_)
+- [torch.Tensor.addmv_](https://pytorch.org/docs/2.7/generated/torch.Tensor.add.htmlmv_)
 
 ## 是否支持
 

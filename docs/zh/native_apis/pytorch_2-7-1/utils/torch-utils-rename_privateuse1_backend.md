@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.utils.rename_privateuse1_backend](https://pytorch.org/docs/2.7/utils.html#torch.utils.rename_privateuse1_backend)
+- [torch.utils.rename_privateuse1_backend](https://pytorch.org/docs/2.7/generated/torch.utils.rename_privateuse1_backend.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.moveaxis](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.moveaxis)
+- [torch.Tensor.moveaxis](https://pytorch.org/docs/2.7/generated/torch.Tensor.moveaxis.html)
 
 ## 是否支持
 

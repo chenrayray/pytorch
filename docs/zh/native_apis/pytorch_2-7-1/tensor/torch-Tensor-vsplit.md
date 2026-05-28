@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.vsplit](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.vsplit)
+- [torch.Tensor.vsplit](https://pytorch.org/docs/2.7/generated/torch.Tensor.vsplit.html)
 
 ## 是否支持
 

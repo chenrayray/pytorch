@@ -7,11 +7,11 @@
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
-| [torch.nn.parameter.Parameter](torch-nn-parameter-Parameter.md) | 是 | 支持fp32 |
-| [torch.nn.parameter.Buffer](torch-nn-parameter-Buffer.md) | 是 | 支持fp32 |
+| [torch.nn.parameter.Parameter](torch-nn-parameter.md#Parameter) | 是 | 支持fp32 |
+| [torch.nn.parameter.Buffer](torch-nn-parameter.md#Buffer) | 是 | 支持fp32 |
 | [torch.nn.parameter.UninitializedParameter](torch-nn-parameter-UninitializedParameter.md) | 是 | - |
 | [torch.nn.parameter.UninitializedParameter.cls_to_become](torch-nn-parameter-UninitializedParameter.md#cls_to_become) | 是 | - |
-| [torch.nn.parameter.UninitializedBuffer](torch-nn-parameter-UninitializedBuffer.md) | 是 | - |
+| [torch.nn.parameter.UninitializedBuffer](torch-nn-parameter.md#UninitializedBuffer) | 是 | - |
 | [torch.nn.Module](torch-nn-Module.md) | 是 | 支持fp32 |
 | [torch.nn.Module.add_module](torch-nn-Module.md#add_module) | 是 | 支持fp32 |
 | [torch.nn.Module.apply](torch-nn-Module.md#apply) | 是 | 支持fp32 |
@@ -93,14 +93,14 @@
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
-| [torch.nn.modules.module.register_module_forward_pre_hook](torch-nn-modules-module-register_module_forward_pre_hook.md) | 是 | 支持fp32 |
-| [torch.nn.modules.module.register_module_forward_hook](torch-nn-modules-module-register_module_forward_hook.md) | 是 | 支持fp32 |
-| [torch.nn.modules.module.register_module_backward_hook](torch-nn-modules-module-register_module_backward_hook.md) | 是 | 支持fp32 |
-| [torch.nn.modules.module.register_module_full_backward_pre_hook](torch-nn-modules-module-register_module_full_backward_pre_hook.md) | 否 | - |
-| [torch.nn.modules.module.register_module_full_backward_hook](torch-nn-modules-module-register_module_full_backward_hook.md) | 是 | 支持fp32 |
-| [torch.nn.modules.module.register_module_buffer_registration_hook](torch-nn-modules-module-register_module_buffer_registration_hook.md) | 否 | - |
-| [torch.nn.modules.module.register_module_module_registration_hook](torch-nn-modules-module-register_module_module_registration_hook.md) | 否 | - |
-| [torch.nn.modules.module.register_module_parameter_registration_hook](torch-nn-modules-module-register_module_parameter_registration_hook.md) | 否 | - |
+| [torch.nn.modules.module.register_module_forward_pre_hook](torch-nn-modules-module.md#register_module_forward_pre_hook) | 是 | 支持fp32 |
+| [torch.nn.modules.module.register_module_forward_hook](torch-nn-modules-module.md#register_module_forward_hook) | 是 | 支持fp32 |
+| [torch.nn.modules.module.register_module_backward_hook](torch-nn-modules-module.md#register_module_backward_hook) | 是 | 支持fp32 |
+| [torch.nn.modules.module.register_module_full_backward_pre_hook](torch-nn-modules-module.md#register_module_full_backward_pre_hook) | 否 | - |
+| [torch.nn.modules.module.register_module_full_backward_hook](torch-nn-modules-module.md#register_module_full_backward_hook) | 是 | 支持fp32 |
+| [torch.nn.modules.module.register_module_buffer_registration_hook](torch-nn-modules-module.md#register_module_buffer_registration_hook) | 否 | - |
+| [torch.nn.modules.module.register_module_module_registration_hook](torch-nn-modules-module.md#register_module_module_registration_hook) | 否 | - |
+| [torch.nn.modules.module.register_module_parameter_registration_hook](torch-nn-modules-module.md#register_module_parameter_registration_hook) | 否 | - |
 
 ## Convolution Layers
 
@@ -261,10 +261,10 @@
 | [torch.nn.LazyLinear](torch-nn-LazyLinear.md) | 是 | 支持fp16，fp32 |
 | [torch.nn.LazyLinear.cls_to_become](torch-nn-LazyLinear.md#cls_to_become) | 否 | - |
 | [torch.nn.utils.prune.Identity](torch-nn-utils-prune-Identity.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.Identity.apply](torch-nn-utils-prune-Identity-apply.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.Identity.apply_mask](torch-nn-utils-prune-Identity-apply_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.Identity.prune](torch-nn-utils-prune-Identity-prune.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.Identity.remove](torch-nn-utils-prune-Identity-remove.md) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.Identity.apply](torch-nn-utils-prune-Identity.md#apply) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.Identity.apply_mask](torch-nn-utils-prune-Identity.md#apply_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.Identity.prune](torch-nn-utils-prune-Identity.md#prune) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.Identity.remove](torch-nn-utils-prune-Identity.md#remove) | 是 | 支持fp32 |
 
 ## Dropout Layers
 
@@ -331,81 +331,81 @@
 |-----|:-------:|------|
 | [torch.nn.DataParallel](torch-nn-DataParallel.md) | 否 | - |
 | [torch.nn.parallel.DistributedDataParallel](torch-nn-parallel-DistributedDataParallel.md) | 是 | - |
-| [torch.nn.parallel.DistributedDataParallel.join](torch-nn-parallel-DistributedDataParallel-join.md) | 是 | - |
-| [torch.nn.parallel.DistributedDataParallel.join_hook](torch-nn-parallel-DistributedDataParallel-join_hook.md) | 是 | - |
-| [torch.nn.parallel.DistributedDataParallel.no_sync](torch-nn-parallel-DistributedDataParallel-no_sync.md) | 是 | - |
-| [torch.nn.parallel.DistributedDataParallel.register_comm_hook](torch-nn-parallel-DistributedDataParallel-register_comm_hook.md) | 是 | - |
+| [torch.nn.parallel.DistributedDataParallel.join](torch-nn-parallel-DistributedDataParallel.md#join) | 是 | - |
+| [torch.nn.parallel.DistributedDataParallel.join_hook](torch-nn-parallel-DistributedDataParallel.md#join_hook) | 是 | - |
+| [torch.nn.parallel.DistributedDataParallel.no_sync](torch-nn-parallel-DistributedDataParallel.md#no_sync) | 是 | - |
+| [torch.nn.parallel.DistributedDataParallel.register_comm_hook](torch-nn-parallel-DistributedDataParallel.md#register_comm_hook) | 是 | - |
 
 ## Utilities
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
-| [torch.nn.utils.clip_grad_norm_](torch-nn-utils-clip_grad_norm_.md) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
-| [torch.nn.utils.clip_grad_norm](torch-nn-utils-clip_grad_norm.md) | 否 | - |
-| [torch.nn.utils.clip_grad_value_](torch-nn-utils-clip_grad_value_.md) | 是 | 支持bf16，fp16，fp32 |
-| [torch.nn.utils.vector_to_parameters](torch-nn-utils-vector_to_parameters.md) | 是 | 支持bf16，fp16，fp32，fp64，complex64 |
-| [torch.nn.utils.weight_norm](torch-nn-utils-weight_norm.md) | 是 | - |
-| [torch.nn.utils.spectral_norm](torch-nn-utils-spectral_norm.md) | 是 | - |
-| [torch.nn.utils.remove_spectral_norm](torch-nn-utils-remove_spectral_norm.md) | 是 | - |
-| [torch.nn.utils.skip_init](torch-nn-utils-skip_init.md) | 是 | - |
+| [torch.nn.utils.clip_grad_norm_](torch-nn-utils.md#clip_grad_norm_) | 是 | 支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.nn.utils.clip_grad_norm](torch-nn-utils.md#clip_grad_norm) | 否 | - |
+| [torch.nn.utils.clip_grad_value_](torch-nn-utils.md#clip_grad_value_) | 是 | 支持bf16，fp16，fp32 |
+| [torch.nn.utils.vector_to_parameters](torch-nn-utils.md#vector_to_parameters) | 是 | 支持bf16，fp16，fp32，fp64，complex64 |
+| [torch.nn.utils.weight_norm](torch-nn-utils.md#weight_norm) | 是 | - |
+| [torch.nn.utils.spectral_norm](torch-nn-utils.md#spectral_norm) | 是 | - |
+| [torch.nn.utils.remove_spectral_norm](torch-nn-utils.md#remove_spectral_norm) | 是 | - |
+| [torch.nn.utils.skip_init](torch-nn-utils.md#skip_init) | 是 | - |
 | [torch.nn.utils.prune.BasePruningMethod](torch-nn-utils-prune-BasePruningMethod.md) | 是 | - |
-| [torch.nn.utils.prune.BasePruningMethod.apply](torch-nn-utils-prune-BasePruningMethod-apply.md) | 是 | - |
-| [torch.nn.utils.prune.BasePruningMethod.apply_mask](torch-nn-utils-prune-BasePruningMethod-apply_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.BasePruningMethod.compute_mask](torch-nn-utils-prune-BasePruningMethod-compute_mask.md) | 是 | - |
-| [torch.nn.utils.prune.BasePruningMethod.prune](torch-nn-utils-prune-BasePruningMethod-prune.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.BasePruningMethod.remove](torch-nn-utils-prune-BasePruningMethod-remove.md) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.BasePruningMethod.apply](torch-nn-utils-prune-BasePruningMethod.md#apply) | 是 | - |
+| [torch.nn.utils.prune.BasePruningMethod.apply_mask](torch-nn-utils-prune-BasePruningMethod.md#apply_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.BasePruningMethod.compute_mask](torch-nn-utils-prune-BasePruningMethod.md#compute_mask) | 是 | - |
+| [torch.nn.utils.prune.BasePruningMethod.prune](torch-nn-utils-prune-BasePruningMethod.md#prune) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.BasePruningMethod.remove](torch-nn-utils-prune-BasePruningMethod.md#remove) | 是 | 支持fp32 |
 | [torch.nn.utils.prune.PruningContainer](torch-nn-utils-prune-PruningContainer.md) | 是 | - |
-| [torch.nn.utils.prune.PruningContainer.add_pruning_method](torch-nn-utils-prune-PruningContainer-add_pruning_method.md) | 是 | - |
-| [torch.nn.utils.prune.PruningContainer.apply](torch-nn-utils-prune-PruningContainer-apply.md) | 是 | - |
-| [torch.nn.utils.prune.PruningContainer.apply_mask](torch-nn-utils-prune-PruningContainer-apply_mask.md) | 是 | - |
-| [torch.nn.utils.prune.PruningContainer.compute_mask](torch-nn-utils-prune-PruningContainer-compute_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.PruningContainer.prune](torch-nn-utils-prune-PruningContainer-prune.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.PruningContainer.remove](torch-nn-utils-prune-PruningContainer-remove.md) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.PruningContainer.add_pruning_method](torch-nn-utils-prune-PruningContainer.md#add_pruning_method) | 是 | - |
+| [torch.nn.utils.prune.PruningContainer.apply](torch-nn-utils-prune-PruningContainer.md#apply) | 是 | - |
+| [torch.nn.utils.prune.PruningContainer.apply_mask](torch-nn-utils-prune-PruningContainer.md#apply_mask) | 是 | - |
+| [torch.nn.utils.prune.PruningContainer.compute_mask](torch-nn-utils-prune-PruningContainer.md#compute_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.PruningContainer.prune](torch-nn-utils-prune-PruningContainer.md#prune) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.PruningContainer.remove](torch-nn-utils-prune-PruningContainer.md#remove) | 是 | 支持fp32 |
 | [torch.nn.utils.prune.RandomUnstructured](torch-nn-utils-prune-RandomUnstructured.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomUnstructured.apply](torch-nn-utils-prune-RandomUnstructured-apply.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomUnstructured.apply_mask](torch-nn-utils-prune-RandomUnstructured-apply_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomUnstructured.prune](torch-nn-utils-prune-RandomUnstructured-prune.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomUnstructured.remove](torch-nn-utils-prune-RandomUnstructured-remove.md) | 是 | - |
+| [torch.nn.utils.prune.RandomUnstructured.apply](torch-nn-utils-prune-RandomUnstructured.md#apply) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.RandomUnstructured.apply_mask](torch-nn-utils-prune-RandomUnstructured.md#apply_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.RandomUnstructured.prune](torch-nn-utils-prune-RandomUnstructured.md#prune) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.RandomUnstructured.remove](torch-nn-utils-prune-RandomUnstructured.md#remove) | 是 | - |
 | [torch.nn.utils.prune.L1Unstructured](torch-nn-utils-prune-L1Unstructured.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.L1Unstructured.apply](torch-nn-utils-prune-L1Unstructured-apply.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.L1Unstructured.apply_mask](torch-nn-utils-prune-L1Unstructured-apply_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.L1Unstructured.prune](torch-nn-utils-prune-L1Unstructured-prune.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.L1Unstructured.remove](torch-nn-utils-prune-L1Unstructured-remove.md) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.L1Unstructured.apply](torch-nn-utils-prune-L1Unstructured.md#apply) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.L1Unstructured.apply_mask](torch-nn-utils-prune-L1Unstructured.md#apply_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.L1Unstructured.prune](torch-nn-utils-prune-L1Unstructured.md#prune) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.L1Unstructured.remove](torch-nn-utils-prune-L1Unstructured.md#remove) | 是 | 支持fp32 |
 | [torch.nn.utils.prune.RandomStructured](torch-nn-utils-prune-RandomStructured.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomStructured.apply](torch-nn-utils-prune-RandomStructured-apply.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomStructured.apply_mask](torch-nn-utils-prune-RandomStructured-apply_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomStructured.compute_mask](torch-nn-utils-prune-RandomStructured-compute_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.RandomStructured.prune](torch-nn-utils-prune-RandomStructured-prune.md) | 是 | - |
-| [torch.nn.utils.prune.RandomStructured.remove](torch-nn-utils-prune-RandomStructured-remove.md) | 是 | - |
+| [torch.nn.utils.prune.RandomStructured.apply](torch-nn-utils-prune-RandomStructured.md#apply) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.RandomStructured.apply_mask](torch-nn-utils-prune-RandomStructured.md#apply_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.RandomStructured.compute_mask](torch-nn-utils-prune-RandomStructured.md#compute_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.RandomStructured.prune](torch-nn-utils-prune-RandomStructured.md#prune) | 是 | - |
+| [torch.nn.utils.prune.RandomStructured.remove](torch-nn-utils-prune-RandomStructured.md#remove) | 是 | - |
 | [torch.nn.utils.prune.LnStructured](torch-nn-utils-prune-LnStructured.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.LnStructured.apply](torch-nn-utils-prune-LnStructured-apply.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.LnStructured.apply_mask](torch-nn-utils-prune-LnStructured-apply_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.LnStructured.compute_mask](torch-nn-utils-prune-LnStructured-compute_mask.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.LnStructured.prune](torch-nn-utils-prune-LnStructured-prune.md) | 是 | 支持fp32 |
-| [torch.nn.utils.prune.LnStructured.remove](torch-nn-utils-prune-LnStructured-remove.md) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.LnStructured.apply](torch-nn-utils-prune-LnStructured.md#apply) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.LnStructured.apply_mask](torch-nn-utils-prune-LnStructured.md#apply_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.LnStructured.compute_mask](torch-nn-utils-prune-LnStructured.md#compute_mask) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.LnStructured.prune](torch-nn-utils-prune-LnStructured.md#prune) | 是 | 支持fp32 |
+| [torch.nn.utils.prune.LnStructured.remove](torch-nn-utils-prune-LnStructured.md#remove) | 是 | 支持fp32 |
 | [torch.nn.utils.prune.CustomFromMask](torch-nn-utils-prune-CustomFromMask.md) | 是 | 支持int64 |
-| [torch.nn.utils.prune.CustomFromMask.apply](torch-nn-utils-prune-CustomFromMask-apply.md) | 是 | 支持int64 |
-| [torch.nn.utils.prune.CustomFromMask.apply_mask](torch-nn-utils-prune-CustomFromMask-apply_mask.md) | 是 | - |
-| [torch.nn.utils.prune.CustomFromMask.prune](torch-nn-utils-prune-CustomFromMask-prune.md) | 是 | - |
-| [torch.nn.utils.prune.CustomFromMask.remove](torch-nn-utils-prune-CustomFromMask-remove.md) | 是 | - |
-| [torch.nn.utils.prune.random_unstructured](torch-nn-utils-prune-random_unstructured.md) | 是 | - |
-| [torch.nn.utils.prune.l1_unstructured](torch-nn-utils-prune-l1_unstructured.md) | 是 | - |
-| [torch.nn.utils.prune.random_structured](torch-nn-utils-prune-random_structured.md) | 是 | - |
-| [torch.nn.utils.prune.ln_structured](torch-nn-utils-prune-ln_structured.md) | 是 | - |
-| [torch.nn.utils.prune.global_unstructured](torch-nn-utils-prune-global_unstructured.md) | 是 | - |
+| [torch.nn.utils.prune.CustomFromMask.apply](torch-nn-utils-prune-CustomFromMask.md#apply) | 是 | 支持int64 |
+| [torch.nn.utils.prune.CustomFromMask.apply_mask](torch-nn-utils-prune-CustomFromMask.md#apply_mask) | 是 | - |
+| [torch.nn.utils.prune.CustomFromMask.prune](torch-nn-utils-prune-CustomFromMask.md#prune) | 是 | - |
+| [torch.nn.utils.prune.CustomFromMask.remove](torch-nn-utils-prune-CustomFromMask.md#remove) | 是 | - |
+| [torch.nn.utils.prune.random_unstructured](torch-nn-utils-prune.md#random_unstructured) | 是 | - |
+| [torch.nn.utils.prune.l1_unstructured](torch-nn-utils-prune.md#l1_unstructured) | 是 | - |
+| [torch.nn.utils.prune.random_structured](torch-nn-utils-prune.md#random_structured) | 是 | - |
+| [torch.nn.utils.prune.ln_structured](torch-nn-utils-prune.md#ln_structured) | 是 | - |
+| [torch.nn.utils.prune.global_unstructured](torch-nn-utils-prune.md#global_unstructured) | 是 | - |
 | [torch.nn.utils.prune.identity](torch-nn-utils-prune-identity.md) | 是 | - |
-| [torch.nn.utils.prune.custom_from_mask](torch-nn-utils-prune-custom_from_mask.md) | 是 | 支持int64 |
-| [torch.nn.utils.prune.remove](torch-nn-utils-prune-remove.md) | 是 | - |
-| [torch.nn.utils.prune.is_pruned](torch-nn-utils-prune-is_pruned.md) | 是 | - |
-| [torch.nn.utils.parametrizations.orthogonal](torch-nn-utils-parametrizations-orthogonal.md) | 是 | - |
-| [torch.nn.utils.parametrizations.spectral_norm](torch-nn-utils-parametrizations-spectral_norm.md) | 是 | - |
-| [torch.nn.utils.parametrize.register_parametrization](torch-nn-utils-parametrize-register_parametrization.md) | 是 | - |
-| [torch.nn.utils.parametrize.remove_parametrizations](torch-nn-utils-parametrize-remove_parametrizations.md) | 是 | - |
-| [torch.nn.utils.parametrize.cached](torch-nn-utils-parametrize-cached.md) | 是 | - |
-| [torch.nn.utils.parametrize.is_parametrized](torch-nn-utils-parametrize-is_parametrized.md) | 是 | - |
+| [torch.nn.utils.prune.custom_from_mask](torch-nn-utils-prune.md#custom_from_mask) | 是 | 支持int64 |
+| [torch.nn.utils.prune.remove](torch-nn-utils-prune.md#remove) | 是 | - |
+| [torch.nn.utils.prune.is_pruned](torch-nn-utils-prune.md#is_pruned) | 是 | - |
+| [torch.nn.utils.parametrizations.orthogonal](torch-nn-utils-parametrizations.md#orthogonal) | 是 | - |
+| [torch.nn.utils.parametrizations.spectral_norm](torch-nn-utils-parametrizations.md#spectral_norm) | 是 | - |
+| [torch.nn.utils.parametrize.register_parametrization](torch-nn-utils-parametrize.md#register_parametrization) | 是 | - |
+| [torch.nn.utils.parametrize.remove_parametrizations](torch-nn-utils-parametrize.md#remove_parametrizations) | 是 | - |
+| [torch.nn.utils.parametrize.cached](torch-nn-utils-parametrize.md#cached) | 是 | - |
+| [torch.nn.utils.parametrize.is_parametrized](torch-nn-utils-parametrize.md#is_parametrized) | 是 | - |
 | [torch.nn.utils.parametrize.ParametrizationList](torch-nn-utils-parametrize-ParametrizationList.md) | 是 | - |
 | [torch.nn.utils.parametrize.ParametrizationList.right_inverse](torch-nn-utils-parametrize-ParametrizationList.md#right_inverse) | 是 | 支持fp32 |
-| [torch.nn.utils.stateless.functional_call](torch-nn-utils-stateless-functional_call.md) | 是 | - |
+| [torch.nn.utils.stateless.functional_call](torch-nn-utils-stateless.md#functional_call) | 是 | - |
 | [torch.nn.utils.rnn.PackedSequence](torch-nn-utils-rnn-PackedSequence.md) | 是 | 支持fp32，int64 |
 | [torch.nn.utils.rnn.PackedSequence.batch_sizes](torch-nn-utils-rnn-PackedSequence.md#batch_sizes) | 是 | - |
 | [torch.nn.utils.rnn.PackedSequence.count](torch-nn-utils-rnn-PackedSequence.md#count) | 是 | 支持fp32 |
@@ -416,14 +416,14 @@
 | [torch.nn.utils.rnn.PackedSequence.sorted_indices](torch-nn-utils-rnn-PackedSequence.md#sorted_indices) | 是 | - |
 | [torch.nn.utils.rnn.PackedSequence.to](torch-nn-utils-rnn-PackedSequence.md#to) | 是 | 支持fp32，int64 |
 | [torch.nn.utils.rnn.PackedSequence.unsorted_indices](torch-nn-utils-rnn-PackedSequence.md#unsorted_indices) | 是 | - |
-| [torch.nn.utils.rnn.pack_padded_sequence](torch-nn-utils-rnn-pack_padded_sequence.md) | 否 | - |
-| [torch.nn.utils.rnn.pad_packed_sequence](torch-nn-utils-rnn-pad_packed_sequence.md) | 否 | - |
-| [torch.nn.utils.rnn.pad_sequence](torch-nn-utils-rnn-pad_sequence.md) | 是 | 支持fp16，fp32 |
-| [torch.nn.utils.rnn.pack_sequence](torch-nn-utils-rnn-pack_sequence.md) | 否 | - |
-| [torch.nn.utils.rnn.unpack_sequence](torch-nn-utils-rnn-unpack_sequence.md) | 否 | - |
-| [torch.nn.utils.rnn.unpad_sequence](torch-nn-utils-rnn-unpad_sequence.md) | 否 | - |
-| [torch.nn.modules.flatten.Flatten](torch-nn-modules-flatten-Flatten.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
-| [torch.nn.modules.flatten.Unflatten](torch-nn-modules-flatten-Unflatten.md) | 是 | 支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
+| [torch.nn.utils.rnn.pack_padded_sequence](torch-nn-utils-rnn.md#pack_padded_sequence) | 否 | - |
+| [torch.nn.utils.rnn.pad_packed_sequence](torch-nn-utils-rnn.md#pad_packed_sequence) | 否 | - |
+| [torch.nn.utils.rnn.pad_sequence](torch-nn-utils-rnn.md#pad_sequence) | 是 | 支持fp16，fp32 |
+| [torch.nn.utils.rnn.pack_sequence](torch-nn-utils-rnn.md#pack_sequence) | 否 | - |
+| [torch.nn.utils.rnn.unpack_sequence](torch-nn-utils-rnn.md#unpack_sequence) | 否 | - |
+| [torch.nn.utils.rnn.unpad_sequence](torch-nn-utils-rnn.md#unpad_sequence) | 否 | - |
+| [torch.nn.modules.flatten.Flatten](torch-nn-modules-flatten.md#Flatten) | 是 | 支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128 |
+| [torch.nn.modules.flatten.Unflatten](torch-nn-modules-flatten.md#Unflatten) | 是 | 支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool |
 
 ## Lazy Modules Initialization
 

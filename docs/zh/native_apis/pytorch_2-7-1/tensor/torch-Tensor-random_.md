@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.random_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.random_)
+- [torch.Tensor.random_](https://pytorch.org/docs/2.7/generated/torch.Tensor.random_.html)
 
 ## 是否支持
 

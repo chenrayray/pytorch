@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.median](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.median)
+- [torch.Tensor.median](https://pytorch.org/docs/2.7/generated/torch.Tensor.median.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.get_device](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.get_device)
+- [torch.Tensor.get_device](https://pytorch.org/docs/2.7/generated/torch.Tensor.get_device.html)
 
 ## 是否支持
 

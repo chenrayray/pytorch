@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.chalf](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.chalf)
+- [torch.Tensor.chalf](https://pytorch.org/docs/2.7/generated/torch.Tensor.chalf.html)
 
 ## 是否支持
 

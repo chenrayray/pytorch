@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.isnan](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.isnan)
+- [torch.Tensor.isnan](https://pytorch.org/docs/2.7/generated/torch.Tensor.isnan.html)
 
 ## 是否支持
 

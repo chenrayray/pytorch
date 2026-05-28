@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.is_sparse](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.is_sparse)
+- [torch.Tensor.is_sparse](https://pytorch.org/docs/2.7/generated/torch.Tensor.is_sparse.html)
 
 ## 是否支持
 

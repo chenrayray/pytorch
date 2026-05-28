@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.zero_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.zero_)
+- [torch.Tensor.zero_](https://pytorch.org/docs/2.7/generated/torch.Tensor.zero_.html)
 
 ## 是否支持
 

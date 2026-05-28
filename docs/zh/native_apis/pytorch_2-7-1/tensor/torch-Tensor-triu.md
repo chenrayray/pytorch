@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.triu](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.triu)
+- [torch.Tensor.triu](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlriu)
 
 ## 是否支持
 

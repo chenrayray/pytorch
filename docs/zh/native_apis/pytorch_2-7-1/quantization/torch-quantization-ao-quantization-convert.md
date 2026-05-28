@@ -2,12 +2,12 @@
 
 ## 原生文档
 
-- [torch.ao.quantization.convert](https://pytorch.org/docs/2.7/quantization.html#torch.ao.quantization.convert)
+- [torch.ao.quantization.convert](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.convert.html)
 
-## 是否支持
+## �否支�
 
 �?
 
-## 限制与说�?
+## 限制与��?
 
 -

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.diagflat](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.diagflat)
+- [torch.Tensor.diagflat](https://pytorch.org/docs/2.7/generated/torch.Tensor.diag.htmlflat)
 
 ## 是否支持
 

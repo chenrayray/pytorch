@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.nn.utils.prune.global_unstructured](https://pytorch.org/docs/2.7/nn.html#torch.nn.utils.prune.global_unstructured)
+- [torch.nn.utils.prune.global_unstructured](https://pytorch.org/docs/2.7/generated/torch.nn.utils.prune.global_unstructured.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.as_strided](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.as_strided)
+- [torch.Tensor.as_strided](https://pytorch.org/docs/2.7/generated/torch.Tensor.as_strided.html)
 
 ## 是否支持
 

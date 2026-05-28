@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.dist](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.dist)
+- [torch.Tensor.dist](https://pytorch.org/docs/2.7/generated/torch.Tensor.dist.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.nextafter_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.nextafter_)
+- [torch.Tensor.nextafter_](https://pytorch.org/docs/2.7/generated/torch.Tensor.ne.htmlxtafter_)
 
 ## 是否支持
 

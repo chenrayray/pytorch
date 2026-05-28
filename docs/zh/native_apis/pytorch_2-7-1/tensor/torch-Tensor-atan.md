@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.atan](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.atan)
+- [torch.Tensor.atan](https://pytorch.org/docs/2.7/generated/torch.Tensor.atan.html)
 
 ## 是否支持
 

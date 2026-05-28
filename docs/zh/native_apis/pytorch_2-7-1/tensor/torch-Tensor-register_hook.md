@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.register_hook](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.register_hook)
+- [torch.Tensor.register_hook](https://pytorch.org/docs/2.7/generated/torch.Tensor.register_hook.html)
 
 ## 是否支持
 

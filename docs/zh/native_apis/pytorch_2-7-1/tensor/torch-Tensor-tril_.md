@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.tril_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.tril_)
+- [torch.Tensor.tril_](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlril_)
 
 ## 是否支持
 

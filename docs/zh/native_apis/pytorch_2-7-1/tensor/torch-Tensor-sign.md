@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.sign](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.sign)
+- [torch.Tensor.sign](https://pytorch.org/docs/2.7/generated/torch.Tensor.sign.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.argwhere](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.argwhere)
+- [torch.Tensor.argwhere](https://pytorch.org/docs/2.7/generated/torch.Tensor.argwhere.html)
 
 ## 是否支持
 

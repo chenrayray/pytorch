@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.view_as](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.view_as)
+- [torch.Tensor.view_as](https://pytorch.org/docs/2.7/generated/torch.Tensor.view.html_as)
 
 ## 是否支持
 

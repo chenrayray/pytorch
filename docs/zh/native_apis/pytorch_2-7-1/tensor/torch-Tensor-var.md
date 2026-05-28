@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.var](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.var)
+- [torch.Tensor.var](https://pytorch.org/docs/2.7/generated/torch.Tensor.var.html)
 
 ## 是否支持
 

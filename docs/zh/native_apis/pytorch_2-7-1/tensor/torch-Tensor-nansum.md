@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.nansum](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.nansum)
+- [torch.Tensor.nansum](https://pytorch.org/docs/2.7/generated/torch.Tensor.nansum.html)
 
 ## 是否支持
 

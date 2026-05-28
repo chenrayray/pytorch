@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.dequantize](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.dequantize)
+- [torch.Tensor.dequantize](https://pytorch.org/docs/2.7/generated/torch.Tensor.dequantize.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.as_subclass](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.as_subclass)
+- [torch.Tensor.as_subclass](https://pytorch.org/docs/2.7/generated/torch.Tensor.as_subclass.html)
 
 ## 是否支持
 

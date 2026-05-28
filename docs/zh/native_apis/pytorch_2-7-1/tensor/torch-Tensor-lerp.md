@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.lerp](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.lerp)
+- [torch.Tensor.lerp](https://pytorch.org/docs/2.7/generated/torch.Tensor.lerp.html)
 
 ## 是否支持
 

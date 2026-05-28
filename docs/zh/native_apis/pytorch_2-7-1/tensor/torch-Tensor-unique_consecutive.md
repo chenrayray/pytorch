@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.unique_consecutive](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.unique_consecutive)
+- [torch.Tensor.unique_consecutive](https://pytorch.org/docs/2.7/generated/torch.Tensor.unique.html_consecutive)
 
 ## 是否支持
 

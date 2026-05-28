@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.swapaxes](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.swapaxes)
+- [torch.Tensor.swapaxes](https://pytorch.org/docs/2.7/generated/torch.Tensor.swapaxes.html)
 
 ## 是否支持
 

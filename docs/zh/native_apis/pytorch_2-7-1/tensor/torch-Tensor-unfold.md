@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.unfold](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.unfold)
+- [torch.Tensor.unfold](https://pytorch.org/docs/2.7/generated/torch.Tensor.unfold.html)
 
 ## 是否支持
 

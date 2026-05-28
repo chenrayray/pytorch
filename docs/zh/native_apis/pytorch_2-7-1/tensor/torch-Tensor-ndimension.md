@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.ndimension](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.ndimension)
+- [torch.Tensor.ndimension](https://pytorch.org/docs/2.7/generated/torch.Tensor.ndim.htmlension)
 
 ## 是否支持
 

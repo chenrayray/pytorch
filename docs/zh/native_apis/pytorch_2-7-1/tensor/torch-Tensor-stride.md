@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.stride](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.stride)
+- [torch.Tensor.stride](https://pytorch.org/docs/2.7/generated/torch.Tensor.stride.html)
 
 ## 是否支持
 

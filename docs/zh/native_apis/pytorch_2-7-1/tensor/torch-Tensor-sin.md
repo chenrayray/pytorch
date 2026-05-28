@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.sin](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.sin)
+- [torch.Tensor.sin](https://pytorch.org/docs/2.7/generated/torch.Tensor.sin.html)
 
 ## 是否支持
 

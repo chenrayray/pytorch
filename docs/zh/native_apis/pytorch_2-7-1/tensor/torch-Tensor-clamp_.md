@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.clamp_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.clamp_)
+- [torch.Tensor.clamp_](https://pytorch.org/docs/2.7/generated/torch.Tensor.clamp.html_)
 
 ## 是否支持
 

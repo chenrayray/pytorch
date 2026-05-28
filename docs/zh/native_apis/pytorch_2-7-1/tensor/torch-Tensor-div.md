@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.div](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.div)
+- [torch.Tensor.div](https://pytorch.org/docs/2.7/generated/torch.Tensor.div.html)
 
 ## 是否支持
 

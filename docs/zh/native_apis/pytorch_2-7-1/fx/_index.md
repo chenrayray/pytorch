@@ -15,7 +15,7 @@
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.fx.Graph](torch-fx-Graph.md) | 是 | - |
-| [torch.fx.Graph.__init__](torch-fx-Graph-__init__.md) | 是 | - |
+| [torch.fx.Graph.\_\_init\_\_](torch-fx-Graph-__init__.md) | 是 | - |
 | [torch.fx.Graph.call_function](torch-fx-Graph-call_function.md) | 是 | - |
 | [torch.fx.Graph.call_method](torch-fx-Graph-call_method.md) | 是 | - |
 | [torch.fx.Graph.call_module](torch-fx-Graph-call_module.md) | 是 | - |
@@ -44,7 +44,7 @@
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.fx.GraphModule](torch-fx-GraphModule.md) | 是 | 支持fp32 |
-| [torch.fx.GraphModule.__init__](torch-fx-GraphModule-__init__.md) | 是 | 支持fp32 |
+| [torch.fx.GraphModule.\_\_init\_\_](torch-fx-GraphModule-__init__.md) | 是 | 支持fp32 |
 | [torch.fx.GraphModule.add_submodule](torch-fx-GraphModule-add_submodule.md) | 是 | 支持fp32 |
 | [torch.fx.GraphModule.code](torch-fx-GraphModule-code.md) | 否 | - |
 | [torch.fx.GraphModule.delete_all_unused_submodules](torch-fx-GraphModule-delete_all_unused_submodules.md) | 是 | 支持fp32 |

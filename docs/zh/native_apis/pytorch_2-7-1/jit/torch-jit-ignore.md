@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.jit.ignore](https://pytorch.org/docs/2.7/jit.html#torch.jit.ignore)
+- [torch.jit.ignore](https://pytorch.org/docs/2.7/generated/torch.jit.ignore.html)
 
 ## 是否支持
 

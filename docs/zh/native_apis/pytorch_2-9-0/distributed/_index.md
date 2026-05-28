@@ -16,14 +16,14 @@
 | [torch.distributed.is_torchelastic_launched](torch-distributed-is_torchelastic_launched.md) | 是 | - |
 | [torch.distributed.get_rank](torch-distributed-get_rank.md) | 是 | - |
 | [torch.distributed.get_world_size](torch-distributed-get_world_size.md) | 是 | - |
-| [torch.distributed.device_mesh.DeviceMesh.get_rank](torch-distributed-device_mesh-DeviceMesh-get_rank.md) | 是 | - |
+| [torch.distributed.device_mesh.DeviceMesh.get_rank](torch-distributed-device_mesh-DeviceMesh.md#get_rank) | 是 | - |
 
 ## Backends
 
 | API | 是否支持 | 备注 |
 |-----|:-------:|------|
 | [torch.distributed.Backend](torch-distributed-Backend.md) | 是 | - |
-| [torch.distributed.Backend.register_backend](torch-distributed-Backend-register_backend.md) | 是 | - |
+| [torch.distributed.Backend.register_backend](torch-distributed-Backend.md#register_backend) | 是 | - |
 
 ## Collective Communication
 
@@ -77,30 +77,30 @@
 | [torch.distributed.HashStore](torch-distributed-HashStore.md) | 是 | - |
 | [torch.distributed.FileStore](torch-distributed-FileStore.md) | 是 | - |
 | [torch.distributed.PrefixStore](torch-distributed-PrefixStore.md) | 是 | - |
-| [torch.distributed.Store.\_\_init\_\_](torch-distributed-Store-\_\_init\_\_.md) | 是 | - |
-| [torch.distributed.Store.set](torch-distributed-Store-set.md) | 是 | - |
-| [torch.distributed.Store.get](torch-distributed-Store-get.md) | 是 | - |
-| [torch.distributed.Store.add](torch-distributed-Store-add.md) | 是 | - |
-| [torch.distributed.Store.compare_set](torch-distributed-Store-compare_set.md) | 是 | - |
-| [torch.distributed.Store.wait](torch-distributed-Store-wait.md) | 是 | - |
-| [torch.distributed.Store.num_keys](torch-distributed-Store-num_keys.md) | 是 | - |
-| [torch.distributed.Store.delete_key](torch-distributed-Store-delete_key.md) | 是 | - |
-| [torch.distributed.Store.set_timeout](torch-distributed-Store-set_timeout.md) | 是 | - |
-| [torch.distributed.Store.append](torch-distributed-Store-append.md) | 是 | - |
-| [torch.distributed.Store.check](torch-distributed-Store-check.md) | 是 | - |
-| [torch.distributed.Store.has_extended_api](torch-distributed-Store-has_extended_api.md) | 是 | - |
-| [torch.distributed.Store.multi_set](torch-distributed-Store-multi_set.md) | 是 | - |
-| [torch.distributed.Store.multi_get](torch-distributed-Store-multi_get.md) | 是 | - |
-| [torch.distributed.Store.timeout](torch-distributed-Store-timeout.md) | 是 | - |
-| [torch.distributed.TCPStore.\_\_init\_\_](torch-distributed-TCPStore-\_\_init\_\_.md) | 是 | - |
-| [torch.distributed.TCPStore.host](torch-distributed-TCPStore-host.md) | 是 | - |
-| [torch.distributed.TCPStore.libuvBackend](torch-distributed-TCPStore-libuvBackend.md) | 是 | - |
-| [torch.distributed.TCPStore.port](torch-distributed-TCPStore-port.md) | 是 | - |
-| [torch.distributed.HashStore.\_\_init\_\_](torch-distributed-HashStore-\_\_init\_\_.md) | 是 | - |
-| [torch.distributed.FileStore.\_\_init\_\_](torch-distributed-FileStore-\_\_init\_\_.md) | 是 | - |
-| [torch.distributed.FileStore.path](torch-distributed-FileStore-path.md) | 是 | - |
-| [torch.distributed.PrefixStore.\_\_init\_\_](torch-distributed-PrefixStore-\_\_init\_\_.md) | 是 | - |
-| [torch.distributed.PrefixStore.underlying_store](torch-distributed-PrefixStore-underlying_store.md) | 是 | - |
+| [torch.distributed.Store.\_\_init\_\_](torch-distributed-Store.md#__init__) | 是 | - |
+| [torch.distributed.Store.set](torch-distributed-Store.md#set) | 是 | - |
+| [torch.distributed.Store.get](torch-distributed-Store.md#get) | 是 | - |
+| [torch.distributed.Store.add](torch-distributed-Store.md#add) | 是 | - |
+| [torch.distributed.Store.compare_set](torch-distributed-Store.md#compare_set) | 是 | - |
+| [torch.distributed.Store.wait](torch-distributed-Store.md#wait) | 是 | - |
+| [torch.distributed.Store.num_keys](torch-distributed-Store.md#num_keys) | 是 | - |
+| [torch.distributed.Store.delete_key](torch-distributed-Store.md#delete_key) | 是 | - |
+| [torch.distributed.Store.set_timeout](torch-distributed-Store.md#set_timeout) | 是 | - |
+| [torch.distributed.Store.append](torch-distributed-Store.md#append) | 是 | - |
+| [torch.distributed.Store.check](torch-distributed-Store.md#check) | 是 | - |
+| [torch.distributed.Store.has_extended_api](torch-distributed-Store.md#has_extended_api) | 是 | - |
+| [torch.distributed.Store.multi_set](torch-distributed-Store.md#multi_set) | 是 | - |
+| [torch.distributed.Store.multi_get](torch-distributed-Store.md#multi_get) | 是 | - |
+| [torch.distributed.Store.timeout](torch-distributed-Store.md#timeout) | 是 | - |
+| [torch.distributed.TCPStore.\_\_init\_\_](torch-distributed-TCPStore.md#__init__) | 是 | - |
+| [torch.distributed.TCPStore.host](torch-distributed-TCPStore.md#host) | 是 | - |
+| [torch.distributed.TCPStore.libuvBackend](torch-distributed-TCPStore.md#libuvBackend) | 是 | - |
+| [torch.distributed.TCPStore.port](torch-distributed-TCPStore.md#port) | 是 | - |
+| [torch.distributed.HashStore.\_\_init\_\_](torch-distributed-HashStore.md#__init__) | 是 | - |
+| [torch.distributed.FileStore.\_\_init\_\_](torch-distributed-FileStore.md#__init__) | 是 | - |
+| [torch.distributed.FileStore.path](torch-distributed-FileStore.md#path) | 是 | - |
+| [torch.distributed.PrefixStore.\_\_init\_\_](torch-distributed-PrefixStore.md#__init__) | 是 | - |
+| [torch.distributed.PrefixStore.underlying_store](torch-distributed-PrefixStore.md#underlying_store) | 是 | - |
 | [torch.distributed.get_group_rank](torch-distributed-get_group_rank.md) | 是 | - |
 | [torch.distributed.get_global_rank](torch-distributed-get_global_rank.md) | 是 | - |
 | [torch.distributed.device_mesh.DeviceMesh](torch-distributed-device_mesh-DeviceMesh.md) | 是 | - |
@@ -110,8 +110,8 @@
 | [torch.distributed.ReduceOp](torch-distributed-ReduceOp.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int32，int64，bool |
 | [torch.distributed.reduce_op](torch-distributed-reduce_op.md) | 是 | 支持bf16，fp16，fp32，uint8，int8，int32，int64 |
 | [torch.distributed.DistBackendError](torch-distributed-DistBackendError.md) | 是 | - |
-| [torch.distributed.device_mesh.DeviceMesh.from_group](torch-distributed-device_mesh-DeviceMesh-from_group.md) | 是 | - |
-| [torch.distributed.device_mesh.DeviceMesh.get_all_groups](torch-distributed-device_mesh-DeviceMesh-get_all_groups.md) | 是 | - |
-| [torch.distributed.device_mesh.DeviceMesh.get_coordinate](torch-distributed-device_mesh-DeviceMesh-get_coordinate.md) | 是 | - |
-| [torch.distributed.device_mesh.DeviceMesh.get_group](torch-distributed-device_mesh-DeviceMesh-get_group.md) | 是 | - |
-| [torch.distributed.device_mesh.DeviceMesh.get_local_rank](torch-distributed-device_mesh-DeviceMesh-get_local_rank.md) | 是 | - |
+| [torch.distributed.device_mesh.DeviceMesh.from_group](torch-distributed-device_mesh-DeviceMesh.md#from_group) | 是 | - |
+| [torch.distributed.device_mesh.DeviceMesh.get_all_groups](torch-distributed-device_mesh-DeviceMesh.md#get_all_groups) | 是 | - |
+| [torch.distributed.device_mesh.DeviceMesh.get_coordinate](torch-distributed-device_mesh-DeviceMesh.md#get_coordinate) | 是 | - |
+| [torch.distributed.device_mesh.DeviceMesh.get_group](torch-distributed-device_mesh-DeviceMesh.md#get_group) | 是 | - |
+| [torch.distributed.device_mesh.DeviceMesh.get_local_rank](torch-distributed-device_mesh-DeviceMesh.md#get_local_rank) | 是 | - |

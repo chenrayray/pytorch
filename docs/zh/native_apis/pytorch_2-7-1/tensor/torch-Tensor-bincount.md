@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.bincount](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.bincount)
+- [torch.Tensor.bincount](https://pytorch.org/docs/2.7/generated/torch.Tensor.bincount.html)
 
 ## 是否支持
 

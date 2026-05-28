@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.new_empty](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.new_empty)
+- [torch.Tensor.new_empty](https://pytorch.org/docs/2.7/generated/torch.Tensor.new_empty.html)
 
 ## 是否支持
 

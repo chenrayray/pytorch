@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.jit.annotate](https://pytorch.org/docs/2.7/jit.html#torch.jit.annotate)
+- [torch.jit.annotate](https://pytorch.org/docs/2.7/generated/torch.jit.annotate.html)
 
 ## 是否支持
 

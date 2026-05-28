@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.ge](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.ge)
+- [torch.Tensor.ge](https://pytorch.org/docs/2.7/generated/torch.Tensor.ge.html)
 
 ## 是否支持
 

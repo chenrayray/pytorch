@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.uniform_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.uniform_)
+- [torch.Tensor.uniform_](https://pytorch.org/docs/2.7/generated/torch.Tensor.uniform_.html)
 
 ## 是否支持
 

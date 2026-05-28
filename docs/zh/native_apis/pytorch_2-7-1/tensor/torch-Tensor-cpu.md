@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.cpu](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.cpu)
+- [torch.Tensor.cpu](https://pytorch.org/docs/2.7/generated/torch.Tensor.cpu.html)
 
 ## 是否支持
 

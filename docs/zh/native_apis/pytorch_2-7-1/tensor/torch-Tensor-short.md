@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.short](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.short)
+- [torch.Tensor.short](https://pytorch.org/docs/2.7/generated/torch.Tensor.short.html)
 
 ## 是否支持
 

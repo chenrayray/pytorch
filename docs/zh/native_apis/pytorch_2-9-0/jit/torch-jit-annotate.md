@@ -3,7 +3,7 @@
 > [!NOTE]
 > 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
 >
-> 原生文档：[torch.jit.annotate](https://pytorch.org/docs/2.9/jit.html#torch.jit.annotate)
+> 原生文档：[torch.jit.annotate](https://pytorch.org/docs/2.9/generated/torch.jit.annotate.html)
 
 **是否支持**：是
 

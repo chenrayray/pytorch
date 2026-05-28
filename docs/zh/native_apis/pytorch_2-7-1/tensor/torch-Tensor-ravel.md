@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.ravel](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.ravel)
+- [torch.Tensor.ravel](https://pytorch.org/docs/2.7/generated/torch.Tensor.ravel.html)
 
 ## 是否支持
 

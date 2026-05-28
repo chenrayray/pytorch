@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.cummax](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.cummax)
+- [torch.Tensor.cummax](https://pytorch.org/docs/2.7/generated/torch.Tensor.cummax.html)
 
 ## 是否支持
 

@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.rot90](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.rot90)
+- [torch.Tensor.rot90](https://pytorch.org/docs/2.7/generated/torch.Tensor.rot90.html)
 
 ## 是否支持
 

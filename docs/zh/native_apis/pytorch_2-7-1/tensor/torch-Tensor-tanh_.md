@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.tanh_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.tanh_)
+- [torch.Tensor.tanh_](https://pytorch.org/docs/2.7/generated/torch.Tensor.t.htmlanh_)
 
 ## 是否支持
 

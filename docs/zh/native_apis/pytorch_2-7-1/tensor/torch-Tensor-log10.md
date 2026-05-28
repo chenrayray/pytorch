@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.log10](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.log10)
+- [torch.Tensor.log10](https://pytorch.org/docs/2.7/generated/torch.Tensor.log10.html)
 
 ## 是否支持
 

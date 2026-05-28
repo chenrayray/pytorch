@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.max](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.max)
+- [torch.Tensor.max](https://pytorch.org/docs/2.7/generated/torch.Tensor.max.html)
 
 ## 是否支持
 

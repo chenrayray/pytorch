@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.dense_dim](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.dense_dim)
+- [torch.Tensor.dense_dim](https://pytorch.org/docs/2.7/generated/torch.Tensor.dense_dim.html)
 
 ## 是否支持
 

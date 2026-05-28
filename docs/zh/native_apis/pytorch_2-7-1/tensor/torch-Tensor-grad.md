@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.grad](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.grad)
+- [torch.Tensor.grad](https://pytorch.org/docs/2.7/generated/torch.Tensor.grad.html)
 
 ## 是否支持
 

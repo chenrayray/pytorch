@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.arctanh](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.arctanh)
+- [torch.Tensor.arctanh](https://pytorch.org/docs/2.7/generated/torch.Tensor.arctan.htmlh)
 
 ## 是否支持
 

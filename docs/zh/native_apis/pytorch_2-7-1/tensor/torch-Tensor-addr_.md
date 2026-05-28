@@ -2,7 +2,7 @@
 
 ## 原生文档
 
-- [torch.Tensor.addr_](https://pytorch.org/docs/2.7/tensors.html#torch.Tensor.addr_)
+- [torch.Tensor.addr_](https://pytorch.org/docs/2.7/generated/torch.Tensor.add.htmlr_)
 
 ## 是否支持
 
