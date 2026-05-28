@@ -1,0 +1,52 @@
+# torch.distributions.relaxed_bernoulli.RelaxedBernoulli
+
+> [!NOTE]
+> 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
+>
+> 原生文档：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli](https://pytorch.org/docs/2.10/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli)
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## arg_constraints
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## expand
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## has_rsample
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## logits
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## probs
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## support
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## temperature
+
+**是否支持**：是
+
+**限制与说明**：-

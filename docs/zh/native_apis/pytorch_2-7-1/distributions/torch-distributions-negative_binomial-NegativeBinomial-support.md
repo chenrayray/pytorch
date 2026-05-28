@@ -1,0 +1,13 @@
+# torch.distributions.negative_binomial.NegativeBinomial.support
+
+## 原生文档
+
+- [torch.distributions.negative_binomial.NegativeBinomial.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.support)
+
+## 是否支持
+
+是
+
+## 限制与说明
+
+-
