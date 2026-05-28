@@ -1,0 +1,10 @@
+# torch.nn.ConstantPad1d
+
+> [!NOTE]
+> 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
+>
+> 原生文档：[torch.nn.ConstantPad1d](https://pytorch.org/docs/2.9/nn.html#torch.nn.ConstantPad1d)
+
+**是否支持**：是
+
+**限制与说明**：支持int8，bool<br>在输入x为六维以上时可能会出现性能下降问题

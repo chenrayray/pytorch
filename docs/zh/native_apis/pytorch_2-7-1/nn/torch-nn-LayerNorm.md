@@ -1,0 +1,13 @@
+# torch.nn.LayerNorm
+
+## 原生文档
+
+- [torch.nn.LayerNorm](https://pytorch.org/docs/2.7/generated/torch.nn.LayerNorm.html)
+
+## 是否支持
+
+是
+
+## 限制与说明
+
+支持bf16，fp16，fp32<br>通过torch_npu.npu.use_compatible_impl(True)，设置该接口从aclnnLayerNorm算子切换为aclnnFastLayerNorm算子，保证与社区同名接口在内存一致性上对齐。

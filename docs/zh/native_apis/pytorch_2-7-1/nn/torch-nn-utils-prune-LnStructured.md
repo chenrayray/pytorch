@@ -1,0 +1,13 @@
+# torch.nn.utils.prune.LnStructured
+
+## 原生文档
+
+- [torch.nn.utils.prune.LnStructured](https://pytorch.org/docs/2.7/nn.html#torch.nn.utils.prune.LnStructured)
+
+## 是否支持
+
+是
+
+## 限制与说明
+
+支持fp32

@@ -1,0 +1,16 @@
+# torch.ao.quantization.observer.PerChannelMinMaxObserver
+
+> [!NOTE]
+> 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
+>
+> 原生文档：[torch.ao.quantization.observer.PerChannelMinMaxObserver](https://pytorch.org/docs/2.9/quantization.html#torch.ao.quantization.observer.PerChannelMinMaxObserver)
+
+**是否支持**：是
+
+**限制与说明**：-
+
+## reset_min_max_vals
+
+**是否支持**：是
+
+**限制与说明**：-

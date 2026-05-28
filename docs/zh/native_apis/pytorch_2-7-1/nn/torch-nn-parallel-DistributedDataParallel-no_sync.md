@@ -1,0 +1,10 @@
+# torch.nn.parallel.DistributedDataParallel.no_sync
+
+> [!NOTE]
+> 若API"是否支持"为"是"，"限制与说明"为"-"，说明此API和原生API支持度保持一致。
+>
+> 原生文档：[torch.nn.parallel.DistributedDataParallel.no_sync](https://pytorch.org/docs/2.7/nn.html#torch.nn.parallel.DistributedDataParallel.no_sync)
+
+**是否支持**：是
+
+**限制与说明**：-

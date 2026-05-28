@@ -1,0 +1,13 @@
+# torch.CharStorage.dtype
+
+## 原生文档
+
+- [torch.CharStorage.dtype](https://pytorch.org/docs/2.7/storage.html#torch.CharStorage.dtype)
+
+## 是否支持
+
+是
+
+## 限制与说明
+
+-
