@@ -2,15 +2,100 @@
 
 ## Overview
 
-This repository develops the **Ascend Extension for PyTorch** named **torch_npu** to adapt **Ascend NPU** to **PyTorch** so that developers who use the **PyTorch** can obtain powerful compute capabilities of **Ascend AI Processors**.
+**Ascend Extension for PyTorch** is the Ascend plugin for PyTorch, adapting Ascend NPU to the PyTorch framework and providing developers who use PyTorch with the powerful compute capabilities of Ascend AI processors.
+
+The software is distributed as the Python package **torch_npu**. Throughout this documentation, **torch_npu** is used as the short name for **Ascend Extension for PyTorch** — both refer to the same software.
 
 Ascend is a full-stack AI computing infrastructure for industry applications and services based on Huawei Ascend processors and software. For more information about Ascend, see [Ascend Community](https://www.hiascend.com/en/).
+
+## Version
+
+### Ascend Extension for PyTorch Version Matching Table
+
+The branch name of **Ascend Extension for PyTorch** follows the naming convention `{PyTorch version}-{Ascend version}`, where the former represents the compatible PyTorch version, and the latter represents the **Ascend Extension for PyTorch** version. The detailed matching is as follows:
+
+| Ascend Extension for PyTorch Version | GitCode Branch    | PyTorch Version | CANN Version    |
+|--------------------------------------|-------------------|-----------------|-----------------|
+| 2.10.0                               | v2.10.0-26.0.0    | 2.10.0          | CANN 9.0.0      |
+| 2.9.0.post2                          | v2.9.0-26.0.0     | 2.9.0           |                 |
+| 2.8.0.post4                          | v2.8.0-26.0.0     | 2.8.0           |                 |
+| 2.7.1.post4                          | v2.7.1-26.0.0     | 2.7.1           |                 |
+| 2.9.0                                | v2.9.0-7.3.0      | 2.9.0           | CANN 8.5.0      |
+| 2.8.0.post2                          | v2.8.0-7.3.0      | 2.8.0           |                 |
+| 2.7.1.post2                          | v2.7.1-7.3.0      | 2.7.1           |                 |
+| 2.6.0.post5                          | v2.6.0-7.3.0      | 2.6.0           |                 |
+| 2.8.0                                | v2.8.0-7.2.0      | 2.8.0           | CANN 8.3.RC1    |
+| 2.7.1                                | v2.7.1-7.2.0      | 2.7.1           |                 |
+| 2.6.0.post3                          | v2.6.0-7.2.0      | 2.6.0           |                 |
+| 2.1.0.post17                         | v2.1.0-7.2.0      | 2.1.0           |                 |
+| 2.6.0                                | v2.6.0-7.1.0      | 2.6.0           | CANN 8.2.RC1    |
+| 2.5.1.post1                          | v2.5.1-7.1.0      | 2.5.1           |                 |
+| 2.1.0.post13                         | v2.1.0-7.1.0      | 2.1.0           |                 |
+| 2.5.1                                | v2.5.1-7.0.0      | 2.5.1           | CANN 8.1.RC1    |
+| 2.4.0.post4                          | v2.4.0-7.0.0      | 2.4.0           |                 |
+| 2.3.1.post6                          | v2.3.1-7.0.0      | 2.3.1           |                 |
+| 2.1.0.post12                         | v2.1.0-7.0.0      | 2.1.0           |                 |
+| 2.4.0.post2                          | v2.4.0-6.0.0      | 2.4.0           | CANN 8.0.0      |
+| 2.3.1.post4                          | v2.3.1-6.0.0      | 2.3.1           |                 |
+| 2.1.0.post10                         | v2.1.0-6.0.0      | 2.1.0           |                 |
+| 2.4.0                                | v2.4.0-6.0.rc3    | 2.4.0           | CANN 8.0.RC3    |
+| 2.3.1.post2                          | v2.3.1-6.0.rc3    | 2.3.1           |                 |
+| 2.1.0.post8                          | v2.1.0-6.0.rc3    | 2.1.0           |                 |
+| 2.3.1                                | v2.3.1-6.0.rc2    | 2.3.1           | CANN 8.0.RC2    |
+| 2.2.0.post2                          | v2.2.0-6.0.rc2    | 2.2.0           |                 |
+| 2.1.0.post6                          | v2.1.0-6.0.rc2    | 2.1.0           |                 |
+| 1.11.0.post14                        | v1.11.0-6.0.rc2   | 1.11.0          |                 |
+| 2.2.0                                | v2.2.0-6.0.rc1    | 2.2.0           | CANN 8.0.RC1    |
+| 2.1.0.post4                          | v2.1.0-6.0.rc1    | 2.1.0           |                 |
+| 1.11.0.post11                        | v1.11.0-6.0.rc1   | 1.11.0          |                 |
+| 2.1.0                                | v2.1.0-5.0.0      | 2.1.0           | CANN 7.0.0      |
+| 2.0.1.post1                          | v2.0.1-5.0.0      | 2.0.1           |                 |
+| 1.11.0.post8                         | v1.11.0-5.0.0     | 1.11.0          |                 |
+| 2.1.0.rc1                            | v2.1.0-5.0.rc3    | 2.1.0           | CANN 7.0.RC1    |
+| 2.0.1                                | v2.0.1-5.0.rc3    | 2.0.1           |                 |
+| 1.11.0.post4                         | v1.11.0-5.0.rc3   | 1.11.0          |                 |
+| 1.11.0.post3                         | v1.11.0-5.0.rc2.2 | 1.11.0          | CANN 6.3.RC3.1  |
+| 1.11.0.post2                         | v1.11.0-5.0.rc2.1 | 1.11.0          | CANN 6.3.RC3    |
+| 2.0.1.rc1                            | v2.0.1-5.0.rc2    | 2.0.1           | CANN 6.3.RC2    |
+| 1.11.0.post1                         | v1.11.0-5.0.rc2   | 1.11.0          |                 |
+| 1.8.1.post2                          | v1.8.1-5.0.rc2    | 1.8.1           |                 |
+| 1.11.0                               | v1.11.0-5.0.rc1   | 1.11.0          | CANN 6.3.RC1    |
+| 1.8.1.post1                          | v1.8.1-5.0.rc1    | 1.8.1           |                 |
+| 1.5.0.post8                          | v1.5.0-3.0.0      | 1.5.0           | CANN 6.0.1      |
+| 1.8.1                                | v1.8.1-3.0.0      | 1.8.1           |                 |
+| 1.11.0.rc2（beta）                    | v1.11.0-3.0.0     | 1.11.0          |                 |
+| 1.5.0.post7                          | v1.5.0-3.0.rc3    | 1.5.0           | CANN 6.0.RC1    |
+| 1.8.1.rc3                            | v1.8.1-3.0.rc3    | 1.8.1           |                 |
+| 1.11.0.rc1（beta）                    | v1.11.0-3.0.rc3   | 1.11.0          |                 |
+| 1.5.0.post6                          | v1.5.0-3.0.rc2    | 1.5.0           | CANN 5.1.RC2    |
+| 1.8.1.rc2                            | v1.8.1-3.0.rc2    | 1.8.1           |                 |
+| 1.5.0.post5                          | v1.5.0-3.0.rc1    | 1.5.0           | CANN 5.1.RC1    |
+| 1.8.1.rc1                            | v1.8.1-3.0.rc1    | 1.8.1           |                 |
+| 1.5.0.post4                          | 2.0.4.tr5         | 1.5.0           | CANN 5.0.4      |
+| 1.5.0.post3                          | 2.0.3.tr5         | 1.8.1           | CANN 5.0.3      |
+| 1.5.0.post2                          | 2.0.2.tr5         | 1.5.0           | CANN 5.0.2      |
+
+### PyTorch and Python Version Matching Table
+
+| PyTorch Version | Python Version                                            |
+|-----------------|:----------------------------------------------------------|
+| PyTorch 2.10.0  | Python3.10.x, Python3.11.x, Python 3.12.x, Python 3.13.x  |
+| PyTorch 2.9.0   | Python3.10.x, Python3.11.x, Python 3.12.x, Python 3.13.x  |
+| PyTorch 2.8.0   | Python3.9.x, Python3.10.x, Python 3.11.x, Python 3.12.x, Python 3.13.x |
+| PyTorch 2.7.1   | Python3.9.x, Python3.10.x, Python 3.11.x, Python 3.12.x, Python 3.13.x |
+| PyTorch 2.6.0   | Python3.9.x, Python3.10.x, Python 3.11.x                  |
+| PyTorch 2.5.1   | Python3.9.x, Python3.10.x, Python 3.11.x                  |
+| PyTorch 2.4.0   | Python3.8.x, Python3.9.x, Python3.10.x, Python3.11.x      |
+| PyTorch 2.3.1   | Python3.8.x, Python3.9.x, Python3.10.x, Python3.11.x      |
+| PyTorch 2.2.0   | Python3.8.x, Python3.9.x, Python3.10.x                    |
+| PyTorch 2.1.0   | Python3.8.x, Python3.9.x, Python3.10.x, Python3.11.x      |
+| PyTorch 1.11.0  | Python3.7.x(>=3.7.5), Python3.8.x, Python3.9.x, Python3.10.x |
 
 ## Installation
 
 ### From Binary
 
-Provide users with wheel package to quickly install **torch_npu**. Before installing **torch_npu**, complete the installation of **CANN** according to [Ascend Auxiliary Software](#ascend-auxiliary-software). To obtain the **CANN** installation package, refer to the [CANN Installation](https://www.hiascend.com/cann).
+Provide users with wheel package to quickly install **torch_npu**. Before installing **torch_npu**, complete the installation of **CANN**. To obtain the **CANN** installation package, refer to the [CANN Installation](https://www.hiascend.com/cann).
 
 1. **Install PyTorch**
 
@@ -58,7 +143,7 @@ pip3 install torch-npu==2.1.0.post17
 
 ### From Source
 
-In some special scenarios, users may need to compile **torch-npu** by themselves.Select a branch in table [Ascend Auxiliary Software](#ascend-auxiliary-software) and a Python version in table [PyTorch and Python Version Matching Table](#pytorch-and-python-version-matching-table) first. The docker image is recommended for compiling torch-npu through the following steps(It is recommended to mount the working path only and avoid the system path to reduce security risks.), the generated .whl file path is ./dist/. Note that gcc version has the following constraints if you try to compile without using docker image: we recommend to use gcc 10.2 for ARM and gcc 9.3.1 for X86.
+In some special scenarios, users may need to compile **torch-npu** by themselves. Select a branch in the [Ascend Extension for PyTorch Version Matching Table](#ascend-extension-for-pytorch-version-matching-table) and a Python version in the [PyTorch and Python Version Matching Table](#pytorch-and-python-version-matching-table) first. The docker image is recommended for compiling torch-npu through the following steps(It is recommended to mount the working path only and avoid the system path to reduce security risks.), the generated .whl file path is ./dist/. Note that gcc version has the following constraints if you try to compile without using docker image: we recommend to use gcc 10.2 for ARM and gcc 9.3.1 for X86.
 
 1. **Clone torch-npu**
 
@@ -138,81 +223,6 @@ print(z)
 ## User Manual
 
 Refer to [API of Ascend Extension for PyTorch](docs/api/torch_npu_apis.md) for more detailed information.
-
-## PyTorch and Python Version Matching Table
-
-| PyTorch Version | Python Version                                            |
-|-----------------|:----------------------------------------------------------|
-| PyTorch1.11.0   | Python3.7.x(>=3.7.5),Python3.8.x,Python3.9.x,Python3.10.x |
-| PyTorch2.1.0    | Python3.8.x,Python3.9.x,Python3.10.x,Python3.11.x         |
-| PyTorch2.2.0    | Python3.8.x,Python3.9.x,Python3.10.x                      |
-| PyTorch2.3.1    | Python3.8.x,Python3.9.x,Python3.10.x,Python3.11.x         |
-| PyTorch2.4.0    | Python3.8.x,Python3.9.x,Python3.10.x,Python3.11.x         |
-| PyTorch2.5.1    | Python3.9.x,Python3.10.x,Python3.11.x                     |
-| PyTorch2.6.0    | Python3.9.x,Python3.10.x,Python3.11.x                     |
-| PyTorch2.7.1    | Python3.9.x,Python3.10.x,Python3.11.x                     |
-| PyTorch2.8.0    | Python3.9.x,Python3.10.x,Python3.11.x                     |
-
-## Ascend Auxiliary Software
-
-**PyTorch Extension** versions follow the naming convention `{PyTorch version}-{Ascend version}`, where the former represents the PyTorch version compatible with the **PyTorch Extension**, and the latter is used to match the CANN version. The detailed matching is as follows:
-
-| CANN Version          | Supported PyTorch Version | Supported Extension Version | Github Branch     |
-|-----------------------|---------------------------|-----------------------------|-------------------|
-| CANN 8.5.0            | 2.9.0                     | 2.9.0                       | v2.9.0-7.3.0      |
-|                       | 2.8.0                     | 2.8.0.post2                 | v2.8.0-7.3.0      |
-|                       | 2.7.1                     | 2.7.1.post2                 | v2.7.1-7.3.0      |
-|                       | 2.6.0                     | 2.6.0.post5                 | v2.6.0-7.3.0      |
-| CANN 8.3.RC1          | 2.8.0                     | 2.8.0                       | v2.8.0-7.2.0      |
-|                       | 2.7.1                     | 2.7.1                       | v2.7.1-7.2.0      |
-|                       | 2.6.0                     | 2.6.0.post3                 | v2.6.0-7.2.0      |
-|                       | 2.1.0                     | 2.1.0.post17                | v2.1.0-7.2.0      |
-| CANN 8.2.RC1          | 2.6.0                     | 2.6.0                       | v2.6.0-7.1.0      |
-|                       | 2.5.1                     | 2.5.1.post1                 | v2.5.1-7.1.0      |
-|                       | 2.1.0                     | 2.1.0.post13                | v2.1.0-7.1.0      |
-| CANN 8.1.RC1          | 2.5.1                     | 2.5.1                       | v2.5.1-7.0.0      |
-|                       | 2.4.0                     | 2.4.0.post4                 | v2.4.0-7.0.0      |
-|                       | 2.3.1                     | 2.3.1.post6                 | v2.3.1-7.0.0      |
-|                       | 2.1.0                     | 2.1.0.post12                | v2.1.0-7.0.0      |
-| CANN 8.0.0            | 2.4.0                     | 2.4.0.post2                 | v2.4.0-6.0.0      | 
-|                       | 2.3.1                     | 2.3.1.post4                 | v2.3.1-6.0.0      |
-|                       | 2.1.0                     | 2.1.0.post10                | v2.1.0-6.0.0      |
-| CANN 8.0.RC3          | 2.4.0                     | 2.4.0                       | v2.4.0-6.0.rc3    |
-|                       | 2.3.1                     | 2.3.1.post2                 | v2.3.1-6.0.rc3    |
-|                       | 2.1.0                     | 2.1.0.post8                 | v2.1.0-6.0.rc3    |
-| CANN 8.0.RC2          | 2.3.1                     | 2.3.1                       | v2.3.1-6.0.rc2    |
-|                       | 2.2.0                     | 2.2.0.post2                 | v2.2.0-6.0.rc2    |
-|                       | 2.1.0                     | 2.1.0.post6                 | v2.1.0-6.0.rc2    |
-|                       | 1.11.0                    | 1.11.0.post14               | v1.11.0-6.0.rc2   |
-| CANN 8.0.RC1          | 2.2.0                     | 2.2.0                       | v2.2.0-6.0.rc1    |
-|                       | 2.1.0                     | 2.1.0.post4                 | v2.1.0-6.0.rc1    |
-|                       | 1.11.0                    | 1.11.0.post11               | v1.11.0-6.0.rc1   |
-| CANN 7.0.0            | 2.1.0                     | 2.1.0                       | v2.1.0-5.0.0      |
-|                       | 2.0.1                     | 2.0.1.post1                 | v2.0.1-5.0.0      |
-|                       | 1.11.0                    | 1.11.0.post8                | v1.11.0-5.0.0     |
-| CANN 7.0.RC1          | 2.1.0                     | 2.1.0.rc1                   | v2.1.0-5.0.rc3    |
-|                       | 2.0.1                     | 2.0.1                       | v2.0.1-5.0.rc3    |
-|                       | 1.11.0                    | 1.11.0.post4                | v1.11.0-5.0.rc3   |
-| CANN 6.3.RC3.1        | 1.11.0                    | 1.11.0.post3                | v1.11.0-5.0.rc2.2 |
-| CANN 6.3.RC3          | 1.11.0                    | 1.11.0.post2                | v1.11.0-5.0.rc2.1 |
-| CANN 6.3.RC2          | 2.0.1                     | 2.0.1.rc1                   | v2.0.1-5.0.rc2    |
-|                       | 1.11.0                    | 1.11.0.post1                | v1.11.0-5.0.rc2   |
-|                       | 1.8.1                     | 1.8.1.post2                 | v1.8.1-5.0.rc2    |
-| CANN 6.3.RC1          | 1.11.0                    | 1.11.0                      | v1.11.0-5.0.rc1   |
-|                       | 1.8.1                     | 1.8.1.post1                 | v1.8.1-5.0.rc1    |
-| CANN 6.0.1            | 1.5.0                     | 1.5.0.post8                 | v1.5.0-3.0.0      |
-|                       | 1.8.1                     | 1.8.1                       | v1.8.1-3.0.0      |
-|                       | 1.11.0                    | 1.11.0.rc2（beta)            | v1.11.0-3.0.0     |
-| CANN 6.0.RC1          | 1.5.0                     | 1.5.0.post7                 | v1.5.0-3.0.rc3    |
-|                       | 1.8.1                     | 1.8.1.rc3                   | v1.8.1-3.0.rc3    |
-|                       | 1.11.0                    | 1.11.0.rc1（beta)            | v1.11.0-3.0.rc3   |
-| CANN 5.1.RC2          | 1.5.0                     | 1.5.0.post6                 | v1.5.0-3.0.rc2    | 
-|                       | 1.8.1                     | 1.8.1.rc2                   | v1.8.1-3.0.rc2    | 
-| CANN 5.1.RC1          | 1.5.0                     | 1.5.0.post5                 | v1.5.0-3.0.rc1    |
-|                       | 1.8.1                     | 1.8.1.rc1                   | v1.8.1-3.0.rc1    |
-| CANN 5.0.4            | 1.5.0                     | 1.5.0.post4                 | 2.0.4.tr5         |
-| CANN 5.0.3            | 1.8.1                     | 1.5.0.post3                 | 2.0.3.tr5         |
-| CANN 5.0.2            | 1.5.0                     | 1.5.0.post2                 | 2.0.2.tr5         |
 
 ## Hardware support
 
