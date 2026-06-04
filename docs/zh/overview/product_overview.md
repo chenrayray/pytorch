@@ -40,33 +40,9 @@ Ascend Extension for PyTorch整体架构如下所示。
 | **计算库层** | CANN软件栈 | 昇腾异构计算架构，提供ACL运行时、GE图引擎、AICPU/TBE/AI Core算子库、HCCL集合通信库等 |
 | **硬件层** | 昇腾NPU处理器 | 昇腾AI处理器硬件，集成AI Core、AI CPU、Vector Core等异构计算单元及HCCS高速互联 |
 
-#### 适配层 Python 侧
+Python层位于`torch_npu/`包，主要模块包括：`_init/`（初始化框架，含C扩展加载、组件注册和Patch管理）、`npu/`（NPU设备接口，提供Stream/Event/内存管理及NPUGraph图捕获）、`_inductor/`（torch.compile后端，含代码生成、FX图优化和算子Lowering）、`distributed/`（分布式训练，含FSDP、张量并行、流水线并行和HCCL通信）、`dynamo/`（Dynamo Trace规则注册）、`profiler/`（Profiling采集与分析）、以及`utils/`、`contrib/`、`asd/`、`optim/`、`onnx/`、`multiprocessing/`等辅助模块。
 
-Python层通过`torch_npu/`包组织，核心模块如下：
-
-| 模块 | 路径 | 职责                                                                                                                                                                                                        |
-|------|------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **初始化框架** | `torch_npu/_init/` | 管理插件启动全流程：`core/`负责C扩展子模块加载和运行时生命周期，`registry/`负责向PyTorch注册NPU后端、分布式、Dynamo、RPC等能力，`patches/`通过PatchManager按序应用8组Monkey Patch（monkey → api → distributed → dynamo → profiler → npu → warning → asd）       |
-| **NPU设备接口** | `torch_npu/npu/` | 面向用户的NPU API集合：`graphs.py`提供NPUGraph图捕获与重放，`memory.py`封装设备内存管理，`streams.py`管理NPU Stream，`npu_config.py`提供NPU配置项，`npugraph_ex/`为NPUGraph_EX提供高级图编译能力，`aclnn/`管理ACLNN后端配置                                   |
-| **Inductor编译后端** | `torch_npu/_inductor/` | torch.compile的NPU后端实现：`codegen/`负责融合内核代码生成，`fx_passes/`执行FX图优化Pass，`lowering.py`将FX算子Lowering至NPU算子，`scheduler.py`管理算子融合调度，`kernel/`提供NPU内核实现，`runtime/`管理Inductor运行时，`graph.py`定义NPU IR图表示，`dvm/`对接DVM后端 |
-| **分布式训练** | `torch_npu/distributed/` | 分布式训练能力：`distributed_c10d.py`对接C10d分布式后端，`fsdp/`支持全分片数据并行，`tensor/`提供张量并行，`pipelining/`提供流水线并行，`_symmetric_memory/`支持NPU间对称内存通信，`rpc/`提供远程过程调用，`run.py`实现多节点启动器                                           |
-| **Dynamo集成** | `torch_npu/dynamo/` | `trace_rule.py`向PyTorch Dynamo注册NPU专属的trace规则，使Dynamo能够在捕获计算图时正确处理NPU算子                                                                                                                                   |
-| **Profiling** | `torch_npu/profiler/` | 对接PyTorch Profiler和Kineto，提供动态Profiler、非侵入式性能采集、MSTX打点标记及Profiling数据分析能力                                                                                                                                  |
-| **工具与辅助** | `torch_npu/utils/`、`torch_npu/contrib/`、`torch_npu/asd/`、`torch_npu/optim/`、`torch_npu/onnx/`、`torch_npu/multiprocessing/` | 提供错误码管理、自定义算子加载、实验性功能、特征值检测、NPU优化器、ONNX导出、多进程支持等辅助能力                                                                                                                                                      |
-
-#### 适配层 C++ 侧
-
-C++层通过`torch_npu/csrc/`组织，编译为`torch_npu._C` Python扩展模块，`InitNpuBindings.cpp`为模块入口，统一注册所有C++子模块。核心子模块如下：
-
-| 模块 | 路径 | 职责                                                                                                                                                                                                                                                                                                                              |
-|------|------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **张量基础设施** | `csrc/core/` | `NPUTensorImpl`实现NPU张量的底层表示，`NPUStorageImpl`管理NPU存储，`NPUBridge`桥接PyTorch与NPU运行时，`NPUSerialization`支持张量序列化                                                                                                                                                                                                                       |
-| **NPU运行时核心** | `csrc/core/npu/` | 设备运行时的C++核心：`NPUCachingAllocator`实现带缓存的内存分配器（含内存池与碎片整理），`NPUStream`/`NPUEvent`/`NPUQueue`管理Stream、Event和Task Queue，`NPUGraph`支撑NPUGraph图捕获，`NPUPeerToPeerAccess`管理设备间P2P通信，`NPUAffinityController`控制CPU绑核，`NPURecovery`处理NPU错误恢复，`memory_snapshot`支持OOM内存快照，`NPUWorkspaceAllocator`管理工作空间内存，`NPUPluggableAllocator`支持用户自定义内存分配器 |
-| **算子执行框架** | `csrc/framework/` | 封装ACL算子调用流程：`OpCommand`构建算子执行命令，`OpParamMaker`构造算子参数，`FormatHelper`管理NPU数据格式转换，`StorageDescHelper`处理存储描述符，`LazyInitAclops`实现ACL算子的延迟初始化，`OpHook`提供算子执行钩子                                                                                                                                                                        |
-| **ATen算子注册** | `csrc/aten/` | 通过`npu_native_functions.yaml`声明NPU后端需要覆盖的PyTorch原生算子，并在`common/`和`ops/`目录下提供对应的NPU Kernel实现，同时包含Autocast自动混合精度、NPU随机数生成器、Pin Memory等支持                                                                                                                                                                                          |
-| **分布式通信** | `csrc/distributed/` | `ProcessGroupHCCL`基于HCCL实现NPU集合通信后端，`ProcessGroupLCCL`支持LCCL通信，`reducer.cpp`实现DDP梯度规约，`ParallelTcpStore`提供分布式初始化的TCP存储后端，`HCCLUtils`/`LCCLUtils`封装通信库工具函数，`symm_mem/`管理对称内存                                                                                                                            |
-| **Inductor后端** | `csrc/inductor/` | `aoti_package/`/`aoti_runner/`/`aoti_runtime/`/`aoti_torch/`支撑AOT Inductor编译与运行，`cpp_wrapper/`生成C++ Wrapper代码，`dvm/`对接DVM设备虚拟机，`mlir/`支持MLIR编译管线                                                                                                                                                                                |
-| **辅助模块** | `csrc/profiler/`、`csrc/ipc/`、`csrc/flopcount/`、`csrc/custom_dtype/`、`csrc/logging/`、`csrc/sanitizer/` | 提供Profiler C++采集后端、IPC跨进程存储共享、FLOPs计数统计、自定义数据类型、C++日志基础设施、NPU Trace检查器等能力                                                                                                                                                                                                                                                       |
+C++层位于`torch_npu/csrc/`，编译为`torch_npu._C`扩展模块（入口为`InitNpuBindings.cpp`）。核心模块包括：`core/`（`NPUTensorImpl`、`NPUBridge`等张量基础设施和`NPUCachingAllocator`、`NPUStream`、`NPUEvent`、`NPUGraph`等运行时核心）、`framework/`（`OpCommand`、`FormatHelper`等算子执行框架）、`aten/`（通过`npu_native_functions.yaml`注册NPU算子Kernel）、`distributed/`（`ProcessGroupHCCL`、`reducer`等集合通信后端）、`inductor/`（AOT Inductor编译运行时及DVM/MLIR支持）、以及`profiler/`、`ipc/`、`sanitizer/`等辅助模块。
 
 ### 初始化流程
 
@@ -103,13 +79,13 @@ import torch_npu
 
 ### 逻辑视图与数据流
 
-**Eager Mode（动态图模式）**下的端到端数据流：
+**Eager Mode（动态图模式）** 下的端到端数据流：
 
 > 用户Python代码 → PyTorch算子调用 → Dispatcher分发至NPU后端 → torch_npu算子适配 → ACL Runtime → Task Queue（Host侧任务队列） → NPU Device侧执行 → 结果返回Host
 
 Eager Mode下每个算子独立下发执行，保留了PyTorch动态图的灵活性和即时反馈能力。NPU上支持多Stream并发，通过Stream级TaskQueue实现二级流水并行下发，减少Host与Device之间的调度延迟。
 
-**Graph Mode（图编译模式）**下的端到端数据流：
+**Graph Mode（图编译模式）** 下的端到端数据流：
 
 > 用户Python代码 → Dynamo JIT捕获 → FX Graph（中间表示） → 编译后端优化（Inductor / NPUGraphs / NPUGraph_EX） → 优化后的融合内核/静态图 → 一次下发 → NPU Device侧高效执行
 
