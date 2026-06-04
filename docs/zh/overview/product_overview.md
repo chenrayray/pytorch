@@ -27,7 +27,7 @@ Ascend Extension for PyTorch整体架构如下所示。
 - Ascend Extension for PyTorch（即torch_npu插件）：昇腾PyTorch适配插件，继承开源PyTorch特性，针对昇腾AI处理器系列进行深度优化，支持用户基于PyTorch框架实现模型训练和调优。
 - PyTorch原生库/第三方库适配：适配支持PyTorch原生库及主流第三方库，补齐生态能力，提高昇腾平台易用性。
 
-### 软件层次
+## 软件层次
 
 插件本体采用**C++/Python双层架构**，C++层以`torch_npu._C`扩展模块的形式提供底层能力，Python层在其上构建面向用户的完整API和功能集。整体自上而下分为以下层次：
 
@@ -44,54 +44,31 @@ Python层位于`torch_npu/`包，主要模块包括：`_init/`（初始化框架
 
 C++层位于`torch_npu/csrc/`，编译为`torch_npu._C`扩展模块（入口为`InitNpuBindings.cpp`）。核心模块包括：`core/`（`NPUTensorImpl`、`NPUBridge`等张量基础设施和`NPUCachingAllocator`、`NPUStream`、`NPUEvent`、`NPUGraph`等运行时核心）、`framework/`（`OpCommand`、`FormatHelper`等算子执行框架）、`aten/`（通过`npu_native_functions.yaml`注册NPU算子Kernel）、`distributed/`（`ProcessGroupHCCL`、`reducer`等集合通信后端）、`inductor/`（AOT Inductor编译运行时及DVM/MLIR支持）、以及`profiler/`、`ipc/`、`sanitizer/`等辅助模块。
 
-### 初始化流程
+## 初始化流程
 
 Ascend Extension for PyTorch的启动遵循严格的6阶段初始化顺序，确保各模块按依赖关系正确就位：
 
-```text
-import torch_npu
-    │
-    ├─ 1. C扩展加载        _C = PyInit__C()  →  C++模块入口，注册所有C++子模块
-    │
-    ├─ 2. 核心模块加载      _load_core_modules()
-    │    ├─ 创建_C子模块     _cd, _logging, _flops_count, _profiler, _distributed_c10d
-    │    ├─ 初始化日志       基于_C._logging初始化Python日志运行时
-    │    ├─ 初始化Profiler   启用非侵入式Profiling钩子
-    │    ├─ 初始化Rendezvous  注册分布式会合点
-    │    ├─ 校验NPU导入      检测libascendcl.so / libhccl.so等CANN库是否可用
-    │    └─ 加载注册模块     导入aclnn、op_plugin、meta_registrations等
-    │
-    ├─ 3. 组件注册          _register_components()
-    │    ├─ 注册NPU后端      privateuse1后端 → torch.npu设备模块
-    │    ├─ 注册分布式后端   ProcessGroupHCCL → torch.distributed
-    │    ├─ 注册Dynamo       后端列表、设备接口、Trace规则
-    │    ├─ 注册RPC          NPU RPC后端
-    │    └─ 设置默认设备类型  Gradient Checkpointing默认使用NPU
-    │
-    ├─ 4. Patch应用         _apply_all_patches()
-    │    └─ 按序应用8组Patch  monkey → api → distributed → dynamo → profiler → npu → warning → asd
-    │
-    ├─ 5. 运行时生命周期    _initialize_runtime_lifecycle()
-    │    └─ 注册扩展屏障和Shutdown钩子
-    │
-    └─ 6. 可选特性启用      _enable_optional_features()
-```
+![](../figures/initialization_flow.svg)
 
-### 逻辑视图与数据流
+## 数据流
 
-**Eager Mode（动态图模式）** 下的端到端数据流：
+**图 2** Eager Mode（动态图模式）端到端数据流
 
-> 用户Python代码 → PyTorch算子调用 → Dispatcher分发至NPU后端 → torch_npu算子适配 → ACL Runtime → Task Queue（Host侧任务队列） → NPU Device侧执行 → 结果返回Host
+![](../figures/eager_mode_flow.svg)
 
 Eager Mode下每个算子独立下发执行，保留了PyTorch动态图的灵活性和即时反馈能力。NPU上支持多Stream并发，通过Stream级TaskQueue实现二级流水并行下发，减少Host与Device之间的调度延迟。
 
-**Graph Mode（图编译模式）** 下的端到端数据流：
+**图 3** Graph Mode（图编译模式）端到端数据流
 
-> 用户Python代码 → Dynamo JIT捕获 → FX Graph（中间表示） → 编译后端优化（Inductor / NPUGraphs / NPUGraph_EX） → 优化后的融合内核/静态图 → 一次下发 → NPU Device侧高效执行
+![](../figures/graph_mode_flow.svg)
 
-Graph Mode通过`torch.compile()`一键开启，Dynamo前端将Eager代码即时编译为FX Graph，编译后端负责算子融合、内存优化和代码生成。NPUGraph将捕获的图下沉至NPU侧，支持一次捕获多次重放，消除重复的kernel启动开销；Inductor后端则通过算子融合与代码生成（Triton/MLIR/DVM）实现计算图级别的深度优化。
+Graph Mode通过`torch.compile()`一键开启，Dynamo前端将Eager代码即时编译为FX Graph，编译后端负责算子融合、内存优化和代码生成。NPUGraphs将捕获的图下沉至NPU侧，支持一次捕获多次重放，消除重复的kernel启动开销；Inductor后端则通过算子融合与代码生成实现计算图级别的深度优化。
 
-**张量数据流**：模型参数和输入数据从CPU Host内存拷贝至NPU Device内存，计算过程中张量数据驻留在NPU Device侧，各算子通过Device内存直接传递中间结果，最终根据需求将输出结果回传至Host侧。
+**图 4** 张量数据流
+
+![](../figures/tensor_flow.svg)
+
+模型参数和输入数据从CPU Host内存拷贝至NPU Device内存（HBM），计算过程中张量数据驻留在NPU Device侧，各算子通过Device内存直接传递中间结果，最终根据需求将输出结果回传至Host侧。
 
 ## 关键功能特性
 
