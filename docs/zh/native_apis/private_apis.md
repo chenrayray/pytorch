@@ -61,7 +61,7 @@
 |--|--|--|
 |torch.distributed.tensor._redistribute.redistribute_local_tensor|是|支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64，bool|
 |torch.distributed.tensor.DTensor._local_tensor|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
-|torch.distributed.tensor.placement_types._StridedShard|是|支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64，bool<br>此接口自PyTorch2.11.0版本开始修改为公开接口|
+|torch.distributed.tensor.placement_types._StridedShard|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64，bool<br>此接口自PyTorch2.11.0版本开始修改为公开接口|
 
 ## torch.distributed.fsdp.fully_shard
 

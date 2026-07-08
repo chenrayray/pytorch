@@ -454,7 +454,7 @@
 |torch.distributions.wishart.Wishart.support|是|-|
 |torch.distributions.wishart.Wishart.variance|是|-|
 |torch.distributions.kl.kl_divergence|是|-|
-|torch.distributions.transforms.AbsTransform|是|-|
+|torch.distributions.transforms.AbsTransform|是|<term>Ascend 950DT<term/>：不支持complex64，complex128|
 |torch.distributions.transforms.AffineTransform|是|-|
 |torch.distributions.transforms.CatTransform|是|-|
 |torch.distributions.transforms.CorrCholeskyTransform|是|-|

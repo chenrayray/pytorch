@@ -21,4 +21,4 @@
 |torch.fft.fftfreq|否|-|
 |torch.fft.rfftfreq|否|-|
 |torch.fft.fftshift|否|-|
-|torch.fft.ifftshift|否|-|
+|torch.fft.ifftshift|仅支持<term>Ascend 950DT<term/>|<term>Ascend 950DT<term/>：不支持fp64，complex64，complex128|

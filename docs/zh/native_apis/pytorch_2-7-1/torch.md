@@ -24,7 +24,7 @@
 |torch.numel|是|-|
 |torch.set_printoptions|是|-|
 |torch.set_flush_denormal|是|-|
-|torch.tensor|是|-|
+|torch.tensor|是<br>暂不支持<term>Ascend 950DT<term/>|-|
 |torch.sparse_coo_tensor|是|indices支持int32，int64<br>values支持fp16，fp32，int32<br>dtype参数与values的dtype保持一致|
 |torch.sparse_csr_tensor|否|-|
 |torch.sparse_csc_tensor|否|-|
@@ -55,35 +55,35 @@
 |torch.complex|是|-|
 |torch.polar|是|支持fp32<br>入参abs和angle的维度需相等|
 |torch.heaviside|否|-|
-|torch.argwhere|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
+|torch.argwhere|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.cat|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
-|torch.concat|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64|
-|torch.concatenate|是|支持bf16，fp16，fp32，int64，bool，complex64|
+|torch.concat|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64<br><term>Ascend 950DT<term/>：不支持complex64|
+|torch.concatenate|是|支持bf16，fp16，fp32，int64，bool，complex64<br><term>Ascend 950DT<term/>：不支持complex64|
 |torch.conj|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |torch.chunk|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.dsplit|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.dstack|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64|
-|torch.gather|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>index的维度数需与input的维度数一致|
+|torch.gather|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>index的维度数需与input的维度数一致<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |torch.hsplit|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.hstack|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64|
 |torch.index_add|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.index_copy|是|支持fp32|
 |torch.index_reduce|是|可能回退至CPU执行|
-|torch.index_select|是|支持bf16，fp16，fp32，uint8，int16，int32，int64，bool，complex64，complex128|
+|torch.index_select|是|支持bf16，fp16，fp32，uint8，int16，int32，int64，bool，complex64，complex128<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |torch.masked_select|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.movedim|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.moveaxis|是|支持fp32，int64，complex128|
 |torch.narrow|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.narrow_copy|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool可能回退至CPU执行|
-|torch.nonzero|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
+|torch.nonzero|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.permute|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.reshape|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.row_stack|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64|
-|torch.scatter|是|支持fp16，fp32，fp64，int8，int16，int32，int64，bool<br>可能回退至CPU执行|
+|torch.scatter|是|支持fp16，fp32，fp64，int8，int16，int32，int64，bool<br>可能回退至CPU执行<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |torch.diagonal_scatter|是|支持bf16，fp16，fp32，int16，int32，int64，bool|
 |torch.select_scatter|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |torch.slice_scatter|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
-|torch.scatter_add|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
+|torch.scatter_add|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |torch.scatter_reduce|否|-|
 |torch.split|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.squeeze|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
@@ -236,19 +236,19 @@
 |torch.nanmean|是|支持bf16，fp16，fp32|
 |torch.median|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|
 |torch.norm|是|支持bf16，fp16，fp32<br>参数dim指定为输入tensor中shape维度值为1的轴时，计算结果可能存在精度误差|
-|torch.nansum|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
+|torch.nansum|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |torch.prod|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.nanquantile|否|-|
 |torch.std|是|可能回退至CPU执行|
 |torch.std_mean|否|-|
 |torch.sum|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>不支持dtype参数|
-|torch.unique|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>带dim场景不支持fp16<br>在输入包含0的情况下，输出中可能会包含正0和负0，而非只输出一个0|
+|torch.unique|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>带dim场景不支持fp16<br>在输入包含0的情况下，输出中可能会包含正0和负0，而非只输出一个0|
 |torch.unique_consecutive|是|支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.var|是|支持fp16，fp32|
 |torch.var_mean|否|-|
 |torch.count_nonzero|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.allclose|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
-|torch.argsort|是|支持fp16，fp32，uint8，int8，int16，int32，int64|
+|torch.argsort|是|支持fp16，fp32，uint8，int8，int16，int32，int64<br>针对<term>Ascend 950DT<term/>，由于底层实现限制，"stable"仅支持True，设置为False在执行时会自动修改为True|
 |torch.eq|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.equal|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.ge|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
@@ -271,8 +271,8 @@
 |torch.minimum|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.ne|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.not_equal|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
-|torch.sort|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|
-|torch.topk|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64<br>不支持sorted=False场景|
+|torch.sort|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64<br>针对<term>Ascend 950DT<term/>，由于底层实现限制，"stable"仅支持True，设置为False在执行时会自动修改为True|
+|torch.topk|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64<br>不支持sorted=False场景|
 |torch.msort|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|
 |torch.stft|是|支持fp32，fp64，complex64，complex128<br>若算子超时，需要用官方接口set_op_execute_time_out进行设置，调高超时阈值以延长判断时间|
 |torch.hann_window|是|支持bf16，fp16，fp32<br>数据类型为fp32时，参数window_length在大于10000的情况下，计算结果可能存在误差|
@@ -284,7 +284,7 @@
 |torch.broadcast_tensors|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.broadcast_to|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.broadcast_shapes|是|-|
-|torch.cdist|是|支持bf16，fp16，fp32<br>当 p=2.0 时，"compute_mode"仅支持"donot_use_mm_for_euclid_dist"模式，传入其他值会自动修改为此模式|
+|torch.cdist|是|支持bf16，fp16，fp32<br>当 p=2.0 时，"compute_mode"仅支持"donot_use_mm_for_euclid_dist"模式，传入其他值会自动修改为此模式<br>针对<term>Ascend 950DT<term/>，输入为fp16时，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |torch.clone|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.combinations|是|支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.cov|是|支持fp32|
@@ -320,15 +320,15 @@
 |torch.resolve_conj|是|支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.resolve_neg|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.addbmm|是|支持fp16，fp32|
-|torch.addmm|是|支持bf16，fp16，fp32|
+|torch.addmm|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.addmv|是|支持fp16，fp32，uint8，int8，int16，int32，int64|
 |torch.addr|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |torch.baddbmm|是|支持bf16，fp16，fp32|
-|torch.bmm|是|支持bf16，fp16，fp32|
+|torch.bmm|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.dot|是|支持bf16，fp16，fp32，uint8，int8，int32|
 |torch.slogdet|是|支持fp32，complex64，complex128<br>可能回退至CPU执行|
-|torch.matmul|是|支持bf16，fp16，fp32<br>支持Named Tensor<br>输入最大支持6维|
-|torch.mm|是|支持bf16，fp16，fp32|
+|torch.matmul|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32<br>支持Named Tensor<br>输入最大支持6维|
+|torch.mm|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.outer|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.qr|是|-|
 |torch.trapezoid|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|

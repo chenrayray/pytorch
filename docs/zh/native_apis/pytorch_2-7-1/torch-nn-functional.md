@@ -7,10 +7,10 @@
 |--|--|--|
 |torch.nn.functional.conv1d|是|支持fp16，fp32|
 |torch.nn.functional.conv2d|是|支持bf16，fp16，fp32|
-|torch.nn.functional.conv3d|是|支持bf16，fp16，fp32，complex64|
+|torch.nn.functional.conv3d|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，complex64|
 |torch.nn.functional.conv_transpose1d|是|支持fp32|
 |torch.nn.functional.conv_transpose2d|是|支持fp16，fp32|
-|torch.nn.functional.conv_transpose3d|是|支持bf16，fp16，fp32|
+|torch.nn.functional.conv_transpose3d|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.nn.functional.unfold|是|支持bf16，fp16，fp32|
 |torch.nn.functional.fold|是|支持fp16，fp32|
 |torch.nn.functional.avg_pool1d|是|支持bf16，fp16，fp32|
@@ -45,7 +45,7 @@
 |torch.nn.functional.elu_|是|支持fp16，fp32|
 |torch.nn.functional.selu|是|支持fp16，fp32<br>fp16的反向场景下对比GPU存在精度累加误差，可以通过如下方式进行规避：<br>将正向调用的torch.nn.functional.selu替换成torch.ops.aten.elu，例如：将torch.nn.functional.selu(input_x)替换为torch.ops.aten.elu(input_x, 1.6732632423543772848170429916717, 1.0507009873554804934193349852946)|
 |torch.nn.functional.celu|是|支持fp16，fp32|
-|torch.nn.functional.leaky_relu|是|支持bf16，fp16，fp32，fp64|
+|torch.nn.functional.leaky_relu|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64|
 |torch.nn.functional.leaky_relu_|是|支持fp16，fp32，fp64|
 |torch.nn.functional.prelu|是|支持fp16，fp32<br>input仅支持1-8维|
 |torch.nn.functional.rrelu|是|支持bf16，fp16，fp32|
@@ -54,7 +54,7 @@
 |torch.nn.functional.logsigmoid|是|支持fp16，fp32|
 |torch.nn.functional.hardshrink|是|支持fp16，fp32|
 |torch.nn.functional.softsign|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|
-|torch.nn.functional.softplus|是|支持bf16，fp16，fp32|
+|torch.nn.functional.softplus|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.nn.functional.softmax|是|支持bf16，fp16，fp32，fp64|
 |torch.nn.functional.softshrink|是|支持fp16，fp32|
 |torch.nn.functional.gumbel_softmax|否|-|
@@ -65,16 +65,16 @@
 |torch.nn.functional.silu|是|支持bf16，fp16，fp32|
 |torch.nn.functional.mish|是|支持fp16，fp32|
 |torch.nn.functional.batch_norm|是|支持fp16，fp32<br>weight和bias仅支持一维场景<br>bias的shape为1维，长度与input入参中channel轴的长度相等|
-|torch.nn.functional.group_norm|是|支持bf16，fp16，fp32<br>该API仅支持2维及以上的输入input<br>eps参数需大于0|
+|torch.nn.functional.group_norm|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32<br>该API仅支持2维及以上的输入input<br>eps参数需大于0|
 |torch.nn.functional.layer_norm|是|支持bf16，fp16，fp32|
 |torch.nn.functional.normalize|是|支持bf16，fp16，fp32，fp64|
-|torch.nn.functional.linear|是|支持bf16，fp16，fp32|
-|torch.nn.functional.bilinear|是|支持bf16，fp16，fp32|
+|torch.nn.functional.linear|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
+|torch.nn.functional.bilinear|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.nn.functional.dropout|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.nn.functional.alpha_dropout|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.nn.functional.feature_alpha_dropout|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
-|torch.nn.functional.dropout2d|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
-|torch.nn.functional.embedding|是|支持bf16，fp16，fp32，int32，int64<br>属性max_norm仅支持非负值|
+|torch.nn.functional.dropout2d|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br><term>Ascend 950DT<term/>：不支持complex64，complex128|
+|torch.nn.functional.embedding|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，int32，int64<br>属性max_norm仅支持非负值|
 |torch.nn.functional.embedding_bag|否|-|
 |torch.nn.functional.one_hot|是|支持int64|
 |torch.nn.functional.cosine_similarity|是|支持fp16，fp32|
@@ -99,10 +99,10 @@
 |torch.nn.functional.pixel_shuffle|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.nn.functional.pixel_unshuffle|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |torch.nn.functional.pad|是|属性mode为constant时，支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>属性mode非constant时，支持fp16，fp32，fp64<br>在输入x为六维以上时可能会出现性能下降问题|
-|torch.nn.functional.interpolate|是|支持bf16，fp16，fp32，fp64<br>支持nearest，linear，bilinear，bicubic，trilinear，area<br>不支持scale_factor|
+|torch.nn.functional.interpolate|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64<br>支持nearest，linear，bilinear，bicubic，trilinear，area<br>不支持scale_factor|
 |torch.nn.functional.upsample|是|支持fp16，fp32，fp64<br>只支持mode = nearest|
 |torch.nn.functional.upsample_nearest|是|支持fp16，fp32，fp64<br>只支持3-5维|
 |torch.nn.functional.upsample_bilinear|是|支持fp16，fp32|
-|torch.nn.functional.grid_sample|是|支持fp16，fp32，fp64|
+|torch.nn.functional.grid_sample|是<br>暂不支持<term>Ascend 950DT<term/>|支持fp16，fp32，fp64|
 |torch.nn.functional.affine_grid|是|支持fp16，fp32|
 |torch.nn.parallel.data_parallel|否|-|

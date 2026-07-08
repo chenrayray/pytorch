@@ -149,8 +149,8 @@
 |torch.nn.Hardswish|是|支持fp16，fp32|
 |torch.nn.LeakyReLU|是|支持bf16，fp16，fp32，fp64|
 |torch.nn.LogSigmoid|是|支持fp16，fp32|
-|torch.nn.MultiheadAttention|是|支持bf16，fp16，fp32|
-|torch.nn.MultiheadAttention.forward|是|支持bf16，fp16，fp32|
+|torch.nn.MultiheadAttention|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
+|torch.nn.MultiheadAttention.forward|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.nn.PReLU|是|支持fp32|
 |torch.nn.ReLU|是|支持bf16，fp16，fp32，uint8，int8，int32，int64|
 |torch.nn.ReLU6|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64|
@@ -161,7 +161,7 @@
 |torch.nn.Sigmoid|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |torch.nn.SiLU|是|支持bf16，fp16，fp32|
 |torch.nn.Mish|是|支持fp16，fp32|
-|torch.nn.Softplus|是|支持bf16，fp16，fp32|
+|torch.nn.Softplus|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |torch.nn.Softshrink|是|支持bf16，fp16，fp32|
 |torch.nn.Softsign|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|
 |torch.nn.Tanh|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
@@ -205,7 +205,7 @@
 |torch.nn.TransformerEncoderLayer.forward|否|-|
 |torch.nn.TransformerDecoderLayer.forward|否|-|
 |torch.nn.Identity|是|支持fp32|
-|torch.nn.Linear|是|支持fp16，fp32|
+|torch.nn.Linear|是<br>暂不支持<term>Ascend 950DT<term/>|支持fp16，fp32|
 |torch.nn.Bilinear|是|支持bf16，fp16，fp32|
 |torch.nn.LazyLinear|是|支持fp16，fp32|
 |torch.nn.LazyLinear.cls_to_become|否|-|
@@ -213,7 +213,7 @@
 |torch.nn.Dropout2d|是|支持fp16，fp32，int64，bool|
 |torch.nn.AlphaDropout|是|支持fp16，fp32|
 |torch.nn.FeatureAlphaDropout|是|支持fp16，fp32|
-|torch.nn.Embedding|是|支持int32，int64<br>属性max_norm不支持nan，仅支持非负值|
+|torch.nn.Embedding|是<br>暂不支持<term>Ascend 950DT<term/>|支持int32，int64<br>属性max_norm不支持nan，仅支持非负值|
 |torch.nn.Embedding.from_pretrained|是|支持fp64|
 |torch.nn.EmbeddingBag|是|支持int32，int64<br>仅支持max_norm大于等于0|
 |torch.nn.EmbeddingBag.forward|是|支持int64|
@@ -221,7 +221,7 @@
 |torch.nn.L1Loss|是|支持fp16，fp32，int64|
 |torch.nn.MSELoss|是|支持fp16，fp32|
 |torch.nn.CrossEntropyLoss|是|支持fp16，fp32|
-|torch.nn.CTCLoss|是|支持fp32，fp64<br>不支持log_probs 2D输入|
+|torch.nn.CTCLoss|是<br>暂不支持<term>Ascend 950DT<term/>|支持fp32，fp64<br>不支持log_probs 2D输入|
 |torch.nn.NLLLoss|是|支持fp16，fp32<br>target中的每个元素值应大于等于0且小于input的类别数|
 |torch.nn.PoissonNLLLoss|是|支持bf16，fp16，fp32，int64|
 |torch.nn.GaussianNLLLoss|是|支持bf16，fp16，fp32，int16，int32，int64|

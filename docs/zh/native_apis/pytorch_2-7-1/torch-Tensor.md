@@ -5,7 +5,7 @@
 
 |API名称|是否支持|限制与说明|
 |--|--|--|
-|torch.Tensor|是|-|
+|torch.Tensor|是<br>暂不支持<term>Ascend 950DT<term/>|-|
 |Tensor.T|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.H|是|-|
 |Tensor.mT|是|-|
@@ -41,7 +41,7 @@
 |Tensor.addcdiv_|是|<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>：支持bf16，fp16，fp32，fp64<br><term>Atlas 训练系列产品</term>：支持fp16，fp32，fp64<br>int64类型不支持三个tensor同时广播|
 |Tensor.addcmul|是|支持fp16，fp32，int64<br>int64类型不支持三个tensor同时广播|
 |Tensor.addcmul_|是|<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>：支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64<br><term>Atlas 训练系列产品</term>：支持fp16，fp32，fp64，uint8，int8，int32，int64<br>int64类型不支持三个tensor同时广播|
-|Tensor.addmm|是|支持bf16，fp16，fp32|
+|Tensor.addmm|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |Tensor.addmm_|是|支持fp16，fp32|
 |Tensor.sspaddmm|否|-|
 |Tensor.addmv|是|支持fp16，fp32，uint8，int8，int16，int32，int64|
@@ -57,7 +57,7 @@
 |Tensor.apply_|是|仅CPU支持|
 |Tensor.argmax|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64|
 |Tensor.argmin|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64|
-|Tensor.argsort|是|支持fp16，fp32，uint8，int8，int16，int32，int64|
+|Tensor.argsort|是|支持fp16，fp32，uint8，int8，int16，int32，int64<br>针对<term>Ascend 950DT<term/>，由于底层实现限制，"stable"仅支持True，设置为False在执行时会自动修改为True|
 |Tensor.argwhere|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |Tensor.asin|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |Tensor.asin_|是|支持fp16，fp32|
@@ -143,7 +143,7 @@
 |Tensor.diff|是|支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |Tensor.dim|是|支持fp32|
 |Tensor.dim_order|是|-|
-|Tensor.dist|是|-|
+|Tensor.dist|是|<term>Ascend 950DT<term/>：不支持fp64，complex64，complex128|
 |Tensor.div|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.div_|是|支持bf16，fp16，fp32，fp64|
 |Tensor.divide|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
@@ -186,7 +186,7 @@
 |Tensor.fmod_|是|支持fp16，fp32，uint8，int8，int32，int64|
 |Tensor.frac|是|支持fp16，fp32|
 |Tensor.frac_|是|支持fp16，fp32|
-|Tensor.gather|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>index维度需与input维度一致|
+|Tensor.gather|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>index维度需与input维度一致<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |Tensor.ge|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |Tensor.ge_|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |Tensor.greater_equal|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool|
@@ -209,8 +209,8 @@
 |Tensor.index_copy|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.index_fill_|是|支持fp16，fp32，int32，int64，bool|
 |Tensor.index_fill|是|支持bf16，fp16，fp32，int32，int64，bool|
-|Tensor.index_put_|是|支持int64|
-|Tensor.index_put|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
+|Tensor.index_put_|是|支持int64<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
+|Tensor.index_put|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |Tensor.index_reduce_|是|可能回退至CPU执行|
 |Tensor.index_reduce|是|可能回退至CPU执行|
 |Tensor.index_select|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
@@ -288,7 +288,7 @@
 |Tensor.median|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64<br>input为bf16时，dim不取input轴值为1的维度|
 |Tensor.min|是|支持bf16，fp16，fp32，int64，bool|
 |Tensor.minimum|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
-|Tensor.mm|是|支持bf16，fp16，fp32|
+|Tensor.mm|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32|
 |Tensor.smm|否|-|
 |Tensor.mode|否|-|
 |Tensor.movedim|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
@@ -303,7 +303,7 @@
 |Tensor.narrow|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.narrow_copy|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.ndimension|是|支持fp32|
-|Tensor.nan_to_num|是|-|
+|Tensor.nan_to_num|是|<term>Ascend 950DT<term/>：不支持fp64，complex64，complex128|
 |Tensor.nan_to_num_|是|-|
 |Tensor.ne|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.ne_|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
@@ -315,8 +315,8 @@
 |Tensor.negative|是|支持fp16，fp32，int8，int32，int64，complex64，complex128|
 |Tensor.negative_|是|支持fp16，fp32，int8，int32，int64，complex64，complex128|
 |Tensor.nelement|是|支持fp32|
-|Tensor.nonzero|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>不支持nan场景|
-|Tensor.norm|是|支持bf16，fp16，fp32，fp64|
+|Tensor.nonzero|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>不支持nan场景|
+|Tensor.norm|是|支持bf16，fp16，fp32，fp64<br><term>Ascend 950DT<term/>：不支持fp64|
 |Tensor.normal_|是|支持bf16，fp16，fp32<br>可能回退至CPU执行|
 |Tensor.numel|是|支持fp32|
 |Tensor.numpy|是|支持fp32|
@@ -355,10 +355,10 @@
 |Tensor.round_|是|支持fp16，fp32|
 |Tensor.rsqrt|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.rsqrt_|是|支持fp16，fp32，complex64，complex128|
-|Tensor.scatter|是|支持fp16，fp32，fp64，int8，int16，int32，int64，bool|
-|Tensor.scatter_|是|tensor、index、src参数不能为空且不能为scalar<br>可能回退至CPU执行|
-|Tensor.scatter_add_|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
-|Tensor.scatter_add|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
+|Tensor.scatter|是|支持fp16，fp32，fp64，int8，int16，int32，int64，bool<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
+|Tensor.scatter_|是|tensor、index、src参数不能为空且不能为scalar<br>可能回退至CPU执行<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
+|Tensor.scatter_add_|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
+|Tensor.scatter_add|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br>针对<term>Ascend 950DT<term/>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异|
 |Tensor.scatter_reduce|是|支持fp32，int64<br>可能回退至CPU执行|
 |Tensor.select|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.select_scatter|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool<br>可能回退至CPU执行|
@@ -371,7 +371,7 @@
 |Tensor.sign_|是|支持fp16，fp32，int32，int64，bool|
 |Tensor.sgn|是|支持fp16，fp32，int32，int64，bool，complex64，complex128|
 |Tensor.sgn_|是|支持fp16，fp32，fp64，int32，int64，bool|
-|Tensor.sin|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
+|Tensor.sin|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |Tensor.sin_|是|支持bf16，fp16，fp32，complex64，complex128|
 |Tensor.sinh|是|支持fp16，fp32，fp64|
 |Tensor.sinh_|是|支持fp16，fp32，fp64|
@@ -384,7 +384,7 @@
 |Tensor.slogdet|是|支持fp32，complex64，complex128|
 |Tensor.slice_scatter|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |Tensor.softmax|是|支持fp16，fp32，fp64|
-|Tensor.sort|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|
+|Tensor.sort|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64<br>针对<term>Ascend 950DT<term/>，由于底层实现限制，"stable"仅支持True，设置为False在执行时会自动修改为True|
 |Tensor.split|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.sparse_mask|否|-|
 |Tensor.sparse_dim|是|-|
@@ -418,7 +418,7 @@
 |Tensor.take_along_dim|是|支持fp16，fp32，int16，int32，int64，bool|
 |Tensor.tan|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128取值范围[-65504,65504]|
 |Tensor.tan_|是|支持fp16，fp32，complex64，complex128|
-|Tensor.tanh|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64|
+|Tensor.tanh|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64<br><term>Ascend 950DT<term/>：不支持fp64|
 |Tensor.tanh_|是|支持fp16，fp32|
 |Tensor.atanh|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.atanh_|是|支持fp16，fp32，complex64，complex128|
@@ -449,7 +449,7 @@
 |Tensor.unflatten|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.unfold|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |Tensor.uniform_|是|支持fp16，fp32，fp64，uint8，int8，int16，int32，int64<br>遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：如果需要输出全True，可以采用Tensor.bernoulli_(p=1.0)。如果需要输出均匀分布的bool类型，则采用Tensor.bernoulli_(p=0.5)|
-|Tensor.unique|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>在输入包含0的情况下，输出中可能会包含正0和负0，而非只输出一个0|
+|Tensor.unique|是<br>暂不支持<term>Ascend 950DT<term/>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>在输入包含0的情况下，输出中可能会包含正0和负0，而非只输出一个0|
 |Tensor.unique_consecutive|是|支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |Tensor.unsqueeze|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |Tensor.unsqueeze_|是|支持fp32|
