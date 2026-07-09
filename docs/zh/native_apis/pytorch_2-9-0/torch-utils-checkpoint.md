@@ -7,7 +7,7 @@
 |--|--|--|
 |torch.utils.checkpoint.checkpoint|是|-|
 |torch.utils.checkpoint.CheckpointPolicy|是|-|
-|torch.utils.checkpoint.SelectiveCheckpointContext|是<br>暂不支持<term>Ascend 950DT<term/>|-|
-|torch.utils.checkpoint.create_selective_checkpoint_contexts|是<br>暂不支持<term>Ascend 950DT<term/>|-|
-|torch.utils.checkpoint.set_checkpoint_debug_enabled|是<br>暂不支持<term>Ascend 950DT<term/>|-|
-|torch.utils.checkpoint.checkpoint_sequential|是<br>暂不支持<term>Ascend 950DT<term/>|支持fp32|
+|torch.utils.checkpoint.SelectiveCheckpointContext|是<br>暂不支持<term>Ascend 950DT</term>|-|
+|torch.utils.checkpoint.create_selective_checkpoint_contexts|是<br>暂不支持<term>Ascend 950DT</term>|-|
+|torch.utils.checkpoint.set_checkpoint_debug_enabled|是<br>暂不支持<term>Ascend 950DT</term>|-|
+|torch.utils.checkpoint.checkpoint_sequential|是<br>暂不支持<term>Ascend 950DT</term>|支持fp32|
