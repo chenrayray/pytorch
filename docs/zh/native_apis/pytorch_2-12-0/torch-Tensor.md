@@ -6,8 +6,8 @@
 
 |API名称|是否支持|限制与说明|
 |--|--|--|
-|[torch.Tensor](https://pytorch.org/docs/2.12/tensors.html)|是|-|
-|[Tensor.T](https://pytorch.org/docs/2.12/tensors.html#torch.Tensor.T)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
+|[torch.Tensor](https://pytorch.org/docs/2.12/tensors.html)|是<br>暂不支持<term>Ascend 950DT</term>|-|
+|[Tensor.T](https://pytorch.org/docs/2.12/tensors.html#torch.Tensor.T)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |[Tensor.H](https://pytorch.org/docs/2.12/tensors.html#torch.Tensor.H)|是<br>暂不支持<term>Ascend 950DT</term>|-|
 |[Tensor.mT](https://pytorch.org/docs/2.12/tensors.html#torch.Tensor.mT)|是|-|
 |[Tensor.mH](https://pytorch.org/docs/2.12/tensors.html#torch.Tensor.mH)|是<br>暂不支持<term>Ascend 950DT</term>|-|
@@ -42,7 +42,7 @@
 |[Tensor.addcdiv_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addcdiv_.html)|是|<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>：支持bf16，fp16，fp32，fp64<br><term>Atlas 训练系列产品</term>：支持fp16，fp32，fp64<br>int64类型不支持三个tensor同时广播|
 |[Tensor.addcmul](https://pytorch.org/docs/2.12/generated/torch.Tensor.addcmul.html)|是|支持fp16，fp32，int64<br>int64类型不支持三个tensor同时广播|
 |[Tensor.addcmul_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addcmul_.html)|是|<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>：支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64<br><term>Atlas 训练系列产品</term>：支持fp16，fp32，fp64，uint8，int8，int32，int64<br>int64类型不支持三个tensor同时广播|
-|[Tensor.addmm](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmm.html)|是|支持fp16，fp32|
+|[Tensor.addmm](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmm.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp16，fp32|
 |[Tensor.addmm_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmm_.html)|是|支持fp16，fp32|
 |[Tensor.sspaddmm](https://pytorch.org/docs/2.12/generated/torch.Tensor.sspaddmm.html)|否|-|
 |[Tensor.addmv](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmv.html)|是|支持fp16，fp32，uint8，int8，int16，int32，int64|
@@ -289,7 +289,7 @@
 |[Tensor.median](https://pytorch.org/docs/2.12/generated/torch.Tensor.median.html)|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64<br>input为bf16时，dim不取input轴值为1的维度|
 |[Tensor.min](https://pytorch.org/docs/2.12/generated/torch.Tensor.min.html)|是|支持bf16，fp16，fp32，int64，bool|
 |[Tensor.minimum](https://pytorch.org/docs/2.12/generated/torch.Tensor.minimum.html)|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
-|[Tensor.mm](https://pytorch.org/docs/2.12/generated/torch.Tensor.mm.html)|是|支持fp16，fp32|
+|[Tensor.mm](https://pytorch.org/docs/2.12/generated/torch.Tensor.mm.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp16，fp32|
 |[Tensor.smm](https://pytorch.org/docs/2.12/generated/torch.Tensor.smm.html)|否|-|
 |[Tensor.mode](https://pytorch.org/docs/2.12/generated/torch.Tensor.mode.html)|否|-|
 |[Tensor.movedim](https://pytorch.org/docs/2.12/generated/torch.Tensor.movedim.html)|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
@@ -316,7 +316,7 @@
 |[Tensor.negative](https://pytorch.org/docs/2.12/generated/torch.Tensor.negative.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp16，fp32，int8，int32，int64，complex64，complex128|
 |[Tensor.negative_](https://pytorch.org/docs/2.12/generated/torch.Tensor.negative_.html)|是|支持fp16，fp32，int8，int32，int64，complex64，complex128|
 |[Tensor.nelement](https://pytorch.org/docs/2.12/generated/torch.Tensor.nelement.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp32|
-|[Tensor.nonzero](https://pytorch.org/docs/2.12/generated/torch.Tensor.nonzero.html)|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool<br>不支持nan场景|
+|[Tensor.nonzero](https://pytorch.org/docs/2.12/generated/torch.Tensor.nonzero.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp16，fp32，uint8，int8，int16，int32，int64，bool<br>不支持nan场景|
 |[Tensor.norm](https://pytorch.org/docs/2.12/generated/torch.Tensor.norm.html)|是|支持bf16，fp16，fp32，fp64<br><term>Ascend 950DT</term>：不支持fp64|
 |[Tensor.normal_](https://pytorch.org/docs/2.12/generated/torch.Tensor.normal_.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32<br>可能回退至CPU执行|
 |[Tensor.numel](https://pytorch.org/docs/2.12/generated/torch.Tensor.numel.html)|是|支持fp32|
@@ -371,7 +371,7 @@
 |[Tensor.sign_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sign_.html)|是|支持fp16，fp32，int32，int64，bool|
 |[Tensor.sgn](https://pytorch.org/docs/2.12/generated/torch.Tensor.sgn.html)|是|支持fp16，fp32，int32，int64，bool，complex64，complex128|
 |[Tensor.sgn_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sgn_.html)|是|支持fp16，fp32，fp64，int32，int64，bool|
-|[Tensor.sin](https://pytorch.org/docs/2.12/generated/torch.Tensor.sin.html)|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
+|[Tensor.sin](https://pytorch.org/docs/2.12/generated/torch.Tensor.sin.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |[Tensor.sin_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sin_.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32，complex64，complex128|
 |[Tensor.sinh](https://pytorch.org/docs/2.12/generated/torch.Tensor.sinh.html)|是|支持fp16，fp32，fp64|
 |[Tensor.sinh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sinh_.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp16，fp32，fp64|
@@ -407,7 +407,7 @@
 |[Tensor.sum_to_size](https://pytorch.org/docs/2.12/generated/torch.Tensor.sum_to_size.html)|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |[Tensor.swapaxes](https://pytorch.org/docs/2.12/generated/torch.Tensor.swapaxes.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |[Tensor.swapdims](https://pytorch.org/docs/2.12/generated/torch.Tensor.swapdims.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
-|[Tensor.t](https://pytorch.org/docs/2.12/generated/torch.Tensor.t.html)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，complex64，complex128|
+|[Tensor.t](https://pytorch.org/docs/2.12/generated/torch.Tensor.t.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，complex64，complex128|
 |[Tensor.t_](https://pytorch.org/docs/2.12/generated/torch.Tensor.t_.html)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64|
 |[Tensor.tensor_split](https://pytorch.org/docs/2.12/generated/torch.Tensor.tensor_split.html)|是|仅CPU支持|
 |[Tensor.tile](https://pytorch.org/docs/2.12/generated/torch.Tensor.tile.html)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128<br>若入参dims的长度小于Tensor.shape的长度，则会在dims前自动补全1，使其长度与 Tensor.shape对齐。补全后的dims，需要满足如下限制：<br>- 当需要对第一根轴进行重复时，最多允许同时对4个维度进行重复操作（即dims中大于1的元素个数 ≤ 4），例如：不支持Tensor.tile([2, 3, 4, 5, 6]) ，支持Tensor.tile([2, 3, 1, 5, 6])<br>- 当不需要对第一根轴进行重复时，最多允许同时对3个维度进行重复操作（即dims中大于1的元素个数 ≤ 3），例如：不支持Tensor.tile([1, 3, 4, 5, 6]) ，支持Tensor.tile([1, 3, 1, 5, 6])<br>- 若执行反向计算，Tensor的维度数加上dims中大于1的元素个数之和不得超过8|
@@ -449,7 +449,7 @@
 |[Tensor.unflatten](https://pytorch.org/docs/2.12/generated/torch.Tensor.unflatten.html)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |[Tensor.unfold](https://pytorch.org/docs/2.12/generated/torch.Tensor.unfold.html)|是|支持fp16，fp32，uint8，int8，int16，int32，int64，bool|
 |[Tensor.uniform_](https://pytorch.org/docs/2.12/generated/torch.Tensor.uniform_.html)|是|支持fp16，fp32，fp64，uint8，int8，int16，int32，int64<br>遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：如果需要输出全True，可以采用Tensor.bernoulli_(p=1.0)。如果需要输出均匀分布的bool类型，则采用Tensor.bernoulli_(p=0.5)|
-|[Tensor.unique](https://pytorch.org/docs/2.12/generated/torch.Tensor.unique.html)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>在输入包含0的情况下，输出中可能会包含正0和负0，而非只输出一个0|
+|[Tensor.unique](https://pytorch.org/docs/2.12/generated/torch.Tensor.unique.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool<br>在输入包含0的情况下，输出中可能会包含正0和负0，而非只输出一个0|
 |[Tensor.unique_consecutive](https://pytorch.org/docs/2.12/generated/torch.Tensor.unique_consecutive.html)|否|-|
 |[Tensor.unsqueeze](https://pytorch.org/docs/2.12/generated/torch.Tensor.unsqueeze.html)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |[Tensor.unsqueeze_](https://pytorch.org/docs/2.12/generated/torch.Tensor.unsqueeze_.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp32|

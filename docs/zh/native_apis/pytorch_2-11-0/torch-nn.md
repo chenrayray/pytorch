@@ -149,8 +149,8 @@
 |[torch.nn.Hardswish](https://pytorch.org/docs/2.11/generated/torch.nn.Hardswish.html)|是|支持fp16，fp32|
 |[torch.nn.LeakyReLU](https://pytorch.org/docs/2.11/generated/torch.nn.LeakyReLU.html)|是|支持bf16，fp16，fp32，fp64|
 |[torch.nn.LogSigmoid](https://pytorch.org/docs/2.11/generated/torch.nn.LogSigmoid.html)|是|支持fp16，fp32|
-|[torch.nn.MultiheadAttention](https://pytorch.org/docs/2.11/generated/torch.nn.MultiheadAttention.html)|是|支持bf16，fp16，fp32|
-|[torch.nn.MultiheadAttention.forward](https://pytorch.org/docs/2.11/generated/torch.nn.MultiheadAttention.html#torch.nn.MultiheadAttention.forward)|是|支持bf16，fp16，fp32|
+|[torch.nn.MultiheadAttention](https://pytorch.org/docs/2.11/generated/torch.nn.MultiheadAttention.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32|
+|[torch.nn.MultiheadAttention.forward](https://pytorch.org/docs/2.11/generated/torch.nn.MultiheadAttention.html#torch.nn.MultiheadAttention.forward)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32|
 |[torch.nn.PReLU](https://pytorch.org/docs/2.11/generated/torch.nn.PReLU.html)|是|支持fp32|
 |[torch.nn.ReLU](https://pytorch.org/docs/2.11/generated/torch.nn.ReLU.html)|是|支持bf16，fp16，fp32，uint8，int8，int32，int64|
 |[torch.nn.ReLU6](https://pytorch.org/docs/2.11/generated/torch.nn.ReLU6.html)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64|
@@ -161,7 +161,7 @@
 |[torch.nn.Sigmoid](https://pytorch.org/docs/2.11/generated/torch.nn.Sigmoid.html)|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128|
 |[torch.nn.SiLU](https://pytorch.org/docs/2.11/generated/torch.nn.SiLU.html)|是|支持bf16，fp16，fp32|
 |[torch.nn.Mish](https://pytorch.org/docs/2.11/generated/torch.nn.Mish.html)|是|支持fp16，fp32|
-|[torch.nn.Softplus](https://pytorch.org/docs/2.11/generated/torch.nn.Softplus.html)|是|支持bf16，fp16，fp32|
+|[torch.nn.Softplus](https://pytorch.org/docs/2.11/generated/torch.nn.Softplus.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32|
 |[torch.nn.Softshrink](https://pytorch.org/docs/2.11/generated/torch.nn.Softshrink.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32|
 |[torch.nn.Softsign](https://pytorch.org/docs/2.11/generated/torch.nn.Softsign.html)|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64|
 |[torch.nn.Tanh](https://pytorch.org/docs/2.11/generated/torch.nn.Tanh.html)|是|支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool|
@@ -205,7 +205,7 @@
 |[torch.nn.TransformerEncoderLayer.forward](https://pytorch.org/docs/2.11/generated/torch.nn.TransformerEncoderLayer.html#torch.nn.TransformerEncoderLayer.forward)|否|-|
 |[torch.nn.TransformerDecoderLayer.forward](https://pytorch.org/docs/2.11/generated/torch.nn.TransformerDecoderLayer.html#torch.nn.TransformerDecoderLayer.forward)|否|-|
 |[torch.nn.Identity](https://pytorch.org/docs/2.11/generated/torch.nn.Identity.html)|是|支持fp32|
-|[torch.nn.Linear](https://pytorch.org/docs/2.11/generated/torch.nn.Linear.html)|是|支持fp16，fp32|
+|[torch.nn.Linear](https://pytorch.org/docs/2.11/generated/torch.nn.Linear.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp16，fp32|
 |[torch.nn.Bilinear](https://pytorch.org/docs/2.11/generated/torch.nn.Bilinear.html)|是|支持bf16，fp16，fp32|
 |[torch.nn.LazyLinear](https://pytorch.org/docs/2.11/generated/torch.nn.LazyLinear.html)|是|支持fp16，fp32|
 |[torch.nn.LazyLinear.cls_to_become](https://pytorch.org/docs/2.11/generated/torch.nn.LazyLinear.html#torch.nn.LazyLinear.cls_to_become)|否|-|
@@ -213,7 +213,7 @@
 |[torch.nn.Dropout2d](https://pytorch.org/docs/2.11/generated/torch.nn.Dropout2d.html)|是|支持fp16，fp32，int64，bool|
 |[torch.nn.AlphaDropout](https://pytorch.org/docs/2.11/generated/torch.nn.AlphaDropout.html)|是|支持fp16，fp32|
 |[torch.nn.FeatureAlphaDropout](https://pytorch.org/docs/2.11/generated/torch.nn.FeatureAlphaDropout.html)|是|支持fp16，fp32|
-|[torch.nn.Embedding](https://pytorch.org/docs/2.11/generated/torch.nn.Embedding.html)|是|支持int32，int64<br>属性max_norm不支持nan，仅支持非负值|
+|[torch.nn.Embedding](https://pytorch.org/docs/2.11/generated/torch.nn.Embedding.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持int32，int64<br>属性max_norm不支持nan，仅支持非负值|
 |[torch.nn.Embedding.from_pretrained](https://pytorch.org/docs/2.11/generated/torch.nn.Embedding.html#torch.nn.Embedding.from_pretrained)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp64|
 |[torch.nn.EmbeddingBag](https://pytorch.org/docs/2.11/generated/torch.nn.EmbeddingBag.html)|是|支持int32，int64<br>仅支持max_norm大于等于0|
 |[torch.nn.EmbeddingBag.forward](https://pytorch.org/docs/2.11/generated/torch.nn.EmbeddingBag.html#torch.nn.EmbeddingBag.forward)|是<br>暂不支持<term>Ascend 950DT</term>|支持int64|
@@ -221,7 +221,7 @@
 |[torch.nn.L1Loss](https://pytorch.org/docs/2.11/generated/torch.nn.L1Loss.html)|是|支持fp16，fp32，int64|
 |[torch.nn.MSELoss](https://pytorch.org/docs/2.11/generated/torch.nn.MSELoss.html)|是|支持fp16，fp32|
 |[torch.nn.CrossEntropyLoss](https://pytorch.org/docs/2.11/generated/torch.nn.CrossEntropyLoss.html)|是|支持fp16，fp32|
-|[torch.nn.CTCLoss](https://pytorch.org/docs/2.11/generated/torch.nn.CTCLoss.html)|是|支持fp32，fp64<br>不支持log_probs 2D输入|
+|[torch.nn.CTCLoss](https://pytorch.org/docs/2.11/generated/torch.nn.CTCLoss.html)|是<br>暂不支持<term>Ascend 950DT</term>|支持fp32，fp64<br>不支持log_probs 2D输入|
 |[torch.nn.NLLLoss](https://pytorch.org/docs/2.11/generated/torch.nn.NLLLoss.html)|是|支持fp16，fp32<br>target中的每个元素值应大于等于0且小于input的类别数|
 |[torch.nn.PoissonNLLLoss](https://pytorch.org/docs/2.11/generated/torch.nn.PoissonNLLLoss.html)|是|支持bf16，fp16，fp32，int64|
 |[torch.nn.GaussianNLLLoss](https://pytorch.org/docs/2.11/generated/torch.nn.GaussianNLLLoss.html)|是|支持bf16，fp16，fp32，int16，int32，int64|

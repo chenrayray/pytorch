@@ -59,7 +59,7 @@
 |[torch.distributed.P2POp](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.P2POp)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |[torch.distributed.broadcast](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.broadcast)|是|支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool|
 |[torch.distributed.broadcast_object_list](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.broadcast_object_list)|是|-|
-|[torch.distributed.all_reduce](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_reduce)|是|支持bf16，fp16，fp32，int32，int64，bool|
+|[torch.distributed.all_reduce](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_reduce)|是<br>暂不支持<term>Ascend 950DT</term>|支持bf16，fp16，fp32，int32，int64，bool|
 |[torch.distributed.reduce](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.reduce)|是|支持bf16，fp16，fp32，uint8，int8，int32，int64，bool|
 |[torch.distributed.all_gather](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather)|是|支持bf16，fp16，fp32，int8，int32，bool|
 |[torch.distributed.all_gather_into_tensor](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather_into_tensor)|是|支持bf16，fp16，fp32，int8，int32，bool<br>world size不支持3，5，6，7|
