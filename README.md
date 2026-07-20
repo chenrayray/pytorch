@@ -39,14 +39,19 @@ Ascend is a full-stack AI computing infrastructure for industry applications and
 
 ## Key Features
 
-TorchNPU provides deep optimization for PyTorch on Ascend NPU in the following areas:
+TorchNPU fully inherits and reuses extensive mature capabilities from upstream PyTorch, and on this foundation provides deep adaptation and optimization for Ascend NPU. The diagram below illustrates the main functional modules of TorchNPU:
 
-- **Native API Coverage** — Extensive support for PyTorch native APIs, covering mainstream scenarios such as LLM, multimodal, reinforcement learning, autonomous driving, recommendation, AI4S, and more, delivering a consistent experience
-- **Graph Mode Acceleration** — Provides static graph compilation via `torch.compile()`, supporting automatic operator generation for multiple backends including Triton and MLIR
-- **Distributed Capabilities** — Integrates HCCL communication library, enhances PyTorch DTensor features, and provides hybrid distributed parallel capabilities including FSDP2, model parallelism (TP), context parallelism (CP), expert parallelism (EP), and pipeline parallelism (PP)
-- **Memory Optimization** — Supports virtual memory management, multi-stream memory reuse, memory sharing, and other mechanisms to reduce on-chip memory usage
-- **Performance Profiling** — Built-in Profiler tool providing NPU-side performance data collection
-- **Fault Diagnosis** — Provides feature value detection, WatchDog, and other diagnostic tools
+<div align="center">
+  <img src="docs/en/figures/architecture.svg" alt="TorchNPU Architecture" width="900">
+</div>
+
+**Key Modules:**
+
+- **Basic Compute:** Extensive support for PyTorch native APIs and custom APIs, covering mainstream AI scenarios with a consistent experience, enabling rapid model and algorithm implementation.
+- **Distributed:** Supports accelerating distributed training via FSDP2. Core compute APIs support DTensor, along with collective communication primitives such as AllGather, AllReduce, and AllToAll, as well as point-to-point primitives like Send and Recv.
+- **Graph Mode:** Significantly accelerates model training and inference through "dynamic graph capture + static graph optimization + efficient code generation," and supports offloading execution via NPUGraph. Supported in v2.6.0 and above.
+- **Debug & Tuning:** Supports profiling analysis of compute, communication, and memory usage, with real-time communication anomaly monitoring via WatchDog.
+- **TorchNPU Core:** Supports virtual memory management to reduce memory fragmentation, cross-stream memory reuse optimization in distributed scenarios, and integrates operators and device resources into PyTorch via PrivateUse1.
 
 ## Latest News
 
