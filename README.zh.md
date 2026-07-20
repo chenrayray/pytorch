@@ -21,12 +21,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="version">
   <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="rust">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-BSD--style-8A2BE2" alt="license"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-BSD--3--clause-8A2BE2" alt="license"></a>
+  <a href="https://pypi.org/project/torch-npu/"><img src="https://img.shields.io/pypi/v/torch-npu?label=PyPI&color=blue" alt="pypi"></a>
   <img src="https://img.shields.io/badge/Platform-Ascend%20NPU-C31D20" alt="platform">
   <a href="https://gitcode.com/Ascend/pytorch"><img src="https://img.shields.io/badge/Repo-blue?labelColor=white&logo=gitcode&logoColor=D71D3A" alt="license"></a>
   <a href="https://github.com/Ascend/pytorch"><img src="https://img.shields.io/badge/Mirror%20Repo-blue?labelColor=white&logo=github&logoColor=black" alt="license"></a>
   <img src="https://gitcode.com/Ascend/pytorch/star/badge.svg" alt="GitCode Star"/>
   <img src="https://gitcode.com/Ascend/pytorch/download/badge.svg" alt="download">
+  <img src="https://github.com/Ascend/pytorch/actions/workflows/pytorch_ci_trigger.yml/badge.svg" alt="ci">
 </p>
 
 ---
@@ -39,80 +41,55 @@
 
 ## 核心特性
 
-TorchNPU 围绕以下方向为 PyTorch 在昇腾 NPU 上提供深度优化：
+TorchNPU 充分继承和复用上游 PyTorch 的大量成熟功能，并在此基础上针对昇腾 NPU 进行深度适配与优化，下图展示了 TorchNPU 的主要功能模块：
 
-- **原生API覆盖** —— 广泛支持 PyTorch 原生 API，覆盖 LLM、多模态、强化学习、自动驾驶、推荐、AI4S等主流场景，提供一致体验
-- **图模式加速** —— 通过 `torch.comile()` 提供静态图编译能力，支持Triton、MLIR等多后端算子自动生成
-- **分布式能力** —— 集成 HCCL 通信库，完善了 PyTorch 的 DTensor 特性，提供 FSDP2、模型并行（TP）、上下文并行（CP）、专家并行（EP）、流水并行（PP）等混合分布式并行能力
-- **内存优化** —— 支持虚拟内存管理、多流内存复用、内存共享等机制，降低片上内存占用
-- **性能分析** —— 内置 Profiler 工具，提供 NPU 侧的性能数据采集能力
-- **故障诊断** —— 提供特征值检测、WatchDog等辅助定位工具
+<div align="center">
+  <img src="docs/zh/figures/architecture.svg" alt="TorchNPU 架构图" width="900">
+</div>
+
+**TorchNPU 主要模块介绍：**
+
+- **基础计算：** 广泛支持 PyTorch 原生 API 及自定义 API，覆盖主流AI场景，提供一致性体验，支撑用户快速实现模型和算法。
+- **分布式：** 支持通过 FSDP2 加速分布式训练，核心计算 API 支持 Dtensor，支持 AllGather、AllReduce、AllToAll 等集合通信原语，和 Send、Recv 等点对点通信原语。
+- **图模式：** 通过“动态图捕获+静态图优化+高效代码生成”的方式显著加速模型训练和推理任务，并支持通过 NPUGraph 下沉执行，在 2.6.0 以上版本已支持。
+- **调试调优：** 支持 Profiling 分析计算、通信和内存使用，支持通过 WatchDog 实时监控分析通信异常。
+- **TorchNPU Core：** 支持虚拟内存管理降低内存碎片，在分布式场景支持跨流内存复用优化，通过 PrivateUse1 将算子和设备资源接入 PyTorch。
 
 ## 最新动态
 
-- 📢 [2026-06-30] Ascend for PyTorch 社区相关组件名称规范统一预告。[`🔗 了解更多`](https://www.hiascend.com/productbulletins/detail/791)
-- 📢 [2026-04-30] TorchNPU 26.0.0 版本发布，新增支持 PyTorch 2.10.0，支持Python3.13， 新增P2P通信支持group下发、DTensor策略扩展等特性。[`🔗 了解更多`](https://www.hiascend.com/productbulletins/detail/779)
+- 📢 [2026-06-30] Ascend for PyTorch 社区相关组件名称规范统一预告。[🔗 了解更多](https://www.hiascend.com/productbulletins/detail/791)
+- 📢 [2026-04-30] TorchNPU 26.0.0 版本发布，新增支持 PyTorch 2.10.0，支持Python3.13， 新增P2P通信支持group下发、DTensor策略扩展等特性。[🔗 了解更多](https://www.hiascend.com/productbulletins/detail/779)
 
 ## 安装
 
 ### 软件包安装
 
-通过 pip 或 Docker 安装二进制软件包的指令请参见社区下载页面 [TorchNPU 下载](https://www.hiascend.com/developer/software/ai-frameworks/pytorch/download)
+以安装 TorchNPU 2.10.0.post2 版本为例，请按照以下命令进行安装。下载其他版本的方式请参见社区下载页面 [TorchNPU 下载](https://www.hiascend.com/developer/software/ai-frameworks/pytorch/download)。
 
-### 源码编译安装
-
-#### 前置条件
-
-如果需从源码编译，请确保满足以下条件：
-
-- Python 3.10 版本或以上
-- GCC 13.3 版本（如编译 PyTorch 2.7.1版本需使用GCC 11.2版本编译）
-- 匹配的 PyTorch 和 CANN 版本
-
-详细的配套关系请参见 [TorchNPU 版本配套表](./COMPATIBILITY.md)，如果基于当前正在开发的分支进行编译，请安装最新的 CANN 以避免兼容性问题。
-
-初始构建通常耗时10~20分钟，后续增量构建时长会大幅缩短。建议在 Docker 环境中进行编译，以避免环境配置问题。
 
 #### 安装 CANN
 
-具体步骤请参见 [CANN 安装指南](https://www.hiascend.com/cann/download)。
+安装 9.0.0 版本的 CANN，具体步骤请参见 [CANN 安装指南](https://www.hiascend.com/cann/download)。
 
 #### 安装 PyTorch
 
-具体步骤请参见 [PyTorch 安装指南](https://pytorch.org/get-started/locally/)。
-
-#### 通过 Docker 进行编译
-
-以下操作步骤以安装 v2.13.0 分支的 TorchNPU 为例：
-
-1. 获取源码
-
-    ```bash
-    git clone https://gitcode.com/Ascend/pytorch.git -b v2.13.0 --depth 1
-    ```
-
-2. 构建镜像
-
-    ```bash
-    cd pytorch/ci/docker/{arch}  # {arch} 替换为 X86 或 ARM
-    docker build -t manylinux-builder:v1 .
-    ```
-
-3. 进入容器编译
-
-    ```bash
-    docker run -it -v /{code_path}/pytorch:/home/pytorch manylinux-builder:v1 bash
-    cd /home/pytorch
-    bash ci/build.sh --python=3.10
-    ```
-
-4. 在运行环境中安装whl包
+执行以下命令安装 PyTorch 2.10.0：
 
 ```bash
-pip install dist/torch_npu-2.13.0-cp310-cp310-linux_aarch64.whl
+pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
 ```
 
-> 详细安装说明（包括物理机及虚拟机场景的编译方式等），请参见 [TorchNPU 源码安装指南](https://www.hiascend.com/document/detail/zh/Pytorch/latest/configandinstg/instg/docs/zh/installation_guide/compilation_installation_using_source_code.md)。
+#### 安装 TorchNPU
+
+执行以下命令安装 TorchNPU 2.10.0.post2：
+
+```bash
+pip install torch-npu==2.10.0.post2
+```
+
+### 源码编译安装
+
+编译 TorchNPU 的详细步骤请参见 [TorchNPU 源码安装指南](https://www.hiascend.com/document/detail/zh/Pytorch/latest/configandinstg/instg/docs/zh/installation_guide/compilation_installation_using_source_code.md)。
 
 ## 快速开始
 
@@ -137,7 +114,7 @@ print(z)
 
 > 从 TorchNPU 2.5.1 版本起，`import torch_npu` 不再是强制要求（会自动注册），但建议在代码中显式导入以确保设备初始化。
 
-输出如下类似信息说明安装成功:
+输出如下类似信息说明运行成功:
 
 ```text
 tensor([[-0.0515,  0.3664],
@@ -150,12 +127,12 @@ tensor([[-0.0515,  0.3664],
 
 Ascend for PyTorch 社区由多个 Special Interest Groups（SIGs）组成，每个 SIG 负责特定技术领域的开发、维护和社区协作。以下是当前所有 SIG 的列表，点击对应链接可查看详细说明。
 
-| SIG名称           | 简要描述                                                                                                   | 链接                                                                                                |
-|-----------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| Core SIG        | 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开发，负责 `TorchNPU` 扩展库及其算子插件 `OpPlugin` 的设计、实现与维护。                           | [`🔗 了解更多`](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/core)        |
-| Distributed SIG | 致力于在昇腾 NPU 硬件底座上，围绕 PyTorch 分布式训练框架（torch.distributed）构建高效、易用、可扩展的并行训练能力，为大语言模型、多模态模型和强化学习等场景提供极致性能体验。 | [`🔗 了解更多`](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/distributed) |
-| Graph Mode SIG  | 聚焦于 Dynamo、Inductor、NPUGraph等核心技术，旨在通过自动化的图捕捉与编译优化技术，弥合“易用性”与“高性能”之间的鸿沟。                               | [`🔗 了解更多`](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/graph-mode)  |
-| Usability SIG   | 致力于推动Ascend for PyTorch易用性体验提升，包含文档、教程、案例等。                                                            | [`🔗 了解更多`](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/usability)   |
+|      SIG名称      | 简要描述                                                                                                   |                                               链接                                                |
+|:---------------:|:-------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------:|
+|    Core SIG     | 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开发，负责 `TorchNPU` 扩展库及其算子插件 `OpPlugin` 的设计、实现与维护。                           |    [🔗 了解更多](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/core)     |
+| Distributed SIG | 致力于在昇腾 NPU 硬件底座上，围绕 PyTorch 分布式训练框架（torch.distributed）构建高效、易用、可扩展的并行训练能力，为大语言模型、多模态模型和强化学习等场景提供极致性能体验。 | [🔗 了解更多](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/distributed) |
+| Graph Mode SIG  | 聚焦于 Dynamo、Inductor、NPUGraph等核心技术，旨在通过自动化的图捕捉与编译优化技术，弥合“易用性”与“高性能”之间的鸿沟。                               | [🔗 了解更多](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/graph-mode)  |
+|  Usability SIG  | 致力于推动Ascend for PyTorch易用性体验提升，包含文档、教程、案例等。                                                            |  [🔗 了解更多](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/usability)  |
 
 每个SIG都有自己的例会、邮件列表和贡献指南。点击对应的SIG链接可查看详细联系方式、工作目标及参与方式。欢迎大家为社区做贡献。如果有任何疑问或建议，请提交 [GitCode Issues](https://gitcode.com/Ascend/pytorch/issues)，我们会尽快回复。感谢您的支持。
 
@@ -163,14 +140,14 @@ Ascend for PyTorch 社区由多个 Special Interest Groups（SIGs）组成，每
 
 TorchNPU 的系统安全加固、运行用户建议和文件权限控制等内容，请参见 [安全声明](SECURITYNOTE.md)。
 
+## 免责声明
+
+本插件仅供调试和开发使用。使用者需自行保证输入命令行的安全性，并对使用过程中产生的数据做好权限控制。使用本插件即表示您同意并接受以上声明。
+
 ## License
 
-TorchNPU 插件的使用许可证，具体请参见 [LICENSE](LICENSE) 文件。
+TorchNPU 的使用许可证，请参见 [LICENSE](LICENSE) 文件。 TorchNPU 资料文档的使用许可证，请参见 [LICENSE](./docs/LICENSE) 文件。
 
 ## 致谢
 
 感谢来自社区的每一个 PR，欢迎开发者向 TorchNPU 插件贡献代码！
-
----
-
-> **免责声明**：本插件仅供调试和开发使用。使用者需自行保证输入命令行的安全性，并对使用过程中产生的数据做好权限控制。使用本插件即表示您同意并接受以上声明。
