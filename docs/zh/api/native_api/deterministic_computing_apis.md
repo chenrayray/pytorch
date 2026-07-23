@@ -46,55 +46,85 @@
 
 昇腾支持的确定性计算API列表请参见[表1](#昇腾支持的确定性计算API列表)。
 
-**表 1**  昇腾支持的确定性计算API列表<a id="昇腾支持的确定性计算API列表"></a>
+## A2/A3 支持确定性的 API
 
-|API名称|
-|--|
-|torch.nn.functional.batch_norm|
-|torch.nn.functional.binary_cross_entropy|
-|torch.nn.functional.ctc_loss|
-|torch.cumsum|
-|torch.dot|
-|torch.matmul|
-|torch.nn.functional.embedding|
-|torch.nn.functional.nll_loss|
-|torch.nn.functional.prelu|
-|torch.mean|
-|torch.nn.functional.adaptive_avg_pool2d|
-|torch.nn.functional.avg_pool2d|
-|torch.nn.functional.binary_cross_entropy_with_logits|
-|torch.nn.functional.mse_loss|
-|torch.addbmm|
-|torch.Tensor.addbmm_|
-|torch.addmv|
-|torch.Tensor.addmv_|
-|torch.nn.functional.l1_loss|
-|torch.nn.functional.smooth_l1_loss|
-|torch.addmm|
-|torch.Tensor.addmm|
-|torch.mm|
-|torch.bmm|
-|torch.nn.functional.layer_norm|
-|Tensor.put_|
-|torch.Tensor.index_put|
-|torch.Tensor.index_put_|
-|torch_npu.npu_convolution_transpose|
-|torch_npu.npu_convolution|
-|torch_npu.npu_linear|
-|torch_npu.npu_deformable_conv2d|
-|torch.ops.aten.convolution_backward|
-|torch.nn.NLLLoss2d|
-|torch_npu.npu_ps_roi_pooling|
-|torch.nn.functional.fold|
-|torch.nn.functional.unfold|
-|torch.nn.functional.kl_div|
-|torch.nn.functional.multilabel_margin_loss|
-|torch.std_mean|
-|torch.std|
-|torch.var_mean|
-|torch.var|
-|torch.sum|
-|torch.nn.functional.interpolate|
-|torch.nn.functional.soft_margin_loss|
-|torch.trace|
-|torch.mv|
+| API |
+|-----|
+| `torch.nn.functional.batch_norm` |
+| `torch.nn.functional.binary_cross_entropy` |
+| `torch.nn.functional.ctc_loss` |
+| `torch.cumsum` |
+| `torch.dot` |
+| `torch.matmul` |
+| `torch.nn.functional.embedding` |
+| `torch.nn.functional.nll_loss` |
+| `torch.nn.functional.prelu` |
+| `torch.mean` |
+| `torch.nn.functional.adaptive_avg_pool2d` |
+| `torch.nn.functional.avg_pool2d` |
+| `torch.nn.functional.binary_cross_entropy_with_logits` |
+| `torch.nn.functional.mse_loss` |
+| `torch.addbmm` |
+| `torch.Tensor.addbmm_` |
+| `torch.addmv` |
+| `torch.Tensor.addmv_` |
+| `torch.nn.functional.l1_loss` |
+| `torch.nn.functional.smooth_l1_loss` |
+| `torch.addmm` |
+| `torch.Tensor.addmm` |
+| `torch.mm` |
+| `torch.bmm` |
+| `torch.nn.functional.layer_norm` |
+| `Tensor.put_` |
+| `torch.Tensor.index_put` |
+| `torch.Tensor.index_put_` |
+| `torch_npu.npu_convolution_transpose` |
+| `torch_npu.npu_linear` |
+| `torch_npu.npu_deformable_conv2d` |
+| `torch.ops.aten.convolution_backward` |
+| `torch.nn.NLLLoss2d` |
+| `torch.nn.functional.fold` |
+| `torch.nn.functional.unfold` |
+| `torch.nn.functional.kl_div` |
+| `torch.nn.functional.multilabel_margin_loss` |
+| `torch.std_mean` |
+| `torch.std` |
+| `torch.var_mean` |
+| `torch.var` |
+| `torch.sum` |
+| `torch.nn.functional.interpolate` |
+| `torch.nn.functional.soft_margin_loss` |
+| `torch.trace` |
+| `torch.mv` |
+
+## A5 支持确定性的 API
+
+| API | 备注               |
+|-----|------------------|
+| `torch.Tensor.put_` | 无论是否开启开关，均为确定性计算 |
+| `torch.max_unpool2d` | 无论是否开启开关，均为确定性计算                 |
+| `torch.max_unpool3d` | 无论是否开启开关，均为确定性计算                 |
+| `torch._unique` | 无论是否开启开关，均为确定性计算                 |
+| `torch._unique2` | 无论是否开启开关，均为确定性计算                 |
+| `torch.scatter_add` / `torch.Tensor.scatter_add_` | 无论是否开启开关，均为确定性计算                 |
+| `torch.scatter` | 无论是否开启开关，均为确定性计算                 |
+| `torch.Tensor.scatter_` | 无论是否开启开关，均为确定性计算                 |
+| `torch.index_add` | 无论是否开启开关，均为确定性计算                 |
+| `torch.bincount` | 无论是否开启开关，均为确定性计算                 |
+| `torch.index_copy` | 无论是否开启开关，均为确定性计算                 |
+| `torch.index_copy_` | 无论是否开启开关，均为确定性计算                 |
+| `torch.Tensor.index_put_` | 无论是否开启开关，均为确定性计算                 |
+| `torch.linalg.vector_norm` | 无论是否开启开关，均为确定性计算                 |
+| `torch.ops.aten.upsample_bicubic2d` 反向 |                  |
+| `torch.ops.aten.upsample_bilinear2d` 反向 |                  |
+| `torch.ops.aten.upsample_linear1d` 反向 |                  |
+| `torch.ops.aten._upsample_bilinear2d_aa` 反向 |                  |
+| `torch.ops.aten._upsample_bicubic2d_aa` 反向 |                  |
+| `torch.nn.functional.adaptive_max_pool3d` 反向 |                  |
+| `torch.nn.functional.batch_norm` | 无论是否开启开关，均为确定性计算                 |
+| `torch.Tensor.coalesce` | 无论是否开启开关，均为确定性计算                 |
+| `torch.grid_sampler_2d` 反向 |                  |
+| `torch.grid_sampler_3d` 反向 |                  |
+| `torch_npu.npu_scatter_nd_update` / `torch_npu.npu_scatter_nd_update_` | 无论是否开启开关，均为确定性计算                 |
+| `torch_npu.scatter_update` / `torch_npu.scatter_update_` | 无论是否开启开关，均为确定性计算                 |
+| `torch_npu.npu_fusion_attention_grad` | 无论是否开启开关，均为确定性计算                 |
