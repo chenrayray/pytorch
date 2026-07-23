@@ -44,7 +44,7 @@
 TorchNPU 充分继承和复用上游 PyTorch 的大量成熟功能，并在此基础上针对昇腾 NPU 进行深度适配与优化，下图展示了 TorchNPU 的主要功能模块：
 
 <div align="center">
-  <img src="docs/zh/figures/architecture.svg" alt="TorchNPU 架构图" width="900">
+  <img src="docs/zh/_figures/architecture.svg" alt="TorchNPU 架构图" width="900">
 </div>
 
 **TorchNPU 主要模块介绍：**
