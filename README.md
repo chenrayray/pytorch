@@ -50,7 +50,7 @@ If the installation fails, use the download link or visit the [PyTorch official 
 
 3. **Install torch-npu**
 
-```
+```shell
 pip3 install torch-npu==2.7.1
 
 ```
@@ -61,20 +61,20 @@ In some special scenarios, users may need to compile **torch-npu** by themselves
 
 1. **Clone torch-npu**
 
-   ```
+   ```shell
    git clone https://github.com/ascend/pytorch.git -b 2.7.1-7.2.0 --depth 1
    ```
 
 2. **Build Docker Image**
 
-   ```
+   ```shell
    cd pytorch/ci/docker/{arch} # {arch} for X86 or ARM
    docker build -t manylinux-builder:v1 .
    ```
 
 3. **Enter Docker Container**
 
-   ```
+   ```shell
    docker run -it -v /{code_path}/pytorch:/home/pytorch manylinux-builder:v1 bash
    # {code_path} is the torch_npu source code path
    ```
@@ -92,13 +92,13 @@ In some special scenarios, users may need to compile **torch-npu** by themselves
 
    If you would like to compile with new C++ ABI, then first run this command, at this point, the recommended compilation environment is same to community torch package: glibc 2.28, gcc 11.2.1
    
-   ```
+   ```shell
    export _GLIBCXX_USE_CXX11_ABI=1
    ```
 
    Meanwhile, we support configuring -fabi-version using the following variables，require consistency with the community torch package
 
-   ```
+   ```shell
    export _ABI_VERSION=16
    ```
 
@@ -130,7 +130,7 @@ print(z)
 
 ## User Manual
 
-Refer to [API of Ascend Extension for PyTorch](docs/api/torch_npu_apis.md) for more detailed information.
+Refer to [API of Ascend Extension for PyTorch](docs/en/native_apis/menu_pt_native_apis.md) for more detailed information.
 
 ## PyTorch and Python Version Matching Table
 
@@ -145,7 +145,6 @@ Refer to [API of Ascend Extension for PyTorch](docs/api/torch_npu_apis.md) for m
 | PyTorch2.6.0    | Python3.9.x,Python3.10.x,Python3.11.x                     |
 | PyTorch2.7.1    | Python3.9.x,Python3.10.x,Python3.11.x                     |
 | PyTorch2.8.0    | Python3.9.x,Python3.10.x,Python3.11.x                     |
-
 
 ## Ascend Auxiliary Software
 
@@ -212,6 +211,7 @@ Refer to [API of Ascend Extension for PyTorch](docs/api/torch_npu_apis.md) for m
 ## Hardware support
 
 The Ascend training device includes the following models, all of which can be used as training environments for PyTorch models
+
 | Product series        | Product model                    |
 |-----------------------|----------------------------------|
 | Atlas Training series products     | Atlas 800（model: 9000） |
@@ -225,6 +225,7 @@ The Ascend training device includes the following models, all of which can be us
 |                       | Atlas 300T A2                    |
 
 The Ascend inference device includes the following models, all of which can be used as inference environments for large models
+
 | Product series        | Product model                        |
 |-----------------------|----------------------------------|
 | Atlas 800I A2 Inference product  | Atlas 800I A2         |
@@ -252,7 +253,7 @@ The version branches of AscendPyTorch have the following maintenance phases:
 | Maintained        | 1 year/3.5 years | Regular Release branch for 1 year, Long Term Support branch maintenance for 3.5 years. Fix major issues, do not incorporate new features, and release patch versions based on the impact of fixed bugs. |
 | End Of Life (EOL) | N/A          | Do not accept any modification to a branch.                                                                                    |
 
-##  PyTorch Maintenance Policies
+## PyTorch Maintenance Policies
 
 | **PyTorch** | **Maintenance Policies** | **Status**  | **Launch Date** | **Subsequent Status**                                             | **EOL Date** |
 |-------------|--------------------------|-------------|-----------------|-------------------------------------------------------------------|--------------|

@@ -12,6 +12,7 @@
 ## 关键概念解释
 
 ### Tiling（平铺）
+
 Tiling 是计算优化中的核心概念，指将大循环/数组计算分解成小块（tiles 或 blocks），以匹配硬件缓存（cache）或共享内存大小，减少内存访问开销，提高局部性（locality）。在 Inductor 中，tiling 主要应用于 Triton 内核（GPU），将高维张量操作拆分成 block-level 计算。
 关键子概念： 
 + Tile Size：每个块的大小（e.g., [32, 32]），需根据矩阵尺寸、寄存器压力和共享内存调优。
@@ -19,19 +20,23 @@ Tiling 是计算优化中的核心概念，指将大循环/数组计算分解成
 + SubBlock： 每次循环的执行单元。
 
 ### Autotune（自动调优）
+
 Autotune 是 Inductor 的参数搜索机制，通过编译时测试多种配置（tile sizes、thread blocks、融合策略等），选择性能最佳的版本。Inductor 支持多种 autotune 级别，如 max-autotune。
 关键子概念：
 + Heuristics：预设规则快速缩小搜索空间（e.g., 根据矩阵大小选 tile）。
 + Profiling：实际运行小基准测试不同配置的性能。
 
 ## 作用
+
 ### Tiling 的作用：
+
 + 优化内存访问：大矩阵/卷积拆分成小块，减少全局内存读写，提升缓存命中率（locality）。
 + 支持融合：tiling 后易融合相邻操作（e.g., matmul + add + relu → fused kernel）。
 + 处理动态形状：通过 SymPy 符号化索引，支持 variable size 的 tiling。
 + 整体提升：训练/推理速度提高 10-50%（视操作而定），尤其 GEMM、conv、reduction。
 
 ### Autotune 的作用：
+
 + 自动选优：避免手动调参，针对硬件/输入自动找最佳 tile size、block config 等。
 + 平衡编译时间与运行性能：max-autotune 接受长编译时间，换取更高运行时速度。
 + 适应后端：Triton、CUTLASS、C++ template 等后端间 autotune，提升跨硬件兼容性。
@@ -39,10 +44,10 @@ Autotune 是 Inductor 的参数搜索机制，通过编译时测试多种配置�
 
 Tiling + Autotune 结合作用：Autotune 自动测试多种 tiling 配置，选择最佳 tile size/block，实现性能自适应。
 
-
 ## 原理
 
 ### Tiling 原理：
+
 + Loop Decomposition：Inductor 的 Loop-level IR 将高维循环拆分成 tiled blocks（e.g., [XBLOCK, YBLOCK]）。每个 block 内计算小片数据，利用 shared memory / register。
 + Symbolic Representation：用 SymPy 符号（如 i0 = tl.program_id(0) * XBLOCK + tl.arange(0, XBLOCK)）表示索引，支持动态形状和 masking（offsets < size）。
 + 融合兼容：tiling 后易做 horizontal/vertical fusion（e.g., matmul + relu 在同一 tiled kernel 内）。
@@ -50,6 +55,7 @@ Tiling + Autotune 结合作用：Autotune 自动测试多种 tiling 配置，选
 + 性能原理：减少内存 bandwidth 消耗，提升 arithmetic intensity（计算/内存访问比）。
 
 ### Autotune 原理：
+
 + Search Space：定义 heuristics（预设规则）缩小候选（如 tile sizes [16,32,64]、thread blocks [128,256,512]）。
 + Profiling：编译时运行小基准（benchmark），测量每个配置的运行时间，选择最快。
 + Multi-Backend：autotune 跨后端（如 Triton vs CUTLASS vs C++ template）选择最佳。
