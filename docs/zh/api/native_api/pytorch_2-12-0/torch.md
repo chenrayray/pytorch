@@ -747,13 +747,27 @@
 
 **原生文档**：[torch.gather](https://pytorch.org/docs/2.12/generated/torch.gather.html)
 
-**是否支持**：是
+**支持情况**：
+
+| 硬件                           | 是否支持 |
+|:-----------------------------|:----:|
+| <term>Ascend 950DT</term>    |  ✅   |
+| <term>Atlas A3 训练系列产品</term> |  ✅   |
+| <term>Atlas A2 训练系列产品</term> |  ✅   |
 
 **限制与说明**：
 
-- 支持fp16，fp32，int16，int32，int64，bool
-- index的维度数需与input的维度数一致
-- 针对<term>Ascend 950DT</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在差异
+- `input`仅支持以下数据类型：fp16，fp32，int16，int32，int64，bool
+- `index`的维度数需与`input`的维度数一致
+- 针对<term>Ascend 950DT</term>，当`index`中存在重复索引（即`index`中同一值出现多次，导致`input`的同一元素被gather到`output`的多个位置）时，由于计算中硬件处理方式的差异，精度可能和<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>存在细微差异。例如：
+
+  ```python
+  import torch
+  
+  input = torch.tensor([[10, 20],[30, 40]])
+  index = torch.tensor([[0, 0],[1, 0]])  # 值0重复3次，output[0,0]和output[0,1]都来自input[0,0]
+  torch.gather(input, 1, index)
+  ```
 
 </div>
 
