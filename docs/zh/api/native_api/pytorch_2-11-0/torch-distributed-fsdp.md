@@ -26,8 +26,8 @@
 
 **限制与说明**：
 
-- 支持bf16，fp16，fp32
-- 在昇腾NPU场景中使用FSDP，推荐传入“device_id=torch.device("npu:0")”设备相关参数
+- `input`仅支持bf16，fp16，fp32
+- 在昇腾NPU场景中使用FSDP，推荐传入`device_id=torch.device("npu:0")`设备相关参数
 
 > <font size="3">apply()</font>
 

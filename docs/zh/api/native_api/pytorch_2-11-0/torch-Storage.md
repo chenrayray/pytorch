@@ -392,7 +392,7 @@
 | <term>Atlas A3 训练系列产品</term> | &#10004; |
 | <term>Ascend 950DT</term> | &#10007; |
 
-**限制与说明**： 支持int8
+**限制与说明**： `self`仅支持int8
 
 </div>
 
@@ -426,7 +426,7 @@
 | <term>Atlas A3 训练系列产品</term> | &#10004; |
 | <term>Ascend 950DT</term> | &#10007; |
 
-**限制与说明**： 支持int32
+**限制与说明**： `self`仅支持int32
 
 </div>
 
@@ -460,7 +460,7 @@
 | <term>Atlas A3 训练系列产品</term> | &#10004; |
 | <term>Ascend 950DT</term> | &#10007; |
 
-**限制与说明**： 支持uint8
+**限制与说明**： `self`仅支持uint8
 
 </div>
 
@@ -494,7 +494,7 @@
 | <term>Atlas A3 训练系列产品</term> | &#10004; |
 | <term>Ascend 950DT</term> | &#10007; |
 
-**限制与说明**： 支持uint8
+**限制与说明**： `self`仅支持uint8
 
 </div>
 
