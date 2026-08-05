@@ -122,7 +122,7 @@
 
 **限制与说明**：
 
-- 支持的输入类型为torch.nn.Optimizer对象
+- 支持的输入类型为`torch.nn.Optimizer`对象
 - 不支持NPU融合优化器对象
 
 > <font size="3">add_param_group()</font>
