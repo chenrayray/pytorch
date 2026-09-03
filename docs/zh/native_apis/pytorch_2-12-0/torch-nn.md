@@ -44,11 +44,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -60,11 +58,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -76,11 +72,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 > <font size="3">cls_to_become()</font>
 
@@ -88,11 +82,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -104,11 +96,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -120,11 +110,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -134,11 +122,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -150,11 +136,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -166,11 +150,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -180,11 +162,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -194,11 +174,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -210,11 +188,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -224,11 +200,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -240,11 +214,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -256,11 +228,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -270,11 +240,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32，int64
 
@@ -286,11 +254,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -302,11 +268,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp16，fp32
 
@@ -318,11 +282,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -334,11 +296,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -348,11 +308,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -362,11 +320,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -378,11 +334,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -394,11 +348,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp16，fp32
 
@@ -410,11 +362,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -424,11 +374,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -440,11 +388,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`self`仅支持fp32
 
@@ -456,11 +402,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -470,11 +414,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -486,11 +428,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`self`仅支持fp32
 
@@ -502,11 +442,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -516,11 +454,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -530,11 +466,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -546,11 +480,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -562,11 +494,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`self`仅支持fp32
 
@@ -578,11 +508,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`self`仅支持fp32
 
@@ -594,11 +522,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -610,11 +536,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -626,11 +550,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`self`仅支持fp32
 
@@ -642,11 +564,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -658,11 +578,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -672,11 +590,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -686,11 +602,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -700,11 +614,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -714,11 +626,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -728,11 +638,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -742,11 +650,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`self`仅支持fp32
 
@@ -758,11 +664,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -774,11 +678,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -790,11 +692,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -806,11 +706,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp16，fp32，int64
 
@@ -822,11 +720,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：NPU形式名称为torch.nn.Module.npu
 
@@ -838,11 +734,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -852,11 +746,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -870,11 +762,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -884,11 +774,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -902,11 +790,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -916,11 +802,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -932,11 +816,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -948,11 +830,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -966,11 +846,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -980,11 +858,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -996,11 +872,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1012,11 +886,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1028,11 +900,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1044,11 +914,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1060,11 +928,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1078,11 +944,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1092,11 +956,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1108,11 +970,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1126,11 +986,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1140,11 +998,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1156,11 +1012,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1172,11 +1026,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1188,11 +1040,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1204,11 +1054,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1220,11 +1068,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1236,11 +1082,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1252,11 +1096,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1268,11 +1110,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1284,11 +1124,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1300,11 +1138,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -1318,11 +1154,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1334,11 +1168,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1350,11 +1182,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1366,11 +1196,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1380,11 +1208,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1396,11 +1222,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1410,11 +1234,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1424,11 +1246,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1440,11 +1260,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1456,11 +1274,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -1475,11 +1291,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -1491,11 +1305,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1507,11 +1319,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -1526,11 +1336,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -1542,11 +1350,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1556,11 +1362,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -1572,11 +1376,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1586,11 +1388,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -1606,11 +1406,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -1622,11 +1420,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16
 
@@ -1636,11 +1432,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1652,11 +1446,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1666,11 +1458,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -1686,11 +1476,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1702,11 +1490,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -1718,11 +1504,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16
 
@@ -1736,11 +1520,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1750,11 +1532,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -1769,11 +1549,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1783,11 +1561,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1799,11 +1575,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1815,11 +1589,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1829,11 +1601,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -1845,11 +1615,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -1861,11 +1629,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1875,11 +1641,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
@@ -1891,11 +1655,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32，int16，int32，int64，bool
 
@@ -1907,11 +1669,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1921,11 +1681,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -1935,11 +1693,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32，fp64
 
@@ -1951,11 +1707,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1967,11 +1721,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -1983,11 +1735,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2001,11 +1751,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2017,11 +1765,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2033,11 +1779,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -2047,11 +1791,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32，complex64，complex128
 
@@ -2063,11 +1805,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32，complex64，complex128
 
@@ -2079,11 +1819,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -2093,11 +1831,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2112,11 +1848,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：可能回退至CPU执行
 
@@ -2128,11 +1862,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2147,11 +1879,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2166,11 +1896,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2185,11 +1913,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2206,11 +1932,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64
 
@@ -2222,11 +1946,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2241,11 +1963,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：
 
@@ -2260,11 +1980,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
 
@@ -2276,11 +1994,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2292,11 +2008,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64
 
@@ -2308,11 +2022,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2324,11 +2036,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2338,11 +2048,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持bf16，fp16，fp32
 
@@ -2356,11 +2064,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -2372,11 +2078,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int32，int64
 
@@ -2388,11 +2092,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
 
@@ -2404,11 +2106,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -2418,11 +2118,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
@@ -2434,11 +2132,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2450,11 +2146,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2469,11 +2163,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
@@ -2485,11 +2177,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2501,11 +2191,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2517,11 +2205,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2533,11 +2219,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2549,11 +2233,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
 
@@ -2565,11 +2247,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
@@ -2581,11 +2261,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2600,11 +2278,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
 
@@ -2616,11 +2292,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2634,11 +2308,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2650,11 +2322,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64
 
@@ -2666,11 +2336,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2682,11 +2350,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -2698,11 +2364,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 > <font size="3">log_prob()</font>
 
@@ -2710,11 +2374,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -2724,11 +2386,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -2742,11 +2402,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2758,11 +2416,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2774,11 +2430,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2794,11 +2448,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -2814,11 +2466,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -2834,11 +2484,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -2850,11 +2498,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2871,11 +2517,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -2885,11 +2529,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -2905,11 +2547,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -2925,11 +2565,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -2945,11 +2583,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -2961,11 +2597,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -2982,11 +2616,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 > <font size="3">flatten_parameters()</font>
 
@@ -2994,11 +2626,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3010,11 +2640,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3024,11 +2652,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：
 
@@ -3045,11 +2671,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3059,11 +2683,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3073,11 +2695,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：接口暂不支持`jit_compile=False`，如需在该模式下使用，请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../example_of_adding_a_binary_blocklist.md)
 
@@ -3089,11 +2709,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3107,11 +2725,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3121,11 +2737,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3137,11 +2751,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 > <font size="3">forward()</font>
 
@@ -3149,11 +2761,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`self`仅支持fp32
 
@@ -3167,11 +2777,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 > <font size="3">forward()</font>
 
@@ -3179,11 +2787,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3199,11 +2805,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3219,11 +2823,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3237,11 +2839,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -3253,11 +2853,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3269,11 +2867,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -3285,11 +2881,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3299,11 +2893,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3317,11 +2909,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -3333,11 +2923,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32，int64，bool
 
@@ -3349,11 +2937,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3365,11 +2951,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3383,11 +2967,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：
 
@@ -3400,11 +2982,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp64
 
@@ -3418,11 +2998,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -3435,11 +3013,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持int64
 
@@ -3451,11 +3027,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持int64
 
@@ -3471,11 +3045,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32，int64
 
@@ -3487,11 +3059,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3503,11 +3073,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3519,11 +3087,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：
 
@@ -3538,11 +3104,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -3557,11 +3121,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，int64
 
@@ -3573,11 +3135,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，int16，int32，int64
 
@@ -3589,11 +3149,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -3608,11 +3166,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3624,11 +3180,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：
 
@@ -3643,11 +3197,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，int8，int32，int64
 
@@ -3659,11 +3211,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
 
@@ -3675,11 +3225,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3689,11 +3237,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -3709,11 +3255,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -3725,11 +3269,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -3741,11 +3283,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3755,11 +3295,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -3775,11 +3313,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -3794,11 +3330,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -3812,11 +3346,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
@@ -3828,11 +3360,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
@@ -3844,11 +3374,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64
 
@@ -3860,11 +3388,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：
 
@@ -3881,11 +3407,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
@@ -3899,11 +3423,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3913,11 +3435,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 > <font size="3">join()</font>
 
@@ -3925,11 +3445,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3939,11 +3457,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3953,11 +3469,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3967,11 +3481,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -3985,11 +3497,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
@@ -4001,11 +3511,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4015,11 +3523,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
@@ -4031,11 +3537,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，complex64
 
@@ -4047,11 +3551,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -4061,11 +3563,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -4075,11 +3575,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -4089,11 +3587,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -4103,11 +3599,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 > <font size="3">apply()</font>
 
@@ -4115,11 +3609,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4129,11 +3621,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4145,11 +3635,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4159,11 +3647,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4175,11 +3661,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4193,11 +3677,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 > <font size="3">add_pruning_method()</font>
 
@@ -4205,11 +3687,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4219,11 +3699,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4233,11 +3711,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4247,11 +3723,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4263,11 +3737,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4279,11 +3751,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4297,11 +3767,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -4311,11 +3779,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4327,11 +3793,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4343,11 +3807,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4359,11 +3821,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4377,11 +3837,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -4391,11 +3849,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4407,11 +3863,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4423,11 +3877,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4439,11 +3891,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4455,11 +3905,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -4469,11 +3917,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4485,11 +3931,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4501,11 +3945,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4517,11 +3959,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4535,11 +3975,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -4549,11 +3987,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4565,11 +4001,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4581,11 +4015,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4597,11 +4029,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4611,11 +4041,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4627,11 +4055,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp32
 
@@ -4641,11 +4067,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4657,11 +4081,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4673,11 +4095,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4689,11 +4109,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4705,11 +4123,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -4723,11 +4139,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持int64
 
@@ -4737,11 +4151,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持int64
 
@@ -4753,11 +4165,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4767,11 +4177,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4781,11 +4189,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4797,11 +4203,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4811,11 +4215,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4825,11 +4227,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4839,11 +4239,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4853,11 +4251,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4867,11 +4263,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4881,11 +4275,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持int64
 
@@ -4897,11 +4289,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4911,11 +4301,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4925,11 +4313,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4939,11 +4325,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -4953,11 +4337,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -4967,11 +4349,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -4981,11 +4361,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 </div>
 
@@ -4995,11 +4373,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5009,11 +4385,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 > <font size="3">right_inverse()</font>
 
@@ -5021,11 +4395,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -5039,11 +4411,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5053,11 +4423,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32，int64
 
@@ -5067,11 +4435,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5081,11 +4447,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -5097,11 +4461,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5111,11 +4473,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -5127,11 +4487,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5141,11 +4499,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5155,11 +4511,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5169,11 +4523,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32，int64
 
@@ -5185,11 +4537,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5201,11 +4551,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5215,11 +4563,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5229,11 +4575,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp16，fp32
 
@@ -5245,11 +4589,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5259,11 +4601,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5273,11 +4613,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✘ |
-| <term>Atlas A3 训练系列产品</term> | ✘ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✘
+- <term>Atlas A3 训练系列产品</term>：✘
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5287,11 +4625,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
@@ -5303,11 +4639,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
@@ -5317,11 +4651,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 </div>
 
@@ -5335,11 +4667,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✔ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✔
 
 **限制与说明**：`input`仅支持fp32
 
@@ -5349,11 +4679,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
@@ -5365,11 +4693,9 @@
 
 **支持情况**：
 
-| 硬件 | 是否支持 |
-| ---- | :----: |
-| <term>Atlas A2 训练系列产品</term> | ✔ |
-| <term>Atlas A3 训练系列产品</term> | ✔ |
-| <term>Ascend 950DT</term> | ✘ |
+- <term>Atlas A2 训练系列产品</term>：✔
+- <term>Atlas A3 训练系列产品</term>：✔
+- <term>Ascend 950DT</term>：✘
 
 **限制与说明**：`self`仅支持fp32
 
