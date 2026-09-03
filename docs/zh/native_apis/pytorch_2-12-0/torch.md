@@ -36,11 +36,7 @@
 
 <div style="margin-left: 2em">
 
-**支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：支持
+**硬件支持情况**：**支持**（<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>、<term>Ascend 950DT</term>）
 
 </div>
 
@@ -48,11 +44,7 @@
 
 <div style="margin-left: 2em">
 
-**支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
+**硬件支持情况**：**支持**（<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>）；**不支持**（<term>Ascend 950DT</term>）
 
 </div>
 
@@ -60,11 +52,7 @@
 
 <div style="margin-left: 2em">
 
-**支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：支持
+**硬件支持情况**：**支持**（<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>、<term>Ascend 950DT</term>）
 
 **限制与说明**：`input`仅支持complex64，complex128
 
@@ -74,11 +62,10 @@
 
 <div style="margin-left: 2em">
 
-**支持情况**：
+**硬件支持情况**：
 
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
+- **支持**：<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>
+- **不支持**：<term>Ascend 950DT</term>
 
 </div>
 
@@ -86,11 +73,9 @@
 
 <div style="margin-left: 2em">
 
-**支持情况**：
+**硬件支持情况**：
 
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：支持
+- **支持**：<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>、<term>Ascend 950DT</term>
 
 </div>
 
@@ -98,11 +83,10 @@
 
 <div style="margin-left: 2em">
 
-**支持情况**：
+**硬件支持情况**：
 
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
+- **支持**：<term>Atlas A2 训练系列产品</term>、<term>Atlas A3 训练系列产品</term>
+- **不支持**：<term>Ascend 950DT</term>
 
 </div>
 
