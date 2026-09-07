@@ -92,13 +92,12 @@ TorchNPU自身提供的内存管理功能如下表所示，涵盖内存分配、
     <td>张量创建</td>
     <td><code>torch.empty()</code>、<code>torch.zeros()</code>、<code>torch.ones()</code>、<code>torch.rand()</code> 等</td>
     <td>指定 <code>device='npu'</code> 即可在NPU上分配内存，接口和语义与CUDA完全一致。</td>
-    <td><a href="https://pytorch.org/docs/stable/tensors.html">torch.Tensor</a></td>
+    <td rowspan="2"><a href="https://pytorch.org/docs/stable/tensors.html">torch.Tensor</a></td>
   </tr>
   <tr>
     <td>张量类型转换</td>
     <td><code>tensor.to()</code>、<code>tensor.cuda()</code>、<code>tensor.npu()</code>、<code>tensor.half()</code>、<code>tensor.bfloat16()</code> 等</td>
     <td>支持CPU到NPU、NPU到CPU以及NPU上不同dtype之间的转换。<code>tensor.npu()</code> 是NPU专用语法糖。</td>
-    <td><a href="https://pytorch.org/docs/stable/tensors.html">torch.Tensor</a></td>
   </tr>
   <tr>
     <td>Pin Memory</td>
@@ -154,51 +153,47 @@ TorchNPU自身提供的内存管理功能如下表所示，涵盖内存分配、
     <td>内存统计</td>
     <td><code>torch.npu.memory_allocated()</code>、<code>torch.npu.max_memory_allocated()</code>、<code>torch.npu.memory_reserved()</code>、<code>torch.npu.max_memory_reserved()</code></td>
     <td>NPU提供与 <code>torch.cuda.memory_*()</code> 完全对应的接口，用法相同，返回当前设备的内存使用统计。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
+    <td rowspan="4"><a href="https://docs.pytorch.org/docs/stable/cuda.html#memory-management">torch.cuda 内存管理 API</a></td>
   </tr>
   <tr>
     <td>内存概览</td>
     <td><code>torch.npu.memory_summary()</code></td>
     <td>返回格式化的内存使用摘要报告，与 <code>torch.cuda.memory_summary()</code> 对应。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
   </tr>
   <tr>
     <td>缓存清理</td>
     <td><code>torch.npu.empty_cache()</code></td>
     <td>释放缓存分配器中未使用的缓存内存，与 <code>torch.cuda.empty_cache()</code> 对应。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
   </tr>
   <tr>
     <td>内存峰值重置</td>
     <td><code>torch.npu.reset_peak_memory_stats()</code>、<code>torch.npu.reset_accumulated_memory_stats()</code></td>
     <td>重置内存统计计数器，与 <code>torch.cuda.reset_peak_memory_stats()</code> 等接口对应。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
   </tr>
   <tr>
     <td rowspan="3">内存管理</td>
     <td>内存池（MemPool）</td>
     <td><code>torch.npu.MemPool()</code>、<code>torch.npu.use_mem_pool()</code></td>
     <td>支持用户创建和使用独立的内存池，将特定张量的内存分配路由到指定内存池。与 <code>torch.cuda.MemPool()</code> 对应。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
+    <td><a href="https://docs.pytorch.org/docs/stable/generated/torch.cuda.memory.MemPool.html">MemPool</a></td>
   </tr>
   <tr>
     <td>进程内存限制</td>
     <td><code>torch.npu.set_per_process_memory_fraction()</code>、<code>torch.npu.get_per_process_memory_fraction()</code></td>
     <td>设置/获取当前进程可占用的最大NPU内存比例。与 <code>torch.cuda.set_per_process_memory_fraction()</code> 对应。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
+    <td><a href="https://docs.pytorch.org/docs/stable/generated/torch.cuda.memory.set_per_process_memory_fraction.html">set_per_process_memory_fraction</a></td>
   </tr>
   <tr>
     <td>内存快照API</td>
     <td><code>torch.npu.memory._record_memory_history()</code>、<code>torch.npu.memory._dump_snapshot()</code>、<code>torch.npu.memory._snapshot()</code></td>
     <td>主动记录内存分配历史并导出快照进行分析。与 <code>torch.cuda.memory._record_memory_history()</code> 等接口对应。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
+    <td rowspan="2"><a href="https://docs.pytorch.org/docs/stable/torch_cuda_memory.html">Understanding CUDA Memory Usage</a></td>
   </tr>
   <tr>
     <td rowspan="2">调试分析</td>
     <td>内存可视化</td>
     <td><code>torch.npu.memory._save_segment_usage()</code>、<code>torch.npu.memory._save_memory_usage()</code></td>
     <td>生成内存使用的SVG火焰图，直观展示内存分配布局。与CUDA端 <code>_memory_viz</code> 工具对应。</td>
-    <td><a href="https://pytorch.org/docs/stable/notes/cuda.html">CUDA Memory Management</a></td>
   </tr>
   <tr>
     <td>PyTorch Profiler</td>
@@ -216,4 +211,4 @@ TorchNPU自身提供的内存管理功能如下表所示，涵盖内存分配、
 
 - 环境变量配置请参考《环境变量参考》中的“[内存管理](../../api/environment_variable/memory_management/_menu_memory_management.md)”章节。
 - 各特性的详细使用说明请参考本节的子章节。
-- 更多NPU内存API请参考 [PyTorch CUDA内存管理文档](https://pytorch.org/docs/stable/torch_cuda_memory.html)（NPU接口与CUDA接口一一对应）。
+- 更多NPU内存API请参考 [PyTorch CUDA内存管理 API 文档](https://docs.pytorch.org/docs/stable/cuda.html#memory-management)（NPU接口与CUDA接口一一对应）。
