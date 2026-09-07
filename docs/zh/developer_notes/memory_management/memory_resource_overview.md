@@ -153,22 +153,25 @@ TorchNPU自身提供的内存管理功能如下表所示，涵盖内存分配、
     <td>内存统计</td>
     <td><code>torch.npu.memory_allocated()</code>、<code>torch.npu.max_memory_allocated()</code>、<code>torch.npu.memory_reserved()</code>、<code>torch.npu.max_memory_reserved()</code></td>
     <td>NPU提供与 <code>torch.cuda.memory_*()</code> 完全对应的接口，用法相同，返回当前设备的内存使用统计。</td>
-    <td rowspan="4"><a href="https://docs.pytorch.org/docs/stable/cuda.html#memory-management">torch.cuda 内存管理 API</a></td>
+    <td><a href="https://docs.pytorch.org/docs/stable/generated/torch.cuda.memory.memory_allocated.html">memory_allocated</a></td>
   </tr>
   <tr>
     <td>内存概览</td>
     <td><code>torch.npu.memory_summary()</code></td>
     <td>返回格式化的内存使用摘要报告，与 <code>torch.cuda.memory_summary()</code> 对应。</td>
+    <td><a href="https://docs.pytorch.org/docs/stable/generated/torch.cuda.memory.memory_summary.html">memory_summary</a></td>
   </tr>
   <tr>
     <td>缓存清理</td>
     <td><code>torch.npu.empty_cache()</code></td>
     <td>释放缓存分配器中未使用的缓存内存，与 <code>torch.cuda.empty_cache()</code> 对应。</td>
+    <td><a href="https://docs.pytorch.org/docs/stable/generated/torch.cuda.memory.empty_cache.html">empty_cache</a></td>
   </tr>
   <tr>
     <td>内存峰值重置</td>
     <td><code>torch.npu.reset_peak_memory_stats()</code>、<code>torch.npu.reset_accumulated_memory_stats()</code></td>
     <td>重置内存统计计数器，与 <code>torch.cuda.reset_peak_memory_stats()</code> 等接口对应。</td>
+    <td><a href="https://docs.pytorch.org/docs/stable/generated/torch.cuda.memory.reset_peak_memory_stats.html">reset_peak_memory_stats</a></td>
   </tr>
   <tr>
     <td rowspan="3">内存管理</td>
