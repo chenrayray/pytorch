@@ -216,4 +216,4 @@ TorchNPU自身提供的内存管理功能如下表所示，涵盖内存分配、
 
 - 环境变量配置请参考《环境变量参考》中的“[内存管理](../../api/environment_variable/memory_management/_menu_memory_management.md)”章节。
 - 各特性的详细使用说明请参考本节的子章节。
-- 更多NPU内存API请参考 [PyTorch CUDA内存管理 API 文档](https://docs.pytorch.org/docs/stable/cuda.html#memory-management)（NPU接口与CUDA接口一一对应）。
+- 更多NPU内存API请参考 [PyTorch CUDA内存管理文档](https://pytorch.org/docs/stable/torch_cuda_memory.html)（NPU接口与CUDA接口一一对应）。
