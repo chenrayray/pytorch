@@ -9,13 +9,13 @@
 | 分类 | 主要用途 |
 | --- | --- |
 | [设备初始化与管理](device_management/_menu_device_management.md) | 配置设备初始化、可用性检测、流资源和设备同步等待。 |
-| [算子执行与兼容性](op_execution/_menu_op_execution.md) | 控制算子下发、同步执行、实现切换及CPU回退行为。 |
+| [算子执行与兼容性](op_execution/_menu_op_execution.md) | 控制算子下发、同步执行、数值模式、溢出检测、实现切换及CPU回退行为。 |
 | [单算子编译与缓存](op_compilation/_menu_op_compilation.md) | 配置单算子模式的编译缓存；torch.compile配置见图编译分类。 |
 | [内存管理](memory_management/_menu_memory_management.md) | 配置缓存分配器、内存复用、OOM快照和对称内存。 |
 | [分布式启动与建链](distributed_startup/_menu_distributed_startup.md) | 配置分布式启动器和ParallelStore；进程组运行时配置见分布式通信分类。 |
 | [分布式通信与诊断](collective_communication/_menu_collective_communication.md) | 配置HCCL进程组、通信监控、性能采集以及DDP和RPC。 |
 | [日志与告警](alarm_message_printing/_menu_alarm_message_printing.md) | 配置TorchNPU通用日志、告警和错误输出；通信及图编译专用诊断配置保留在对应分类。 |
-| [数值模式与精度检测](eigenvalue_detection/_menu_eigenvalue_detection.md) | 配置Inf/NaN处理、溢出定位及特征值检测；图编译精度检查见图编译分类。 |
+| [特征值检测](eigenvalue_detection/_menu_eigenvalue_detection.md) | 配置特征值检测功能及其检测阈值。 |
 | [性能优化与采集](performance_tuning/_menu_performance_tuning.md) | 配置CPU绑核、Eager算子融合和Profiler动态采集。 |
 | [图编译（torch.compile / Inductor）](inductor/_menu_inductor.md) | 按编译流程查找后端选择、缓存、融合调优以及调试诊断配置。 |
 
@@ -34,10 +34,13 @@
 
 ## 算子执行与兼容性
 
-控制算子下发、同步执行、实现切换及CPU回退行为。
+控制算子下发、同步执行、数值模式、溢出检测、实现切换及CPU回退行为。
 
 | 环境变量名称 | 简介 |
 | --- | --- |
+|[INF_NAN_MODE_ENABLE](op_execution/INF_NAN_MODE_ENABLE.md)|通过此环境变量可控制AI处理器对输入数据为Inf/NaN的处理方式，即控制AI处理器使用饱和模式还是INF_NAN模式。|
+|[INF_NAN_MODE_FORCE_DISABLE](op_execution/INF_NAN_MODE_FORCE_DISABLE.md)|<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>，通过此环境变量可强制关闭INF_NAN模式。|
+|[FORCE_OVERFLOW_CHECK](op_execution/FORCE_OVERFLOW_CHECK.md)|通过此环境变量可在非饱和模式（INF_NAN模式）下开启溢出检测开关，用于Inf/NaN问题的异步定位。|
 |[COMBINED_ENABLE](op_execution/COMBINED_ENABLE.md)|通过此环境变量可设置combined标志。|
 |[ASCEND_LAUNCH_BLOCKING](op_execution/ASCEND_LAUNCH_BLOCKING.md)|通过此环境变量可控制算子执行时是否启用同步模式。|
 |[TASK_QUEUE_ENABLE](op_execution/TASK_QUEUE_ENABLE.md)|通过此环境变量可配置task_queue算子下发队列是否开启和优化等级。|
@@ -143,19 +146,9 @@
 |[TORCH_NPU_LOGS](alarm_message_printing/TORCH_NPU_LOGS.md)|此环境变量用于配置TorchNPU新增模块的日志打印功能，为开发者在debugging场景下提供精准的调试定位能力。|
 |[TORCH_NPU_LOGS_FILTER](alarm_message_printing/TORCH_NPU_LOGS_FILTER.md)|此环境变量用于过滤TorchNPU日志输出内容，通过黑白名单机制筛选需要显示的日志信息，帮助开发者在大量日志中快速定位关键信息。|
 
-## 数值模式与精度检测
+## 特征值检测
 
-配置Inf/NaN处理、溢出定位及特征值检测；图编译精度检查见图编译分类。
-
-### 数值模式与溢出检测
-
-| 环境变量名称 | 简介 |
-| --- | --- |
-|[INF_NAN_MODE_ENABLE](op_execution/INF_NAN_MODE_ENABLE.md)|通过此环境变量可控制AI处理器对输入数据为Inf/NaN的处理方式，即控制AI处理器使用饱和模式还是INF_NAN模式。|
-|[INF_NAN_MODE_FORCE_DISABLE](op_execution/INF_NAN_MODE_FORCE_DISABLE.md)|<term>Atlas A2 训练系列产品</term>/<term>Atlas A3 训练系列产品</term>，通过此环境变量可强制关闭INF_NAN模式。|
-|[FORCE_OVERFLOW_CHECK](op_execution/FORCE_OVERFLOW_CHECK.md)|通过此环境变量可在非饱和模式（INF_NAN模式）下开启溢出检测开关，用于Inf/NaN问题的异步定位。|
-
-### 特征值检测
+配置特征值检测功能及其检测阈值。
 
 | 环境变量名称 | 简介 |
 | --- | --- |

@@ -1,14 +1,6 @@
-# 数值模式与精度检测
+# 特征值检测
 
-配置Inf/NaN处理、溢出定位及特征值检测；图编译精度检查见图编译分类。
-
-## 数值模式与溢出检测
-
-- [INF_NAN_MODE_ENABLE](../op_execution/INF_NAN_MODE_ENABLE.md)
-- [INF_NAN_MODE_FORCE_DISABLE](../op_execution/INF_NAN_MODE_FORCE_DISABLE.md)
-- [FORCE_OVERFLOW_CHECK](../op_execution/FORCE_OVERFLOW_CHECK.md)
-
-## 特征值检测
+配置特征值检测功能及其检测阈值。
 
 - [NPU_ASD_ENABLE](NPU_ASD_ENABLE.md)
 - [NPU_ASD_UPPER_THRESH](NPU_ASD_UPPER_THRESH.md)
