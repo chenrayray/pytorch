@@ -22,6 +22,7 @@ Torch NPUs need to be used with specific versions of PyTorch, CANN, Python, and 
 |             2.10.0.post4              | v2.10.0-26.1.0 |     2.10.0      |  CANN 9.1.0  |
 |              2.9.0.post6              | v2.9.0-26.1.0  |      2.9.0      |  CANN 9.1.0  |
 |              2.7.1.post8              | v2.7.1-26.1.0  |      2.7.1      |  CANN 9.1.0  |
+|                2.10.0                 | v2.10.0-26.0.0 |     2.10.0      |  CANN 9.0.0  |
 |              2.9.0.post2              | v2.9.0-26.0.0  |      2.9.0      |  CANN 9.0.0  |
 |              2.8.0.post4              | v2.8.0-26.0.0  |      2.8.0      |  CANN 9.0.0  |
 |              2.7.1.post4              | v2.7.1-26.0.0  |      2.7.1      |  CANN 9.0.0  |
