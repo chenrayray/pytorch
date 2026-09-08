@@ -6,7 +6,7 @@ Torch NPUs need to be used with specific versions of PyTorch, CANN, Python, and 
 
 | Component |          Recommended Version          |
 |:---------:|:-------------------------------------:|
-| TorchNPU  | 26.1.0 (Package Version: 2.12.0) |
+| TorchNPU  | 2.12.0 (Installation Package Version) |
 |  PyTorch  |                2.12.0                 |
 |   CANN    |                 9.1.0                 |
 |  Python   |   3.10 / 3.11 / 3.12 / 3.13 / 3.14    |
