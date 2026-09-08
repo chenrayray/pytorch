@@ -15,15 +15,22 @@ Torch NPUs need to be used with specific versions of PyTorch, CANN, Python, and 
 
 The TorchNPU versions listed below and `torch_npu` package versions use different naming rules:
 
-- **TorchNPU Version**: Uses the full form `v{PyTorch version}-{TorchNPU product version}`, matching the corresponding release branch name. For example, `v2.12.0-26.1.0` identifies TorchNPU product version `26.1.0` for PyTorch `2.12.0`. A single product version can support multiple PyTorch versions, so the prefix varies with the matching PyTorch version. Historical versions retain their original naming forms, such as `v2.4.0-6.0.rc3` and `2.0.4.tr5`.
+- **TorchNPU Version**: Uses the full form `v{PyTorch version}-{TorchNPU product version}`. For example, `v2.12.0-26.1.0` identifies TorchNPU product version `26.1.0` for PyTorch `2.12.0`. A single product version can support multiple PyTorch versions, so the prefix varies with the matching PyTorch version. Historical versions retain their original naming forms, such as `v2.4.0-6.0.rc3` and `2.0.4.tr5`.
 - **TorchNPU Package Version**: Uses the matching PyTorch version as its base, typically in the form `{PyTorch version}` or `{PyTorch version}.postN`. The `.postN` suffix distinguishes subsequent package releases for the same PyTorch version. `N` is a release sequence number and cannot be directly converted to a TorchNPU product version. Historical prerelease packages may also include an `rc` identifier. Use the package version when installing or querying `torch_npu` with `pip`.
 
 For example, TorchNPU version `v2.7.1-26.1.0` maps to package version `2.7.1.post8`, while `v2.12.0-26.1.0` maps to package version `2.12.0`. Refer to the tables below for the mapping between TorchNPU versions, package versions, and dependencies.
 
 The following table lists the mappings for current active versions:
 
+> The full version identifiers below do not imply that every version has a code branch with the same name. Version 26.1.1 is released under tags named `v26.1.1-pytorch{PyTorch version}`. Its package versions and CANN `9.1.X` compatibility range follow the [release descriptions](https://gitcode.com/Ascend/pytorch/releases).
+
 | TorchNPU Version | TorchNPU Package Version | PyTorch Version | CANN Version |
 |:---:|:---:|:---:|:---:|
+| v2.12.0-26.1.1 | 2.12.0.post2 | 2.12.0 | CANN 9.1.X |
+| v2.11.0-26.1.1 | 2.11.0.post2 | 2.11.0 | CANN 9.1.X |
+| v2.10.0-26.1.1 | 2.10.0.post6 | 2.10.0 | CANN 9.1.X |
+| v2.9.0-26.1.1 | 2.9.0.post8 | 2.9.0 | CANN 9.1.X |
+| v2.7.1-26.1.1 | 2.7.1.post10 | 2.7.1 | CANN 9.1.X |
 | v2.12.0-26.1.0 | 2.12.0 | 2.12.0 | CANN 9.1.0 |
 | v2.11.0-26.1.0 | 2.11.0 | 2.11.0 | CANN 9.1.0 |
 | v2.10.0-26.1.0 | 2.10.0.post4 | 2.10.0 | CANN 9.1.0 |
