@@ -7,10 +7,11 @@
 - 默认值未设置，不缓存FX图。
 - 设置路径：缓存FX图到指定目录。
 
-## 与PyTorch上游的对比
+PyTorch通过`TORCHINDUCTOR_FX_GRAPH_CACHE`控制FX图缓存。
 
-- **上游配置**：`TORCHINDUCTOR_FX_GRAPH_CACHE`（环境变量）
-- **异同说明**：变量名称和配置用途不同。PyTorch上游变量用于控制FX图缓存；TorchNPU通过此变量提供独立的缓存路径配置。
+> [!NOTE]
+>
+> 配置用途不同：TorchNPU的`INDUCTOR_ASCEND_FX_GRAPH_CACHE`用于指定独立的缓存路径。
 
 ## 配置示例
 

@@ -12,10 +12,11 @@
 >
 > - 仅当`TORCH_HCCL_TRACE_BUFFER_SIZE > 0`且有dump触发时才会生成文件。
 
-## 与PyTorch上游的对比
+该变量对应PyTorch的`TORCH_FR_DUMP_TEMP_FILE`。PyTorch同时兼容`TORCH_NCCL_DEBUG_INFO_TEMP_FILE`名称。
 
-- **上游配置**：`TORCH_FR_DUMP_TEMP_FILE`（环境变量，兼容名称为`TORCH_NCCL_DEBUG_INFO_TEMP_FILE`）
-- **异同说明**：变量名称和默认目录不同。PyTorch上游默认为`$XDG_CACHE_HOME/torch/comm_lib_trace_rank_`，未设置`XDG_CACHE_HOME`时使用`$HOME/.cache/torch/comm_lib_trace_rank_`；TorchNPU默认为`/tmp/hccl_trace_rank_`。
+> [!NOTE]
+>
+> PyTorch默认为`$XDG_CACHE_HOME/torch/comm_lib_trace_rank_`，未设置`XDG_CACHE_HOME`时使用`$HOME/.cache/torch/comm_lib_trace_rank_`；TorchNPU默认为`/tmp/hccl_trace_rank_`。
 
 ## 配置示例
 

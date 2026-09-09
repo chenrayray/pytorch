@@ -18,10 +18,7 @@
 > - 记录文件名格式为：`<master_addr>_<comm_name>_<rank>.log`。
 > - 每个PG的最大采样记录数量由`NSLB_MAX_RECORD_NUM`控制。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：无直接对应的环境变量。
-- **异同说明**：此环境变量为TorchNPU特有。
+该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。
 
 ## 配置示例
 

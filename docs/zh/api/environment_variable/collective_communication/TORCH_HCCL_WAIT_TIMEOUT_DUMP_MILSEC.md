@@ -12,10 +12,11 @@
 >
 > - 此环境变量仅在`TORCH_HCCL_ENABLE_MONITORING=1`时生效。
 
-## 与PyTorch上游的对比
+该变量对应PyTorch的`TORCH_FR_WAIT_TIMEOUT_DUMP_MILSEC`。PyTorch同时兼容`TORCH_NCCL_WAIT_TIMEOUT_DUMP_MILSEC`名称。
 
-- **上游配置**：`TORCH_FR_WAIT_TIMEOUT_DUMP_MILSEC`（环境变量，兼容名称为`TORCH_NCCL_WAIT_TIMEOUT_DUMP_MILSEC`）
-- **异同说明**：变量名称和默认值不同。PyTorch上游默认为15000ms（15秒），TorchNPU默认为60000ms（60秒）。
+> [!NOTE]
+>
+> PyTorch默认为15000ms（15秒），TorchNPU默认为60000ms（60秒）。
 
 ## 配置示例
 

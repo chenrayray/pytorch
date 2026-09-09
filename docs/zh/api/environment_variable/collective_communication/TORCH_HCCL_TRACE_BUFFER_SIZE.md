@@ -14,10 +14,11 @@
 > - 此环境变量在`HCCLTraceBuffer`单例首次构造时读取并缓存，运行中修改不会生效。
 > - 仅当`TRACE_BUFFER_SIZE > 0`时，`TORCH_HCCL_DUMP_ON_TIMEOUT`等超时dump功能才会产生有效内容。
 
-## 与PyTorch上游的对比
+该变量对应PyTorch的`TORCH_FR_BUFFER_SIZE`。PyTorch同时兼容`TORCH_NCCL_TRACE_BUFFER_SIZE`名称。
 
-- **上游配置**：`TORCH_FR_BUFFER_SIZE`（环境变量，兼容名称为`TORCH_NCCL_TRACE_BUFFER_SIZE`）
-- **异同说明**：变量名称和默认值不同。PyTorch上游默认为2000，TorchNPU默认为0（关闭记录）。
+> [!NOTE]
+>
+> PyTorch默认为2000，TorchNPU默认为0（关闭记录）。
 
 ## 配置示例
 

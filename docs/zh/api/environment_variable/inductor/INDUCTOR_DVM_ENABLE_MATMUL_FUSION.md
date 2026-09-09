@@ -12,10 +12,7 @@
 > - 此环境变量为`torch_npu`特有。
 > - 开启后会注册DVM mm template lowering，将矩阵乘算子融合为DVM template kernel。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：无直接对应的环境变量。
-- **异同说明**：此环境变量为TorchNPU特有。
+该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。
 
 ## 配置示例
 

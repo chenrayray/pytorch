@@ -11,10 +11,7 @@
 >
 > - 使用profiling可获得更精确的调优结果，但会增加autotune的时间开销。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCHINDUCTOR_PROFILE_WITH_DO_BENCH_USING_PROFILING`（环境变量）
-- **异同说明**：变量名称和行为一致，默认值为`0`。
+该变量沿用PyTorch的同名环境变量，配置方式一致。
 
 ## 配置示例
 

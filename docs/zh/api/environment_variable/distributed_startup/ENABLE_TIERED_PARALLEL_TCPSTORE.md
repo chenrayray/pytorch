@@ -13,10 +13,7 @@
 >
 > - 此环境变量在`torch_npu_run`的`_create_parallel_handler`中通过`setdefault`写入，通常由`torch_npu_run`的`--enable_tiered_parallel_tcpstore`参数控制，详细说明可参考[torch_npu_run使用指导](../../../developer_notes/distributed/torch_npu_run.md#使用指导)。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：无直接对应的环境变量。
-- **异同说明**：此环境变量为TorchNPU特有。
+该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。
 
 ## 配置示例
 

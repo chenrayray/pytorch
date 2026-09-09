@@ -13,10 +13,7 @@
 > - 实际生效还需满足`assert_indirect_indexing`为True且非HIP（Heterogeneous-compute Interface for Portability，AMD异构计算接口）设备。
 > - 仅影响Triton编译过程的调试信息输出，不影响算子功能。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`torch._inductor.config.debug`（相关配置项）
-- **异同说明**：PyTorch上游通过`torch._inductor.config.debug`配置调试模式，无同名环境变量。TorchNPU通过此环境变量提供相关配置。
+PyTorch通过`torch._inductor.config.debug`配置调试模式，TorchNPU通过此环境变量提供相关配置。
 
 ## 配置示例
 

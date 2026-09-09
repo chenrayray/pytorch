@@ -15,10 +15,7 @@
 > - 此环境变量仅在`TORCH_HCCL_TRACE_BUFFER_SIZE > 0`时生效。
 > - 管道文件通过`mkfifo`创建，`O_RDONLY | O_NONBLOCK`模式打开。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCH_NCCL_DEBUG_INFO_PIPE_FILE`（环境变量）
-- **异同说明**：变量名称不同，行为一致，默认值均为空。
+该变量对应PyTorch的`TORCH_NCCL_DEBUG_INFO_PIPE_FILE`。配置方式一致，默认值均为空。
 
 ## 配置示例
 

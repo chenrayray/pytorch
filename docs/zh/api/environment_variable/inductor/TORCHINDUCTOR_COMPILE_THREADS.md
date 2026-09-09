@@ -12,10 +12,7 @@
 > - 增大线程数可加速编译，但会增加内存占用。
 > - 建议不超过机器CPU核心数。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCHINDUCTOR_COMPILE_THREADS`（环境变量）
-- **异同说明**：变量名称一致。默认策略由配套PyTorch的[Inductor配置](https://github.com/pytorch/pytorch/blob/main/torch/_inductor/config.py)决定。
+该变量沿用PyTorch的同名环境变量，默认并发度由配套PyTorch的[Inductor配置](https://github.com/pytorch/pytorch/blob/main/torch/_inductor/config.py)决定。
 
 ## 配置示例
 

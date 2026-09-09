@@ -13,10 +13,7 @@
 > - 在`INDUCTOR_ASCEND_DEBUG=1`或`config.debug`开启时，若未显式设置此变量，会强制不抑制（便于调试）。
 > - 抑制worker日志可减少终端输出噪声，但会丢失autotune过程中的调试信息。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCHINDUCTOR_WORKER_SUPPRESS_LOGGING`（环境变量）
-- **异同说明**：变量名称和行为一致，用于控制Inductor worker子进程的日志抑制。
+该变量沿用PyTorch的同名环境变量，配置方式一致。
 
 ## 配置示例
 

@@ -13,10 +13,7 @@ WatchDog线程会以此间隔检查其他rank通过Store发出的dump信号，�
 > - 此环境变量仅在`TORCH_HCCL_ENABLE_MONITORING=1`时生效。
 > - 减小此值可以更快响应dump信号，但会增加对Store的轮询频率。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCH_NCCL_COORD_CHECK_MILSEC`（环境变量）
-- **异同说明**：变量名称不同，行为一致，默认值均为1000ms。
+该变量对应PyTorch的`TORCH_NCCL_COORD_CHECK_MILSEC`。配置方式一致，默认值均为1000ms。
 
 ## 配置示例
 

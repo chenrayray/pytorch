@@ -11,10 +11,11 @@
 >
 > - 此环境变量在`torch_npu._inductor`模块初始化时读取。
 
-## 与PyTorch上游的对比
+PyTorch通过`TORCHINDUCTOR_COMPILE_THREADS`控制编译并发度。
 
-- **上游配置**：`TORCHINDUCTOR_COMPILE_THREADS`（相关环境变量）
-- **异同说明**：控制对象不同。PyTorch上游变量控制编译并发度；TorchNPU在此基础上扩展预编译线程数控制。
+> [!NOTE]
+>
+> TorchNPU在编译并发度配置之外，提供`TORCHNPU_PRECOMPILE_THREADS`单独控制预编译线程数。
 
 ## 配置示例
 

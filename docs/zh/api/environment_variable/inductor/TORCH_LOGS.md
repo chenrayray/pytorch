@@ -22,10 +22,7 @@
 > - 对于TorchNPU新增的模块（如memory、dispatch、acl等），需使用`TORCH_NPU_LOGS`配置，`TORCH_LOGS`不支持这些模块。
 > - 在`INDUCTOR_ASCEND_DEBUG=1`时，等效于`TORCH_LOGS="+inductor"`对`torch._inductor` `logger`的效果。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCH_LOGS`（环境变量）
-- **异同说明**：变量名称和行为一致，用于控制PyTorch各模块的日志输出。
+该变量沿用PyTorch的同名环境变量，配置方式一致。
 
 ## 配置示例
 

@@ -20,10 +20,7 @@
 > - 开启后会丢弃部分guard，可能导致缓存命中条件放宽，使用时需关注编译结果的正确性。
 > - 建议在与`torch.compiler.save_cache_artifacts()`/`load_cache_artifacts()`配合使用时开启。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCH_CACHING_PRECOMPILE`（环境变量）
-- **异同说明**：变量名称和行为一致，用于开启Dynamo自动缓存预编译功能，默认值为`0`。
+该变量沿用PyTorch的同名环境变量，配置方式一致。
 
 ## 配置示例
 

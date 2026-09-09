@@ -15,10 +15,7 @@
 > - 状态文件保存在`TORCH_HCCL_STATUS_SAVE_PATH`指定目录下，保存间隔由`TORCH_HCCL_STATUS_SAVE_INTERVAL`控制。
 > - 状态保存在WatchDog线程中进行，WatchDog异常退出时会自动追加错误状态。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：无直接对应的环境变量。
-- **异同说明**：此环境变量为TorchNPU特有。
+该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。
 
 ## 配置示例
 

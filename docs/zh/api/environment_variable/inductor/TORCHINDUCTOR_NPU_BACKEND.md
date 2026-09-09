@@ -8,10 +8,7 @@
 - 配置为“dvm”：使用DVM模式。
 - 配置为“ascendc”：使用Ascend C模式。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`torch._inductor.config`（相关配置）
-- **异同说明**：PyTorch上游通过配置项控制后端行为，无同名环境变量。TorchNPU通过此变量选择NPU上的Inductor编译模式。
+PyTorch通过`torch._inductor.config`配置后端行为；TorchNPU提供此环境变量选择NPU上的Inductor编译模式。
 
 ## 配置示例
 

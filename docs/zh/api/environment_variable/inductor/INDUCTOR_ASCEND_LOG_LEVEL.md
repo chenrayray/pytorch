@@ -14,10 +14,7 @@
 >
 > - 此环境变量在`torch_npu._inductor`模块初始化时读取并缓存，运行中修改不会生效。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`torch._inductor.config.log_level`（相关配置项）
-- **异同说明**：PyTorch上游通过`torch._inductor.config.log_level`配置日志级别，无同名环境变量。TorchNPU通过此环境变量提供相关配置。
+PyTorch通过`torch._inductor.config.log_level`配置日志级别，TorchNPU通过此环境变量提供相关配置。
 
 ## 配置示例
 

@@ -12,10 +12,7 @@
 > - 开启max autotune会增加编译时间，但可能获得更优的kernel性能。
 > - 矩阵乘算子可调优的候选实现由`TORCHINDUCTOR_MAX_AUTOTUNE_GEMM_BACKENDS`控制。
 
-## 与PyTorch上游的对比
-
-- **上游配置**：`TORCHINDUCTOR_MAX_AUTOTUNE`（环境变量）
-- **异同说明**：变量名称和行为一致，默认值为`0`。
+该变量沿用PyTorch的同名环境变量，配置方式一致。
 
 ## 配置示例
 

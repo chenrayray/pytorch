@@ -11,10 +11,7 @@
 > `PERF_DUMP_PATH`必须能通过`realpath`解析，否则在`PERF_DUMP_CONFIG=enable:true`时collective热路径会抛出错误。
 >
 
-## 与PyTorch上游的对比
-
-- **上游配置**：无直接对应的环境变量。
-- **异同说明**：此环境变量为TorchNPU特有。
+该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。
 
 ## 配置示例
 

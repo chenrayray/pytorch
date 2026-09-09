@@ -1,6 +1,7 @@
 # 环境变量
 
 - [环境变量列表](env_variable_list.md)
+- [PyTorch环境变量对照表](pytorch_comparison.md)
 - [设备初始化与管理](device_management/_menu_device_management.md)
   - [TORCH_ACL_INIT_CONFIG_PATH](op_execution/TORCH_ACL_INIT_CONFIG_PATH.md)
   - [PYTORCH_HAL_BASED_NPU_CHECK](device_management/PYTORCH_HAL_BASED_NPU_CHECK.md)

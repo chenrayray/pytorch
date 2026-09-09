@@ -9,10 +9,11 @@
 
 此环境变量默认未配置。可用性检测根据获取的设备数量是否大于0返回结果。
 
-## 与PyTorch上游的对比
+该变量对应PyTorch的[PYTORCH_NVML_BASED_CUDA_CHECK](https://docs.pytorch.org/docs/stable/cuda_environment_variables.html)，用于驱动层可用性检测。
 
-- **上游配置**：[PYTORCH_NVML_BASED_CUDA_CHECK](https://docs.pytorch.org/docs/stable/cuda_environment_variables.html)（环境变量）
-- **异同说明**：用途相近，均用于驱动层可用性检测；变量名称和底层实现不同。TorchNPU使用Ascend HAL，PyTorch CUDA使用NVML。
+> [!NOTE]
+>
+> 检测实现不同：TorchNPU使用Ascend HAL，PyTorch CUDA使用NVML。
 
 ## 配置示例
 
