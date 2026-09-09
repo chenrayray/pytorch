@@ -9,7 +9,7 @@
 
 > [!NOTE]
 >
-> - 禁用此选项后，Inductor的`inplace_buffers`配置将被设为`False`。
+> - 禁用此选项后，Inductor的`inplace_buffers`配置将被设为`False`，同时会禁用NPU-IR的多缓冲区优化。
 
 PyTorch通过`torch._inductor.config.inplace_buffers`配置项控制原地缓冲区，TorchNPU通过此环境变量提供相关配置。
 

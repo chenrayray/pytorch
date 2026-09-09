@@ -7,7 +7,7 @@
 默认值为1 GiB。支持以下格式：
 
 - 纯数字（字节）：例如`1073741824`表示1 GiB。
-- 数字加后缀：`k/K`（KiB）、`m/M`（MiB）、`g/G`（GiB）、`t/T`（TiB）。
+- 数字加后缀：`k/K`（KB）、`m/M`（MB）、`g/G`（GB）、`t/T`（TB）。
 
 > [!NOTE]
 >
@@ -23,7 +23,7 @@
 # 配置为2 GiB
 export NPU_SHMEM_SYMMETRIC_SIZE=2G
 
-# 配置为512 MiB
+# 配置为512 MB
 export NPU_SHMEM_SYMMETRIC_SIZE=512M
 ```
 

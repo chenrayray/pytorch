@@ -24,6 +24,8 @@ torch_npu.npu.synchronize()
 print(torch_npu.npu.utils.get_npu_overflow_flag())  # True，通过溢出状态标志检出
 ```
 
+该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。
+
 ## 配置示例
 
 ```bash

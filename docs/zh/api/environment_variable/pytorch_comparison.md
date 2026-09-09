@@ -14,13 +14,13 @@ PyTorch的配置名称、默认值和兼容名称可能随版本变化，使用�
 | [TORCH_COMPILE_DEBUG](inductor/TORCH_COMPILE_DEBUG.md) | `TORCH_COMPILE_DEBUG`（环境变量） | 变量名称和行为一致，用于导出Inductor编译产物辅助调试。 |
 | [TORCH_LOGS](inductor/TORCH_LOGS.md) | `TORCH_LOGS`（环境变量） | 变量名称和行为一致，用于控制PyTorch各模块的日志输出。 |
 | [TORCHINDUCTOR_CACHE_DIR](inductor/TORCHINDUCTOR_CACHE_DIR.md) | `TORCHINDUCTOR_CACHE_DIR`（环境变量） | 变量名称和行为一致，用于指定Inductor编译缓存目录。 |
-| [TORCHINDUCTOR_COMPILE_THREADS](inductor/TORCHINDUCTOR_COMPILE_THREADS.md) | `TORCHINDUCTOR_COMPILE_THREADS`（环境变量） | 变量名称一致。默认策略由配套PyTorch的[Inductor配置](https://github.com/pytorch/pytorch/blob/main/torch/_inductor/config.py)决定。 |
+| [TORCHINDUCTOR_COMPILE_THREADS](inductor/TORCHINDUCTOR_COMPILE_THREADS.md) | `TORCHINDUCTOR_COMPILE_THREADS`（环境变量） | 变量名称和行为一致，默认值为`32`。 |
 | [TORCHINDUCTOR_MAX_AUTOTUNE](inductor/TORCHINDUCTOR_MAX_AUTOTUNE.md) | `TORCHINDUCTOR_MAX_AUTOTUNE`（环境变量） | 变量名称和行为一致。 |
 | [TORCHINDUCTOR_MAX_AUTOTUNE_GEMM_BACKENDS](inductor/TORCHINDUCTOR_MAX_AUTOTUNE_GEMM_BACKENDS.md) | `TORCHINDUCTOR_MAX_AUTOTUNE_GEMM_BACKENDS`（环境变量） | 变量名称和行为一致。 |
 | [TORCHINDUCTOR_PROFILE_WITH_DO_BENCH_USING_PROFILING](inductor/TORCHINDUCTOR_PROFILE_WITH_DO_BENCH_USING_PROFILING.md) | `TORCHINDUCTOR_PROFILE_WITH_DO_BENCH_USING_PROFILING`（环境变量） | 变量名称和行为一致。 |
 | [TORCHINDUCTOR_WORKER_LOGPATH](inductor/TORCHINDUCTOR_WORKER_LOGPATH.md) | `TORCHINDUCTOR_WORKER_LOGPATH`（环境变量） | 变量名称和行为一致，用于指定Inductor worker子进程的日志路径。 |
 | [TORCHINDUCTOR_WORKER_SUPPRESS_LOGGING](inductor/TORCHINDUCTOR_WORKER_SUPPRESS_LOGGING.md) | `TORCHINDUCTOR_WORKER_SUPPRESS_LOGGING`（环境变量） | 变量名称和行为一致，用于控制Inductor worker子进程的日志抑制。 |
-| [PYTORCH_ALLOC_CONF](memory_management/PYTORCH_ALLOC_CONF.md) | `PYTORCH_ALLOC_CONF`（环境变量） | 变量名称一致。TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](memory_management/PYTORCH_NPU_ALLOC_CONF.md)使用相同的参数解析逻辑，二者不能同时设置。参数支持范围以TorchNPU文档为准，不能直接套用PyTorch CUDA的全部参数。 |
+| [PYTORCH_ALLOC_CONF](memory_management/PYTORCH_ALLOC_CONF.md) | `PYTORCH_ALLOC_CONF`（环境变量） | 沿用PyTorch的同名配置入口。在TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](memory_management/PYTORCH_NPU_ALLOC_CONF.md)功能相同，二者不能同时配置。 |
 
 ## 异名或相关环境变量
 
@@ -36,7 +36,7 @@ PyTorch的配置名称、默认值和兼容名称可能随版本变化，使用�
 | [TORCH_HCCL_TRACE_BUFFER_SIZE](collective_communication/TORCH_HCCL_TRACE_BUFFER_SIZE.md) | `TORCH_FR_BUFFER_SIZE`（环境变量，兼容名称为`TORCH_NCCL_TRACE_BUFFER_SIZE`） | 变量名称和默认值不同。PyTorch默认为2000，TorchNPU默认为0（关闭记录）。 |
 | [TORCH_HCCL_TRACE_CPP_STACK](collective_communication/TORCH_HCCL_TRACE_CPP_STACK.md) | `TORCH_FR_CPP_STACK`（环境变量，兼容名称为`TORCH_NCCL_TRACE_CPP_STACK`） | 变量名称不同，行为一致，默认均关闭。PyTorch使用`TORCH_FR_*`作为主名称。 |
 | [TORCH_HCCL_WAIT_TIMEOUT_DUMP_MILSEC](collective_communication/TORCH_HCCL_WAIT_TIMEOUT_DUMP_MILSEC.md) | `TORCH_FR_WAIT_TIMEOUT_DUMP_MILSEC`（环境变量，兼容名称为`TORCH_NCCL_WAIT_TIMEOUT_DUMP_MILSEC`） | 变量名称和默认值不同。PyTorch默认为15000ms（15秒），TorchNPU默认为60000ms（60秒）。 |
-| [PYTORCH_HAL_BASED_NPU_CHECK](device_management/PYTORCH_HAL_BASED_NPU_CHECK.md) | [PYTORCH_NVML_BASED_CUDA_CHECK](https://docs.pytorch.org/docs/stable/cuda_environment_variables.html)（环境变量） | 用途相近，均用于驱动层可用性检测；变量名称和底层实现不同。TorchNPU使用Ascend HAL，PyTorch CUDA使用NVML。 |
+| [PYTORCH_HAL_BASED_NPU_CHECK](device_management/PYTORCH_HAL_BASED_NPU_CHECK.md) | [PYTORCH_NVML_BASED_CUDA_CHECK](https://docs.pytorch.org/docs/stable/cuda_environment_variables.html)（环境变量） | 命名与取值语义设计参考了PyTorch的对应变量，在功能模式和使用逻辑上保持一致。 |
 | [TORCH_NPU_ELASTIC_USE_AGENT_STORE](distributed_startup/TORCH_NPU_ELASTIC_USE_AGENT_STORE.md) | `TORCHELASTIC_USE_AGENT_STORE`（环境变量） | 用途相近，变量名称不同。TorchNPU通过此变量控制是否使用agent已启动的ParallelStore。 |
 | [CATLASS_EPILOGUE_FUSION](inductor/CATLASS_EPILOGUE_FUSION.md) | `CUTLASS_EPILOGUE_FUSION`（环境变量） | 变量名称不同，行为一致，默认值为`0`。 |
 | [INDUCTOR_ASCEND_FX_GRAPH_CACHE](inductor/INDUCTOR_ASCEND_FX_GRAPH_CACHE.md) | `TORCHINDUCTOR_FX_GRAPH_CACHE`（环境变量） | 变量名称和配置用途不同。PyTorch变量用于控制FX图缓存；TorchNPU通过此变量提供独立的缓存路径配置。 |

@@ -31,7 +31,7 @@ os.environ["NPU_INDUCTOR_FALLBACK_LIST"] = "allfallback"
 - 该环境变量仅在图模式（Inductor）场景下生效。
 - 算子名称需使用完整的aten算子命名格式（如`aten.div.Tensor`、`aten.add.Tensor`）。
 - 多算子使用逗号进行分隔，不支持空格。
-- 回退到Aten调用后，相应算子不再参与该路径的Inductor融合优化，可能影响性能；Aten仍可调用NPU实现。是否允许进一步进入已纳管的CPU fallback路径，由[TORCH_NPU_FALLBACK_CPU_DISABLE](../op_execution/TORCH_NPU_FALLBACK_CPU_DISABLE.md)控制。
+- 回退操作会导致相应算子失去NPU硬件加速能力，请谨慎使用。
 - 建议仅在调试或排查问题时启用，生产环境不建议使用。
 
 ## 支持的型号

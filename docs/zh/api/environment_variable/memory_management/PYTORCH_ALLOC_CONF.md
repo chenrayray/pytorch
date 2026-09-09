@@ -2,30 +2,20 @@
 
 ## 功能描述
 
-通过此环境变量可配置TorchNPU缓存分配器行为。此变量在TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)使用相同的参数解析逻辑。
+通过此环境变量可配置TorchNPU缓存分配器行为，与`PYTORCH_NPU_ALLOC_CONF`功能相同。默认未配置。参数说明、默认值及支持范围请参见[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)。
 
-默认未配置，使用分配器默认配置。参数说明、默认值及各产品的支持范围请参见[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)。
-
-该变量沿用PyTorch的同名配置入口。
-
-> [!NOTE]
->
-> TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)使用相同的参数解析逻辑，二者不能同时设置。参数支持范围以TorchNPU文档为准，不能直接套用PyTorch CUDA的全部参数。
+该变量为与PyTorch统一命名对齐的通用入口，沿用PyTorch的同名环境变量。
 
 ## 配置示例
 
-开启虚拟内存功能：
-
 ```bash
-export PYTORCH_ALLOC_CONF=expandable_segments:True
+export PYTORCH_ALLOC_CONF=max_split_size_mb:512
 ```
 
 ## 使用约束
 
 - 从TorchNPU 26.2.0版本且PyTorch 2.10.0及以上版本开始支持，建议优先使用此变量。
-- 与`PYTORCH_NPU_ALLOC_CONF`互斥，同时设置两者会报错并退出程序，即使配置值相同也不能同时设置。
-- 需在启动Python进程前配置；分配器首次初始化后不会重新读取环境变量。
-- 配置会改变内存占用量，可能造成性能波动。参数支持范围以TorchNPU文档为准，不能直接套用PyTorch CUDA的全部参数。
+- 与`PYTORCH_NPU_ALLOC_CONF`互斥，同时配置会报错并退出程序。
 
 ## 支持的型号
 
