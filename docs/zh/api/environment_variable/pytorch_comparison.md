@@ -56,5 +56,3 @@ PyTorch的配置名称、默认值和兼容名称可能随版本变化，使用�
 | [NPU_INDUCTOR_FALLBACK_LIST](inductor/NPU_INDUCTOR_FALLBACK_LIST.md) | `torch._inductor.config.fallback_kernel_list`（配置项） | 配置方式不同。PyTorch通过配置项控制回退算子列表，TorchNPU通过环境变量提供类似功能。 |
 | [TORCHINDUCTOR_ENABLE_FAST_GELU](inductor/TORCHINDUCTOR_ENABLE_FAST_GELU.md) | `torch._inductor.config`（相关配置项） | PyTorch通过`torch._inductor.config`的激活函数decomposition控制，无同名环境变量。TorchNPU通过此环境变量提供相关配置。 |
 | [TORCHINDUCTOR_NPU_BACKEND](inductor/TORCHINDUCTOR_NPU_BACKEND.md) | `torch._inductor.config`（相关配置） | PyTorch通过配置项控制后端行为，无同名环境变量。TorchNPU通过此变量选择NPU上的Inductor编译模式。 |
-
-同名变量中已核对一致的默认值不再重复列出，默认值仍可在详情页查阅。核对依据为PyTorch v2.13.0的[Dynamo配置](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/_dynamo/config.py)和[Inductor配置](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/_inductor/config.py)。
