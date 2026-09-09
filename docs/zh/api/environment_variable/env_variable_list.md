@@ -14,7 +14,7 @@
 | [内存管理](memory_management/_menu_memory_management.md) | 配置缓存分配器、内存复用、OOM快照和对称内存。 |
 | [分布式启动与建链](distributed_startup/_menu_distributed_startup.md) | 配置分布式启动器和ParallelStore；进程组运行时配置见分布式通信分类。 |
 | [分布式通信与诊断](collective_communication/_menu_collective_communication.md) | 配置HCCL进程组、通信监控、性能采集以及DDP和RPC。 |
-| [日志与告警](alarm_message_printing/_menu_alarm_message_printing.md) | 配置TorchNPU通用日志、告警和错误输出；通信及图编译专用诊断配置保留在对应分类。 |
+| [日志与告警](alarm_message_printing/_menu_alarm_message_printing.md) | 配置PyTorch与TorchNPU通用日志、告警和错误输出；通信及图编译专用诊断配置保留在对应分类。 |
 | [特征值检测](eigenvalue_detection/_menu_eigenvalue_detection.md) | 配置特征值检测功能及其检测阈值。 |
 | [性能优化与采集](performance_tuning/_menu_performance_tuning.md) | 配置CPU绑核、Eager算子融合和Profiler动态采集。 |
 | [图编译（torch.compile / Inductor）](inductor/_menu_inductor.md) | 按编译流程查找后端选择、缓存、融合调优以及调试诊断配置。 |
@@ -136,10 +136,11 @@
 
 ## 日志与告警
 
-配置TorchNPU通用日志、告警和错误输出；通信及图编译专用诊断配置保留在对应分类。
+配置PyTorch与TorchNPU通用日志、告警和错误输出；通信及图编译专用诊断配置保留在对应分类。
 
 | 环境变量名称 | 简介 |
 | --- | --- |
+|[TORCH_LOGS](inductor/TORCH_LOGS.md)|通过此环境变量可控制PyTorch各模块的日志输出级别，与PyTorch上游行为一致。|
 |[TORCH_NPU_WARNING_DISABLE](alarm_message_printing/TORCH_NPU_WARNING_DISABLE.md)|通过此环境变量可配置是否打印TorchNPU的告警信息。|
 |[TORCH_NPU_DISABLED_WARNING](alarm_message_printing/TORCH_NPU_DISABLED_WARNING.md)|该环境变量已废弃，建议使用TORCH_NPU_WARNING_DISABLE替代。用于配置是否打印TorchNPU的告警信息。|
 |[TORCH_NPU_COMPACT_ERROR_OUTPUT](alarm_message_printing/TORCH_NPU_COMPACT_ERROR_OUTPUT.md)|通过此环境变量可精简打印错误信息，开启后会将CANN内部调用栈、TorchNPU错误码等自定义报错信息转移到plog中，仅保留有效的错误说明，提高异常信息的可读性。|
@@ -226,7 +227,6 @@
 | 环境变量名称 | 简介 |
 | --- | --- |
 |[TORCH_COMPILE_DEBUG](inductor/TORCH_COMPILE_DEBUG.md)|通过此环境变量可开启torch.compile的调试模式，导出FX图、codegen输出等调试信息。|
-|[TORCH_LOGS](inductor/TORCH_LOGS.md)|通过此环境变量可控制PyTorch各模块的日志输出级别，与PyTorch上游行为一致。|
 |[（beta）INDUCTOR_ASCEND_CHECK_ACCURACY](inductor/INDUCTOR_ASCEND_CHECK_ACCURACY.md)|INDUCTOR_ASCEND_CHECK_ACCURACY是TorchNPU提供的精度校验工具，在torch.compile图编译模式（Inductor）的Triton模式与DVM模式下自动检测融合算子的数值精度。|
 |[INDUCTOR_ASCEND_DEBUG](inductor/INDUCTOR_ASCEND_DEBUG.md)|通过此环境变量可控制Triton编译时是否启用调试模式。|
 |[INDUCTOR_ASCEND_DUMP_FX_GRAPH](inductor/INDUCTOR_ASCEND_DUMP_FX_GRAPH.md)|通过此环境变量可控制在Inductor降层时是否导出FX图。|

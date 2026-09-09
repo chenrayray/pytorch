@@ -1,7 +1,8 @@
 # 日志与告警
 
-配置TorchNPU通用日志、告警和错误输出；通信及图编译专用诊断配置保留在对应分类。
+配置PyTorch与TorchNPU通用日志、告警和错误输出；通信及图编译专用诊断配置保留在对应分类。
 
+- [TORCH_LOGS](../inductor/TORCH_LOGS.md)
 - [TORCH_NPU_WARNING_DISABLE](TORCH_NPU_WARNING_DISABLE.md)
 - [TORCH_NPU_DISABLED_WARNING](TORCH_NPU_DISABLED_WARNING.md)
 - [TORCH_NPU_COMPACT_ERROR_OUTPUT](TORCH_NPU_COMPACT_ERROR_OUTPUT.md)
