@@ -4,8 +4,8 @@
 
 通过此环境变量可选择`torch_npu.npu.is_available()`检测NPU可用性时获取设备数量的路径。
 
-- 配置为字符串“1”时：通过`device_count()`优先使用Ascend HAL查询设备数量；HAL查询失败时，回退到Runtime路径。
-- 未配置或配置为其他值时：通过Runtime路径获取设备数量。
+- 配置为字符串“1”时：通过`torch_npu.npu.device_count()`优先使用Ascend HAL查询设备数量。该路径解析`ASCEND_RT_VISIBLE_DEVICES`环境变量，并动态加载`libascend_hal.so`探测设备数量；HAL查询失败时，回退到Runtime路径。
+- 未配置或配置为其他值时：通过Runtime路径获取设备数量。首次查询到的非零设备数会在Runtime查询封装层缓存，后续查询复用该结果，减少NPU初始化前频繁调用`is_available()`的开销。
 
 此环境变量默认未配置。可用性检测根据获取的设备数量是否大于0返回结果。
 
