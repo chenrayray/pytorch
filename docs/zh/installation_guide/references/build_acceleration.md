@@ -1,6 +1,6 @@
 # 编译加速
 
-本文介绍 TorchNPU 源码构建中的编译加速方法，包括使用 Ninja、Mold、CCache 和仅编译所需目标。请先参考[源码编译](building_from_source.md)完成环境准备，以下命令均从 TorchNPU 源码根目录开始执行。
+本文介绍 TorchNPU 源码构建中的编译加速方法，包括使用 Ninja、Mold、CCache 和仅编译所需目标。请先参考[源码编译](../building_from_source.md)完成环境准备，以下命令均从 TorchNPU 源码根目录开始执行。
 
 ## 使用 Ninja 构建
 

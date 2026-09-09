@@ -950,13 +950,12 @@ def _create_npu_flex_decoding_kernel(*args):
     freeze_irnodes(mask_mod_other_buffers)
 
     choices: list[Any] = []
-    configs: list[tuple[int, int, int]] = [(64, 2, 1)]
-    if config.max_autotune:
-        configs += [
-            (64, 2, 2),
-            (32, 2, 2),
-            (128, 2, 2),
-        ]
+    configs: list[tuple[int, int, int]] = [
+        (64, 2, 1),
+        (128, 2, 2),
+        (64, 2, 2),
+        (32, 2, 2),
+    ]
 
     kernel_options.setdefault("SM_SCALE", scale)
     bh = max(B * Hkv, 1)
@@ -1026,11 +1025,6 @@ def _create_npu_flex_decoding_kernel(*args):
 
     original_kernel_options = kernel_options.copy()
     for BLOCK_N, num_warps, num_stages in configs:
-        if SPARSE_Q_BLOCK_SIZE % kernel_options["BLOCK_M"] != 0:
-            continue
-        if SPARSE_KV_BLOCK_SIZE % BLOCK_N != 0:
-            continue
-
         cur_kernel_options = original_kernel_options.copy()
         for k in list(cur_kernel_options.keys()):
             if k.startswith("fwd_"):
@@ -1038,7 +1032,12 @@ def _create_npu_flex_decoding_kernel(*args):
                 cur_kernel_options[k[4:]] = v
             if k.startswith("bwd_"):
                 cur_kernel_options.pop(k)
-        cur_kernel_options.setdefault("BLOCK_N", BLOCK_N)
+        cur_kernel_options.setdefault("BLOCK_N", min(BLOCK_N, SPARSE_KV_BLOCK_SIZE))
+        # Validate the effective tile sizes after applying forward overrides.
+        if SPARSE_Q_BLOCK_SIZE % cur_kernel_options["BLOCK_M"] != 0:
+            continue
+        if SPARSE_KV_BLOCK_SIZE % cur_kernel_options["BLOCK_N"] != 0:
+            continue
         cur_kernel_options.setdefault("SPARSE_Q_BLOCK_SIZE", SPARSE_Q_BLOCK_SIZE)
         cur_kernel_options.setdefault("SPARSE_KV_BLOCK_SIZE", SPARSE_KV_BLOCK_SIZE)
         cur_kernel_options.setdefault("num_warps", num_warps)
@@ -1094,6 +1093,14 @@ def _create_npu_flex_decoding_kernel(*args):
         7: create_num_blocks_fake_generator(full_kv_indices),
         8: create_indices_fake,
     }
+
+    if prefer_max_tiling_without_benchmark():
+        _tag_choice_attr(
+            choices,
+            "_nobench_select_first_compilable",
+            True,
+        )
+
     buf_ACC, _ = autotune_select_algorithm(
         "flex_decoding",
         choices,
@@ -1641,12 +1648,9 @@ def _lower_flex_attention_mask_in(
         _filter_autotune_ir_nodes(inputs_for_autotuning, choices),
         layout,
         input_gen_fns=input_gen_fns,
-        return_multi_template=True,
+        return_multi_template=False,
         defer_epilogue_compile_only=True,
     )
-    # If max-autotune is disabled this is a single, precompiled template; if it
-    # is enabled this is a MultiTemplateBuffer. In either case the scheduler
-    # must compile-check an epilogue fusion instead of accepting it blindly.
     template_buffer = _get_triton_template_buffer(out)
     template_buffer._npu_deferred_epilogue_compile_only = True
     _attach_flex_subgraph_dependencies(
@@ -2603,7 +2607,7 @@ def _register_npu_inductor_flex_attention():
             _filter_autotune_ir_nodes(inputs_for_autotuning, choices),
             layout,
             input_gen_fns=input_gen_fns,
-            return_multi_template=True,
+            return_multi_template=False,
             defer_epilogue_compile_only=True,
         )
         # Keep the compile-only epilogue fallback enabled when max-autotune is
@@ -2732,8 +2736,10 @@ def _register_npu_inductor_flex_attention():
             else v
             for k, v in kernel_options.items()
         }
+        kernel_options.setdefault("PRESCALE_QK", False)
         kernel_options.setdefault("ROWS_GUARANTEED_SAFE", False)
         kernel_options.setdefault("BLOCKS_ARE_CONTIGUOUS", False)
+        kernel_options.setdefault("WRITE_DQ", True)
         kernel_options.setdefault("FLOAT32_PRECISION", get_float32_precision())
         kernel_options.setdefault(
             "IS_DIVISIBLE",
