@@ -11,7 +11,11 @@
 >
 > - 开启调试模式后，编译产物（FX图、output_code.py等）会保存到`torch_compile_debug/`目录下。
 > - 调试模式会产生额外的I/O开销，建议仅在问题定位时使用。
-> - **PyTorch社区：** 社区对应环境变量`TORCH_COMPILE_DEBUG`，行为一致，用于导出Inductor编译产物辅助调试。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCH_COMPILE_DEBUG`（环境变量）
+- **异同说明**：变量名称和行为一致，用于导出Inductor编译产物辅助调试。
 
 ## 配置示例
 

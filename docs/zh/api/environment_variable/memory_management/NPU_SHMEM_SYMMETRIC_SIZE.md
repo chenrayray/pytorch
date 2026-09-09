@@ -14,7 +14,11 @@
 > - 此环境变量在首次调用`OptionsManager::GetShmemSymmetricSize`时读取并缓存，运行中修改不会生效。
 > - 该值传递给`aclshmemx_init_attr`或`shmem_set_attr`用于初始化对称内存区域。
 > - 配置值必须为正数，非法格式会抛出`NPU_SHMEM_SYMMETRIC_SIZE is invalid`错误。
-> - 此功能为`torch_npu`特有，PyTorch社区无直接对应变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。
 
 ## 配置示例
 

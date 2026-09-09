@@ -14,7 +14,11 @@
 > - 此环境变量仅在`torch_npu`分布式初始化时通过`torch_npu.distributed`的`_trigger_rendezvous_decorator`读取。
 > - 使用`torch_npu_run`启动时，默认会设置此环境变量，通常无需手动配置。
 > - 启用后，`MASTER_ADDR`缺省值为`127.0.0.1`，`MASTER_PORT`缺省值为`29500`。
-> - 此功能为`torch_npu`特有，PyTorch社区无直接对应变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。
 
 ## 配置示例
 

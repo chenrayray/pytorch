@@ -10,7 +10,11 @@
 > [!NOTE]
 >
 > - 此环境变量以逗号分隔算子名称，不支持空格。
-> - **PyTorch社区：** 社区对应环境变量`TORCHINDUCTOR_CUTLASS_ENABLED_OPS`，行为一致，默认值为`"mm,addmm,bmm"`。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCHINDUCTOR_CUTLASS_ENABLED_OPS`（环境变量）
+- **异同说明**：变量名称不同，行为一致，默认值为`"mm,addmm,bmm"`。
 
 ## 配置示例
 

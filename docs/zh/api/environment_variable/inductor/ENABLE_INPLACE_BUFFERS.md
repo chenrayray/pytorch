@@ -10,7 +10,11 @@
 > [!NOTE]
 >
 > - 禁用此选项后，Inductor的`inplace_buffers`配置将被设为`False`。
-> - **PyTorch社区：** 社区通过`torch._inductor.config.inplace_buffers`配置项控制原地缓冲区，无同名环境变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`torch._inductor.config.inplace_buffers`（相关配置项）
+- **异同说明**：PyTorch上游通过`torch._inductor.config.inplace_buffers`配置项控制原地缓冲区，无同名环境变量。TorchNPU通过此环境变量提供相关配置。
 
 ## 配置示例
 

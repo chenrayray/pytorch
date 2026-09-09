@@ -7,9 +7,10 @@
 - 默认值未配置，不dump FX子图。
 - 设置有效路径：将FX子图导出到指定目录。
 
-> [!NOTE]
->
-> 此功能为`torch_npu`特有。**PyTorch社区：** 社区通过`torch._inductor.config`的debug输出控制，无此环境变量。
+## 与PyTorch上游的对比
+
+- **上游配置**：`torch._inductor.config`（相关配置项）
+- **异同说明**：PyTorch上游通过`torch._inductor.config`的debug输出控制，无同名环境变量。TorchNPU通过此环境变量提供相关配置。
 
 ## 配置示例
 

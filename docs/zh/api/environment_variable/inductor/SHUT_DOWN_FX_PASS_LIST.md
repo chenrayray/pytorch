@@ -12,7 +12,11 @@
 >
 > - pass名称为注册时的函数名（如`fused_matmul_relu_pass`、`multi_slice_concat_pass`），可通过`torch_npu`日志或源码`torch_npu/_inductor/fx_passes/ascend_custom_passes/`确认。
 > - 该变量在默认关闭列表的基础上追加，不会打开已默认关闭的pass。
-> - 此功能为`torch_npu`特有。**PyTorch社区：** 社区无此环境变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。
 
 ## 配置示例
 

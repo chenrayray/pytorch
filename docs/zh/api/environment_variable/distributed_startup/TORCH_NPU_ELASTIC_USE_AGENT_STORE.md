@@ -13,7 +13,11 @@
 >
 > - 当启用agent store时，需要同时设置`TORCHELASTIC_RESTART_COUNT`环境变量（由torchrun/elastic启动器注入），否则会抛出`KeyError`。
 > - 使用`torch_npu_run`启动时，`_create_parallel_handler`中会通过`setdefault`默认写入`TORCH_NPU_ELASTIC_USE_AGENT_STORE=True`，通常无需手动配置此变量。
-> - **PyTorch社区：** 社区对应环境变量 `TORCHELASTIC_USE_AGENT_STORE`，`torch_npu`与`torch`名称不同。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCHELASTIC_USE_AGENT_STORE`（环境变量）
+- **异同说明**：用途相近，变量名称不同。TorchNPU通过此变量控制是否使用agent已启动的ParallelStore。
 
 ## 配置示例
 

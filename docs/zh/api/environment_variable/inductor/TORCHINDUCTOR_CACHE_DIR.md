@@ -11,7 +11,11 @@
 >
 > - 此环境变量在全部模式（`TORCHINDUCTOR_NPU_BACKEND="default"`/`"dvm"`/`"ascendc"`等）下均生效。
 > - 设置独立的缓存目录便于多用户共享缓存或持久化缓存。
-> - **PyTorch社区：** 社区对应环境变量`TORCHINDUCTOR_CACHE_DIR`，行为一致，用于指定Inductor编译缓存目录。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCHINDUCTOR_CACHE_DIR`（环境变量）
+- **异同说明**：变量名称和行为一致，用于指定Inductor编译缓存目录。
 
 ## 配置示例
 

@@ -13,7 +13,11 @@
 >
 > - 当前版本同时兼容旧名称`HCCL_HIGH_PRIORITY`。
 > - 高优先级stream可能减少通信延迟，但可能影响计算与通信的并发调度。
-> - **PyTorch社区：** 社区对应环境变量 `TORCH_NCCL_HIGH_PRIORITY`，默认同样为false，`torch_npu`与`torch`行为一致。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCH_NCCL_HIGH_PRIORITY`（环境变量）
+- **异同说明**：变量名称不同，行为一致，默认均关闭。
 
 ## 配置示例
 

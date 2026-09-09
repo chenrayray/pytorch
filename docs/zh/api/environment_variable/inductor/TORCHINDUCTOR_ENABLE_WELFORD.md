@@ -10,7 +10,11 @@
 > [!NOTE]
 >
 > - 归约元素较少（小于`unroll_reductions_threshold`）时仍会走两步方差展开路径，不受此变量影响。
-> - 此功能为`torch_npu`特有。**PyTorch社区：** 社区无此环境变量，社区Inductor默认展开方差计算。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。PyTorch上游Inductor默认展开方差计算。
 
 ## 配置示例
 

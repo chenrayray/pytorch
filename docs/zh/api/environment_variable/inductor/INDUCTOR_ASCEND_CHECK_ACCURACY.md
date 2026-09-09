@@ -6,6 +6,11 @@ INDUCTOR_ASCEND_CHECK_ACCURACY是TorchNPU提供的精度校验工具，在torch.
 
 该工具可捕获融合算子对应的FX子图，生成独立可执行的单算子测试用例，并在相同输入条件下比对eager与融合算子的输出差异。当差异超出预设阈值时，自动输出精度校验失败日志及诊断信息，辅助开发者快速定位精度问题。
 
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。
+
 ## 配置示例
 
 示例一：启用精度工具，使用默认精度阈值配置
@@ -45,10 +50,6 @@ CHECK ACCURACY FAILED! Kernel: <kernel_name>, Output idx: <idx>, Mismatched: <m>
 ```
 
 当设置为Triton模式（`TORCHINDUCTOR_NPU_BACKEND="default"`）时会将数据及fx graph文件保存至打印信息的dump_path目录下。
-
-> [!NOTE]
->
-> - 此功能为`torch_npu`特有，PyTorch社区无直接对应变量。
 
 ## 使用约束
 

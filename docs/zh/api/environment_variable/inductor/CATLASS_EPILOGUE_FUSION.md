@@ -7,9 +7,10 @@
 - 默认值为`0`，关闭Catlass epilogue融合。
 - 配置为`1`：开启Catlass epilogue融合。
 
-> [!NOTE]
->
-> **PyTorch社区：** 社区对应环境变量`CUTLASS_EPILOGUE_FUSION`，行为一致，默认值为`0`。
+## 与PyTorch上游的对比
+
+- **上游配置**：`CUTLASS_EPILOGUE_FUSION`（环境变量）
+- **异同说明**：变量名称不同，行为一致，默认值为`0`。
 
 ## 配置示例
 

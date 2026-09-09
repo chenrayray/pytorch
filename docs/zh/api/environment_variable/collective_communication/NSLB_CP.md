@@ -17,7 +17,11 @@
 > - NSLB采样不读取Flight Recorder ring buffer，与FR dump是独立的采样路径。
 > - 记录文件名格式为：`<master_addr>_<comm_name>_<rank>.log`。
 > - 每个PG的最大采样记录数量由`NSLB_MAX_RECORD_NUM`控制。
-> - 此功能为`torch_npu`特有，PyTorch社区无直接对应变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。
 
 ## 配置示例
 

@@ -12,7 +12,11 @@
 >
 > - 此环境变量在`ProcessGroupHCCL.cpp`文件级全局初始化时读取，**应在加载`torch_npu`扩展前设置**。
 > - 仅当`TORCH_HCCL_STATUS_SAVE_ENABLE=1`时，状态文件才会写入该目录。
-> - 此功能为`torch_npu`特有，PyTorch社区无直接对应变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。
 
 ## 配置示例
 

@@ -14,7 +14,11 @@
 > - 当前版本同时兼容旧名称`HCCL_ENABLE_MONITORING`。
 > - WatchDog心跳超时时间由`TORCH_HCCL_HEARTBEAT_TIMEOUT_SEC`控制，默认600秒。
 > - 建议开启此功能以预防训练任务因HCCL API卡死而长时间占用集群资源。
-> - **PyTorch社区：** 社区对应环境变量 `TORCH_NCCL_ENABLE_MONITORING`，但社区默认值为true，`torch_npu`与`torch`存在差异。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCH_NCCL_ENABLE_MONITORING`（环境变量）
+- **异同说明**：变量名称和默认值不同。PyTorch上游默认开启，TorchNPU默认关闭。
 
 ## 配置示例
 

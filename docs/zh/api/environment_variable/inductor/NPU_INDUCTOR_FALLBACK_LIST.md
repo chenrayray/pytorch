@@ -8,6 +8,11 @@
 - 配置指定算子：以逗号分隔的算子名称列表（如`aten.div,aten.add.Tensor`），对应的算子将回退到PyTorch原生实现。
 - 配置为`allfallback`：所有算子都回退到PyTorch原生实现。
 
+## 与PyTorch上游的对比
+
+- **上游配置**：`torch._inductor.config.fallback_kernel_list`（配置项）
+- **异同说明**：配置方式不同。PyTorch上游通过配置项控制回退算子列表，TorchNPU通过环境变量提供类似功能。
+
 ## 配置示例
 
 - 指定特定算子进行回退：
@@ -23,10 +28,6 @@ os.environ["NPU_INDUCTOR_FALLBACK_LIST"] = "aten.div,aten.add.Tensor"
 import os
 os.environ["NPU_INDUCTOR_FALLBACK_LIST"] = "allfallback"
 ```
-
-> [!NOTE]
->
-> - **PyTorch社区：** 社区通过`torch._inductor.config.fallback_kernel_list`控制回退算子列表，`torch_npu`通过环境变量方式提供类似功能。
 
 ## 使用约束
 

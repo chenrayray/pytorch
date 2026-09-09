@@ -11,7 +11,11 @@
 >
 > - 若路径配置错误，会有WARNING信息提示，并自动跳过Catlass模板库。
 > - 使用Catlass模板库需同时配置`TORCHINDUCTOR_MAX_AUTOTUNE=1`和`TORCHINDUCTOR_MAX_AUTOTUNE_GEMM_BACKENDS`包含`"CATLASS"`。
-> - **PyTorch社区：** 社区对应环境变量`TORCHINDUCTOR_CUTLASS_DIR`，用于配置CUTLASS（CUDA Templates for Linear Algebra Subroutines）库路径，`torch_npu`使用Catlass替代。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCHINDUCTOR_CUTLASS_DIR`（环境变量）
+- **异同说明**：变量名称和模板库不同。PyTorch上游配置CUTLASS（CUDA Templates for Linear Algebra Subroutines）库路径，TorchNPU配置Catlass库路径。
 
 ## 配置示例
 

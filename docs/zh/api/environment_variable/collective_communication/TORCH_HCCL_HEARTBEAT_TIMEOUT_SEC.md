@@ -11,7 +11,11 @@
 > [!NOTE]
 >
 > - 此环境变量仅在`TORCH_HCCL_ENABLE_MONITORING=1`时生效。
-> - **PyTorch社区：** 社区对应环境变量 `TORCH_NCCL_HEARTBEAT_TIMEOUT_SEC`，但社区默认值为480秒，`torch_npu`与`torch`存在差异。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCH_NCCL_HEARTBEAT_TIMEOUT_SEC`（环境变量）
+- **异同说明**：变量名称和默认值不同。PyTorch上游默认为480秒，TorchNPU默认为600秒。
 
 ## 配置示例
 

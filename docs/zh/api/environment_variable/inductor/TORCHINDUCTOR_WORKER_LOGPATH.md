@@ -11,7 +11,11 @@
 >
 > - 此环境变量在`INDUCTOR_ASCEND_DEBUG=1`或`config.debug`开启时，会被重定向到终端输出（便于实时观察编译日志）。
 > - 需确保目标路径可写。
-> - **PyTorch社区：** 社区对应环境变量`TORCHINDUCTOR_WORKER_LOGPATH`，行为一致，用于指定Inductor worker子进程的日志路径。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCHINDUCTOR_WORKER_LOGPATH`（环境变量）
+- **异同说明**：变量名称和行为一致，用于指定Inductor worker子进程的日志路径。
 
 ## 配置示例
 

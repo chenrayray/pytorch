@@ -10,9 +10,10 @@
 
 默认值：未设置（按hostname解析）。
 
-> [!NOTE]
->
-> **PyTorch社区：** `torch_npu`与`torch`对应环境变量同名，行为一致。
+## 与PyTorch上游的对比
+
+- **上游配置**：`TP_SOCKET_IFNAME`（环境变量）
+- **异同说明**：变量名称和行为一致。
 
 ## 配置示例
 

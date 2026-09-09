@@ -11,7 +11,11 @@
 >
 > - 此环境变量以逗号分隔实现名称，不支持空格。
 > - 添加`"CATLASS"`后，需同时配置`TORCHINDUCTOR_NPU_CATLASS_DIR`指定Catlass模板库路径。
-> - **PyTorch社区：** 社区对应环境变量`TORCHINDUCTOR_MAX_AUTOTUNE_GEMM_BACKENDS`，行为一致，默认值为`"ATEN,TRITON,CPP"`。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCHINDUCTOR_MAX_AUTOTUNE_GEMM_BACKENDS`（环境变量）
+- **异同说明**：变量名称和行为一致，默认值为`"ATEN,TRITON,CPP"`。
 
 ## 配置示例
 

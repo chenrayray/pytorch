@@ -11,7 +11,11 @@
 >
 > - 当`INDUCTOR_ASCEND_CHECK_ACCURACY`启用时，会自动启用FX图dump。
 > - dump文件路径由`TORCHINDUCTOR_CACHE_DIR`或`INDUCTOR_ASCEND_FX_GRAPH_CACHE`控制。
-> - **PyTorch社区：** 社区通过`torch._inductor.config.trace.enabled`和`torch._inductor.config.trace.log_url`控制FX图导出，无此环境变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`torch._inductor.config.trace.enabled`、`torch._inductor.config.trace.log_url`（相关配置项）
+- **异同说明**：PyTorch上游通过`torch._inductor.config.trace.enabled`和`torch._inductor.config.trace.log_url`控制FX图导出，无同名环境变量。TorchNPU通过此环境变量提供相关配置。
 
 ## 配置示例
 

@@ -14,7 +14,11 @@
 > - 此环境变量在`HCCLTraceBuffer`单例首次构造时读取并缓存，运行中修改不会生效。
 > - 此环境变量控制的是**记录阶段**是否采集栈，不等同于dump阶段是否输出栈。如果记录时未采集，dump时无法还原C++栈。
 > - 开启C++栈采集会略微增加记录阶段的性能开销。
-> - **PyTorch社区：** 社区对应环境变量为`TORCH_FR_CPP_STACK`（fallback `TORCH_NCCL_TRACE_CPP_STACK`），默认值同样为false。`torch_npu`与`torch`行为一致，但社区已使用`TORCH_FR_*`主名称。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCH_FR_CPP_STACK`（环境变量，兼容名称为`TORCH_NCCL_TRACE_CPP_STACK`）
+- **异同说明**：变量名称不同，行为一致，默认均关闭。PyTorch上游使用`TORCH_FR_*`作为主名称。
 
 ## 配置示例
 

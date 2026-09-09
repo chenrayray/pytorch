@@ -11,7 +11,11 @@
 >
 > - 仅对NPU wrapper代码生成（NPUPythonWrapperCodeGen）生效。
 > - 分组最小节点数由`PARALLEL_SCHEDULER_NODES_MIN`控制。
-> - 此功能为`torch_npu`特有。**PyTorch社区：** 社区无此环境变量。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：无直接对应的环境变量。
+- **异同说明**：此环境变量为TorchNPU特有。
 
 ## 配置示例
 

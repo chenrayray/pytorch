@@ -2,9 +2,14 @@
 
 ## 功能描述
 
-通过此环境变量可配置TorchNPU缓存分配器行为。此变量是与PyTorch社区统一命名的配置入口，在TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)使用相同的参数解析逻辑。
+通过此环境变量可配置TorchNPU缓存分配器行为。此变量在TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)使用相同的参数解析逻辑。
 
 默认未配置，使用分配器默认配置。参数说明、默认值及各产品的支持范围请参见[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`PYTORCH_ALLOC_CONF`（环境变量）
+- **异同说明**：变量名称一致。TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](PYTORCH_NPU_ALLOC_CONF.md)使用相同的参数解析逻辑，二者不能同时设置。参数支持范围以TorchNPU文档为准，不能直接套用PyTorch CUDA的全部参数。
 
 ## 配置示例
 

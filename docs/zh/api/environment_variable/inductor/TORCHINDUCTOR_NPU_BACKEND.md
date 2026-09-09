@@ -8,6 +8,11 @@
 - 配置为“dvm”：使用DVM模式。
 - 配置为“ascendc”：使用Ascend C模式。
 
+## 与PyTorch上游的对比
+
+- **上游配置**：`torch._inductor.config`（相关配置）
+- **异同说明**：PyTorch上游通过配置项控制后端行为，无同名环境变量。TorchNPU通过此变量选择NPU上的Inductor编译模式。
+
 ## 配置示例
 
 使用默认的Triton模式：
@@ -27,11 +32,6 @@ export TORCHINDUCTOR_NPU_BACKEND="dvm"
 ```bash
 export TORCHINDUCTOR_NPU_BACKEND="ascendc"
 ```
-
-> [!NOTE]
->
-> - 此环境变量为`torch_npu`特有，用于在NPU上选择Inductor编译模式。
-> - PyTorch社区通过`torch._inductor.config`配置后端行为，无此环境变量。
 
 ## 使用约束
 

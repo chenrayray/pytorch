@@ -13,7 +13,11 @@
 >
 > - 开启此功能需要`TORCH_HCCL_TRACE_BUFFER_SIZE > 0`，否则无事件可dump。
 > - 开启此功能后，建议同时开启`TORCH_HCCL_ENABLE_MONITORING`，以确保watchDog卡死时也能触发dump。
-> - **PyTorch社区：** 社区对应环境变量 `TORCH_FR_DUMP_ON_TIMEOUT`（fallback `TORCH_NCCL_DUMP_ON_TIMEOUT`），但社区当前PG默认true，`torch_npu`与`torch`存在差异。
+
+## 与PyTorch上游的对比
+
+- **上游配置**：`TORCH_FR_DUMP_ON_TIMEOUT`（环境变量，兼容名称为`TORCH_NCCL_DUMP_ON_TIMEOUT`）
+- **异同说明**：变量名称和默认值不同。PyTorch上游进程组默认开启，TorchNPU默认关闭。
 
 ## 配置示例
 
