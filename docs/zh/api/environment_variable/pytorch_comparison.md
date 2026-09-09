@@ -4,7 +4,7 @@
 
 PyTorch的配置名称、默认值和兼容名称可能随版本变化，使用时需结合配套PyTorch版本确认。
 
-## 同名环境变量（13项）
+## 同名环境变量
 
 | TorchNPU环境变量 | PyTorch对应配置 | 对比说明 |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ PyTorch的配置名称、默认值和兼容名称可能随版本变化，使用�
 | [TORCHINDUCTOR_WORKER_SUPPRESS_LOGGING](inductor/TORCHINDUCTOR_WORKER_SUPPRESS_LOGGING.md) | `TORCHINDUCTOR_WORKER_SUPPRESS_LOGGING`（环境变量） | 变量名称和行为一致，用于控制Inductor worker子进程的日志抑制。 |
 | [PYTORCH_ALLOC_CONF](memory_management/PYTORCH_ALLOC_CONF.md) | `PYTORCH_ALLOC_CONF`（环境变量） | 变量名称一致。TorchNPU中与[PYTORCH_NPU_ALLOC_CONF](memory_management/PYTORCH_NPU_ALLOC_CONF.md)使用相同的参数解析逻辑，二者不能同时设置。参数支持范围以TorchNPU文档为准，不能直接套用PyTorch CUDA的全部参数。 |
 
-## 异名或相关环境变量（17项）
+## 异名或相关环境变量
 
 | TorchNPU环境变量 | PyTorch对应配置 | 对比说明 |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ PyTorch的配置名称、默认值和兼容名称可能随版本变化，使用�
 | [TORCHINDUCTOR_NPU_CATLASS_DIR](inductor/TORCHINDUCTOR_NPU_CATLASS_DIR.md) | `TORCHINDUCTOR_CUTLASS_DIR`（环境变量） | 变量名称和模板库不同。PyTorch配置CUTLASS（CUDA Templates for Linear Algebra Subroutines）库路径，TorchNPU配置Catlass库路径。 |
 | [TORCHNPU_PRECOMPILE_THREADS](inductor/TORCHNPU_PRECOMPILE_THREADS.md) | `TORCHINDUCTOR_COMPILE_THREADS`（相关环境变量） | 控制对象不同。PyTorch变量控制编译并发度；TorchNPU在此基础上扩展预编译线程数控制。 |
 
-## 通过PyTorch配置项对照（8项）
+## 通过PyTorch配置项对照
 
 | TorchNPU环境变量 | PyTorch对应配置 | 对比说明 |
 | --- | --- | --- |
