@@ -489,7 +489,7 @@
 - <term>Atlas A3 训练系列产品</term>：支持
 - <term>Ascend 950DT</term>：支持
 
-**限制与说明**： `input_list`中的Tensor仅支持bf16，fp16，fp32，int8，int32
+**限制与说明**： `input_list`仅支持bf16，fp16，fp32，int8，int32
 
 </div>
 
@@ -523,7 +523,7 @@
 
 **限制与说明**：
 
-- `input_tensor_list`中的Tensor仅支持fp32
+- `input_tensor_list`仅支持fp32
 - 通过设置`torch_npu.npu.use_compatible_impl(True)`，`torch.distributed.all_to_all`切换为与原生实现保持一致，例如：
 
   ```python

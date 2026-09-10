@@ -5246,7 +5246,7 @@
 - <term>Atlas A3 训练系列产品</term>：支持
 - <term>Ascend 950DT</term>：支持
 
-**限制与说明**： `sequences`中的Tensor仅支持fp16，fp32
+**限制与说明**： `sequences`仅支持fp16，fp32
 
 </div>
 
