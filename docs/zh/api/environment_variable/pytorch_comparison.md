@@ -12,7 +12,7 @@ PyTorch的配置名称、默认值和兼容名称可能随版本变化，使用�
 | [TP_SOCKET_IFNAME](collective_communication/TP_SOCKET_IFNAME.md) | `TP_SOCKET_IFNAME`（环境变量） | 变量名称和行为一致。 |
 | [TORCH_CACHING_PRECOMPILE](inductor/TORCH_CACHING_PRECOMPILE.md) | `TORCH_CACHING_PRECOMPILE`（环境变量） | 变量名称和行为一致，用于开启Dynamo自动缓存预编译功能。 |
 | [TORCH_COMPILE_DEBUG](inductor/TORCH_COMPILE_DEBUG.md) | `TORCH_COMPILE_DEBUG`（环境变量） | 变量名称和行为一致，用于导出Inductor编译产物辅助调试。 |
-| [TORCH_LOGS](inductor/TORCH_LOGS.md) | `TORCH_LOGS`（环境变量） | 变量名称和行为一致，用于控制PyTorch各模块的日志输出。 |
+| [TORCH_LOGS](alarm_message_printing/TORCH_LOGS.md) | `TORCH_LOGS`（环境变量） | 变量名称和行为一致，用于控制PyTorch各模块的日志输出。 |
 | [TORCHINDUCTOR_CACHE_DIR](inductor/TORCHINDUCTOR_CACHE_DIR.md) | `TORCHINDUCTOR_CACHE_DIR`（环境变量） | 变量名称和行为一致，用于指定Inductor编译缓存目录。 |
 | [TORCHINDUCTOR_COMPILE_THREADS](inductor/TORCHINDUCTOR_COMPILE_THREADS.md) | `TORCHINDUCTOR_COMPILE_THREADS`（环境变量） | 变量名称和行为一致，默认值为`32`。 |
 | [TORCHINDUCTOR_MAX_AUTOTUNE](inductor/TORCHINDUCTOR_MAX_AUTOTUNE.md) | `TORCHINDUCTOR_MAX_AUTOTUNE`（环境变量） | 变量名称和行为一致。 |

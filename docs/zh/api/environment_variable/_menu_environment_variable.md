@@ -65,7 +65,7 @@
   - [DDP_SET_LAST_BUCKET_CAP](collective_communication/DDP_SET_LAST_BUCKET_CAP.md)
   - [TP_SOCKET_IFNAME](collective_communication/TP_SOCKET_IFNAME.md)
 - [日志与告警](alarm_message_printing/_menu_alarm_message_printing.md)
-  - [TORCH_LOGS](inductor/TORCH_LOGS.md)
+  - [TORCH_LOGS](alarm_message_printing/TORCH_LOGS.md)
   - [TORCH_NPU_WARNING_DISABLE](alarm_message_printing/TORCH_NPU_WARNING_DISABLE.md)
   - [TORCH_NPU_DISABLED_WARNING](alarm_message_printing/TORCH_NPU_DISABLED_WARNING.md)
   - [TORCH_NPU_COMPACT_ERROR_OUTPUT](alarm_message_printing/TORCH_NPU_COMPACT_ERROR_OUTPUT.md)

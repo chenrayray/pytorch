@@ -142,7 +142,7 @@
 
 | 环境变量名称 | 简介 |
 | --- | --- |
-|[TORCH_LOGS](inductor/TORCH_LOGS.md)|通过此环境变量可控制PyTorch各模块的日志输出级别，与PyTorch上游行为一致。|
+|[TORCH_LOGS](alarm_message_printing/TORCH_LOGS.md)|通过此环境变量可控制PyTorch各模块的日志输出级别，与PyTorch上游行为一致。|
 |[TORCH_NPU_WARNING_DISABLE](alarm_message_printing/TORCH_NPU_WARNING_DISABLE.md)|通过此环境变量可配置是否打印TorchNPU的告警信息。|
 |[TORCH_NPU_DISABLED_WARNING](alarm_message_printing/TORCH_NPU_DISABLED_WARNING.md)|该环境变量已废弃，建议使用TORCH_NPU_WARNING_DISABLE替代。用于配置是否打印TorchNPU的告警信息。|
 |[TORCH_NPU_COMPACT_ERROR_OUTPUT](alarm_message_printing/TORCH_NPU_COMPACT_ERROR_OUTPUT.md)|通过此环境变量可精简打印错误信息，开启后会将CANN内部调用栈、TorchNPU错误码等自定义报错信息转移到plog中，仅保留有效的错误说明，提高异常信息的可读性。|
