@@ -20,16 +20,16 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="version">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="rust">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-BSD--3--clause-8A2BE2" alt="license"></a>
   <a href="https://pypi.org/project/torch-npu/"><img src="https://img.shields.io/pypi/v/torch-npu?label=PyPI&color=blue" alt="pypi"></a>
   <img src="https://img.shields.io/badge/Platform-Ascend%20NPU-C31D20" alt="platform">
-  <a href="https://gitcode.com/Ascend/pytorch"><img src="https://img.shields.io/badge/Repo-blue?labelColor=white&logo=gitcode&logoColor=D71D3A" alt="license"></a>
-  <a href="https://github.com/Ascend/pytorch"><img src="https://img.shields.io/badge/Mirror%20Repo-blue?labelColor=white&logo=github&logoColor=black" alt="license"></a>
+  <a href="https://gitcode.com/Ascend/pytorch"><img src="https://img.shields.io/badge/Repo-blue?labelColor=white&logo=gitcode&logoColor=D71D3A" alt="GitCode repository"></a>
+  <a href="https://github.com/Ascend/pytorch"><img src="https://img.shields.io/badge/Mirror%20Repo-blue?labelColor=white&logo=github&logoColor=black" alt="GitHub mirror"></a>
   <img src="https://gitcode.com/Ascend/pytorch/star/badge.svg" alt="GitCode Star"/>
   <img src="https://gitcode.com/Ascend/pytorch/download/badge.svg" alt="download">
-  <img src="https://github.com/Ascend/pytorch/actions/workflows/pytorch_ci_trigger.yml/badge.svg" alt="ci">
+  <a href="https://github.com/Ascend/pytorch/actions/workflows/pytorch_ci_trigger_pr.yml"><img src="https://github.com/Ascend/pytorch/actions/workflows/pytorch_ci_trigger_pr.yml/badge.svg" alt="PyTorch Upstream CI"></a>
 </p>
 
 ---
@@ -58,12 +58,13 @@ TorchNPU fully inherits and reuses extensive mature capabilities from upstream P
 
 ## Latest News
 
+- 📢 [2026-09] TorchNPU 26.1.1 community release is available, fixing Profiler crashes on PyTorch 2.12 and later and installation/build errors with CANN 9.0.0 and earlier, and updating the matching `triton_ascend` version to 3.2.2. [🔗 Release notes](https://gitcode.com/Ascend/pytorch/releases/v26.1.1-pytorch2.12.0)
 - 📢 [2026-06-30] Advance notice on standardized naming conventions for Ascend for PyTorch community components. [🔗 Learn more](https://www.hiascend.com/productbulletins/detail/791)
 - 📢 [2026-04-30] TorchNPU 26.0.0 released, adding support for PyTorch 2.10.0, Python 3.13, P2P communication group dispatch, DTensor strategy extensions, and more. [🔗 Learn more](https://www.hiascend.com/productbulletins/detail/779)
 
 ## Supported PyTorch Versions
 
-This branch adapts to multiple PyTorch versions from a single source tree. The PyTorch versions it currently supports are declared in [version.txt](./version.txt), which is the single source of truth and is updated as new versions are adapted.
+This branch adapts to multiple PyTorch versions from a single source tree. The TorchNPU package versions supported by the build script are listed in [version.txt](./version.txt); each entry's base version maps to the matching PyTorch version. This list describes source builds on the current branch, and is updated as new versions are adapted.
 
 For the compatibility matrix of released packages (TorchNPU / PyTorch / CANN / Python), please refer to [Compatibility](./COMPATIBILITY.en.md).
 
@@ -71,31 +72,31 @@ For the compatibility matrix of released packages (TorchNPU / PyTorch / CANN / P
 
 ### From Binary
 
-Take installing TorchNPU 2.10.0.post2 as an example. Run the following commands for installation. For other versions, please refer to the community download page: [TorchNPU Download](https://www.hiascend.com/developer/software/ai-frameworks/pytorch/download).
+Take installing TorchNPU 2.12.0 as an example. Run the following commands for installation. For other versions, please refer to the community download page: [TorchNPU Download](https://www.hiascend.com/developer/software/ai-frameworks/pytorch/download).
 
 #### Install CANN
 
-Install CANN 9.0.0. For detailed steps, please refer to the [CANN Installation Guide](https://www.hiascend.com/cann/download).
+Install CANN 9.1.0 and the NPU driver and firmware matching your hardware. Use a compatible Python version from the [compatibility matrix](./COMPATIBILITY.en.md). For detailed steps, please refer to the [CANN Installation Guide](https://www.hiascend.com/cann/download).
 
 #### Install PyTorch
 
-Run the following command to install PyTorch 2.10.0:
+Run the following command to install PyTorch 2.12.0:
 
 ```bash
-pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cpu
 ```
 
 #### Install TorchNPU
 
-Run the following command to install TorchNPU 2.10.0.post2:
+Run the following command to install TorchNPU 2.12.0:
 
 ```bash
-pip install torch-npu==2.10.0.post2
+pip install torch-npu==2.12.0
 ```
 
 ### From Source
 
-For detailed steps on compiling TorchNPU, please refer to the [Source Installation Guide](./docs/zh/installation_guide/references/building_from_source.md).
+For detailed steps on compiling TorchNPU, please refer to the [Source Installation Guide (Chinese)](./docs/zh/installation_guide/references/building_from_source.md).
 
 ## Quick Start
 
@@ -103,7 +104,7 @@ For detailed steps on compiling TorchNPU, please refer to the [Source Installati
 
 ```shell
 # Default path, modify according to your actual installation location
-source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source /usr/local/Ascend/cann/set_env.sh
 ```
 
 ### Run Example
@@ -127,7 +128,7 @@ tensor([[-0.0515,  0.3664],
         [-0.1258, -0.5425]], device='npu:0')
 ```
 
-For complete model migration and training tutorials, please refer to the [Quick Start Guide](https://www.hiascend.com/document/detail/zh/Pytorch/latest/fastexperience/docs/en/quick_start/quick_start.md).
+For complete model migration and training tutorials, please refer to the [Quick Start Guide (Chinese)](./docs/zh/user_guide/quick_start.md).
 
 ## Community
 
@@ -135,10 +136,10 @@ The Ascend for PyTorch community consists of multiple Special Interest Groups (S
 
 |    SIG Name     | Description                                                                                                                                                                                                                                                                                        |                                                 Link                                                  |
 |:---------------:|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------:|
-|    Core SIG     | Focuses on the development of the PyTorch core adaptation layer on the Ascend NPU platform, responsible for the design, implementation, and maintenance of the `TorchNPU` extension library and its operator plugin `OpPlugin`.                                                                    |    [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/core)     |
-| Distributed SIG | Dedicated to building efficient, easy-to-use, and scalable parallel training capabilities based on the PyTorch distributed training framework (torch.distributed) on the Ascend NPU hardware foundation, delivering extreme performance for LLM, multimodal, and reinforcement learning scenarios. | [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/distributed) |
-| Graph Mode SIG  | Focuses on core technologies such as Dynamo, Inductor, and NPUGraph, aiming to bridge the gap between "ease of use" and "high performance" through automated graph capture and compilation optimization.                                                                                           | [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/graph-mode)  |
-|  Usability SIG  | Dedicated to improving the usability experience of Ascend for PyTorch, including documentation, tutorials, examples, and more.                                                                                                                                                                     |  [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/FrameworkPTAdapter/sigs/usability)  |
+|    Core SIG     | Focuses on the development of the PyTorch core adaptation layer on the Ascend NPU platform, responsible for the design, implementation, and maintenance of the `TorchNPU` extension library and its operator plugin `OpPlugin`.                                                                    |    [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/AscendForPyTorch/sigs/core)     |
+| Distributed SIG | Dedicated to building efficient, easy-to-use, and scalable parallel training capabilities based on the PyTorch distributed training framework (torch.distributed) on the Ascend NPU hardware foundation, delivering extreme performance for LLM, multimodal, and reinforcement learning scenarios. | [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/AscendForPyTorch/sigs/distributed) |
+| Graph Mode SIG  | Focuses on core technologies such as Dynamo, Inductor, and NPUGraph, aiming to bridge the gap between "ease of use" and "high performance" through automated graph capture and compilation optimization.                                                                                           | [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/AscendForPyTorch/sigs/graph-mode)  |
+|  Usability SIG  | Dedicated to improving the usability experience of Ascend for PyTorch, including documentation, tutorials, examples, and more.                                                                                                                                                                     |  [🔗 Learn more](https://gitcode.com/Ascend/community/tree/master/AscendForPyTorch/sigs/usability)  |
 
 Each SIG holds regular meetings, mailing lists, and contribution guides. Click the corresponding SIG links to view detailed contact information, goals, and participation guidelines. Everyone is welcome to contribute to the community. If you have any questions or suggestions, please submit [GitHub Issues](https://github.com/Ascend/pytorch/issues). We will reply as soon as possible. Thank you for your support.
 
