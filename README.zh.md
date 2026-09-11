@@ -131,10 +131,11 @@ tensor([[-0.0515,  0.3664],
 
 ## 社区交流
 
-Ascend for PyTorch 社区由项目技术委员会（Technical Committee，TC）统筹管理，负责技术方向与重大技术方案决策、SIG 治理及版本发布评审；下设多个 Special Interest Groups（SIGs），各 SIG 在 TC 的统筹下负责特定技术领域的开发、维护和社区协作。TC 介绍与成员信息请参见 [TC 组织说明](https://gitcode.com/Ascend/community/blob/master/AscendForPyTorch/README.md)，运作流程与决策机制请参见[《项目技术委员会（TC）治理章程》](https://gitcode.com/Ascend/community/blob/master/docs/tc-governance.md)。以下是当前所有 SIG 的列表，点击对应链接可查看详细说明。
+Ascend for PyTorch 社区由项目技术委员会（Technical Committee，TC）统筹管理，下设多个 Special Interest Groups（SIGs），各 SIG 负责特定技术领域的开发、维护和社区协作。以下是 TC 和当前各 SIG 的介绍，点击对应链接可查看详细说明。
 
-|      SIG名称      | 简要描述                                                                                                   |                                               链接                                                |
+|    TC / SIG名称   | 简要描述                                                                                                   |                                               链接                                                |
 |:---------------:|:-------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------:|
+|       TC        | 负责 Ascend for PyTorch 项目的技术方向与重大技术方案决策、SIG 治理及版本发布评审。 | [🔗 了解更多](https://gitcode.com/Ascend/community/blob/master/AscendForPyTorch/README.md) |
 |    Core SIG     | 聚焦于昇腾 NPU 平台上的 PyTorch 核心适配层开发，负责 `TorchNPU` 扩展库及其算子插件 `OpPlugin` 的设计、实现与维护。                           |    [🔗 了解更多](https://gitcode.com/Ascend/community/tree/master/AscendForPyTorch/sigs/core)     |
 | Distributed SIG | 致力于在昇腾 NPU 硬件底座上，围绕 PyTorch 分布式训练框架（torch.distributed）构建高效、易用、可扩展的并行训练能力，为大语言模型、多模态模型和强化学习等场景提供极致性能体验。 | [🔗 了解更多](https://gitcode.com/Ascend/community/tree/master/AscendForPyTorch/sigs/distributed) |
 | Graph Mode SIG  | 聚焦于 Dynamo、Inductor、NPUGraph等核心技术，旨在通过自动化的图捕捉与编译优化技术，弥合“易用性”与“高性能”之间的鸿沟。                               | [🔗 了解更多](https://gitcode.com/Ascend/community/tree/master/AscendForPyTorch/sigs/graph-mode)  |
