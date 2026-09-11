@@ -63,7 +63,7 @@ TorchNPU 充分继承和复用上游 PyTorch 的大量成熟功能，并在此�
 
 ## 支持版本
 
-当前分支以单一源码适配多个 PyTorch 版本，构建脚本支持的 TorchNPU 安装包版本清单声明在 [version.txt](./version.txt) 中，每个条目的基础版本号对应配套的 PyTorch 版本。该清单用于当前分支的源码构建，随版本适配同步更新。
+当前分支以单一源码适配多个 PyTorch 版本，所支持的 PyTorch 版本清单声明在 [version.txt](./version.txt) 中，该文件是版本支持的唯一来源，随版本适配同步更新。
 
 已发布软件包的版本配套关系（TorchNPU / PyTorch / CANN / Python）请参见[版本配套](./COMPATIBILITY.md)。
 
@@ -127,7 +127,7 @@ tensor([[-0.0515,  0.3664],
         [-0.1258, -0.5425]], device='npu:0')
 ```
 
-完整的模型迁移和训练教程，请参见 [快速入门](./docs/zh/user_guide/quick_start.md)。
+完整的模型迁移和训练教程，请参见 [快速入门](https://www.hiascend.com/document/detail/zh/Pytorch/latest/fastexperience/docs/zh/quick_start/quick_start.md)。
 
 ## 社区交流
 

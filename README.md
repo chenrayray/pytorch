@@ -63,7 +63,7 @@ TorchNPU fully inherits and reuses extensive mature capabilities from upstream P
 
 ## Supported PyTorch Versions
 
-This branch adapts to multiple PyTorch versions from a single source tree. The TorchNPU package versions supported by the build script are listed in [version.txt](./version.txt); each entry's base version maps to the matching PyTorch version. This list describes source builds on the current branch, and is updated as new versions are adapted.
+This branch adapts to multiple PyTorch versions from a single source tree. The PyTorch versions it currently supports are declared in [version.txt](./version.txt), which is the single source of truth and is updated as new versions are adapted.
 
 For the compatibility matrix of released packages (TorchNPU / PyTorch / CANN / Python), please refer to [Compatibility](./COMPATIBILITY.en.md).
 
@@ -95,7 +95,7 @@ pip install torch-npu==2.12.0
 
 ### From Source
 
-For detailed steps on compiling TorchNPU, please refer to the [Source Installation Guide (Chinese)](./docs/zh/installation_guide/building_from_source.md).
+For detailed steps on compiling TorchNPU, please refer to the [Source Installation Guide](./docs/zh/installation_guide/building_from_source.md).
 
 ## Quick Start
 
@@ -127,7 +127,7 @@ tensor([[-0.0515,  0.3664],
         [-0.1258, -0.5425]], device='npu:0')
 ```
 
-For complete model migration and training tutorials, please refer to the [Quick Start Guide (Chinese)](./docs/zh/user_guide/quick_start.md).
+For complete model migration and training tutorials, please refer to the [Quick Start Guide](https://www.hiascend.com/document/detail/zh/Pytorch/latest/fastexperience/docs/en/quick_start/quick_start.md).
 
 ## Community
 
