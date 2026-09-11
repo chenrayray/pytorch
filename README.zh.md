@@ -131,6 +131,8 @@ tensor([[-0.0515,  0.3664],
 
 ## 社区交流
 
+Ascend for PyTorch 社区由项目技术委员会（Technical Committee，TC）统筹管理，负责技术方向与重大技术方案决策、SIG 治理及版本发布评审。TC 介绍与成员信息请参见 [TC 组织说明](https://gitcode.com/Ascend/community/blob/master/AscendForPyTorch/README.md)，运作流程与决策机制请参见[《项目技术委员会（TC）治理章程》](https://gitcode.com/Ascend/community/blob/master/docs/tc-governance.md)。
+
 Ascend for PyTorch 社区由多个 Special Interest Groups（SIGs）组成，每个 SIG 负责特定技术领域的开发、维护和社区协作。以下是当前所有 SIG 的列表，点击对应链接可查看详细说明。
 
 |      SIG名称      | 简要描述                                                                                                   |                                               链接                                                |

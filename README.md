@@ -131,6 +131,8 @@ For complete model migration and training tutorials, please refer to the [Quick 
 
 ## Community
 
+The Ascend for PyTorch community is coordinated by the Technical Committee (TC), which oversees technical direction and major technical decisions, SIG governance, and release reviews. See the [TC overview and members](https://gitcode.com/Ascend/community/blob/master/AscendForPyTorch/README.md) and [TC Governance Charter (Chinese)](https://gitcode.com/Ascend/community/blob/master/docs/tc-governance.md) for details.
+
 The Ascend for PyTorch community consists of multiple Special Interest Groups (SIGs), each responsible for development, maintenance, and community collaboration in specific technical areas. Below is a list of all current SIGs. Click the corresponding links for detailed descriptions.
 
 |    SIG Name     | Description                                                                                                                                                                                                                                                                                        |                                                 Link                                                  |
