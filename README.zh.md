@@ -58,7 +58,6 @@ TorchNPU 充分继承和复用上游 PyTorch 的大量成熟功能，并在此�
 
 ## 最新动态
 
-- 📢 [2026-09] TorchNPU 26.1.1 社区发行版发布，修复 PyTorch 2.12 及以上版本的 Profiler 崩溃问题，以及搭配 CANN 9.0.0 及之前版本时的安装编译错误，配套 `triton_ascend` 更新为 3.2.2。[🔗 发行说明](https://gitcode.com/Ascend/pytorch/releases/v26.1.1-pytorch2.12.0)
 - 📢 [2026-06-30] Ascend for PyTorch 社区相关组件名称规范统一预告。[🔗 了解更多](https://www.hiascend.com/productbulletins/detail/791)
 - 📢 [2026-04-30] TorchNPU 26.0.0 版本发布，新增支持 PyTorch 2.10.0，支持Python3.13， 新增P2P通信支持group下发、DTensor策略扩展等特性。[🔗 了解更多](https://www.hiascend.com/productbulletins/detail/779)
 

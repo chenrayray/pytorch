@@ -58,7 +58,6 @@ TorchNPU fully inherits and reuses extensive mature capabilities from upstream P
 
 ## Latest News
 
-- 📢 [2026-09] TorchNPU 26.1.1 community release is available, fixing Profiler crashes on PyTorch 2.12 and later and installation/build errors with CANN 9.0.0 and earlier, and updating the matching `triton_ascend` version to 3.2.2. [🔗 Release notes](https://gitcode.com/Ascend/pytorch/releases/v26.1.1-pytorch2.12.0)
 - 📢 [2026-06-30] Advance notice on standardized naming conventions for Ascend for PyTorch community components. [🔗 Learn more](https://www.hiascend.com/productbulletins/detail/791)
 - 📢 [2026-04-30] TorchNPU 26.0.0 released, adding support for PyTorch 2.10.0, Python 3.13, P2P communication group dispatch, DTensor strategy extensions, and more. [🔗 Learn more](https://www.hiascend.com/productbulletins/detail/779)
 
