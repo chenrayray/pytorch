@@ -1158,7 +1158,7 @@
 - <term>Atlas A3 训练系列产品</term>：支持
 - <term>Ascend 950DT</term>：不支持
 
-**限制与说明**： `input1`仅支持bf16，fp16，fp32
+**限制与说明**： `input1`、`input2`、`weight`、`bias`仅支持bf16，fp16，fp32
 
 </div>
 
@@ -1296,7 +1296,7 @@
 - <term>Atlas A3 训练系列产品</term>：支持
 - <term>Ascend 950DT</term>：支持
 
-**限制与说明**：`x1`仅支持fp16，fp32
+**限制与说明**：`x1`、`x2`仅支持fp16，fp32
 
 </div>
 
@@ -1482,7 +1482,7 @@
 - <term>Atlas A3 训练系列产品</term>：支持
 - <term>Ascend 950DT</term>：支持
 
-**限制与说明**： `input1`仅支持bf16，fp16，fp32
+**限制与说明**： `input1`、`input2`、`target`仅支持bf16，fp16，fp32
 
 </div>
 
