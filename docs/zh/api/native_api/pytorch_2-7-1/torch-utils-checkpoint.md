@@ -103,7 +103,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.checkpoint.set_device_states](https://pytorch.org/docs/2.7/checkpoint.html#torch.utils.checkpoint.set_device_states)
+**原生源码**：[torch.utils.checkpoint.set_device_states](https://github.com/pytorch/pytorch/blob/v2.7.1/torch/utils/checkpoint.py#L185)
 
 **产品支持情况**：
 

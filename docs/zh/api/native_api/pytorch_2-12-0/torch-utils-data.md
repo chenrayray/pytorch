@@ -24,7 +24,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.IterDataPipe](https://pytorch.org/docs/2.12/data.html#torch.utils.data.IterDataPipe)
+**原生源码**：[torch.utils.data.IterDataPipe](https://github.com/pytorch/pytorch/blob/v2.12.0/torch/utils/data/datapipes/datapipe.py#L55)
 
 **产品支持情况**：
 
@@ -38,7 +38,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.MapDataPipe](https://pytorch.org/docs/2.12/data.html#torch.utils.data.MapDataPipe)
+**原生源码**：[torch.utils.data.MapDataPipe](https://github.com/pytorch/pytorch/blob/v2.12.0/torch/utils/data/datapipes/datapipe.py#L249)
 
 **产品支持情况**：
 
@@ -52,7 +52,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.graph_settings.apply_sharding](https://pytorch.org/docs/2.12/data.html#torch.utils.data.graph_settings.apply_sharding)
+**原生源码**：[torch.utils.data.graph_settings.apply_sharding](https://github.com/pytorch/pytorch/blob/v2.12.0/torch/utils/data/graph_settings.py#L48)
 
 **产品支持情况**：
 
@@ -66,7 +66,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.graph_settings.get_all_graph_pipes](https://pytorch.org/docs/2.12/data.html#torch.utils.data.graph_settings.get_all_graph_pipes)
+**原生源码**：[torch.utils.data.graph_settings.get_all_graph_pipes](https://github.com/pytorch/pytorch/blob/v2.12.0/torch/utils/data/graph_settings.py#L24)
 
 **产品支持情况**：
 

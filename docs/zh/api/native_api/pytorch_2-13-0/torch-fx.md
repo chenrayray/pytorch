@@ -784,7 +784,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.graph.map_arg](https://pytorch.org/docs/2.13/fx.html#torch.fx.graph.map_arg)
+**原生文档**：[torch.fx.graph.map_arg](https://docs.pytorch.org/docs/2.13/generated/torch.fx.node.map_arg.html#torch.fx.node.map_arg)
 
 **产品支持情况**：
 
@@ -1374,7 +1374,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.node._type_repr](https://pytorch.org/docs/2.13/fx.html#torch.fx.node._type_repr)
+**原生源码**：[torch.fx.node._type_repr](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/fx/node.py#L154)
 
 **产品支持情况**：
 

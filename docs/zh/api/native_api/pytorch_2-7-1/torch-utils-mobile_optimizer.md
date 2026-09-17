@@ -18,7 +18,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.mobile_optimizer.optimize_for_mobile](https://pytorch.org/docs/2.7/mobile_optimizer.html#torch.utils.mobile_optimizer.optimize_for_mobile)
+**原生源码**：[torch.utils.mobile_optimizer.optimize_for_mobile](https://github.com/pytorch/pytorch/blob/v2.7.1/torch/utils/mobile_optimizer.py#L15)
 
 **产品支持情况**：
 
