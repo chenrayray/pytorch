@@ -12,41 +12,12 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [Creating TorchScript Code](#creating-torchscript-code)
-- [Appendix](#appendix)
 
 </div>
 
 <div style="display:none;">
 
 ## &#8203;torch.jit
-
-</div>
-
-### torch.jit.is_scripting
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.jit.is_scripting](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/_jit_internal.py#L106)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
-
-</div>
-
-### torch.jit.is_tracing
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.jit.is_tracing](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/jit/_trace.py#L1226)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
 
 </div>
 
@@ -1283,21 +1254,5 @@
 - <term>Ascend 950DT</term>：不支持
 
 **限制与说明**：`input`仅支持fp32
-
-</div>
-
-## Appendix
-
-### torch.jit.export
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.jit.export](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/_jit_internal.py#L673)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
 
 </div>

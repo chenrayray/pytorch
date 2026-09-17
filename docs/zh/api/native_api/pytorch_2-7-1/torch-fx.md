@@ -1356,7 +1356,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.fx.graph.map_arg](https://github.com/pytorch/pytorch/blob/v2.7.1/torch/fx/node.py#L854)
+**原生源码**：[torch.fx.graph.map_arg](https://github.com/pytorch/pytorch/blob/v2.7.1/torch/fx/graph.py#L22)
 
 **产品支持情况**：
 

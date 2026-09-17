@@ -80,7 +80,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.utils.data.random_split](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/utils/data/dataset.py#L449)
+**原生文档**：[torch.utils.data.random_split](https://docs.pytorch.org/docs/2.13/data.html#torch.utils.data.dataset.random_split)
 
 **产品支持情况**：
 

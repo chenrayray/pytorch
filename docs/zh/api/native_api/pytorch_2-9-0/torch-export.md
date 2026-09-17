@@ -40,7 +40,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.export.ExportBackwardSignature](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/export/graph_signature.py#L157)
+**原生文档**：[torch.export.ExportBackwardSignature](https://docs.pytorch.org/docs/2.9/export/api_reference.html#torch.export.graph_signature.ExportBackwardSignature)
 
 **产品支持情况**：
 
@@ -54,7 +54,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.export.ModuleCallEntry](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/export/exported_program.py#L115)
+**原生文档**：[torch.export.ModuleCallEntry](https://docs.pytorch.org/docs/2.9/export/api_reference.html#torch.export.exported_program.ModuleCallEntry)
 
 **产品支持情况**：
 
@@ -138,7 +138,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.export.ExportGraphSignature](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/export/graph_signature.py#L164)
+**原生文档**：[torch.export.ExportGraphSignature](https://docs.pytorch.org/docs/2.9/export/api_reference.html#torch.export.graph_signature.ExportGraphSignature)
 
 **产品支持情况**：
 
@@ -152,7 +152,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.export.ModuleCallSignature](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/export/exported_program.py#L98)
+**原生文档**：[torch.export.ModuleCallSignature](https://docs.pytorch.org/docs/2.9/export/api_reference.html#torch.export.exported_program.ModuleCallSignature)
 
 **产品支持情况**：
 

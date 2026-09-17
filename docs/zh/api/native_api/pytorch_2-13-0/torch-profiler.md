@@ -230,7 +230,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.profiler.schedule](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/profiler/profiler.py#L667)
+**原生文档**：[torch.profiler.schedule](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profiler.schedule)
 
 **NPU 形式名称**：torch_npu.profiler.schedule
 
@@ -246,7 +246,7 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.profiler.tensorboard_trace_handler](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/profiler/profiler.py#L737)
+**原生文档**：[torch.profiler.tensorboard_trace_handler](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profiler.tensorboard_trace_handler)
 
 **NPU 形式名称**：torch_npu.profiler.tensorboard_trace_handler
 
