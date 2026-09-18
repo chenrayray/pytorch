@@ -780,24 +780,6 @@
 
 </div>
 
-### torch.fx.graph.map_arg
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.fx.graph.map_arg](https://docs.pytorch.org/docs/2.13/fx.html#the-interpreter-pattern)
-
-**说明**：链接指向官方文档中的使用示例。
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
-
-**限制与说明**： `input`仅支持fp32
-
-</div>
-
 ### <code><i>class</i></code> torch.fx.Node
 
 <div style="margin-left: 2em">
