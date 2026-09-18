@@ -784,7 +784,9 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.fx.graph.map_arg](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/fx/graph.py#L26)
+**原生文档**：[torch.fx.graph.map_arg](https://docs.pytorch.org/docs/2.13/fx.html#the-interpreter-pattern)
+
+**说明**：链接指向官方文档中的使用示例。
 
 **产品支持情况**：
 
@@ -1361,20 +1363,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.fx.replace_pattern](https://pytorch.org/docs/2.13/fx.html#torch.fx.replace_pattern)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
-
-</div>
-
-### torch.fx.node._type_repr
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.fx.node._type_repr](https://github.com/pytorch/pytorch/blob/v2.13.0/torch/fx/node.py#L154)
 
 **产品支持情况**：
 

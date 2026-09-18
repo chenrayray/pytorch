@@ -98,17 +98,3 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
-
-### torch.utils.checkpoint.set_device_states
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.utils.checkpoint.set_device_states](https://github.com/pytorch/pytorch/blob/v2.10.0/torch/utils/checkpoint.py#L189)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：支持
-
-</div>

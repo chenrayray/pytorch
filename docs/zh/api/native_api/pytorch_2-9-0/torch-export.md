@@ -22,20 +22,6 @@
 
 ## API Reference
 
-### <code><i>class</i></code> torch.export.Constraint
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.export.Constraint](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/export/dynamic_shapes.py#L489)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：不支持
-- <term>Atlas A3 训练系列产品</term>：不支持
-- <term>Ascend 950DT</term>：不支持
-
-</div>
-
 ### <code><i>class</i></code> torch.export.ExportBackwardSignature
 
 <div style="margin-left: 2em">

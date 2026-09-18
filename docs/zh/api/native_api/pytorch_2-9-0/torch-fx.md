@@ -1356,7 +1356,9 @@
 
 <div style="margin-left: 2em">
 
-**原生源码**：[torch.fx.graph.map_arg](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/fx/graph.py#L22)
+**原生文档**：[torch.fx.graph.map_arg](https://docs.pytorch.org/docs/2.9/fx.html#the-interpreter-pattern)
+
+**说明**：链接指向官方文档中的使用示例。
 
 **产品支持情况**：
 
@@ -1365,47 +1367,5 @@
 - <term>Ascend 950DT</term>：不支持
 
 **限制与说明**： `input`仅支持fp32
-
-</div>
-
-### torch.fx.node._type_repr
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.fx.node._type_repr](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/fx/node.py#L129)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
-
-</div>
-
-### torch.fx.node.map_arg
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.fx.node.map_arg](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/fx/node.py#L925)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
-
-</div>
-
-### torch.fx.node.map_aggregate
-
-<div style="margin-left: 2em">
-
-**原生源码**：[torch.fx.node.map_aggregate](https://github.com/pytorch/pytorch/blob/v2.9.0/torch/fx/node.py#L937)
-
-**产品支持情况**：
-
-- <term>Atlas A2 训练系列产品</term>：支持
-- <term>Atlas A3 训练系列产品</term>：支持
-- <term>Ascend 950DT</term>：不支持
 
 </div>
