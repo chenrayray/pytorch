@@ -5,25 +5,13 @@
 
 # 使用方法
 
-## 1 飞行记录器开启方法
-
-按照如下方法设置环境变量开启飞行记录器
-
-```shell
-export TORCH_HCCL_ENABLE_MONITORING=1 #用于检测是否开启卡住问题检测
-export TORCH_HCCL_DUMP_ON_TIMEOUT=1 # 用于控制是否保存诊断信息
-export TORCH_HCCL_TRACE_BUFFER_SIZE=1 # 用于控制保存的集合通信状态数量
-export TORCH_HCCL_HEARTBEAT_TIMEOUT_SEC=20 # 用于控制心跳超时时间，即训练业务多久未下发集合通信算子时需要判定为卡住，默认10分钟，单位s。（需要小于HCCL_EXEC_TIMEOUT，避免集合通信先报超时错误）
-export TORCH_HCCL_DEBUG_INFO_TEMP_FILE=/tmp/  #保存诊断信息的文件路径
-```
-
-## 2 工具使用方法
+## 1 工具使用方法
 
 ```shell
 python fr_trace.py <trace_dir> [options]
 ```
 
-## 3 入参说明
+## 2 入参说明
 
 | 参数名 | 含义 | 使用限制 |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 This environment variable is used to configure the log printing function of new TorchNPU modules, providing you with precise debugging and locating capabilities in debugging scenarios.
 
-The new TorchNPU modules do not support configuration through the native `TORCH_LOGS`. To set the log information of the new modules, you need to use `TORCH_NPU_LOGS`. The list of new modules is as follows:
+To set the log information of the new modules, you need to use `TORCH_NPU_LOGS`. The list of new modules is as follows:
 
 | Field Name | Corresponding Module | Function Description |
 | --- | ---- | --- |

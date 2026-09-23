@@ -69,7 +69,7 @@ torch.compile(model, *, fullgraph=False, dynamic=None, backend="inductor",
 | [非严格追踪编程模型](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/compile/programming_model.non_strict_tracing_model.html) | 介绍非严格追踪的工作机制，说明纯函数约束、数据指针操作限制及常量特化行为，结合示例分析追踪结果与原函数不一致的原因。 |
 | [处理重编译](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/compile/programming_model.recompilation.html) | 介绍重编译原因的定位方法，以及通过动态形状优化、标量张量化、模块整数属性配置和缓存限制调整等优化策略，帮助减少重编译开销。 |
 | [降低Guard开销](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/compile/programming_model.reducing_guard_overhead.html) | 分析Guard校验与计算图执行前的字节码开销，给出优化方法，并说明Guard过滤和跳过校验的适用条件与正确性风险。 |
-| [tlparse / TORCH_TRACE](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/compile/programming_model.observability.html) | 讲解TORCH_TRACE日志采集、tlparse编译报告解析及TORCH_LOGS日志配置方法，帮助定位图中断、Guard校验与重编译等问题。 |
+| [tlparse / TORCH_TRACE](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/compile/programming_model.observability.html) | 讲解TORCH_TRACE日志采集、tlparse编译报告解析，帮助定位图中断、Guard校验与重编译等问题。 |
 | [报告问题](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/compile/programming_model.reporting_issues.html) | 梳理编译问题的定位与反馈流程，涵盖后端对比、版本二分排查及独立复现示例构建，帮助整理便于分析的问题报告。 |
 | [PyTorch 2.0 NNModule支持](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/torch.compiler_nn_module.html) | 说明torch.compile对nn.Module的特殊处理机制，重点列出前向、反向及state_dict相关Hook的支持情况、使用限制与变更检测配置。 |
 | [torch.compile的Autograd语义差异](https://docs.pytorch.org/docs/2.14/user_guide/torch_compiler/torch.compiler_backward.html) | 介绍编译模式与动态图模式下的Autograd语义差异，重点介绍反向传播中的autocast假设及backward_pass_autocast的配置方法。 |
