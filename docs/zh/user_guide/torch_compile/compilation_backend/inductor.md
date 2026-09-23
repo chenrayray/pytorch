@@ -255,7 +255,7 @@ print(codes[0])
 
 #### 输出Ascend C融合算子
 
-Ascend C编译后会在内部生成融合算子代码，通过`codes[0]`可以进行查看，以下示例省略了布局检查相关代码：
+Ascend C编译后会在内部生成融合算子代码，通过`codes[0]`可以进行查看：
 
 ```python
 def call(self, args):
@@ -270,7 +270,12 @@ def call(self, args):
     #   %mul : Tensor "f32[3][1]npu:0"[num_users=1] = call_function[target=torch.ops.aten.mul.Tensor](args = (%arg0_1, %arg1_1), kwargs = {})
     #   return %mul
     buf0 = empty_strided((3, ), (1, ), device='npu', dtype=torch.float32)
-    # 此处省略布局检查相关代码
+    from torch_npu._inductor.ascendc.common.fused_layout_check import check_fused_layout
+    _enable_layout_check = os.getenv("TORCH_COMPILE_DEBUG", "0") == "1" or os.getenv("TORCHINDUCTOR_NPU_EXT_LAYOUT_CHECK", "0") == "1"
+    if _enable_layout_check:
+        kernel_name='autofused_mul_da488cd9dfe43526f023de214ab2ff6a'
+        check_fused_layout(kernel_name, 'arg0_1', arg0_1, (3,), (1,), torch.float32, 'npu')
+        check_fused_layout(kernel_name, 'arg1_1', arg1_1, (3,), (1,), torch.float32, 'npu')
     autofused_mul_da488cd9dfe43526f023de214ab2ff6a(arg0_1, arg1_1, buf0)
     del arg0_1
     del arg1_1

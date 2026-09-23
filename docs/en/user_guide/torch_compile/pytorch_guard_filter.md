@@ -222,6 +222,14 @@ compiled = torch.compile(
       compiled(x)  # Throws an exception if recompilation occurs
   ```
 
+- View guard logs
+
+  Enable guard logs via environment variables to identify the guard types that trigger recompilation:
+
+  ```bash
+  TORCH_LOGS=guards,recompiles python your_script.py
+  ```
+
 - Verify output correctness
 
   After filtering guards, always verify that the compiled output matches the eager mode:

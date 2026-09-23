@@ -222,6 +222,14 @@ compiled = torch.compile(
       compiled(x)  # 如果重编译会抛出异常
   ```
 
+- 查看guard日志
+
+  通过环境变量开启guard日志，定位触发重编译的guard类型：
+
+  ```bash
+  TORCH_LOGS=guards,recompiles python your_script.py
+  ```
+
 - 验证输出正确性
 
   过滤guard后务必验证编译输出与eager模式一致：
