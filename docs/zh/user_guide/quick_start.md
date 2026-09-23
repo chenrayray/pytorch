@@ -10,7 +10,7 @@
 
 - NPU驱动固件和CANN：参见《[CANN 软件安装](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/910/softwareinst/instg/instg_0000.html?OS=openEuler&InstallType=netyum)》，并按指南加载环境变量。
 - PyTorch框架和TorchNPU插件：参见[源码编译](../installation_guide/building_from_source.md)。
-- 配套版本的torchvision：参见[安装torchvision](https://pytorch.org/get-started/locally/)。
+- torchvision：请安装与PyTorch版本配套的CPU版本，参见[安装torchvision](https://pytorch.org/get-started/locally/)。
 
 ## 数据准备
 
