@@ -11,6 +11,9 @@
 
 | API名称                                               |
 |-----------------------------------------------------|
+| Tensor.abs                                          |
+| Tensor.add                                          |
+| Tensor.addmm                                        |
 | Tensor.all                                          |
 | Tensor.any                                          |
 | Tensor.argmax                                       |
@@ -151,6 +154,7 @@
 | torch.nn.functional.silu                            |
 | torch.nn.functional.softmax                         |
 | torch.nn.GELU                                       |
+| torch.no\_grad                                      |
 | torch.normal                                        |
 | torch.pow                                           |
 | torch.reciprocal                                    |
