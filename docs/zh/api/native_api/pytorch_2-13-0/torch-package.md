@@ -609,10 +609,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id88 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id88 -->
 <!-- npu="A3" id89 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id89 -->
 <!-- npu="950" id90 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -729,10 +729,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id106 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id106 -->
 <!-- npu="A3" id107 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id107 -->
 <!-- npu="950" id108 -->
 - <term>Ascend 950DT系列产品</term>：不支持
