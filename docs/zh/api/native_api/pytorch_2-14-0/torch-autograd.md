@@ -239,10 +239,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id28 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id28 -->
 <!-- npu="A3" id29 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id29 -->
 <!-- npu="950" id30 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -259,10 +259,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id31 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id31 -->
 <!-- npu="A3" id32 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id32 -->
 <!-- npu="950" id33 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -279,10 +279,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id34 -->
 <!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id35 -->
 <!-- npu="950" id36 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -299,10 +299,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id37 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id37 -->
 <!-- npu="A3" id38 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id38 -->
 <!-- npu="950" id39 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -319,10 +319,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id40 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id40 -->
 <!-- npu="A3" id41 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id41 -->
 <!-- npu="950" id42 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -765,10 +765,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id103 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id103 -->
 <!-- npu="A3" id104 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id104 -->
 <!-- npu="950" id105 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -785,10 +785,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id106 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id106 -->
 <!-- npu="A3" id107 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id107 -->
 <!-- npu="950" id108 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -803,10 +803,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id109 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id109 -->
 <!-- npu="A3" id110 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id110 -->
 <!-- npu="950" id111 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -823,10 +823,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id112 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id112 -->
 <!-- npu="A3" id113 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id113 -->
 <!-- npu="950" id114 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -843,10 +843,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id115 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id115 -->
 <!-- npu="A3" id116 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id116 -->
 <!-- npu="950" id117 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -976,10 +976,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id133 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id133 -->
 <!-- npu="A3" id134 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id134 -->
 <!-- npu="950" id135 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -996,10 +996,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id136 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id136 -->
 <!-- npu="A3" id137 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id137 -->
 <!-- npu="950" id138 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -1016,10 +1016,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id139 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id139 -->
 <!-- npu="A3" id140 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id140 -->
 <!-- npu="950" id141 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -1036,10 +1036,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id142 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id142 -->
 <!-- npu="A3" id143 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id143 -->
 <!-- npu="950" id144 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1056,10 +1056,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id145 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id145 -->
 <!-- npu="A3" id146 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id146 -->
 <!-- npu="950" id147 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1074,10 +1074,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id148 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id148 -->
 <!-- npu="A3" id149 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id149 -->
 <!-- npu="950" id150 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1094,10 +1094,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id151 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id151 -->
 <!-- npu="A3" id152 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id152 -->
 <!-- npu="950" id153 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1116,10 +1116,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id196 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id196 -->
 <!-- npu="A3" id197 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id197 -->
 <!-- npu="950" id198 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1134,10 +1134,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id199 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id199 -->
 <!-- npu="A3" id200 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id200 -->
 <!-- npu="950" id201 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1160,10 +1160,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id154 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id154 -->
 <!-- npu="A3" id155 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id155 -->
 <!-- npu="950" id156 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1180,10 +1180,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id202 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id202 -->
 <!-- npu="A3" id203 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id203 -->
 <!-- npu="950" id204 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1200,10 +1200,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id205 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id205 -->
 <!-- npu="A3" id206 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id206 -->
 <!-- npu="950" id207 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1220,10 +1220,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id208 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id208 -->
 <!-- npu="A3" id209 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id209 -->
 <!-- npu="950" id210 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1240,10 +1240,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id211 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id211 -->
 <!-- npu="A3" id212 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id212 -->
 <!-- npu="950" id213 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -1304,10 +1304,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id163 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id163 -->
 <!-- npu="A3" id164 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id164 -->
 <!-- npu="950" id165 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -1330,10 +1330,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id166 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id166 -->
 <!-- npu="A3" id167 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id167 -->
 <!-- npu="950" id168 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -1350,10 +1350,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id169 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id169 -->
 <!-- npu="A3" id170 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id170 -->
 <!-- npu="950" id171 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -1370,10 +1370,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id172 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id172 -->
 <!-- npu="A3" id173 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id173 -->
 <!-- npu="950" id174 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -1390,10 +1390,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id175 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id175 -->
 <!-- npu="A3" id176 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id176 -->
 <!-- npu="950" id177 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -1410,10 +1410,10 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **产品支持情况**：
 
 <!-- npu="910b" id178 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id178 -->
 <!-- npu="A3" id179 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id179 -->
 <!-- npu="950" id180 -->
 - <term>Ascend 950DT系列产品</term>：不支持
