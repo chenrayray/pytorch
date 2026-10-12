@@ -194,8 +194,8 @@
 | torch\_npu.npu\_grouped\_matmul                     |
 | torch.\_foreach\_copy\_                             |
 
-星号说明：
+特殊说明：
 
-- \* `torch.device`：Atlas A2、Atlas A3训练系列产品在PyTorch 2.7.1版本中不支持入图。
-- \* `torch.nn.functional.cross_entropy`：Atlas A2、Atlas A3训练系列产品在PyTorch 2.7.1版本中不支持入图。
-- \* `torch.nn.functional.scaled_dot_product_attention`：Ascend 950DT系列产品在PyTorch 2.7.1、2.9.0、2.10.0、2.11.0、2.12.0、2.13.0、2.14.0版本中不支持入图。
+- \* `torch.device`：该API在Atlas A2、Atlas A3训练系列产品和PyTorch 2.7.1版本中不支持入图。
+- \* `torch.nn.functional.cross_entropy`：该API在Atlas A2、Atlas A3训练系列产品和PyTorch 2.7.1版本中不支持入图。
+- \* `torch.nn.functional.scaled_dot_product_attention`：该API在Ascend 950DT系列产品和PyTorch 2.7.1、2.9.0、2.10.0、2.11.0、2.12.0、2.13.0、2.14.0版本中不支持入图。
