@@ -100,7 +100,6 @@ python3 -c "from torchvision.datasets import MNIST; MNIST(root='mnist', train=Tr
     # 保存模型检查点
     torch.save({
                    'epoch': epochs,
-                   'arch': CNN,
                    'state_dict': model.state_dict(),
                    'optimizer' : optimizer.state_dict(),
                 },'checkpoint.pth.tar')
@@ -188,6 +187,33 @@ python3 -c "from torchvision.datasets import MNIST; MNIST(root='mnist', train=Tr
     本次训练正常结束、输出保存完成提示，并在当前工作目录生成或更新`checkpoint.pth.tar`，说明本例的迁移训练流程已跑通。该文件包含模型参数、优化器状态和训练轮数等信息；请结合本次运行的日志和文件修改时间判断，避免将旧文件误认为本次结果。模型识别效果还需通过独立测试集评估，本例未包含评估步骤。
 
     ![训练生成的检查点文件](../figures/illustration.png)
+
+## 加载模型检查点
+
+检查点只保存模型参数、优化器状态和训练轮数，不保存`CNN`类对象。PyTorch 2.6及以上版本在未传入`pickle_module`时，`torch.load`默认使用`weights_only=True`，无法直接加载未加入白名单的自定义类。保存类对象还会使加载依赖保存时的模块路径，例如`__main__.CNN`，导致其他脚本无法找到该类。
+
+在`train.py`所在目录新建`model.py`，将步骤1中的完整`CNN`类定义复制到该文件，并在文件顶部添加`import torch.nn as nn`。新建`load_checkpoint.py`，写入以下代码，即可在独立进程中加载本例新保存的检查点：
+
+```python
+import torch
+from model import CNN
+
+checkpoint = torch.load(
+    'checkpoint.pth.tar', map_location='cpu', weights_only=True
+)
+model = CNN()
+model.load_state_dict(checkpoint['state_dict'])
+model.eval()
+print(f"Loaded checkpoint from epoch {checkpoint['epoch']}")
+```
+
+执行`python3 load_checkpoint.py`，加载成功后会输出检查点的训练轮数。此处先将参数加载到CPU；如需在NPU上推理，请按前文配置TorchNPU，将模型和输入移到同一NPU设备。权重文件不包含模型结构源码，加载时的`CNN`定义必须与训练时一致。不要直接导入`train.py`获取模型类，以免再次执行其中的数据下载和训练代码。
+
+如需继续训练，还需创建与保存时配置一致的优化器，调用`optimizer.load_state_dict(checkpoint['optimizer'])`并切换到`model.train()`。若使用AMP并需要恢复动态缩放状态，应在保存检查点时额外保存`scaler.state_dict()`，恢复时调用`scaler.load_state_dict()`。
+
+> [!NOTE]
+>
+> 上述加载示例适用于修改保存代码后重新生成的检查点。对于旧的、包含`'arch': CNN`的检查点，仅设置`weights_only=False`仍可能因新进程找不到`CNN`类而失败。若需要转换旧文件，应仅在信任其来源、且原模型类可被解析的环境中加载，删除`arch`字段后重新保存；`weights_only=False`可能执行pickle中的任意代码，不应作为默认加载方式。
 
 ## 进阶开发
 
