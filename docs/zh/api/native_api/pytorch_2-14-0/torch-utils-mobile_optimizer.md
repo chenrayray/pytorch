@@ -14,11 +14,11 @@
 
 </div>
 
-### torch.utils.mobile\_optimizer.optimize\_for\_mobile
+### torch.utils.mobile_optimizer.optimize_for_mobile
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.mobile\_optimizer.optimize\_for\_mobile](https://pytorch.org/docs/2.14/mobile_optimizer.html#torch.utils.mobile_optimizer.optimize_for_mobile)
+**原生文档**：[torch.utils.mobile_optimizer.optimize_for_mobile](https://pytorch.org/docs/2.14/mobile_optimizer.html#torch.utils.mobile_optimizer.optimize_for_mobile)
 
 **产品支持情况**：
 

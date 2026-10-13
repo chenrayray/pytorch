@@ -99,11 +99,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.parameter.UninitializedParameter.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.parameter.UninitializedParameter.html#torch.nn.parameter.UninitializedParameter.cls_to_become)
+**原生文档**：[torch.nn.parameter.UninitializedParameter.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.parameter.UninitializedParameter.html#torch.nn.parameter.UninitializedParameter.cls_to_become)
 
 **产品支持情况**：
 
@@ -163,11 +163,11 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">add\_module()</font>
+> <font size="3">add_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.add\_module](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.add_module)
+**原生文档**：[torch.nn.Module.add_module](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.add_module)
 
 **产品支持情况**：
 
@@ -369,11 +369,11 @@
 
 </div>
 
-> <font size="3">extra\_repr()</font>
+> <font size="3">extra_repr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.extra\_repr](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.extra_repr)
+**原生文档**：[torch.nn.Module.extra_repr](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.extra_repr)
 
 **产品支持情况**：
 
@@ -435,11 +435,11 @@
 
 </div>
 
-> <font size="3">get\_buffer()</font>
+> <font size="3">get_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.get\_buffer](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_buffer)
+**原生文档**：[torch.nn.Module.get_buffer](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_buffer)
 
 **产品支持情况**：
 
@@ -455,11 +455,11 @@
 
 </div>
 
-> <font size="3">get\_extra\_state()</font>
+> <font size="3">get_extra_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.get\_extra\_state](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_extra_state)
+**原生文档**：[torch.nn.Module.get_extra_state](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_extra_state)
 
 **产品支持情况**：
 
@@ -475,11 +475,11 @@
 
 </div>
 
-> <font size="3">get\_parameter()</font>
+> <font size="3">get_parameter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.get\_parameter](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_parameter)
+**原生文档**：[torch.nn.Module.get_parameter](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_parameter)
 
 **产品支持情况**：
 
@@ -497,11 +497,11 @@
 
 </div>
 
-> <font size="3">get\_submodule()</font>
+> <font size="3">get_submodule()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.get\_submodule](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_submodule)
+**原生文档**：[torch.nn.Module.get_submodule](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.get_submodule)
 
 **产品支持情况**：
 
@@ -561,11 +561,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.load\_state\_dict](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.load_state_dict)
+**原生文档**：[torch.nn.Module.load_state_dict](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.load_state_dict)
 
 **产品支持情况**：
 
@@ -605,11 +605,11 @@
 
 </div>
 
-> <font size="3">named\_buffers()</font>
+> <font size="3">named_buffers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.named\_buffers](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_buffers)
+**原生文档**：[torch.nn.Module.named_buffers](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_buffers)
 
 **产品支持情况**：
 
@@ -625,11 +625,11 @@
 
 </div>
 
-> <font size="3">named\_children()</font>
+> <font size="3">named_children()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.named\_children](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_children)
+**原生文档**：[torch.nn.Module.named_children](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_children)
 
 **产品支持情况**：
 
@@ -647,11 +647,11 @@
 
 </div>
 
-> <font size="3">named\_modules()</font>
+> <font size="3">named_modules()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.named\_modules](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_modules)
+**原生文档**：[torch.nn.Module.named_modules](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_modules)
 
 **产品支持情况**：
 
@@ -669,11 +669,11 @@
 
 </div>
 
-> <font size="3">named\_parameters()</font>
+> <font size="3">named_parameters()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.named\_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_parameters)
+**原生文档**：[torch.nn.Module.named_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.named_parameters)
 
 **产品支持情况**：
 
@@ -709,11 +709,11 @@
 
 </div>
 
-> <font size="3">register\_backward\_hook()</font>
+> <font size="3">register_backward_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_backward\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_backward_hook)
+**原生文档**：[torch.nn.Module.register_backward_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_backward_hook)
 
 **产品支持情况**：
 
@@ -731,11 +731,11 @@
 
 </div>
 
-> <font size="3">register\_buffer()</font>
+> <font size="3">register_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_buffer](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_buffer)
+**原生文档**：[torch.nn.Module.register_buffer](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_buffer)
 
 **产品支持情况**：
 
@@ -753,11 +753,11 @@
 
 </div>
 
-> <font size="3">register\_forward\_hook()</font>
+> <font size="3">register_forward_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_forward\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_forward_hook)
+**原生文档**：[torch.nn.Module.register_forward_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_forward_hook)
 
 **产品支持情况**：
 
@@ -775,11 +775,11 @@
 
 </div>
 
-> <font size="3">register\_forward\_pre\_hook()</font>
+> <font size="3">register_forward_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_forward\_pre\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_forward_pre_hook)
+**原生文档**：[torch.nn.Module.register_forward_pre_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_forward_pre_hook)
 
 **产品支持情况**：
 
@@ -797,11 +797,11 @@
 
 </div>
 
-> <font size="3">register\_full\_backward\_hook()</font>
+> <font size="3">register_full_backward_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_full\_backward\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook)
+**原生文档**：[torch.nn.Module.register_full_backward_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook)
 
 **产品支持情况**：
 
@@ -819,11 +819,11 @@
 
 </div>
 
-> <font size="3">register\_full\_backward\_pre\_hook()</font>
+> <font size="3">register_full_backward_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_full\_backward\_pre\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_pre_hook)
+**原生文档**：[torch.nn.Module.register_full_backward_pre_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_pre_hook)
 
 **产品支持情况**：
 
@@ -841,11 +841,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_load_state_dict_post_hook)
+**原生文档**：[torch.nn.Module.register_load_state_dict_post_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -863,11 +863,11 @@
 
 </div>
 
-> <font size="3">register\_module()</font>
+> <font size="3">register_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_module](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_module)
+**原生文档**：[torch.nn.Module.register_module](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_module)
 
 **产品支持情况**：
 
@@ -885,11 +885,11 @@
 
 </div>
 
-> <font size="3">register\_parameter()</font>
+> <font size="3">register_parameter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_parameter](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_parameter)
+**原生文档**：[torch.nn.Module.register_parameter](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_parameter)
 
 **产品支持情况**：
 
@@ -905,11 +905,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_state_dict_pre_hook)
+**原生文档**：[torch.nn.Module.register_state_dict_pre_hook](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -925,11 +925,11 @@
 
 </div>
 
-> <font size="3">requires\_grad\_()</font>
+> <font size="3">requires_grad_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.requires\_grad\_](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.requires_grad_)
+**原生文档**：[torch.nn.Module.requires_grad_](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.requires_grad_)
 
 **产品支持情况**：
 
@@ -945,11 +945,11 @@
 
 </div>
 
-> <font size="3">set\_extra\_state()</font>
+> <font size="3">set_extra_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.set\_extra\_state](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.set_extra_state)
+**原生文档**：[torch.nn.Module.set_extra_state](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.set_extra_state)
 
 **产品支持情况**：
 
@@ -965,11 +965,11 @@
 
 </div>
 
-> <font size="3">set\_submodule()</font>
+> <font size="3">set_submodule()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.set\_submodule](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.set_submodule)
+**原生文档**：[torch.nn.Module.set_submodule](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.set_submodule)
 
 **产品支持情况**：
 
@@ -985,11 +985,11 @@
 
 </div>
 
-> <font size="3">share\_memory()</font>
+> <font size="3">share_memory()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.share\_memory](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.share_memory)
+**原生文档**：[torch.nn.Module.share_memory](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.share_memory)
 
 **产品支持情况**：
 
@@ -1005,11 +1005,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.state\_dict](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.state_dict)
+**原生文档**：[torch.nn.Module.state_dict](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.state_dict)
 
 **版本说明**：`destination`、`prefix`和`keep_vars`的位置参数传法已废弃，请使用关键字参数。
 
@@ -1051,11 +1051,11 @@
 
 </div>
 
-> <font size="3">to\_empty()</font>
+> <font size="3">to_empty()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.to\_empty](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.to_empty)
+**原生文档**：[torch.nn.Module.to_empty](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.to_empty)
 
 **产品支持情况**：
 
@@ -1159,11 +1159,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Module.zero\_grad](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.zero_grad)
+**原生文档**：[torch.nn.Module.zero_grad](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.zero_grad)
 
 **产品支持情况**：
 
@@ -1799,11 +1799,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_forward\_pre\_hook
+### torch.nn.modules.module.register_module_forward_pre_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_forward\_pre\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_forward_pre_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_forward_pre_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_forward_pre_hook.html)
 
 **产品支持情况**：
 
@@ -1819,11 +1819,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_forward\_hook
+### torch.nn.modules.module.register_module_forward_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_forward\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_forward_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_forward_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_forward_hook.html)
 
 **产品支持情况**：
 
@@ -1839,11 +1839,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_backward\_hook
+### torch.nn.modules.module.register_module_backward_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_backward\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_backward_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_backward_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_backward_hook.html)
 
 **产品支持情况**：
 
@@ -1859,11 +1859,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_full\_backward\_pre\_hook
+### torch.nn.modules.module.register_module_full_backward_pre_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_full\_backward\_pre\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_full_backward_pre_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_full_backward_pre_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_full_backward_pre_hook.html)
 
 **产品支持情况**：
 
@@ -1879,11 +1879,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_full\_backward\_hook
+### torch.nn.modules.module.register_module_full_backward_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_full\_backward\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_full_backward_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_full_backward_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_full_backward_hook.html)
 
 **产品支持情况**：
 
@@ -1899,11 +1899,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_buffer\_registration\_hook
+### torch.nn.modules.module.register_module_buffer_registration_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_buffer\_registration\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_buffer_registration_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_buffer_registration_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_buffer_registration_hook.html)
 
 **产品支持情况**：
 
@@ -1919,11 +1919,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_module\_registration\_hook
+### torch.nn.modules.module.register_module_module_registration_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_module\_registration\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_module_registration_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_module_registration_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_module_registration_hook.html)
 
 **产品支持情况**：
 
@@ -1939,11 +1939,11 @@
 
 </div>
 
-### torch.nn.modules.module.register\_module\_parameter\_registration\_hook
+### torch.nn.modules.module.register_module_parameter_registration_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.module.register\_module\_parameter\_registration\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_parameter_registration_hook.html)
+**原生文档**：[torch.nn.modules.module.register_module_parameter_registration_hook](https://pytorch.org/docs/2.9/generated/torch.nn.modules.module.register_module_parameter_registration_hook.html)
 
 **产品支持情况**：
 
@@ -2130,11 +2130,11 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyConv1d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConv1d.html#torch.nn.LazyConv1d.cls_to_become)
+**原生文档**：[torch.nn.LazyConv1d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConv1d.html#torch.nn.LazyConv1d.cls_to_become)
 
 **产品支持情况**：
 
@@ -2172,11 +2172,11 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyConv2d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConv2d.html#torch.nn.LazyConv2d.cls_to_become)
+**原生文档**：[torch.nn.LazyConv2d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConv2d.html#torch.nn.LazyConv2d.cls_to_become)
 
 **产品支持情况**：
 
@@ -2198,11 +2198,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyConv3d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConv3d.html#torch.nn.LazyConv3d.cls_to_become)
+**原生文档**：[torch.nn.LazyConv3d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConv3d.html#torch.nn.LazyConv3d.cls_to_become)
 
 **产品支持情况**：
 
@@ -2240,11 +2240,11 @@
 
 **限制与说明**： `input`仅支持fp16
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyConvTranspose1d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConvTranspose1d.html#torch.nn.LazyConvTranspose1d.cls_to_become)
+**原生文档**：[torch.nn.LazyConvTranspose1d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConvTranspose1d.html#torch.nn.LazyConvTranspose1d.cls_to_become)
 
 **产品支持情况**：
 
@@ -2282,11 +2282,11 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyConvTranspose2d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConvTranspose2d.html#torch.nn.LazyConvTranspose2d.cls_to_become)
+**原生文档**：[torch.nn.LazyConvTranspose2d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConvTranspose2d.html#torch.nn.LazyConvTranspose2d.cls_to_become)
 
 **产品支持情况**：
 
@@ -2308,11 +2308,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyConvTranspose3d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConvTranspose3d.html#torch.nn.LazyConvTranspose3d.cls_to_become)
+**原生文档**：[torch.nn.LazyConvTranspose3d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyConvTranspose3d.html#torch.nn.LazyConvTranspose3d.cls_to_become)
 
 **产品支持情况**：
 
@@ -3715,11 +3715,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id506 -->
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.AdaptiveLogSoftmaxWithLoss.log\_prob](https://pytorch.org/docs/2.9/generated/torch.nn.AdaptiveLogSoftmaxWithLoss.html#torch.nn.AdaptiveLogSoftmaxWithLoss.log_prob)
+**原生文档**：[torch.nn.AdaptiveLogSoftmaxWithLoss.log_prob](https://pytorch.org/docs/2.9/generated/torch.nn.AdaptiveLogSoftmaxWithLoss.html#torch.nn.AdaptiveLogSoftmaxWithLoss.log_prob)
 
 **产品支持情况**：
 
@@ -3829,11 +3829,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyBatchNorm1d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyBatchNorm1d.html#torch.nn.LazyBatchNorm1d.cls_to_become)
+**原生文档**：[torch.nn.LazyBatchNorm1d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyBatchNorm1d.html#torch.nn.LazyBatchNorm1d.cls_to_become)
 
 **产品支持情况**：
 
@@ -3855,11 +3855,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyBatchNorm2d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyBatchNorm2d.html#torch.nn.LazyBatchNorm2d.cls_to_become)
+**原生文档**：[torch.nn.LazyBatchNorm2d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyBatchNorm2d.html#torch.nn.LazyBatchNorm2d.cls_to_become)
 
 **产品支持情况**：
 
@@ -3881,11 +3881,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyBatchNorm3d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyBatchNorm3d.html#torch.nn.LazyBatchNorm3d.cls_to_become)
+**原生文档**：[torch.nn.LazyBatchNorm3d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyBatchNorm3d.html#torch.nn.LazyBatchNorm3d.cls_to_become)
 
 **产品支持情况**：
 
@@ -3950,11 +3950,11 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">convert\_sync\_batchnorm()</font>
+> <font size="3">convert_sync_batchnorm()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.SyncBatchNorm.convert\_sync\_batchnorm](https://pytorch.org/docs/2.9/generated/torch.nn.SyncBatchNorm.html#torch.nn.SyncBatchNorm.convert_sync_batchnorm)
+**原生文档**：[torch.nn.SyncBatchNorm.convert_sync_batchnorm](https://pytorch.org/docs/2.9/generated/torch.nn.SyncBatchNorm.html#torch.nn.SyncBatchNorm.convert_sync_batchnorm)
 
 **产品支持情况**：
 
@@ -3976,11 +3976,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyInstanceNorm1d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyInstanceNorm1d.html#torch.nn.LazyInstanceNorm1d.cls_to_become)
+**原生文档**：[torch.nn.LazyInstanceNorm1d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyInstanceNorm1d.html#torch.nn.LazyInstanceNorm1d.cls_to_become)
 
 **产品支持情况**：
 
@@ -4002,11 +4002,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyInstanceNorm2d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyInstanceNorm2d.html#torch.nn.LazyInstanceNorm2d.cls_to_become)
+**原生文档**：[torch.nn.LazyInstanceNorm2d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyInstanceNorm2d.html#torch.nn.LazyInstanceNorm2d.cls_to_become)
 
 **产品支持情况**：
 
@@ -4028,11 +4028,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyInstanceNorm3d.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyInstanceNorm3d.html#torch.nn.LazyInstanceNorm3d.cls_to_become)
+**原生文档**：[torch.nn.LazyInstanceNorm3d.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyInstanceNorm3d.html#torch.nn.LazyInstanceNorm3d.cls_to_become)
 
 **产品支持情况**：
 
@@ -4100,11 +4100,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id554 -->
 
-> <font size="3">flatten\_parameters()</font>
+> <font size="3">flatten_parameters()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.RNNBase.flatten\_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.RNNBase.html#torch.nn.RNNBase.flatten_parameters)
+**原生文档**：[torch.nn.RNNBase.flatten_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.RNNBase.html#torch.nn.RNNBase.flatten_parameters)
 
 **产品支持情况**：
 
@@ -4232,7 +4232,7 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id572 -->
 
-**限制与说明**： 接口暂不支持`jit_compile=False`，如需在该模式下使用，请将"DynamicGRUV2"添加至"NPU\_FUZZY\_COMPILE\_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../appendixes/example_of_adding_a_binary_blocklist.md)
+**限制与说明**： 接口暂不支持`jit_compile=False`，如需在该模式下使用，请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../appendixes/example_of_adding_a_binary_blocklist.md)
 
 </div>
 
@@ -4524,11 +4524,11 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls\_to\_become()</font>
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.LazyLinear.cls\_to\_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyLinear.html#torch.nn.LazyLinear.cls_to_become)
+**原生文档**：[torch.nn.LazyLinear.cls_to_become](https://pytorch.org/docs/2.9/generated/torch.nn.LazyLinear.html#torch.nn.LazyLinear.cls_to_become)
 
 **产品支持情况**：
 
@@ -4661,11 +4661,11 @@
 - `input`仅支持int32，int64
 - 属性`max_norm`仅支持非负值，不支持nan
 
-> <font size="3">from\_pretrained()</font>
+> <font size="3">from_pretrained()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.Embedding.from\_pretrained](https://pytorch.org/docs/2.9/generated/torch.nn.Embedding.html#torch.nn.Embedding.from_pretrained)
+**原生文档**：[torch.nn.Embedding.from_pretrained](https://pytorch.org/docs/2.9/generated/torch.nn.Embedding.html#torch.nn.Embedding.from_pretrained)
 
 **产品支持情况**：
 
@@ -4730,11 +4730,11 @@
 
 </div>
 
-> <font size="3">from\_pretrained()</font>
+> <font size="3">from_pretrained()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.EmbeddingBag.from\_pretrained](https://pytorch.org/docs/2.9/generated/torch.nn.EmbeddingBag.html#torch.nn.EmbeddingBag.from_pretrained)
+**原生文档**：[torch.nn.EmbeddingBag.from_pretrained](https://pytorch.org/docs/2.9/generated/torch.nn.EmbeddingBag.html#torch.nn.EmbeddingBag.from_pretrained)
 
 **产品支持情况**：
 
@@ -5394,11 +5394,11 @@
 
 </div>
 
-> <font size="3">join\_hook()</font>
+> <font size="3">join_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.parallel.DistributedDataParallel.join\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html#torch.nn.parallel.DistributedDataParallel.join_hook)
+**原生文档**：[torch.nn.parallel.DistributedDataParallel.join_hook](https://pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html#torch.nn.parallel.DistributedDataParallel.join_hook)
 
 **产品支持情况**：
 
@@ -5414,11 +5414,11 @@
 
 </div>
 
-> <font size="3">no\_sync()</font>
+> <font size="3">no_sync()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.parallel.DistributedDataParallel.no\_sync](https://pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html#torch.nn.parallel.DistributedDataParallel.no_sync)
+**原生文档**：[torch.nn.parallel.DistributedDataParallel.no_sync](https://pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html#torch.nn.parallel.DistributedDataParallel.no_sync)
 
 **产品支持情况**：
 
@@ -5434,11 +5434,11 @@
 
 </div>
 
-> <font size="3">register\_comm\_hook()</font>
+> <font size="3">register_comm_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.parallel.DistributedDataParallel.register\_comm\_hook](https://pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html#torch.nn.parallel.DistributedDataParallel.register_comm_hook)
+**原生文档**：[torch.nn.parallel.DistributedDataParallel.register_comm_hook](https://pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html#torch.nn.parallel.DistributedDataParallel.register_comm_hook)
 
 **产品支持情况**：
 
@@ -5458,11 +5458,11 @@
 
 ## Utilities
 
-### torch.nn.utils.clip\_grad\_norm\_
+### torch.nn.utils.clip_grad_norm_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.clip\_grad\_norm\_](https://pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html)
+**原生文档**：[torch.nn.utils.clip_grad_norm_](https://pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html)
 
 **产品支持情况**：
 
@@ -5480,11 +5480,11 @@
 
 </div>
 
-### torch.nn.utils.clip\_grad\_norm
+### torch.nn.utils.clip_grad_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.clip\_grad\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm.html)
+**原生文档**：[torch.nn.utils.clip_grad_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm.html)
 
 **版本说明**：该接口已废弃，请使用`torch.nn.utils.clip_grad_norm_`。
 
@@ -5502,11 +5502,11 @@
 
 </div>
 
-### torch.nn.utils.clip\_grad\_value\_
+### torch.nn.utils.clip_grad_value_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.clip\_grad\_value\_](https://pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_value_.html)
+**原生文档**：[torch.nn.utils.clip_grad_value_](https://pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_value_.html)
 
 **产品支持情况**：
 
@@ -5524,11 +5524,11 @@
 
 </div>
 
-### torch.nn.utils.vector\_to\_parameters
+### torch.nn.utils.vector_to_parameters
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.vector\_to\_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.utils.vector_to_parameters.html)
+**原生文档**：[torch.nn.utils.vector_to_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.utils.vector_to_parameters.html)
 
 **产品支持情况**：
 
@@ -5546,11 +5546,11 @@
 
 </div>
 
-### torch.nn.utils.weight\_norm
+### torch.nn.utils.weight_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.weight\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.weight_norm.html)
+**原生文档**：[torch.nn.utils.weight_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.weight_norm.html)
 
 **版本说明**：该接口已废弃，请使用`torch.nn.utils.parametrizations.weight_norm`；参数访问和移除方式请参考原生文档的迁移说明。
 
@@ -5568,11 +5568,11 @@
 
 </div>
 
-### torch.nn.utils.spectral\_norm
+### torch.nn.utils.spectral_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.spectral\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.spectral_norm.html)
+**原生文档**：[torch.nn.utils.spectral_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.spectral_norm.html)
 
 **产品支持情况**：
 
@@ -5588,11 +5588,11 @@
 
 </div>
 
-### torch.nn.utils.remove\_spectral\_norm
+### torch.nn.utils.remove_spectral_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.remove\_spectral\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.remove_spectral_norm.html)
+**原生文档**：[torch.nn.utils.remove_spectral_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.remove_spectral_norm.html)
 
 **产品支持情况**：
 
@@ -5608,11 +5608,11 @@
 
 </div>
 
-### torch.nn.utils.skip\_init
+### torch.nn.utils.skip_init
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.skip\_init](https://pytorch.org/docs/2.9/generated/torch.nn.utils.skip_init.html)
+**原生文档**：[torch.nn.utils.skip_init](https://pytorch.org/docs/2.9/generated/torch.nn.utils.skip_init.html)
 
 **产品支持情况**：
 
@@ -5666,11 +5666,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.BasePruningMethod.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.BasePruningMethod.html#torch.nn.utils.prune.BasePruningMethod.apply_mask)
+**原生文档**：[torch.nn.utils.prune.BasePruningMethod.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.BasePruningMethod.html#torch.nn.utils.prune.BasePruningMethod.apply_mask)
 
 **产品支持情况**：
 
@@ -5688,11 +5688,11 @@
 
 </div>
 
-> <font size="3">compute\_mask()</font>
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.BasePruningMethod.compute\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.BasePruningMethod.html#torch.nn.utils.prune.BasePruningMethod.compute_mask)
+**原生文档**：[torch.nn.utils.prune.BasePruningMethod.compute_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.BasePruningMethod.html#torch.nn.utils.prune.BasePruningMethod.compute_mask)
 
 **产品支持情况**：
 
@@ -5772,11 +5772,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id779 -->
 
-> <font size="3">add\_pruning\_method()</font>
+> <font size="3">add_pruning_method()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.PruningContainer.add\_pruning\_method](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.PruningContainer.html#torch.nn.utils.prune.PruningContainer.add_pruning_method)
+**原生文档**：[torch.nn.utils.prune.PruningContainer.add_pruning_method](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.PruningContainer.html#torch.nn.utils.prune.PruningContainer.add_pruning_method)
 
 **产品支持情况**：
 
@@ -5812,11 +5812,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.PruningContainer.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.PruningContainer.html#torch.nn.utils.prune.PruningContainer.apply_mask)
+**原生文档**：[torch.nn.utils.prune.PruningContainer.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.PruningContainer.html#torch.nn.utils.prune.PruningContainer.apply_mask)
 
 **产品支持情况**：
 
@@ -5832,11 +5832,11 @@
 
 </div>
 
-> <font size="3">compute\_mask()</font>
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.PruningContainer.compute\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.PruningContainer.html#torch.nn.utils.prune.PruningContainer.compute_mask)
+**原生文档**：[torch.nn.utils.prune.PruningContainer.compute_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.PruningContainer.html#torch.nn.utils.prune.PruningContainer.compute_mask)
 
 **产品支持情况**：
 
@@ -5942,11 +5942,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.Identity.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.Identity.html#torch.nn.utils.prune.Identity.apply_mask)
+**原生文档**：[torch.nn.utils.prune.Identity.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.Identity.html#torch.nn.utils.prune.Identity.apply_mask)
 
 **产品支持情况**：
 
@@ -6052,11 +6052,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.RandomUnstructured.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.RandomUnstructured.html#torch.nn.utils.prune.RandomUnstructured.apply_mask)
+**原生文档**：[torch.nn.utils.prune.RandomUnstructured.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.RandomUnstructured.html#torch.nn.utils.prune.RandomUnstructured.apply_mask)
 
 **产品支持情况**：
 
@@ -6160,11 +6160,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.L1Unstructured.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.L1Unstructured.html#torch.nn.utils.prune.L1Unstructured.apply_mask)
+**原生文档**：[torch.nn.utils.prune.L1Unstructured.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.L1Unstructured.html#torch.nn.utils.prune.L1Unstructured.apply_mask)
 
 **产品支持情况**：
 
@@ -6270,11 +6270,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.RandomStructured.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.RandomStructured.html#torch.nn.utils.prune.RandomStructured.apply_mask)
+**原生文档**：[torch.nn.utils.prune.RandomStructured.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.RandomStructured.html#torch.nn.utils.prune.RandomStructured.apply_mask)
 
 **产品支持情况**：
 
@@ -6292,11 +6292,11 @@
 
 </div>
 
-> <font size="3">compute\_mask()</font>
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.RandomStructured.compute\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.RandomStructured.html#torch.nn.utils.prune.RandomStructured.compute_mask)
+**原生文档**：[torch.nn.utils.prune.RandomStructured.compute_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.RandomStructured.html#torch.nn.utils.prune.RandomStructured.compute_mask)
 
 **产品支持情况**：
 
@@ -6398,11 +6398,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.LnStructured.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.LnStructured.html#torch.nn.utils.prune.LnStructured.apply_mask)
+**原生文档**：[torch.nn.utils.prune.LnStructured.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.LnStructured.html#torch.nn.utils.prune.LnStructured.apply_mask)
 
 **产品支持情况**：
 
@@ -6420,11 +6420,11 @@
 
 </div>
 
-> <font size="3">compute\_mask()</font>
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.LnStructured.compute\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.LnStructured.html#torch.nn.utils.prune.LnStructured.compute_mask)
+**原生文档**：[torch.nn.utils.prune.LnStructured.compute_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.LnStructured.html#torch.nn.utils.prune.LnStructured.compute_mask)
 
 **产品支持情况**：
 
@@ -6530,11 +6530,11 @@
 
 </div>
 
-> <font size="3">apply\_mask()</font>
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.CustomFromMask.apply\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.CustomFromMask.html#torch.nn.utils.prune.CustomFromMask.apply_mask)
+**原生文档**：[torch.nn.utils.prune.CustomFromMask.apply_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.CustomFromMask.html#torch.nn.utils.prune.CustomFromMask.apply_mask)
 
 **产品支持情况**：
 
@@ -6592,11 +6592,11 @@
 
 </div>
 
-### torch.nn.utils.prune.random\_unstructured
+### torch.nn.utils.prune.random_unstructured
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.random\_unstructured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.random_unstructured.html)
+**原生文档**：[torch.nn.utils.prune.random_unstructured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.random_unstructured.html)
 
 **产品支持情况**：
 
@@ -6612,11 +6612,11 @@
 
 </div>
 
-### torch.nn.utils.prune.l1\_unstructured
+### torch.nn.utils.prune.l1_unstructured
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.l1\_unstructured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.l1_unstructured.html)
+**原生文档**：[torch.nn.utils.prune.l1_unstructured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.l1_unstructured.html)
 
 **产品支持情况**：
 
@@ -6632,11 +6632,11 @@
 
 </div>
 
-### torch.nn.utils.prune.random\_structured
+### torch.nn.utils.prune.random_structured
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.random\_structured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.random_structured.html)
+**原生文档**：[torch.nn.utils.prune.random_structured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.random_structured.html)
 
 **产品支持情况**：
 
@@ -6652,11 +6652,11 @@
 
 </div>
 
-### torch.nn.utils.prune.ln\_structured
+### torch.nn.utils.prune.ln_structured
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.ln\_structured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.ln_structured.html)
+**原生文档**：[torch.nn.utils.prune.ln_structured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.ln_structured.html)
 
 **产品支持情况**：
 
@@ -6672,11 +6672,11 @@
 
 </div>
 
-### torch.nn.utils.prune.global\_unstructured
+### torch.nn.utils.prune.global_unstructured
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.global\_unstructured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.global_unstructured.html)
+**原生文档**：[torch.nn.utils.prune.global_unstructured](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.global_unstructured.html)
 
 **产品支持情况**：
 
@@ -6712,11 +6712,11 @@
 
 </div>
 
-### torch.nn.utils.prune.custom\_from\_mask
+### torch.nn.utils.prune.custom_from_mask
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.custom\_from\_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.custom_from_mask.html)
+**原生文档**：[torch.nn.utils.prune.custom_from_mask](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.custom_from_mask.html)
 
 **产品支持情况**：
 
@@ -6754,11 +6754,11 @@
 
 </div>
 
-### torch.nn.utils.prune.is\_pruned
+### torch.nn.utils.prune.is_pruned
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.prune.is\_pruned](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.is_pruned.html)
+**原生文档**：[torch.nn.utils.prune.is_pruned](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.is_pruned.html)
 
 **产品支持情况**：
 
@@ -6794,11 +6794,11 @@
 
 </div>
 
-### torch.nn.utils.parametrizations.spectral\_norm
+### torch.nn.utils.parametrizations.spectral_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.parametrizations.spectral\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrizations.spectral_norm.html)
+**原生文档**：[torch.nn.utils.parametrizations.spectral_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrizations.spectral_norm.html)
 
 **产品支持情况**：
 
@@ -6814,11 +6814,11 @@
 
 </div>
 
-### torch.nn.utils.parametrize.register\_parametrization
+### torch.nn.utils.parametrize.register_parametrization
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.parametrize.register\_parametrization](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.register_parametrization.html)
+**原生文档**：[torch.nn.utils.parametrize.register_parametrization](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.register_parametrization.html)
 
 **产品支持情况**：
 
@@ -6834,11 +6834,11 @@
 
 </div>
 
-### torch.nn.utils.parametrize.remove\_parametrizations
+### torch.nn.utils.parametrize.remove_parametrizations
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.parametrize.remove\_parametrizations](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.remove_parametrizations.html)
+**原生文档**：[torch.nn.utils.parametrize.remove_parametrizations](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.remove_parametrizations.html)
 
 **产品支持情况**：
 
@@ -6874,11 +6874,11 @@
 
 </div>
 
-### torch.nn.utils.parametrize.is\_parametrized
+### torch.nn.utils.parametrize.is_parametrized
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.parametrize.is\_parametrized](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.is_parametrized.html)
+**原生文档**：[torch.nn.utils.parametrize.is_parametrized](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.is_parametrized.html)
 
 **产品支持情况**：
 
@@ -6912,11 +6912,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id941 -->
 
-> <font size="3">right\_inverse()</font>
+> <font size="3">right_inverse()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.parametrize.ParametrizationList.right\_inverse](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.ParametrizationList.html#torch.nn.utils.parametrize.ParametrizationList.right_inverse)
+**原生文档**：[torch.nn.utils.parametrize.ParametrizationList.right_inverse](https://pytorch.org/docs/2.9/generated/torch.nn.utils.parametrize.ParametrizationList.html#torch.nn.utils.parametrize.ParametrizationList.right_inverse)
 
 **产品支持情况**：
 
@@ -6936,11 +6936,11 @@
 
 </div>
 
-### torch.nn.utils.stateless.functional\_call
+### torch.nn.utils.stateless.functional_call
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.stateless.functional\_call](https://pytorch.org/docs/2.9/generated/torch.nn.utils.stateless.functional_call.html)
+**原生文档**：[torch.nn.utils.stateless.functional_call](https://pytorch.org/docs/2.9/generated/torch.nn.utils.stateless.functional_call.html)
 
 **版本说明**：该接口已废弃，请使用`torch.func.functional_call`。
 
@@ -6978,11 +6978,11 @@
 
 **限制与说明**： `input`仅支持fp32，int64
 
-> <font size="3">batch\_sizes()</font>
+> <font size="3">batch_sizes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.PackedSequence.batch\_sizes](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.batch_sizes)
+**原生文档**：[torch.nn.utils.rnn.PackedSequence.batch_sizes](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.batch_sizes)
 
 **产品支持情况**：
 
@@ -7062,11 +7062,11 @@
 
 </div>
 
-> <font size="3">is\_cuda()</font>
+> <font size="3">is_cuda()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.PackedSequence.is\_cuda](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.is_cuda)
+**原生文档**：[torch.nn.utils.rnn.PackedSequence.is_cuda](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.is_cuda)
 
 **产品支持情况**：
 
@@ -7082,11 +7082,11 @@
 
 </div>
 
-> <font size="3">is\_pinned()</font>
+> <font size="3">is_pinned()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.PackedSequence.is\_pinned](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.is_pinned)
+**原生文档**：[torch.nn.utils.rnn.PackedSequence.is_pinned](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.is_pinned)
 
 **产品支持情况**：
 
@@ -7102,11 +7102,11 @@
 
 </div>
 
-> <font size="3">sorted\_indices()</font>
+> <font size="3">sorted_indices()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.PackedSequence.sorted\_indices](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.sorted_indices)
+**原生文档**：[torch.nn.utils.rnn.PackedSequence.sorted_indices](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.sorted_indices)
 
 **产品支持情况**：
 
@@ -7144,11 +7144,11 @@
 
 </div>
 
-> <font size="3">unsorted\_indices()</font>
+> <font size="3">unsorted_indices()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.PackedSequence.unsorted\_indices](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.unsorted_indices)
+**原生文档**：[torch.nn.utils.rnn.PackedSequence.unsorted_indices](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.PackedSequence.html#torch.nn.utils.rnn.PackedSequence.unsorted_indices)
 
 **产品支持情况**：
 
@@ -7166,11 +7166,11 @@
 
 </div>
 
-### torch.nn.utils.rnn.pack\_padded\_sequence
+### torch.nn.utils.rnn.pack_padded_sequence
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.pack\_padded\_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pack_padded_sequence.html)
+**原生文档**：[torch.nn.utils.rnn.pack_padded_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pack_padded_sequence.html)
 
 **产品支持情况**：
 
@@ -7186,11 +7186,11 @@
 
 </div>
 
-### torch.nn.utils.rnn.pad\_packed\_sequence
+### torch.nn.utils.rnn.pad_packed_sequence
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.pad\_packed\_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pad_packed_sequence.html)
+**原生文档**：[torch.nn.utils.rnn.pad_packed_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pad_packed_sequence.html)
 
 **产品支持情况**：
 
@@ -7206,11 +7206,11 @@
 
 </div>
 
-### torch.nn.utils.rnn.pad\_sequence
+### torch.nn.utils.rnn.pad_sequence
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.pad\_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pad_sequence.html)
+**原生文档**：[torch.nn.utils.rnn.pad_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pad_sequence.html)
 
 **产品支持情况**：
 
@@ -7228,11 +7228,11 @@
 
 </div>
 
-### torch.nn.utils.rnn.pack\_sequence
+### torch.nn.utils.rnn.pack_sequence
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.pack\_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pack_sequence.html)
+**原生文档**：[torch.nn.utils.rnn.pack_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.pack_sequence.html)
 
 **产品支持情况**：
 
@@ -7248,11 +7248,11 @@
 
 </div>
 
-### torch.nn.utils.rnn.unpack\_sequence
+### torch.nn.utils.rnn.unpack_sequence
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.unpack\_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.unpack_sequence.html)
+**原生文档**：[torch.nn.utils.rnn.unpack_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.unpack_sequence.html)
 
 **产品支持情况**：
 
@@ -7268,11 +7268,11 @@
 
 </div>
 
-### torch.nn.utils.rnn.unpad\_sequence
+### torch.nn.utils.rnn.unpad_sequence
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.utils.rnn.unpad\_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.unpad_sequence.html)
+**原生文档**：[torch.nn.utils.rnn.unpad_sequence](https://pytorch.org/docs/2.9/generated/torch.nn.utils.rnn.unpad_sequence.html)
 
 **产品支持情况**：
 
@@ -7374,11 +7374,11 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">has\_uninitialized\_params()</font>
+> <font size="3">has_uninitialized_params()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.lazy.LazyModuleMixin.has\_uninitialized\_params](https://pytorch.org/docs/2.9/generated/torch.nn.modules.lazy.LazyModuleMixin.html#torch.nn.modules.lazy.LazyModuleMixin.has_uninitialized_params)
+**原生文档**：[torch.nn.modules.lazy.LazyModuleMixin.has_uninitialized_params](https://pytorch.org/docs/2.9/generated/torch.nn.modules.lazy.LazyModuleMixin.html#torch.nn.modules.lazy.LazyModuleMixin.has_uninitialized_params)
 
 **产品支持情况**：
 
@@ -7396,11 +7396,11 @@
 
 </div>
 
-> <font size="3">initialize\_parameters()</font>
+> <font size="3">initialize_parameters()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.modules.lazy.LazyModuleMixin.initialize\_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.modules.lazy.LazyModuleMixin.html#torch.nn.modules.lazy.LazyModuleMixin.initialize_parameters)
+**原生文档**：[torch.nn.modules.lazy.LazyModuleMixin.initialize_parameters](https://pytorch.org/docs/2.9/generated/torch.nn.modules.lazy.LazyModuleMixin.html#torch.nn.modules.lazy.LazyModuleMixin.initialize_parameters)
 
 **产品支持情况**：
 

@@ -1,4 +1,4 @@
-# torch.distributed.fsdp.fully\_shard
+# torch.distributed.fsdp.fully_shard
 
 > [!NOTE]
 >
@@ -10,23 +10,23 @@
 <div style="border:1px solid #d1d5da;margin:10px 0;padding:16px 20px;background-color:#f3f4f5;border-radius:.25rem">
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
-- [PyTorch FSDP2 (fully\_shard)](#pytorch-fsdp2-fully_shard)
+- [PyTorch FSDP2 (fully_shard)](#pytorch-fsdp2-fully_shard)
 
 </div>
 
 <div style="display:none;">
 
-## &#8203;torch.distributed.fsdp.fully\_shard
+## &#8203;torch.distributed.fsdp.fully_shard
 
 </div>
 
-## PyTorch FSDP2 (fully\_shard)
+## PyTorch FSDP2 (fully_shard)
 
-### torch.distributed.fsdp.fully\_shard
+### torch.distributed.fsdp.fully_shard
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.fsdp.fully\_shard](https://pytorch.org/docs/2.10/distributed.fsdp.fully_shard.html#torch.distributed.fsdp.fully_shard)
+**原生文档**：[torch.distributed.fsdp.fully_shard](https://pytorch.org/docs/2.10/distributed.fsdp.fully_shard.html#torch.distributed.fsdp.fully_shard)
 
 **产品支持情况**：
 

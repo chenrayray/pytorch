@@ -24,13 +24,13 @@
 
 ## API Reference
 
-### torch.profiler.profile.add\_metadata
+### torch.profiler.profile.add_metadata
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.profile.add\_metadata](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.add_metadata)
+**原生文档**：[torch.profiler.profile.add_metadata](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.add_metadata)
 
-**NPU 形式名称**：torch\_npu.profiler.\_KinetoProfile.add\_metadata
+**NPU 形式名称**：torch_npu.profiler._KinetoProfile.add_metadata
 
 **产品支持情况**：
 
@@ -46,13 +46,13 @@
 
 </div>
 
-### torch.profiler.profile.add\_metadata\_json
+### torch.profiler.profile.add_metadata_json
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.profile.add\_metadata\_json](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.add_metadata_json)
+**原生文档**：[torch.profiler.profile.add_metadata_json](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.add_metadata_json)
 
-**NPU 形式名称**：torch\_npu.profiler.\_KinetoProfile.add\_metadata\_json
+**NPU 形式名称**：torch_npu.profiler._KinetoProfile.add_metadata_json
 
 **产品支持情况**：
 
@@ -88,13 +88,13 @@
 
 </div>
 
-### torch.profiler.profile.export\_chrome\_trace
+### torch.profiler.profile.export_chrome_trace
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.profile.export\_chrome\_trace](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.export_chrome_trace)
+**原生文档**：[torch.profiler.profile.export_chrome_trace](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.export_chrome_trace)
 
-**NPU 形式名称**：torch\_npu.profiler.\_KinetoProfile.export\_chrome\_trace
+**NPU 形式名称**：torch_npu.profiler._KinetoProfile.export_chrome_trace
 
 **产品支持情况**：
 
@@ -110,13 +110,13 @@
 
 </div>
 
-### torch.profiler.profile.export\_memory\_timeline
+### torch.profiler.profile.export_memory_timeline
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.profile.export\_memory\_timeline](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.export_memory_timeline)
+**原生文档**：[torch.profiler.profile.export_memory_timeline](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.export_memory_timeline)
 
-**NPU 形式名称**：torch\_npu.profiler.\_KinetoProfile.export\_memory\_timeline
+**NPU 形式名称**：torch_npu.profiler._KinetoProfile.export_memory_timeline
 
 **产品支持情况**：
 
@@ -132,13 +132,13 @@
 
 </div>
 
-### torch.profiler.profile.export\_stacks
+### torch.profiler.profile.export_stacks
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.profile.export\_stacks](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.export_stacks)
+**原生文档**：[torch.profiler.profile.export_stacks](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.export_stacks)
 
-**NPU 形式名称**：torch\_npu.profiler.\_KinetoProfile.export\_stacks
+**NPU 形式名称**：torch_npu.profiler._KinetoProfile.export_stacks
 
 **产品支持情况**：
 
@@ -154,11 +154,11 @@
 
 </div>
 
-### torch.profiler.profile.key\_averages
+### torch.profiler.profile.key_averages
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.profile.key\_averages](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.key_averages)
+**原生文档**：[torch.profiler.profile.key_averages](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.key_averages)
 
 **产品支持情况**：
 
@@ -180,7 +180,7 @@
 
 **原生文档**：[torch.profiler.profile](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.profile)
 
-**NPU 形式名称**：torch\_npu.profiler.profile
+**NPU 形式名称**：torch_npu.profiler.profile
 
 **产品支持情况**：
 
@@ -202,7 +202,7 @@
 
 **原生文档**：[torch.profiler.profile.step](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.step)
 
-**NPU 形式名称**：torch\_npu.profiler.profile.step
+**NPU 形式名称**：torch_npu.profiler.profile.step
 
 **产品支持情况**：
 
@@ -224,7 +224,7 @@
 
 **原生文档**：[torch.profiler.ProfilerAction](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.ProfilerAction)
 
-**NPU 形式名称**：torch\_npu.profiler.ProfilerAction
+**NPU 形式名称**：torch_npu.profiler.ProfilerAction
 
 **产品支持情况**：
 
@@ -246,7 +246,7 @@
 
 **原生文档**：[torch.profiler.ProfilerActivity](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.ProfilerActivity)
 
-**NPU 形式名称**：torch\_npu.profiler.ProfilerActivity
+**NPU 形式名称**：torch_npu.profiler.ProfilerActivity
 
 **产品支持情况**：
 
@@ -288,7 +288,7 @@
 
 **原生文档**：[torch.profiler.schedule](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profiler.schedule)
 
-**NPU 形式名称**：torch\_npu.profiler.schedule
+**NPU 形式名称**：torch_npu.profiler.schedule
 
 **产品支持情况**：
 
@@ -304,13 +304,13 @@
 
 </div>
 
-### torch.profiler.tensorboard\_trace\_handler
+### torch.profiler.tensorboard_trace_handler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.tensorboard\_trace\_handler](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profiler.tensorboard_trace_handler)
+**原生文档**：[torch.profiler.tensorboard_trace_handler](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profiler.tensorboard_trace_handler)
 
-**NPU 形式名称**：torch\_npu.profiler.tensorboard\_trace\_handler
+**NPU 形式名称**：torch_npu.profiler.tensorboard_trace_handler
 
 **产品支持情况**：
 
@@ -328,11 +328,11 @@
 
 ## Intel Instrumentation and Tracing Technology APIs
 
-### torch.profiler.itt.is\_available
+### torch.profiler.itt.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.itt.is\_available](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.itt.is_available)
+**原生文档**：[torch.profiler.itt.is_available](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.itt.is_available)
 
 **产品支持情况**：
 
@@ -368,11 +368,11 @@
 
 </div>
 
-### torch.profiler.itt.range\_push
+### torch.profiler.itt.range_push
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.itt.range\_push](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.itt.range_push)
+**原生文档**：[torch.profiler.itt.range_push](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.itt.range_push)
 
 **产品支持情况**：
 
@@ -388,11 +388,11 @@
 
 </div>
 
-### torch.profiler.itt.range\_pop
+### torch.profiler.itt.range_pop
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.profiler.itt.range\_pop](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.itt.range_pop)
+**原生文档**：[torch.profiler.itt.range_pop](https://pytorch.org/docs/2.13/profiler.html#torch.profiler.itt.range_pop)
 
 **产品支持情况**：
 

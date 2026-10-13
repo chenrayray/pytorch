@@ -69,11 +69,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.distribution.Distribution.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.arg_constraints)
+**原生文档**：[torch.distributions.distribution.Distribution.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.arg_constraints)
 
 **产品支持情况**：
 
@@ -89,11 +89,11 @@
 
 </div>
 
-> <font size="3">batch\_shape()</font>
+> <font size="3">batch_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.distribution.Distribution.batch\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.batch_shape)
+**原生文档**：[torch.distributions.distribution.Distribution.batch_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.batch_shape)
 
 **产品支持情况**：
 
@@ -109,11 +109,11 @@
 
 </div>
 
-> <font size="3">event\_shape()</font>
+> <font size="3">event_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.distribution.Distribution.event\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.event_shape)
+**原生文档**：[torch.distributions.distribution.Distribution.event_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.event_shape)
 
 **产品支持情况**：
 
@@ -169,11 +169,11 @@
 
 </div>
 
-> <font size="3">set\_default\_validate\_args()</font>
+> <font size="3">set_default_validate_args()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.distribution.Distribution.set\_default\_validate\_args](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.set_default_validate_args)
+**原生文档**：[torch.distributions.distribution.Distribution.set_default_validate_args](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.distribution.Distribution.set_default_validate_args)
 
 **产品支持情况**：
 
@@ -253,7 +253,7 @@
 
 ## ExponentialFamily
 
-### <code><i>class</i></code> torch.distributions.exp\_family.ExponentialFamily
+### <code><i>class</i></code> torch.distributions.exp_family.ExponentialFamily
 
 <div style="margin-left: 2em">
 
@@ -261,7 +261,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.exp\_family.ExponentialFamily.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exp_family.ExponentialFamily.entropy)
+**原生文档**：[torch.distributions.exp_family.ExponentialFamily.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exp_family.ExponentialFamily.entropy)
 
 **产品支持情况**：
 
@@ -299,11 +299,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id33 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.bernoulli.Bernoulli.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.arg_constraints)
+**原生文档**：[torch.distributions.bernoulli.Bernoulli.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.arg_constraints)
 
 **产品支持情况**：
 
@@ -359,11 +359,11 @@
 
 </div>
 
-> <font size="3">has\_enumerate\_support()</font>
+> <font size="3">has_enumerate_support()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.bernoulli.Bernoulli.has\_enumerate\_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.has_enumerate_support)
+**原生文档**：[torch.distributions.bernoulli.Bernoulli.has_enumerate_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.has_enumerate_support)
 
 **产品支持情况**：
 
@@ -379,11 +379,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.bernoulli.Bernoulli.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.log_prob)
+**原生文档**：[torch.distributions.bernoulli.Bernoulli.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.log_prob)
 
 **产品支持情况**：
 
@@ -459,11 +459,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.bernoulli.Bernoulli.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.param_shape)
+**原生文档**：[torch.distributions.bernoulli.Bernoulli.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.param_shape)
 
 **产品支持情况**：
 
@@ -581,11 +581,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id75 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.beta.Beta.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.beta.Beta.arg_constraints)
+**原生文档**：[torch.distributions.beta.Beta.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.beta.Beta.arg_constraints)
 
 **产品支持情况**：
 
@@ -681,11 +681,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.beta.Beta.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.beta.Beta.has_rsample)
+**原生文档**：[torch.distributions.beta.Beta.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.beta.Beta.has_rsample)
 
 **产品支持情况**：
 
@@ -701,11 +701,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.beta.Beta.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.beta.Beta.log_prob)
+**原生文档**：[torch.distributions.beta.Beta.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.beta.Beta.log_prob)
 
 **产品支持情况**：
 
@@ -845,11 +845,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.binomial.Binomial.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.arg_constraints)
+**原生文档**：[torch.distributions.binomial.Binomial.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.arg_constraints)
 
 **产品支持情况**：
 
@@ -905,11 +905,11 @@
 
 </div>
 
-> <font size="3">has\_enumerate\_support()</font>
+> <font size="3">has_enumerate_support()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.binomial.Binomial.has\_enumerate\_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.has_enumerate_support)
+**原生文档**：[torch.distributions.binomial.Binomial.has_enumerate_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.has_enumerate_support)
 
 **产品支持情况**：
 
@@ -925,11 +925,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.binomial.Binomial.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.log_prob)
+**原生文档**：[torch.distributions.binomial.Binomial.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.log_prob)
 
 **产品支持情况**：
 
@@ -1007,11 +1007,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.binomial.Binomial.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.param_shape)
+**原生文档**：[torch.distributions.binomial.Binomial.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.binomial.Binomial.param_shape)
 
 **产品支持情况**：
 
@@ -1129,11 +1129,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id156 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.categorical.Categorical.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.arg_constraints)
+**原生文档**：[torch.distributions.categorical.Categorical.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.arg_constraints)
 
 **产品支持情况**：
 
@@ -1189,11 +1189,11 @@
 
 </div>
 
-> <font size="3">has\_enumerate\_support()</font>
+> <font size="3">has_enumerate_support()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.categorical.Categorical.has\_enumerate\_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.has_enumerate_support)
+**原生文档**：[torch.distributions.categorical.Categorical.has_enumerate_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.has_enumerate_support)
 
 **产品支持情况**：
 
@@ -1209,11 +1209,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.categorical.Categorical.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.log_prob)
+**原生文档**：[torch.distributions.categorical.Categorical.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.log_prob)
 
 **产品支持情况**：
 
@@ -1289,11 +1289,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.categorical.Categorical.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.param_shape)
+**原生文档**：[torch.distributions.categorical.Categorical.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.param_shape)
 
 **产品支持情况**：
 
@@ -1411,11 +1411,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id198 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.cauchy.Cauchy.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.arg_constraints)
+**原生文档**：[torch.distributions.cauchy.Cauchy.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.arg_constraints)
 
 **产品支持情况**：
 
@@ -1491,11 +1491,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.cauchy.Cauchy.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.has_rsample)
+**原生文档**：[torch.distributions.cauchy.Cauchy.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.has_rsample)
 
 **产品支持情况**：
 
@@ -1531,11 +1531,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.cauchy.Cauchy.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.log_prob)
+**原生文档**：[torch.distributions.cauchy.Cauchy.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.log_prob)
 
 **产品支持情况**：
 
@@ -1679,11 +1679,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.chi2.Chi2.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.chi2.Chi2.arg_constraints)
+**原生文档**：[torch.distributions.chi2.Chi2.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.chi2.Chi2.arg_constraints)
 
 **产品支持情况**：
 
@@ -1743,11 +1743,11 @@
 
 ## ContinuousBernoulli
 
-### <code><i>class</i></code> torch.distributions.continuous\_bernoulli.ContinuousBernoulli
+### <code><i>class</i></code> torch.distributions.continuous_bernoulli.ContinuousBernoulli
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli)
 
 **产品支持情况**：
 
@@ -1761,11 +1761,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id249 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.arg_constraints)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.arg_constraints)
 
 **产品支持情况**：
 
@@ -1785,7 +1785,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.cdf)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.cdf)
 
 **产品支持情况**：
 
@@ -1805,7 +1805,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.entropy)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.entropy)
 
 **产品支持情况**：
 
@@ -1825,7 +1825,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.expand)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.expand)
 
 **产品支持情况**：
 
@@ -1841,11 +1841,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.has_rsample)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.has_rsample)
 
 **产品支持情况**：
 
@@ -1865,7 +1865,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.icdf)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.icdf)
 
 **产品支持情况**：
 
@@ -1881,11 +1881,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.log_prob)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.log_prob)
 
 **产品支持情况**：
 
@@ -1905,7 +1905,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.logits)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.logits)
 
 **产品支持情况**：
 
@@ -1925,7 +1925,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.mean)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.mean)
 
 **产品支持情况**：
 
@@ -1941,11 +1941,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.param_shape)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.param_shape)
 
 **产品支持情况**：
 
@@ -1965,7 +1965,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.probs)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.probs)
 
 **产品支持情况**：
 
@@ -1985,7 +1985,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.rsample)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.rsample)
 
 **产品支持情况**：
 
@@ -2005,7 +2005,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.sample)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.sample)
 
 **产品支持情况**：
 
@@ -2025,7 +2025,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.stddev](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.stddev)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.stddev](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.stddev)
 
 **产品支持情况**：
 
@@ -2045,7 +2045,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.support)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.support)
 
 **产品支持情况**：
 
@@ -2065,7 +2065,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.continuous\_bernoulli.ContinuousBernoulli.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.variance)
+**原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli.variance)
 
 **产品支持情况**：
 
@@ -2105,11 +2105,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.dirichlet.Dirichlet.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.dirichlet.Dirichlet.arg_constraints)
+**原生文档**：[torch.distributions.dirichlet.Dirichlet.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.dirichlet.Dirichlet.arg_constraints)
 
 **产品支持情况**：
 
@@ -2165,11 +2165,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.dirichlet.Dirichlet.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.dirichlet.Dirichlet.has_rsample)
+**原生文档**：[torch.distributions.dirichlet.Dirichlet.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.dirichlet.Dirichlet.has_rsample)
 
 **产品支持情况**：
 
@@ -2185,11 +2185,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.dirichlet.Dirichlet.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.dirichlet.Dirichlet.log_prob)
+**原生文档**：[torch.distributions.dirichlet.Dirichlet.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.dirichlet.Dirichlet.log_prob)
 
 **产品支持情况**：
 
@@ -2331,11 +2331,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id333 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.exponential.Exponential.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exponential.Exponential.arg_constraints)
+**原生文档**：[torch.distributions.exponential.Exponential.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exponential.Exponential.arg_constraints)
 
 **产品支持情况**：
 
@@ -2411,11 +2411,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.exponential.Exponential.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exponential.Exponential.has_rsample)
+**原生文档**：[torch.distributions.exponential.Exponential.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exponential.Exponential.has_rsample)
 
 **产品支持情况**：
 
@@ -2451,11 +2451,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.exponential.Exponential.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exponential.Exponential.log_prob)
+**原生文档**：[torch.distributions.exponential.Exponential.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.exponential.Exponential.log_prob)
 
 **产品支持情况**：
 
@@ -2615,11 +2615,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.arg_constraints)
+**原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.arg_constraints)
 
 **产品支持情况**：
 
@@ -2655,11 +2655,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.has_rsample)
+**原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.has_rsample)
 
 **产品支持情况**：
 
@@ -2675,11 +2675,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.log_prob)
+**原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.log_prob)
 
 **产品支持情况**：
 
@@ -2819,11 +2819,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.gamma.Gamma.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.arg_constraints)
+**原生文档**：[torch.distributions.gamma.Gamma.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.arg_constraints)
 
 **产品支持情况**：
 
@@ -2901,11 +2901,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.gamma.Gamma.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.has_rsample)
+**原生文档**：[torch.distributions.gamma.Gamma.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.has_rsample)
 
 **产品支持情况**：
 
@@ -2921,11 +2921,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.gamma.Gamma.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.log_prob)
+**原生文档**：[torch.distributions.gamma.Gamma.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.log_prob)
 
 **产品支持情况**：
 
@@ -3065,11 +3065,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id441 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.geometric.Geometric.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.geometric.Geometric.arg_constraints)
+**原生文档**：[torch.distributions.geometric.Geometric.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.geometric.Geometric.arg_constraints)
 
 **产品支持情况**：
 
@@ -3125,11 +3125,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.geometric.Geometric.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.geometric.Geometric.log_prob)
+**原生文档**：[torch.distributions.geometric.Geometric.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.geometric.Geometric.log_prob)
 
 **产品支持情况**：
 
@@ -3307,11 +3307,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id477 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.gumbel.Gumbel.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gumbel.Gumbel.arg_constraints)
+**原生文档**：[torch.distributions.gumbel.Gumbel.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gumbel.Gumbel.arg_constraints)
 
 **产品支持情况**：
 
@@ -3367,11 +3367,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.gumbel.Gumbel.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gumbel.Gumbel.log_prob)
+**原生文档**：[torch.distributions.gumbel.Gumbel.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gumbel.Gumbel.log_prob)
 
 **产品支持情况**：
 
@@ -3491,11 +3491,11 @@
 
 ## HalfCauchy
 
-### <code><i>class</i></code> torch.distributions.half\_cauchy.HalfCauchy
+### <code><i>class</i></code> torch.distributions.half_cauchy.HalfCauchy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy)
 
 **产品支持情况**：
 
@@ -3511,11 +3511,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.arg_constraints)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.arg_constraints)
 
 **产品支持情况**：
 
@@ -3535,7 +3535,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.cdf)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.cdf)
 
 **产品支持情况**：
 
@@ -3555,7 +3555,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.entropy)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.entropy)
 
 **产品支持情况**：
 
@@ -3575,7 +3575,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.expand)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.expand)
 
 **产品支持情况**：
 
@@ -3591,11 +3591,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.has_rsample)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.has_rsample)
 
 **产品支持情况**：
 
@@ -3615,7 +3615,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.icdf)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.icdf)
 
 **产品支持情况**：
 
@@ -3631,11 +3631,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.log_prob)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.log_prob)
 
 **产品支持情况**：
 
@@ -3655,7 +3655,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.mean)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.mean)
 
 **产品支持情况**：
 
@@ -3675,7 +3675,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.mode)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.mode)
 
 **产品支持情况**：
 
@@ -3695,7 +3695,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.scale](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.scale)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.scale](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.scale)
 
 **产品支持情况**：
 
@@ -3715,7 +3715,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.support)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.support)
 
 **产品支持情况**：
 
@@ -3735,7 +3735,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_cauchy.HalfCauchy.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.variance)
+**原生文档**：[torch.distributions.half_cauchy.HalfCauchy.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.variance)
 
 **产品支持情况**：
 
@@ -3755,11 +3755,11 @@
 
 ## HalfNormal
 
-### <code><i>class</i></code> torch.distributions.half\_normal.HalfNormal
+### <code><i>class</i></code> torch.distributions.half_normal.HalfNormal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal)
+**原生文档**：[torch.distributions.half_normal.HalfNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal)
 
 **产品支持情况**：
 
@@ -3775,11 +3775,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.arg_constraints)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.arg_constraints)
 
 **产品支持情况**：
 
@@ -3799,7 +3799,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.cdf)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.cdf)
 
 **产品支持情况**：
 
@@ -3819,7 +3819,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.entropy)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.entropy)
 
 **产品支持情况**：
 
@@ -3839,7 +3839,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.expand)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.expand)
 
 **产品支持情况**：
 
@@ -3855,11 +3855,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.has_rsample)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.has_rsample)
 
 **产品支持情况**：
 
@@ -3879,7 +3879,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.icdf)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.icdf)
 
 **产品支持情况**：
 
@@ -3895,11 +3895,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.log_prob)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.log_prob)
 
 **产品支持情况**：
 
@@ -3919,7 +3919,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.mean)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.mean)
 
 **产品支持情况**：
 
@@ -3939,7 +3939,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.mode)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.mode)
 
 **产品支持情况**：
 
@@ -3959,7 +3959,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.scale](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.scale)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.scale](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.scale)
 
 **产品支持情况**：
 
@@ -3979,7 +3979,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.support)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.support)
 
 **产品支持情况**：
 
@@ -3999,7 +3999,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.half\_normal.HalfNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.variance)
+**原生文档**：[torch.distributions.half_normal.HalfNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.variance)
 
 **产品支持情况**：
 
@@ -4037,11 +4037,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id585 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.independent.Independent.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.arg_constraints)
+**原生文档**：[torch.distributions.independent.Independent.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.arg_constraints)
 
 **产品支持情况**：
 
@@ -4097,11 +4097,11 @@
 
 </div>
 
-> <font size="3">has\_enumerate\_support()</font>
+> <font size="3">has_enumerate_support()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.independent.Independent.has\_enumerate\_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.has_enumerate_support)
+**原生文档**：[torch.distributions.independent.Independent.has_enumerate_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.has_enumerate_support)
 
 **产品支持情况**：
 
@@ -4117,11 +4117,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.independent.Independent.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.has_rsample)
+**原生文档**：[torch.distributions.independent.Independent.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.has_rsample)
 
 **产品支持情况**：
 
@@ -4137,11 +4137,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.independent.Independent.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.log_prob)
+**原生文档**：[torch.distributions.independent.Independent.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.log_prob)
 
 **产品支持情况**：
 
@@ -4299,11 +4299,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id624 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.kumaraswamy.Kumaraswamy.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.kumaraswamy.Kumaraswamy.arg_constraints)
+**原生文档**：[torch.distributions.kumaraswamy.Kumaraswamy.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.kumaraswamy.Kumaraswamy.arg_constraints)
 
 **产品支持情况**：
 
@@ -4361,11 +4361,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.kumaraswamy.Kumaraswamy.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.kumaraswamy.Kumaraswamy.has_rsample)
+**原生文档**：[torch.distributions.kumaraswamy.Kumaraswamy.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.kumaraswamy.Kumaraswamy.has_rsample)
 
 **产品支持情况**：
 
@@ -4465,11 +4465,11 @@
 
 ## LKJCholesky
 
-### <code><i>class</i></code> torch.distributions.lkj\_cholesky.LKJCholesky
+### <code><i>class</i></code> torch.distributions.lkj_cholesky.LKJCholesky
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lkj\_cholesky.LKJCholesky](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky)
+**原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky)
 
 **产品支持情况**：
 
@@ -4485,11 +4485,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lkj\_cholesky.LKJCholesky.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.arg_constraints)
+**原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.arg_constraints)
 
 **产品支持情况**：
 
@@ -4509,7 +4509,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lkj\_cholesky.LKJCholesky.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.expand)
+**原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.expand)
 
 **产品支持情况**：
 
@@ -4525,11 +4525,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lkj\_cholesky.LKJCholesky.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.log_prob)
+**原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.log_prob)
 
 **产品支持情况**：
 
@@ -4549,7 +4549,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lkj\_cholesky.LKJCholesky.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.sample)
+**原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.sample)
 
 **产品支持情况**：
 
@@ -4569,7 +4569,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lkj\_cholesky.LKJCholesky.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.support)
+**原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.support)
 
 **产品支持情况**：
 
@@ -4607,11 +4607,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id669 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.laplace.Laplace.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.arg_constraints)
+**原生文档**：[torch.distributions.laplace.Laplace.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.arg_constraints)
 
 **产品支持情况**：
 
@@ -4687,11 +4687,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.laplace.Laplace.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.has_rsample)
+**原生文档**：[torch.distributions.laplace.Laplace.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.has_rsample)
 
 **产品支持情况**：
 
@@ -4729,11 +4729,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.laplace.Laplace.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.log_prob)
+**原生文档**：[torch.distributions.laplace.Laplace.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.log_prob)
 
 **产品支持情况**：
 
@@ -4873,11 +4873,11 @@
 
 ## LogNormal
 
-### <code><i>class</i></code> torch.distributions.log\_normal.LogNormal
+### <code><i>class</i></code> torch.distributions.log_normal.LogNormal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal)
+**原生文档**：[torch.distributions.log_normal.LogNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal)
 
 **产品支持情况**：
 
@@ -4891,11 +4891,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id711 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.arg_constraints)
+**原生文档**：[torch.distributions.log_normal.LogNormal.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.arg_constraints)
 
 **产品支持情况**：
 
@@ -4915,7 +4915,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.entropy)
+**原生文档**：[torch.distributions.log_normal.LogNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.entropy)
 
 **产品支持情况**：
 
@@ -4937,7 +4937,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.expand)
+**原生文档**：[torch.distributions.log_normal.LogNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.expand)
 
 **产品支持情况**：
 
@@ -4953,11 +4953,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.has_rsample)
+**原生文档**：[torch.distributions.log_normal.LogNormal.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.has_rsample)
 
 **产品支持情况**：
 
@@ -4977,7 +4977,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.loc](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.loc)
+**原生文档**：[torch.distributions.log_normal.LogNormal.loc](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.loc)
 
 **产品支持情况**：
 
@@ -4997,7 +4997,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.mean)
+**原生文档**：[torch.distributions.log_normal.LogNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.mean)
 
 **产品支持情况**：
 
@@ -5017,7 +5017,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.mode)
+**原生文档**：[torch.distributions.log_normal.LogNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.mode)
 
 **产品支持情况**：
 
@@ -5037,7 +5037,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.scale](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.scale)
+**原生文档**：[torch.distributions.log_normal.LogNormal.scale](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.scale)
 
 **产品支持情况**：
 
@@ -5057,7 +5057,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.support)
+**原生文档**：[torch.distributions.log_normal.LogNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.support)
 
 **产品支持情况**：
 
@@ -5077,7 +5077,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.log\_normal.LogNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.variance)
+**原生文档**：[torch.distributions.log_normal.LogNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.variance)
 
 **产品支持情况**：
 
@@ -5097,11 +5097,11 @@
 
 ## LowRankMultivariateNormal
 
-### <code><i>class</i></code> torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal
+### <code><i>class</i></code> torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal)
 
 **产品支持情况**：
 
@@ -5115,11 +5115,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id744 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.arg_constraints)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.arg_constraints)
 
 **产品支持情况**：
 
@@ -5135,11 +5135,11 @@
 
 </div>
 
-> <font size="3">covariance\_matrix()</font>
+> <font size="3">covariance_matrix()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.covariance\_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.covariance_matrix)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.covariance_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.covariance_matrix)
 
 **产品支持情况**：
 
@@ -5159,7 +5159,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.entropy)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.entropy)
 
 **产品支持情况**：
 
@@ -5179,7 +5179,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.expand)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.expand)
 
 **产品支持情况**：
 
@@ -5195,11 +5195,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.has_rsample)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.has_rsample)
 
 **产品支持情况**：
 
@@ -5215,11 +5215,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.log_prob)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.log_prob)
 
 **产品支持情况**：
 
@@ -5239,7 +5239,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.mean)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.mean)
 
 **产品支持情况**：
 
@@ -5259,7 +5259,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.mode)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.mode)
 
 **产品支持情况**：
 
@@ -5275,11 +5275,11 @@
 
 </div>
 
-> <font size="3">precision\_matrix()</font>
+> <font size="3">precision_matrix()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.precision\_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.precision_matrix)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.precision_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.precision_matrix)
 
 **产品支持情况**：
 
@@ -5299,7 +5299,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.rsample)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.rsample)
 
 **产品支持情况**：
 
@@ -5315,11 +5315,11 @@
 
 </div>
 
-> <font size="3">scale\_tril()</font>
+> <font size="3">scale_tril()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.scale\_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.scale_tril)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.scale_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.scale_tril)
 
 **产品支持情况**：
 
@@ -5339,7 +5339,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.support)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.support)
 
 **产品支持情况**：
 
@@ -5359,7 +5359,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.lowrank\_multivariate\_normal.LowRankMultivariateNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.variance)
+**原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.variance)
 
 **产品支持情况**：
 
@@ -5379,11 +5379,11 @@
 
 ## MixtureSameFamily
 
-### <code><i>class</i></code> torch.distributions.mixture\_same\_family.MixtureSameFamily
+### <code><i>class</i></code> torch.distributions.mixture_same_family.MixtureSameFamily
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily)
 
 **产品支持情况**：
 
@@ -5397,11 +5397,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id786 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.arg_constraints)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.arg_constraints)
 
 **产品支持情况**：
 
@@ -5421,7 +5421,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.cdf)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.cdf)
 
 **产品支持情况**：
 
@@ -5437,11 +5437,11 @@
 
 </div>
 
-> <font size="3">component\_distribution()</font>
+> <font size="3">component_distribution()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.component\_distribution](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.component_distribution)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.component_distribution](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.component_distribution)
 
 **产品支持情况**：
 
@@ -5461,7 +5461,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.expand)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.expand)
 
 **产品支持情况**：
 
@@ -5477,11 +5477,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.has_rsample)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.has_rsample)
 
 **产品支持情况**：
 
@@ -5497,11 +5497,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.log_prob)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.log_prob)
 
 **产品支持情况**：
 
@@ -5521,7 +5521,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.mean)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.mean)
 
 **产品支持情况**：
 
@@ -5537,11 +5537,11 @@
 
 </div>
 
-> <font size="3">mixture\_distribution()</font>
+> <font size="3">mixture_distribution()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.mixture\_distribution](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.mixture_distribution)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.mixture_distribution](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.mixture_distribution)
 
 **产品支持情况**：
 
@@ -5561,7 +5561,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.sample)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.sample)
 
 **产品支持情况**：
 
@@ -5581,7 +5581,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.support)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.support)
 
 **产品支持情况**：
 
@@ -5601,7 +5601,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.mixture\_same\_family.MixtureSameFamily.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.variance)
+**原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.variance)
 
 **产品支持情况**：
 
@@ -5639,11 +5639,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id822 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multinomial.Multinomial.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.arg_constraints)
+**原生文档**：[torch.distributions.multinomial.Multinomial.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.arg_constraints)
 
 **产品支持情况**：
 
@@ -5699,11 +5699,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multinomial.Multinomial.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.log_prob)
+**原生文档**：[torch.distributions.multinomial.Multinomial.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.log_prob)
 
 **产品支持情况**：
 
@@ -5759,11 +5759,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multinomial.Multinomial.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.param_shape)
+**原生文档**：[torch.distributions.multinomial.Multinomial.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.param_shape)
 
 **产品支持情况**：
 
@@ -5839,11 +5839,11 @@
 
 </div>
 
-> <font size="3">total\_count()</font>
+> <font size="3">total_count()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multinomial.Multinomial.total\_count](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.total_count)
+**原生文档**：[torch.distributions.multinomial.Multinomial.total_count](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.total_count)
 
 **产品支持情况**：
 
@@ -5883,11 +5883,11 @@
 
 ## MultivariateNormal
 
-### <code><i>class</i></code> torch.distributions.multivariate\_normal.MultivariateNormal
+### <code><i>class</i></code> torch.distributions.multivariate_normal.MultivariateNormal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal)
 
 **产品支持情况**：
 
@@ -5901,11 +5901,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id861 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.arg_constraints)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.arg_constraints)
 
 **产品支持情况**：
 
@@ -5921,11 +5921,11 @@
 
 </div>
 
-> <font size="3">covariance\_matrix()</font>
+> <font size="3">covariance_matrix()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.covariance\_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.covariance_matrix)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.covariance_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.covariance_matrix)
 
 **产品支持情况**：
 
@@ -5947,7 +5947,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.entropy)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.entropy)
 
 **产品支持情况**：
 
@@ -5967,7 +5967,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.expand)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.expand)
 
 **产品支持情况**：
 
@@ -5983,11 +5983,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.has_rsample)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.has_rsample)
 
 **产品支持情况**：
 
@@ -6003,11 +6003,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.log_prob)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.log_prob)
 
 **产品支持情况**：
 
@@ -6029,7 +6029,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.mean)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.mean)
 
 **产品支持情况**：
 
@@ -6049,7 +6049,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.mode)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.mode)
 
 **产品支持情况**：
 
@@ -6065,11 +6065,11 @@
 
 </div>
 
-> <font size="3">precision\_matrix()</font>
+> <font size="3">precision_matrix()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.precision\_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.precision_matrix)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.precision_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.precision_matrix)
 
 **产品支持情况**：
 
@@ -6089,7 +6089,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.rsample)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.rsample)
 
 **产品支持情况**：
 
@@ -6107,11 +6107,11 @@
 
 </div>
 
-> <font size="3">scale\_tril()</font>
+> <font size="3">scale_tril()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.scale\_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.scale_tril)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.scale_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.scale_tril)
 
 **产品支持情况**：
 
@@ -6131,7 +6131,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.support)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.support)
 
 **产品支持情况**：
 
@@ -6151,7 +6151,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.multivariate\_normal.MultivariateNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.variance)
+**原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.variance)
 
 **产品支持情况**：
 
@@ -6171,11 +6171,11 @@
 
 ## NegativeBinomial
 
-### <code><i>class</i></code> torch.distributions.negative\_binomial.NegativeBinomial
+### <code><i>class</i></code> torch.distributions.negative_binomial.NegativeBinomial
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial)
 
 **产品支持情况**：
 
@@ -6191,11 +6191,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.arg_constraints)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.arg_constraints)
 
 **产品支持情况**：
 
@@ -6215,7 +6215,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.expand)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.expand)
 
 **产品支持情况**：
 
@@ -6231,11 +6231,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.log_prob)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.log_prob)
 
 **产品支持情况**：
 
@@ -6255,7 +6255,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.logits)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.logits)
 
 **产品支持情况**：
 
@@ -6275,7 +6275,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.mean)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.mean)
 
 **产品支持情况**：
 
@@ -6295,7 +6295,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.mode)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.mode)
 
 **产品支持情况**：
 
@@ -6311,11 +6311,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.param_shape)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.param_shape)
 
 **产品支持情况**：
 
@@ -6335,7 +6335,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.probs)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.probs)
 
 **产品支持情况**：
 
@@ -6355,7 +6355,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.sample)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.sample)
 
 **产品支持情况**：
 
@@ -6377,7 +6377,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.support)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.support)
 
 **产品支持情况**：
 
@@ -6397,7 +6397,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.negative\_binomial.NegativeBinomial.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.variance)
+**原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.variance)
 
 **产品支持情况**：
 
@@ -6421,11 +6421,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.normal.Normal.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.normal.Normal.arg_constraints)
+**原生文档**：[torch.distributions.normal.Normal.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.normal.Normal.arg_constraints)
 
 **产品支持情况**：
 
@@ -6501,11 +6501,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.normal.Normal.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.normal.Normal.has_rsample)
+**原生文档**：[torch.distributions.normal.Normal.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.normal.Normal.has_rsample)
 
 **产品支持情况**：
 
@@ -6541,11 +6541,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.normal.Normal.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.normal.Normal.log_prob)
+**原生文档**：[torch.distributions.normal.Normal.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.normal.Normal.log_prob)
 
 **产品支持情况**：
 
@@ -6705,11 +6705,11 @@
 
 ## OneHotCategorical
 
-### <code><i>class</i></code> torch.distributions.one\_hot\_categorical.OneHotCategorical
+### <code><i>class</i></code> torch.distributions.one_hot_categorical.OneHotCategorical
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical)
 
 **产品支持情况**：
 
@@ -6723,11 +6723,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id981 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.arg_constraints)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.arg_constraints)
 
 **产品支持情况**：
 
@@ -6747,7 +6747,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.entropy)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.entropy)
 
 **产品支持情况**：
 
@@ -6767,7 +6767,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.expand)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.expand)
 
 **产品支持情况**：
 
@@ -6783,11 +6783,11 @@
 
 </div>
 
-> <font size="3">has\_enumerate\_support()</font>
+> <font size="3">has_enumerate_support()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.has\_enumerate\_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.has_enumerate_support)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.has_enumerate_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.has_enumerate_support)
 
 **产品支持情况**：
 
@@ -6803,11 +6803,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.log_prob)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.log_prob)
 
 **产品支持情况**：
 
@@ -6827,7 +6827,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.logits)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.logits)
 
 **产品支持情况**：
 
@@ -6847,7 +6847,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.mean)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.mean)
 
 **产品支持情况**：
 
@@ -6867,7 +6867,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.mode)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.mode)
 
 **产品支持情况**：
 
@@ -6883,11 +6883,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.param_shape)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.param_shape)
 
 **产品支持情况**：
 
@@ -6907,7 +6907,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.probs)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.probs)
 
 **产品支持情况**：
 
@@ -6927,7 +6927,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.sample)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.sample)
 
 **产品支持情况**：
 
@@ -6947,7 +6947,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.support)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.support)
 
 **产品支持情况**：
 
@@ -6967,7 +6967,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.one\_hot\_categorical.OneHotCategorical.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.variance)
+**原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.variance)
 
 **产品支持情况**：
 
@@ -7005,11 +7005,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1023 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.pareto.Pareto.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.pareto.Pareto.arg_constraints)
+**原生文档**：[torch.distributions.pareto.Pareto.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.pareto.Pareto.arg_constraints)
 
 **产品支持情况**：
 
@@ -7169,11 +7169,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.poisson.Poisson.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.poisson.Poisson.arg_constraints)
+**原生文档**：[torch.distributions.poisson.Poisson.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.poisson.Poisson.arg_constraints)
 
 **产品支持情况**：
 
@@ -7209,11 +7209,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.poisson.Poisson.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.poisson.Poisson.log_prob)
+**原生文档**：[torch.distributions.poisson.Poisson.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.poisson.Poisson.log_prob)
 
 **产品支持情况**：
 
@@ -7333,11 +7333,11 @@
 
 ## RelaxedBernoulli
 
-### <code><i>class</i></code> torch.distributions.relaxed\_bernoulli.RelaxedBernoulli
+### <code><i>class</i></code> torch.distributions.relaxed_bernoulli.RelaxedBernoulli
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli)
 
 **产品支持情况**：
 
@@ -7351,11 +7351,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1074 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.arg_constraints)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.arg_constraints)
 
 **产品支持情况**：
 
@@ -7375,7 +7375,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.expand)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.expand)
 
 **产品支持情况**：
 
@@ -7391,11 +7391,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.has_rsample)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.has_rsample)
 
 **产品支持情况**：
 
@@ -7415,7 +7415,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.logits)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.logits)
 
 **产品支持情况**：
 
@@ -7435,7 +7435,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.probs)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.probs)
 
 **产品支持情况**：
 
@@ -7455,7 +7455,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.support)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.support)
 
 **产品支持情况**：
 
@@ -7475,7 +7475,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.RelaxedBernoulli.temperature](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.temperature)
+**原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.temperature](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.temperature)
 
 **产品支持情况**：
 
@@ -7495,11 +7495,11 @@
 
 ## LogitRelaxedBernoulli
 
-### <code><i>class</i></code> torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli
+### <code><i>class</i></code> torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli)
 
 **产品支持情况**：
 
@@ -7513,11 +7513,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1098 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.arg_constraints)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.arg_constraints)
 
 **产品支持情况**：
 
@@ -7537,7 +7537,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.expand)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.expand)
 
 **产品支持情况**：
 
@@ -7553,11 +7553,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.log_prob)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.log_prob)
 
 **产品支持情况**：
 
@@ -7577,7 +7577,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.logits)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.logits)
 
 **产品支持情况**：
 
@@ -7593,11 +7593,11 @@
 
 </div>
 
-> <font size="3">param\_shape()</font>
+> <font size="3">param_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.param\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.param_shape)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.param_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.param_shape)
 
 **产品支持情况**：
 
@@ -7617,7 +7617,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.probs)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.probs)
 
 **产品支持情况**：
 
@@ -7637,7 +7637,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.rsample)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.rsample)
 
 **产品支持情况**：
 
@@ -7657,7 +7657,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_bernoulli.LogitRelaxedBernoulli.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.support)
+**原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli.support)
 
 **产品支持情况**：
 
@@ -7677,11 +7677,11 @@
 
 ## RelaxedOneHotCategorical
 
-### <code><i>class</i></code> torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical
+### <code><i>class</i></code> torch.distributions.relaxed_categorical.RelaxedOneHotCategorical
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical)
 
 **产品支持情况**：
 
@@ -7697,11 +7697,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.arg_constraints)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.arg_constraints)
 
 **产品支持情况**：
 
@@ -7721,7 +7721,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.expand)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.expand)
 
 **产品支持情况**：
 
@@ -7737,11 +7737,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.has_rsample)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.has_rsample)
 
 **产品支持情况**：
 
@@ -7761,7 +7761,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.logits)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.logits)
 
 **产品支持情况**：
 
@@ -7781,7 +7781,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.probs)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.probs](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.probs)
 
 **产品支持情况**：
 
@@ -7801,7 +7801,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.support)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.support)
 
 **产品支持情况**：
 
@@ -7821,7 +7821,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.relaxed\_categorical.RelaxedOneHotCategorical.temperature](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.temperature)
+**原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.temperature](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.temperature)
 
 **产品支持情况**：
 
@@ -7861,11 +7861,11 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.studentT.StudentT.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.arg_constraints)
+**原生文档**：[torch.distributions.studentT.StudentT.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.arg_constraints)
 
 **产品支持情况**：
 
@@ -7921,11 +7921,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.studentT.StudentT.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.has_rsample)
+**原生文档**：[torch.distributions.studentT.StudentT.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.has_rsample)
 
 **产品支持情况**：
 
@@ -7941,11 +7941,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.studentT.StudentT.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.log_prob)
+**原生文档**：[torch.distributions.studentT.StudentT.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.log_prob)
 
 **产品支持情况**：
 
@@ -8065,11 +8065,11 @@
 
 ## TransformedDistribution
 
-### <code><i>class</i></code> torch.distributions.transformed\_distribution.TransformedDistribution
+### <code><i>class</i></code> torch.distributions.transformed_distribution.TransformedDistribution
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution)
 
 **产品支持情况**：
 
@@ -8083,11 +8083,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1182 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.arg_constraints)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.arg_constraints)
 
 **产品支持情况**：
 
@@ -8107,7 +8107,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.cdf)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.cdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.cdf)
 
 **产品支持情况**：
 
@@ -8127,7 +8127,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.expand)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.expand)
 
 **产品支持情况**：
 
@@ -8143,11 +8143,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.has_rsample)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.has_rsample)
 
 **产品支持情况**：
 
@@ -8167,7 +8167,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.icdf)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.icdf](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.icdf)
 
 **产品支持情况**：
 
@@ -8183,11 +8183,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.log_prob)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.log_prob)
 
 **产品支持情况**：
 
@@ -8207,7 +8207,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.rsample)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.rsample)
 
 **产品支持情况**：
 
@@ -8227,7 +8227,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.sample)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.sample)
 
 **产品支持情况**：
 
@@ -8247,7 +8247,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transformed\_distribution.TransformedDistribution.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.support)
+**原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.support)
 
 **产品支持情况**：
 
@@ -8271,11 +8271,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.uniform.Uniform.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.uniform.Uniform.arg_constraints)
+**原生文档**：[torch.distributions.uniform.Uniform.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.uniform.Uniform.arg_constraints)
 
 **产品支持情况**：
 
@@ -8351,11 +8351,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.uniform.Uniform.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.uniform.Uniform.has_rsample)
+**原生文档**：[torch.distributions.uniform.Uniform.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.uniform.Uniform.has_rsample)
 
 **产品支持情况**：
 
@@ -8391,11 +8391,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.uniform.Uniform.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.uniform.Uniform.log_prob)
+**原生文档**：[torch.distributions.uniform.Uniform.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.uniform.Uniform.log_prob)
 
 **产品支持情况**：
 
@@ -8535,11 +8535,11 @@
 
 ## VonMises
 
-### <code><i>class</i></code> torch.distributions.von\_mises.VonMises
+### <code><i>class</i></code> torch.distributions.von_mises.VonMises
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises)
+**原生文档**：[torch.distributions.von_mises.VonMises](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises)
 
 **产品支持情况**：
 
@@ -8553,11 +8553,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1251 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.arg_constraints)
+**原生文档**：[torch.distributions.von_mises.VonMises.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.arg_constraints)
 
 **产品支持情况**：
 
@@ -8577,7 +8577,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.expand)
+**原生文档**：[torch.distributions.von_mises.VonMises.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.expand)
 
 **产品支持情况**：
 
@@ -8593,11 +8593,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.has_rsample)
+**原生文档**：[torch.distributions.von_mises.VonMises.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.has_rsample)
 
 **产品支持情况**：
 
@@ -8613,11 +8613,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.log_prob)
+**原生文档**：[torch.distributions.von_mises.VonMises.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.log_prob)
 
 **产品支持情况**：
 
@@ -8637,7 +8637,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.mean)
+**原生文档**：[torch.distributions.von_mises.VonMises.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.mean)
 
 **产品支持情况**：
 
@@ -8657,7 +8657,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.mode)
+**原生文档**：[torch.distributions.von_mises.VonMises.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.mode)
 
 **产品支持情况**：
 
@@ -8677,7 +8677,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.sample)
+**原生文档**：[torch.distributions.von_mises.VonMises.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.sample)
 
 **产品支持情况**：
 
@@ -8697,7 +8697,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.support)
+**原生文档**：[torch.distributions.von_mises.VonMises.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.support)
 
 **产品支持情况**：
 
@@ -8717,7 +8717,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.von\_mises.VonMises.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.variance)
+**原生文档**：[torch.distributions.von_mises.VonMises.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.variance)
 
 **产品支持情况**：
 
@@ -8755,11 +8755,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1281 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.weibull.Weibull.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.weibull.Weibull.arg_constraints)
+**原生文档**：[torch.distributions.weibull.Weibull.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.weibull.Weibull.arg_constraints)
 
 **产品支持情况**：
 
@@ -8917,11 +8917,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1305 -->
 
-> <font size="3">arg\_constraints()</font>
+> <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.wishart.Wishart.arg\_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.arg_constraints)
+**原生文档**：[torch.distributions.wishart.Wishart.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.arg_constraints)
 
 **产品支持情况**：
 
@@ -8937,11 +8937,11 @@
 
 </div>
 
-> <font size="3">covariance\_matrix()</font>
+> <font size="3">covariance_matrix()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.wishart.Wishart.covariance\_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.covariance_matrix)
+**原生文档**：[torch.distributions.wishart.Wishart.covariance_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.covariance_matrix)
 
 **产品支持情况**：
 
@@ -8997,11 +8997,11 @@
 
 </div>
 
-> <font size="3">has\_rsample()</font>
+> <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.wishart.Wishart.has\_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.has_rsample)
+**原生文档**：[torch.distributions.wishart.Wishart.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.has_rsample)
 
 **产品支持情况**：
 
@@ -9017,11 +9017,11 @@
 
 </div>
 
-> <font size="3">log\_prob()</font>
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.wishart.Wishart.log\_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.log_prob)
+**原生文档**：[torch.distributions.wishart.Wishart.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.log_prob)
 
 **产品支持情况**：
 
@@ -9077,11 +9077,11 @@
 
 </div>
 
-> <font size="3">precision\_matrix()</font>
+> <font size="3">precision_matrix()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.wishart.Wishart.precision\_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.precision_matrix)
+**原生文档**：[torch.distributions.wishart.Wishart.precision_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.precision_matrix)
 
 **产品支持情况**：
 
@@ -9117,11 +9117,11 @@
 
 </div>
 
-> <font size="3">scale\_tril()</font>
+> <font size="3">scale_tril()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.wishart.Wishart.scale\_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.scale_tril)
+**原生文档**：[torch.distributions.wishart.Wishart.scale_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.scale_tril)
 
 **产品支持情况**：
 
@@ -9181,11 +9181,11 @@
 
 ## KL Divergence
 
-### torch.distributions.kl.kl\_divergence
+### torch.distributions.kl.kl_divergence
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.kl.kl\_divergence](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.kl.kl_divergence)
+**原生文档**：[torch.distributions.kl.kl_divergence](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.kl.kl_divergence)
 
 **产品支持情况**：
 
@@ -9551,11 +9551,11 @@
 
 </div>
 
-> <font size="3">log\_abs\_det\_jacobian()</font>
+> <font size="3">log_abs_det_jacobian()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transforms.Transform.log\_abs\_det\_jacobian](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transforms.Transform.log_abs_det_jacobian)
+**原生文档**：[torch.distributions.transforms.Transform.log_abs_det_jacobian](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transforms.Transform.log_abs_det_jacobian)
 
 **产品支持情况**：
 
@@ -9571,11 +9571,11 @@
 
 </div>
 
-> <font size="3">forward\_shape()</font>
+> <font size="3">forward_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transforms.Transform.forward\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transforms.Transform.forward_shape)
+**原生文档**：[torch.distributions.transforms.Transform.forward_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transforms.Transform.forward_shape)
 
 **产品支持情况**：
 
@@ -9591,11 +9591,11 @@
 
 </div>
 
-> <font size="3">inverse\_shape()</font>
+> <font size="3">inverse_shape()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.transforms.Transform.inverse\_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transforms.Transform.inverse_shape)
+**原生文档**：[torch.distributions.transforms.Transform.inverse_shape](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transforms.Transform.inverse_shape)
 
 **产品支持情况**：
 
@@ -9615,11 +9615,11 @@
 
 ## Constraints
 
-### torch.distributions.constraints.dependent\_property
+### torch.distributions.constraints.dependent_property
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.constraints.dependent\_property](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraints.dependent_property)
+**原生文档**：[torch.distributions.constraints.dependent_property](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraints.dependent_property)
 
 **产品支持情况**：
 
@@ -9635,11 +9635,11 @@
 
 </div>
 
-### torch.distributions.constraints.greater\_than
+### torch.distributions.constraints.greater_than
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.constraints.greater\_than](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraints.greater_than)
+**原生文档**：[torch.distributions.constraints.greater_than](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraints.greater_than)
 
 **产品支持情况**：
 
@@ -9655,11 +9655,11 @@
 
 </div>
 
-### torch.distributions.constraints.less\_than
+### torch.distributions.constraints.less_than
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.constraints.less\_than](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraints.less_than)
+**原生文档**：[torch.distributions.constraints.less_than](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraints.less_than)
 
 **产品支持情况**：
 
@@ -9737,11 +9737,11 @@
 
 ## Constraint Registry
 
-### <code><i>class</i></code> torch.distributions.constraint\_registry.ConstraintRegistry
+### <code><i>class</i></code> torch.distributions.constraint_registry.ConstraintRegistry
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.constraint\_registry.ConstraintRegistry](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraint_registry.ConstraintRegistry)
+**原生文档**：[torch.distributions.constraint_registry.ConstraintRegistry](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraint_registry.ConstraintRegistry)
 
 **产品支持情况**：
 
@@ -9759,7 +9759,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.constraint\_registry.ConstraintRegistry.register](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraint_registry.ConstraintRegistry.register)
+**原生文档**：[torch.distributions.constraint_registry.ConstraintRegistry.register](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraint_registry.ConstraintRegistry.register)
 
 **产品支持情况**：
 

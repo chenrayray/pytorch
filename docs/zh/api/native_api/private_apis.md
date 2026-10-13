@@ -5,7 +5,7 @@
 
 ## torch
 
-### torch.\_foreach\_maximum\_
+### torch.\_foreach_maximum\_
 
 <div style="margin-left: 2em">
 
@@ -27,7 +27,7 @@
 
 </div>
 
-### torch.\_foreach\_pow
+### torch._foreach_pow
 
 <div style="margin-left: 2em">
 
@@ -49,7 +49,7 @@
 
 </div>
 
-### torch.\_foreach\_pow\_
+### torch.\_foreach_pow\_
 
 <div style="margin-left: 2em">
 
@@ -71,7 +71,7 @@
 
 </div>
 
-### torch.\_foreach\_tanh
+### torch._foreach_tanh
 
 <div style="margin-left: 2em">
 
@@ -93,7 +93,7 @@
 
 </div>
 
-### torch.\_foreach\_tanh\_
+### torch.\_foreach_tanh\_
 
 <div style="margin-left: 2em">
 
@@ -115,7 +115,7 @@
 
 </div>
 
-### torch.\_foreach\_copy\_
+### torch.\_foreach_copy\_
 
 <div style="margin-left: 2em">
 
@@ -137,7 +137,7 @@
 
 </div>
 
-### torch.\_foreach\_addcdiv
+### torch._foreach_addcdiv
 
 <div style="margin-left: 2em">
 
@@ -159,7 +159,7 @@
 
 </div>
 
-### torch.\_foreach\_div
+### torch._foreach_div
 
 <div style="margin-left: 2em">
 
@@ -181,7 +181,7 @@
 
 </div>
 
-### torch.\_foreach\_norm
+### torch._foreach_norm
 
 <div style="margin-left: 2em">
 
@@ -203,7 +203,7 @@
 
 </div>
 
-### torch.\_chunk\_cat
+### torch._chunk_cat
 
 <div style="margin-left: 2em">
 
@@ -225,7 +225,7 @@
 
 </div>
 
-### torch.split\_with\_sizes\_copy
+### torch.split_with_sizes_copy
 
 <div style="margin-left: 2em">
 
@@ -247,7 +247,7 @@
 
 </div>
 
-### torch.\_foreach\_add
+### torch._foreach_add
 
 <div style="margin-left: 2em">
 
@@ -269,7 +269,7 @@
 
 </div>
 
-### torch.\_foreach\_lerp
+### torch._foreach_lerp
 
 <div style="margin-left: 2em">
 
@@ -291,7 +291,7 @@
 
 </div>
 
-### torch.ops.aten.\_to\_copy.default
+### torch.ops.aten._to_copy.default
 
 <div style="margin-left: 2em">
 
@@ -313,7 +313,7 @@
 
 </div>
 
-### torch.\_scaled\_mm
+### torch._scaled_mm
 
 <div style="margin-left: 2em">
 
@@ -331,12 +331,12 @@
 
 **限制与说明**：
 
-- 支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（scale\_a和scale\_b详见约束说明）
+- 支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（scale_a和scale_b详见约束说明）
 - 仅支持PyTorch 2.7.1以上版本
 
 </div>
 
-### torch.\_scaled\_mm\_v2
+### torch._scaled_mm_v2
 
 <div style="margin-left: 2em">
 
@@ -354,12 +354,12 @@
 
 **限制与说明**：
 
-- 支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（swizzle\_a和swizzle\_b必须为None，scale\_a和scale\_b详见约束说明）
+- 支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（swizzle_a和swizzle_b必须为None，scale_a和scale_b详见约束说明）
 - 仅支持PyTorch 2.10.0以上版本
 
 </div>
 
-### torch.\_scaled\_grouped\_mm
+### torch._scaled_grouped_mm
 
 <div style="margin-left: 2em">
 
@@ -377,12 +377,12 @@
 
 **限制与说明**：
 
-- 支持fp8模式下ScalingType为rowwise，mxfp8模式的排布，mxfp8遵循[aclnnGroupedMatmulV5](https://gitcode.com/cann/ops-transformer/blob/master/gmm/grouped_matmul/docs/aclnnGroupedMatmulV5.md)要求（scale\_a和scale\_b详见约束说明）
+- 支持fp8模式下ScalingType为rowwise，mxfp8模式的排布，mxfp8遵循[aclnnGroupedMatmulV5](https://gitcode.com/cann/ops-transformer/blob/master/gmm/grouped_matmul/docs/aclnnGroupedMatmulV5.md)要求（scale_a和scale_b详见约束说明）
 - 仅支持PyTorch 2.7.1以上版本
 
 </div>
 
-### torch.\_scaled\_grouped\_mm\_v2
+### torch._scaled_grouped_mm_v2
 
 <div style="margin-left: 2em">
 
@@ -400,14 +400,14 @@
 
 **限制与说明**：
 
-- 支持fp8模式下ScalingType为rowwise，mxfp8模式的排布，mxfp8遵循[aclnnGroupedMatmulV5](https://gitcode.com/cann/ops-transformer/blob/master/gmm/grouped_matmul/docs/aclnnGroupedMatmulV5.md)要求（swizzle\_a和swizzle\_b必须为None，scale\_a和scale\_b详见约束说明）
+- 支持fp8模式下ScalingType为rowwise，mxfp8模式的排布，mxfp8遵循[aclnnGroupedMatmulV5](https://gitcode.com/cann/ops-transformer/blob/master/gmm/grouped_matmul/docs/aclnnGroupedMatmulV5.md)要求（swizzle_a和swizzle_b必须为None，scale_a和scale_b详见约束说明）
 - 仅支持PyTorch 2.10.0以上版本
 
 </div>
 
 ## torch.amp
 
-### torch.\_amp\_foreach\_non\_finite\_check\_and\_unscale\_
+### torch.\_amp_foreach_non_finite_check_and_unscale\_
 
 <div style="margin-left: 2em">
 
@@ -429,7 +429,7 @@
 
 </div>
 
-### torch.\_amp\_update\_scale\_
+### torch.\_amp_update_scale\_
 
 <div style="margin-left: 2em">
 
@@ -453,7 +453,7 @@
 
 ## torch.cuda
 
-### torch.cuda.reset\_accumulated\_host\_memory\_stats
+### torch.cuda.reset_accumulated_host_memory_stats
 
 <div style="margin-left: 2em">
 
@@ -477,7 +477,7 @@
 
 </div>
 
-### torch.cuda.host\_memory\_stats\_as\_nested\_dict
+### torch.cuda.host_memory_stats_as_nested_dict
 
 <div style="margin-left: 2em">
 
@@ -503,7 +503,7 @@
 
 ## torch.distributed
 
-### torch.distributed.\_functional\_collectives.reduce\_scatter\_tensor
+### torch.distributed._functional_collectives.reduce_scatter_tensor
 
 <div style="margin-left: 2em">
 
@@ -525,7 +525,7 @@
 
 </div>
 
-### torch.distributed.\_reduce\_scatter\_base
+### torch.distributed._reduce_scatter_base
 
 <div style="margin-left: 2em">
 
@@ -547,7 +547,7 @@
 
 </div>
 
-### torch.distributed.all\_reduce\_coalesced
+### torch.distributed.all_reduce_coalesced
 
 <div style="margin-left: 2em">
 
@@ -569,7 +569,7 @@
 
 </div>
 
-### torch.distributed.\_functional\_collectives.AsyncCollectiveTensor
+### torch.distributed._functional_collectives.AsyncCollectiveTensor
 
 <div style="margin-left: 2em">
 
@@ -593,7 +593,7 @@
 
 ## torch.distributed.nn
 
-### torch.distributed.nn.all\_reduce
+### torch.distributed.nn.all_reduce
 
 <div style="margin-left: 2em">
 
@@ -617,7 +617,7 @@
 
 ## torch.distributed.tensor
 
-### torch.distributed.tensor.\_redistribute.redistribute\_local\_tensor
+### torch.distributed.tensor._redistribute.redistribute_local_tensor
 
 <div style="margin-left: 2em">
 
@@ -639,7 +639,7 @@
 
 </div>
 
-### torch.distributed.tensor.DTensor.\_local\_tensor
+### torch.distributed.tensor.DTensor._local_tensor
 
 <div style="margin-left: 2em">
 
@@ -661,7 +661,7 @@
 
 </div>
 
-### torch.distributed.tensor.placement\_types.\_StridedShard
+### torch.distributed.tensor.placement_types._StridedShard
 
 <div style="margin-left: 2em">
 
@@ -684,9 +684,9 @@
 
 </div>
 
-## torch.distributed.fsdp.fully\_shard
+## torch.distributed.fsdp.fully_shard
 
-### torch.distributed.fsdp.\_fully\_shard.\_fsdp\_api.ReduceScatter
+### torch.distributed.fsdp._fully_shard._fsdp_api.ReduceScatter
 
 <div style="margin-left: 2em">
 
@@ -709,7 +709,7 @@
 
 </div>
 
-### torch.distributed.fsdp.\_fully\_shard.\_fsdp\_collectives.DefaultReduceScatter
+### torch.distributed.fsdp._fully_shard._fsdp_collectives.DefaultReduceScatter
 
 <div style="margin-left: 2em">
 
@@ -732,7 +732,7 @@
 
 </div>
 
-### torch.distributed.fsdp.\_fully\_shard.\_fsdp\_collectives.ProcessGroupAllocReduceScatter
+### torch.distributed.fsdp._fully_shard._fsdp_collectives.ProcessGroupAllocReduceScatter
 
 <div style="margin-left: 2em">
 
@@ -755,7 +755,7 @@
 
 </div>
 
-### torch.distributed.fsdp.\_fully\_shard.\_fsdp\_collectives.foreach\_reduce
+### torch.distributed.fsdp._fully_shard._fsdp_collectives.foreach_reduce
 
 <div style="margin-left: 2em">
 
@@ -802,7 +802,7 @@
 
 </div>
 
-### torch.fx.passes.split\_module.split\_module
+### torch.fx.passes.split_module.split_module
 
 <div style="margin-left: 2em">
 
@@ -824,7 +824,7 @@
 
 </div>
 
-### torch.fx.passes.regional\_inductor.regional\_inductor
+### torch.fx.passes.regional_inductor.regional_inductor
 
 <div style="margin-left: 2em">
 

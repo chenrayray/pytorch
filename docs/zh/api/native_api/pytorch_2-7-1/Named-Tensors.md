@@ -86,11 +86,11 @@
 
 </div>
 
-> <font size="3">rename\_()</font>
+> <font size="3">rename_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Tensor.rename\_](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.rename_)
+**原生文档**：[torch.Tensor.rename_](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.rename_)
 
 **产品支持情况**：
 
@@ -108,11 +108,11 @@
 
 </div>
 
-> <font size="3">align\_to</font>
+> <font size="3">align_to</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Tensor.align\_to](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.align_to)
+**原生文档**：[torch.Tensor.align_to](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.align_to)
 
 **产品支持情况**：
 
@@ -130,11 +130,11 @@
 
 </div>
 
-> <font size="3">refine\_names()</font>
+> <font size="3">refine_names()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Tensor.refine\_names](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.refine_names)
+**原生文档**：[torch.Tensor.refine_names](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.refine_names)
 
 **产品支持情况**：
 
@@ -152,11 +152,11 @@
 
 </div>
 
-> <font size="3">align\_as()</font>
+> <font size="3">align_as()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Tensor.align\_as](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.align_as)
+**原生文档**：[torch.Tensor.align_as](https://pytorch.org/docs/2.7/named_tensor.html#torch.Tensor.align_as)
 
 **产品支持情况**：
 

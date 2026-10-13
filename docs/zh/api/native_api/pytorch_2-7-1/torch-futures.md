@@ -31,11 +31,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">add\_done\_callback()</font>
+> <font size="3">add_done_callback()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.futures.Future.add\_done\_callback](https://pytorch.org/docs/2.7/futures.html#torch.futures.Future.add_done_callback)
+**原生文档**：[torch.futures.Future.add_done_callback](https://pytorch.org/docs/2.7/futures.html#torch.futures.Future.add_done_callback)
 
 **产品支持情况**：
 
@@ -71,11 +71,11 @@
 
 </div>
 
-> <font size="3">set\_exception()</font>
+> <font size="3">set_exception()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.futures.Future.set\_exception](https://pytorch.org/docs/2.7/futures.html#torch.futures.Future.set_exception)
+**原生文档**：[torch.futures.Future.set_exception](https://pytorch.org/docs/2.7/futures.html#torch.futures.Future.set_exception)
 
 **产品支持情况**：
 
@@ -91,11 +91,11 @@
 
 </div>
 
-> <font size="3">set\_result()</font>
+> <font size="3">set_result()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.futures.Future.set\_result](https://pytorch.org/docs/2.7/futures.html#torch.futures.Future.set_result)
+**原生文档**：[torch.futures.Future.set_result](https://pytorch.org/docs/2.7/futures.html#torch.futures.Future.set_result)
 
 **产品支持情况**：
 
@@ -173,11 +173,11 @@
 
 </div>
 
-### torch.futures.collect\_all
+### torch.futures.collect_all
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.futures.collect\_all](https://pytorch.org/docs/2.7/futures.html#torch.futures.collect_all)
+**原生文档**：[torch.futures.collect_all](https://pytorch.org/docs/2.7/futures.html#torch.futures.collect_all)
 
 **产品支持情况**：
 
@@ -193,11 +193,11 @@
 
 </div>
 
-### torch.futures.wait\_all
+### torch.futures.wait_all
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.futures.wait\_all](https://pytorch.org/docs/2.7/futures.html#torch.futures.wait_all)
+**原生文档**：[torch.futures.wait_all](https://pytorch.org/docs/2.7/futures.html#torch.futures.wait_all)
 
 **产品支持情况**：
 

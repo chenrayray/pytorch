@@ -118,7 +118,7 @@
 
 - **[torch.\_\_future\_\_](torch-__future__.md)**  
 
-- **[torch.distributed.fsdp.fully\_shard](torch-distributed-fsdp-fully_shard.md)**  
+- **[torch.distributed.fsdp.fully_shard](torch-distributed-fsdp-fully_shard.md)**  
 
 - **[torch.distributed.tensor](torch-distributed-tensor.md)**  
 

@@ -1,4 +1,4 @@
-# torch.utils.module\_tracker
+# torch.utils.module_tracker
 
 > [!NOTE]
 >
@@ -10,15 +10,15 @@
 
 <div style="display:none;">
 
-## &#8203;torch.utils.module\_tracker
+## &#8203;torch.utils.module_tracker
 
 </div>
 
-### <code><i>class</i></code> torch.utils.module\_tracker.ModuleTracker
+### <code><i>class</i></code> torch.utils.module_tracker.ModuleTracker
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.module\_tracker.ModuleTracker](https://pytorch.org/docs/2.11/module_tracker.html#torch.utils.module_tracker.ModuleTracker)
+**原生文档**：[torch.utils.module_tracker.ModuleTracker](https://pytorch.org/docs/2.11/module_tracker.html#torch.utils.module_tracker.ModuleTracker)
 
 **产品支持情况**：
 

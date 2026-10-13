@@ -82,11 +82,11 @@
 
 </div>
 
-### torch.hub.download\_url\_to\_file
+### torch.hub.download_url_to_file
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.hub.download\_url\_to\_file](https://pytorch.org/docs/2.12/hub.html#torch.hub.download_url_to_file)
+**原生文档**：[torch.hub.download_url_to_file](https://pytorch.org/docs/2.12/hub.html#torch.hub.download_url_to_file)
 
 **产品支持情况**：
 
@@ -102,11 +102,11 @@
 
 </div>
 
-### torch.hub.load\_state\_dict\_from\_url
+### torch.hub.load_state_dict_from_url
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.hub.load\_state\_dict\_from\_url](https://pytorch.org/docs/2.12/hub.html#torch.hub.load_state_dict_from_url)
+**原生文档**：[torch.hub.load_state_dict_from_url](https://pytorch.org/docs/2.12/hub.html#torch.hub.load_state_dict_from_url)
 
 **产品支持情况**：
 
@@ -122,11 +122,11 @@
 
 </div>
 
-### torch.hub.get\_dir
+### torch.hub.get_dir
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.hub.get\_dir](https://pytorch.org/docs/2.12/hub.html#torch.hub.get_dir)
+**原生文档**：[torch.hub.get_dir](https://pytorch.org/docs/2.12/hub.html#torch.hub.get_dir)
 
 **产品支持情况**：
 
@@ -142,11 +142,11 @@
 
 </div>
 
-### torch.hub.set\_dir
+### torch.hub.set_dir
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.hub.set\_dir](https://pytorch.org/docs/2.12/hub.html#torch.hub.set_dir)
+**原生文档**：[torch.hub.set_dir](https://pytorch.org/docs/2.12/hub.html#torch.hub.set_dir)
 
 **产品支持情况**：
 

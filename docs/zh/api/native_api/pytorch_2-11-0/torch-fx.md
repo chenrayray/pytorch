@@ -22,11 +22,11 @@
 
 ## API Reference
 
-### torch.fx.symbolic\_trace
+### torch.fx.symbolic_trace
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.symbolic\_trace](https://pytorch.org/docs/2.11/fx.html#torch.fx.symbolic_trace)
+**原生文档**：[torch.fx.symbolic_trace](https://pytorch.org/docs/2.11/fx.html#torch.fx.symbolic_trace)
 
 **产品支持情况**：
 
@@ -86,11 +86,11 @@
 
 </div>
 
-> <font size="3">add\_submodule()</font>
+> <font size="3">add_submodule()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.GraphModule.add\_submodule](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.add_submodule)
+**原生文档**：[torch.fx.GraphModule.add_submodule](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.add_submodule)
 
 **产品支持情况**：
 
@@ -128,11 +128,11 @@
 
 </div>
 
-> <font size="3">delete\_all\_unused\_submodules()</font>
+> <font size="3">delete_all_unused_submodules()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.GraphModule.delete\_all\_unused\_submodules](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.delete_all_unused_submodules)
+**原生文档**：[torch.fx.GraphModule.delete_all_unused_submodules](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.delete_all_unused_submodules)
 
 **产品支持情况**：
 
@@ -150,11 +150,11 @@
 
 </div>
 
-> <font size="3">delete\_submodule()</font>
+> <font size="3">delete_submodule()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.GraphModule.delete\_submodule](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.delete_submodule)
+**原生文档**：[torch.fx.GraphModule.delete_submodule](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.delete_submodule)
 
 **产品支持情况**：
 
@@ -192,11 +192,11 @@
 
 </div>
 
-> <font size="3">print\_readable()</font>
+> <font size="3">print_readable()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.GraphModule.print\_readable](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.print_readable)
+**原生文档**：[torch.fx.GraphModule.print_readable](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.print_readable)
 
 **产品支持情况**：
 
@@ -232,11 +232,11 @@
 
 </div>
 
-> <font size="3">to\_folder()</font>
+> <font size="3">to_folder()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.GraphModule.to\_folder](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.to_folder)
+**原生文档**：[torch.fx.GraphModule.to_folder](https://pytorch.org/docs/2.11/fx.html#torch.fx.GraphModule.to_folder)
 
 **产品支持情况**：
 
@@ -294,11 +294,11 @@
 
 </div>
 
-> <font size="3">call\_function()</font>
+> <font size="3">call_function()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.call\_function](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.call_function)
+**原生文档**：[torch.fx.Graph.call_function](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.call_function)
 
 **产品支持情况**：
 
@@ -314,11 +314,11 @@
 
 </div>
 
-> <font size="3">call\_method()</font>
+> <font size="3">call_method()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.call\_method](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.call_method)
+**原生文档**：[torch.fx.Graph.call_method](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.call_method)
 
 **产品支持情况**：
 
@@ -334,11 +334,11 @@
 
 </div>
 
-> <font size="3">call\_module()</font>
+> <font size="3">call_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.call\_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.call_module)
+**原生文档**：[torch.fx.Graph.call_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.call_module)
 
 **产品支持情况**：
 
@@ -354,11 +354,11 @@
 
 </div>
 
-> <font size="3">create\_node()</font>
+> <font size="3">create_node()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.create\_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.create_node)
+**原生文档**：[torch.fx.Graph.create_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.create_node)
 
 **产品支持情况**：
 
@@ -374,11 +374,11 @@
 
 </div>
 
-> <font size="3">eliminate\_dead\_code()</font>
+> <font size="3">eliminate_dead_code()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.eliminate\_dead\_code](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.eliminate_dead_code)
+**原生文档**：[torch.fx.Graph.eliminate_dead_code](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.eliminate_dead_code)
 
 **产品支持情况**：
 
@@ -394,11 +394,11 @@
 
 </div>
 
-> <font size="3">erase\_node()</font>
+> <font size="3">erase_node()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.erase\_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.erase_node)
+**原生文档**：[torch.fx.Graph.erase_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.erase_node)
 
 **产品支持情况**：
 
@@ -414,11 +414,11 @@
 
 </div>
 
-> <font size="3">get\_attr()</font>
+> <font size="3">get_attr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.get\_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.get_attr)
+**原生文档**：[torch.fx.Graph.get_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.get_attr)
 
 **产品支持情况**：
 
@@ -434,11 +434,11 @@
 
 </div>
 
-> <font size="3">graph\_copy()</font>
+> <font size="3">graph_copy()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.graph\_copy](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.graph_copy)
+**原生文档**：[torch.fx.Graph.graph_copy](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.graph_copy)
 
 **产品支持情况**：
 
@@ -454,11 +454,11 @@
 
 </div>
 
-> <font size="3">find\_nodes()</font>
+> <font size="3">find_nodes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.find\_nodes](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.find_nodes)
+**原生文档**：[torch.fx.Graph.find_nodes](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.find_nodes)
 
 **产品支持情况**：
 
@@ -474,11 +474,11 @@
 
 </div>
 
-> <font size="3">inserting\_after()</font>
+> <font size="3">inserting_after()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.inserting\_after](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.inserting_after)
+**原生文档**：[torch.fx.Graph.inserting_after](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.inserting_after)
 
 **产品支持情况**：
 
@@ -494,11 +494,11 @@
 
 </div>
 
-> <font size="3">inserting\_before()</font>
+> <font size="3">inserting_before()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.inserting\_before](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.inserting_before)
+**原生文档**：[torch.fx.Graph.inserting_before](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.inserting_before)
 
 **产品支持情况**：
 
@@ -536,11 +536,11 @@
 
 </div>
 
-> <font size="3">node\_copy()</font>
+> <font size="3">node_copy()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.node\_copy](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.node_copy)
+**原生文档**：[torch.fx.Graph.node_copy](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.node_copy)
 
 **产品支持情况**：
 
@@ -580,11 +580,11 @@
 
 </div>
 
-> <font size="3">on\_generate\_code()</font>
+> <font size="3">on_generate_code()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.on\_generate\_code](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.on_generate_code)
+**原生文档**：[torch.fx.Graph.on_generate_code](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.on_generate_code)
 
 **产品支持情况**：
 
@@ -622,11 +622,11 @@
 
 </div>
 
-> <font size="3">output\_node()</font>
+> <font size="3">output_node()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.output\_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.output_node)
+**原生文档**：[torch.fx.Graph.output_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.output_node)
 
 **产品支持情况**：
 
@@ -662,11 +662,11 @@
 
 </div>
 
-> <font size="3">print\_tabular()</font>
+> <font size="3">print_tabular()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.print\_tabular](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.print_tabular)
+**原生文档**：[torch.fx.Graph.print_tabular](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.print_tabular)
 
 **产品支持情况**：
 
@@ -684,11 +684,11 @@
 
 </div>
 
-> <font size="3">process\_inputs()</font>
+> <font size="3">process_inputs()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.process\_inputs](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.process_inputs)
+**原生文档**：[torch.fx.Graph.process_inputs](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.process_inputs)
 
 **产品支持情况**：
 
@@ -704,11 +704,11 @@
 
 </div>
 
-> <font size="3">process\_outputs()</font>
+> <font size="3">process_outputs()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.process\_outputs](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.process_outputs)
+**原生文档**：[torch.fx.Graph.process_outputs](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.process_outputs)
 
 **产品支持情况**：
 
@@ -724,11 +724,11 @@
 
 </div>
 
-> <font size="3">python\_code()</font>
+> <font size="3">python_code()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.python\_code](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.python_code)
+**原生文档**：[torch.fx.Graph.python_code](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.python_code)
 
 **产品支持情况**：
 
@@ -746,11 +746,11 @@
 
 </div>
 
-> <font size="3">set\_codegen()</font>
+> <font size="3">set_codegen()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Graph.set\_codegen](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.set_codegen)
+**原生文档**：[torch.fx.Graph.set_codegen](https://pytorch.org/docs/2.11/fx.html#torch.fx.Graph.set_codegen)
 
 **产品支持情况**：
 
@@ -786,11 +786,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id111 -->
 
-> <font size="3">call\_module()</font>
+> <font size="3">call_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.call\_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.call_module)
+**原生文档**：[torch.fx.Tracer.call_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.call_module)
 
 **产品支持情况**：
 
@@ -808,11 +808,11 @@
 
 </div>
 
-> <font size="3">create\_arg()</font>
+> <font size="3">create_arg()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.create\_arg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_arg)
+**原生文档**：[torch.fx.Tracer.create_arg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_arg)
 
 **产品支持情况**：
 
@@ -828,11 +828,11 @@
 
 </div>
 
-> <font size="3">create\_args\_for\_root()</font>
+> <font size="3">create_args_for_root()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.create\_args\_for\_root](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_args_for_root)
+**原生文档**：[torch.fx.Tracer.create_args_for_root](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_args_for_root)
 
 **产品支持情况**：
 
@@ -850,11 +850,11 @@
 
 </div>
 
-> <font size="3">create\_node()</font>
+> <font size="3">create_node()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.create\_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_node)
+**原生文档**：[torch.fx.Tracer.create_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_node)
 
 **产品支持情况**：
 
@@ -870,11 +870,11 @@
 
 </div>
 
-> <font size="3">create\_proxy()</font>
+> <font size="3">create_proxy()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.create\_proxy](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_proxy)
+**原生文档**：[torch.fx.Tracer.create_proxy](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.create_proxy)
 
 **产品支持情况**：
 
@@ -912,11 +912,11 @@
 
 </div>
 
-> <font size="3">is\_leaf\_module()</font>
+> <font size="3">is_leaf_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.is\_leaf\_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.is_leaf_module)
+**原生文档**：[torch.fx.Tracer.is_leaf_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.is_leaf_module)
 
 **产品支持情况**：
 
@@ -976,11 +976,11 @@
 
 </div>
 
-> <font size="3">path\_of\_module()</font>
+> <font size="3">path_of_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.path\_of\_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.path_of_module)
+**原生文档**：[torch.fx.Tracer.path_of_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.path_of_module)
 
 **产品支持情况**：
 
@@ -1018,11 +1018,11 @@
 
 </div>
 
-> <font size="3">to\_bool()</font>
+> <font size="3">to_bool()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Tracer.to\_bool](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.to_bool)
+**原生文档**：[torch.fx.Tracer.to_bool](https://pytorch.org/docs/2.11/fx.html#torch.fx.Tracer.to_bool)
 
 **产品支持情况**：
 
@@ -1104,11 +1104,11 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">all\_input\_nodes()</font>
+> <font size="3">all_input_nodes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.all\_input\_nodes](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.all_input_nodes)
+**原生文档**：[torch.fx.Node.all_input_nodes](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.all_input_nodes)
 
 **产品支持情况**：
 
@@ -1166,11 +1166,11 @@
 
 </div>
 
-> <font size="3">format\_node()</font>
+> <font size="3">format_node()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.format\_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.format_node)
+**原生文档**：[torch.fx.Node.format_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.format_node)
 
 **产品支持情况**：
 
@@ -1188,11 +1188,11 @@
 
 </div>
 
-> <font size="3">is\_impure()</font>
+> <font size="3">is_impure()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.is\_impure](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.is_impure)
+**原生文档**：[torch.fx.Node.is_impure](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.is_impure)
 
 **产品支持情况**：
 
@@ -1250,11 +1250,11 @@
 
 </div>
 
-> <font size="3">normalized\_arguments()</font>
+> <font size="3">normalized_arguments()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.normalized\_arguments](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.normalized_arguments)
+**原生文档**：[torch.fx.Node.normalized_arguments](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.normalized_arguments)
 
 **产品支持情况**：
 
@@ -1310,11 +1310,11 @@
 
 </div>
 
-> <font size="3">replace\_all\_uses\_with()</font>
+> <font size="3">replace_all_uses_with()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.replace\_all\_uses\_with](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.replace_all_uses_with)
+**原生文档**：[torch.fx.Node.replace_all_uses_with](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.replace_all_uses_with)
 
 **产品支持情况**：
 
@@ -1330,11 +1330,11 @@
 
 </div>
 
-> <font size="3">replace\_input\_with()</font>
+> <font size="3">replace_input_with()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.replace\_input\_with](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.replace_input_with)
+**原生文档**：[torch.fx.Node.replace_input_with](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.replace_input_with)
 
 **产品支持情况**：
 
@@ -1352,11 +1352,11 @@
 
 </div>
 
-> <font size="3">stack\_trace()</font>
+> <font size="3">stack_trace()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.stack\_trace](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.stack_trace)
+**原生文档**：[torch.fx.Node.stack_trace](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.stack_trace)
 
 **产品支持情况**：
 
@@ -1372,11 +1372,11 @@
 
 </div>
 
-> <font size="3">update\_arg()</font>
+> <font size="3">update_arg()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.update\_arg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.update_arg)
+**原生文档**：[torch.fx.Node.update_arg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.update_arg)
 
 **产品支持情况**：
 
@@ -1394,11 +1394,11 @@
 
 </div>
 
-> <font size="3">update\_kwarg()</font>
+> <font size="3">update_kwarg()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.update\_kwarg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.update_kwarg)
+**原生文档**：[torch.fx.Node.update_kwarg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.update_kwarg)
 
 **产品支持情况**：
 
@@ -1416,11 +1416,11 @@
 
 </div>
 
-> <font size="3">insert\_arg()</font>
+> <font size="3">insert_arg()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Node.insert\_arg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.insert_arg)
+**原生文档**：[torch.fx.Node.insert_arg](https://pytorch.org/docs/2.11/fx.html#torch.fx.Node.insert_arg)
 
 **产品支持情况**：
 
@@ -1476,11 +1476,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id210 -->
 
-> <font size="3">call\_function()</font>
+> <font size="3">call_function()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.call\_function](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.call_function)
+**原生文档**：[torch.fx.Interpreter.call_function](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.call_function)
 
 **产品支持情况**：
 
@@ -1498,11 +1498,11 @@
 
 </div>
 
-> <font size="3">call\_method()</font>
+> <font size="3">call_method()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.call\_method](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.call_method)
+**原生文档**：[torch.fx.Interpreter.call_method](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.call_method)
 
 **产品支持情况**：
 
@@ -1520,11 +1520,11 @@
 
 </div>
 
-> <font size="3">call\_module()</font>
+> <font size="3">call_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.call\_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.call_module)
+**原生文档**：[torch.fx.Interpreter.call_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.call_module)
 
 **产品支持情况**：
 
@@ -1542,11 +1542,11 @@
 
 </div>
 
-> <font size="3">fetch\_args\_kwargs\_from\_env()</font>
+> <font size="3">fetch_args_kwargs_from_env()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.fetch\_args\_kwargs\_from\_env](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.fetch_args_kwargs_from_env)
+**原生文档**：[torch.fx.Interpreter.fetch_args_kwargs_from_env](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.fetch_args_kwargs_from_env)
 
 **产品支持情况**：
 
@@ -1564,11 +1564,11 @@
 
 </div>
 
-> <font size="3">fetch\_attr()</font>
+> <font size="3">fetch_attr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.fetch\_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.fetch_attr)
+**原生文档**：[torch.fx.Interpreter.fetch_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.fetch_attr)
 
 **产品支持情况**：
 
@@ -1586,11 +1586,11 @@
 
 </div>
 
-> <font size="3">get\_attr()</font>
+> <font size="3">get_attr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.get\_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.get_attr)
+**原生文档**：[torch.fx.Interpreter.get_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.get_attr)
 
 **产品支持情况**：
 
@@ -1608,11 +1608,11 @@
 
 </div>
 
-> <font size="3">map\_nodes\_to\_values()</font>
+> <font size="3">map_nodes_to_values()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.map\_nodes\_to\_values](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.map_nodes_to_values)
+**原生文档**：[torch.fx.Interpreter.map_nodes_to_values](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.map_nodes_to_values)
 
 **产品支持情况**：
 
@@ -1694,11 +1694,11 @@
 
 </div>
 
-> <font size="3">boxed\_run()</font>
+> <font size="3">boxed_run()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.boxed\_run](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.boxed_run)
+**原生文档**：[torch.fx.Interpreter.boxed_run](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.boxed_run)
 
 **产品支持情况**：
 
@@ -1714,11 +1714,11 @@
 
 </div>
 
-> <font size="3">run\_node()</font>
+> <font size="3">run_node()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Interpreter.run\_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.run_node)
+**原生文档**：[torch.fx.Interpreter.run_node](https://pytorch.org/docs/2.11/fx.html#torch.fx.Interpreter.run_node)
 
 **产品支持情况**：
 
@@ -1756,11 +1756,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id249 -->
 
-> <font size="3">call\_function()</font>
+> <font size="3">call_function()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Transformer.call\_function](https://pytorch.org/docs/2.11/fx.html#torch.fx.Transformer.call_function)
+**原生文档**：[torch.fx.Transformer.call_function](https://pytorch.org/docs/2.11/fx.html#torch.fx.Transformer.call_function)
 
 **产品支持情况**：
 
@@ -1778,11 +1778,11 @@
 
 </div>
 
-> <font size="3">call\_module()</font>
+> <font size="3">call_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Transformer.call\_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Transformer.call_module)
+**原生文档**：[torch.fx.Transformer.call_module](https://pytorch.org/docs/2.11/fx.html#torch.fx.Transformer.call_module)
 
 **产品支持情况**：
 
@@ -1800,11 +1800,11 @@
 
 </div>
 
-> <font size="3">get\_attr()</font>
+> <font size="3">get_attr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.Transformer.get\_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Transformer.get_attr)
+**原生文档**：[torch.fx.Transformer.get_attr](https://pytorch.org/docs/2.11/fx.html#torch.fx.Transformer.get_attr)
 
 **产品支持情况**：
 
@@ -1866,11 +1866,11 @@
 
 </div>
 
-### torch.fx.replace\_pattern
+### torch.fx.replace_pattern
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.fx.replace\_pattern](https://pytorch.org/docs/2.11/fx.html#torch.fx.replace_pattern)
+**原生文档**：[torch.fx.replace_pattern](https://pytorch.org/docs/2.11/fx.html#torch.fx.replace_pattern)
 
 **产品支持情况**：
 

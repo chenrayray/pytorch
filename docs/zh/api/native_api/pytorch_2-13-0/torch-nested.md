@@ -22,11 +22,11 @@
 
 ## Detailed Docs for Construction and Conversion Functions
 
-### torch.nested.nested\_tensor
+### torch.nested.nested_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nested.nested\_tensor](https://pytorch.org/docs/2.13/nested.html#torch.nested.nested_tensor)
+**原生文档**：[torch.nested.nested_tensor](https://pytorch.org/docs/2.13/nested.html#torch.nested.nested_tensor)
 
 **产品支持情况**：
 
@@ -44,11 +44,11 @@
 
 </div>
 
-### torch.nested.as\_nested\_tensor
+### torch.nested.as_nested_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nested.as\_nested\_tensor](https://pytorch.org/docs/2.13/nested.html#torch.nested.as_nested_tensor)
+**原生文档**：[torch.nested.as_nested_tensor](https://pytorch.org/docs/2.13/nested.html#torch.nested.as_nested_tensor)
 
 **产品支持情况**：
 
@@ -66,11 +66,11 @@
 
 </div>
 
-### torch.nested.to\_padded\_tensor
+### torch.nested.to_padded_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nested.to\_padded\_tensor](https://pytorch.org/docs/2.13/nested.html#torch.nested.to_padded_tensor)
+**原生文档**：[torch.nested.to_padded_tensor](https://pytorch.org/docs/2.13/nested.html#torch.nested.to_padded_tensor)
 
 **产品支持情况**：
 
@@ -86,11 +86,11 @@
 
 </div>
 
-### torch.nested.nested\_tensor\_from\_jagged
+### torch.nested.nested_tensor_from_jagged
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nested.nested\_tensor\_from\_jagged](https://pytorch.org/docs/2.13/nested.html#torch.nested.nested_tensor_from_jagged)
+**原生文档**：[torch.nested.nested_tensor_from_jagged](https://pytorch.org/docs/2.13/nested.html#torch.nested.nested_tensor_from_jagged)
 
 **产品支持情况**：
 
@@ -106,11 +106,11 @@
 
 </div>
 
-### torch.nested.masked\_select
+### torch.nested.masked_select
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nested.masked\_select](https://pytorch.org/docs/2.13/nested.html#torch.nested.masked_select)
+**原生文档**：[torch.nested.masked_select](https://pytorch.org/docs/2.13/nested.html#torch.nested.masked_select)
 
 **产品支持情况**：
 

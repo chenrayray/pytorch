@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.utils.dlpack.from\_dlpack
+### torch.utils.dlpack.from_dlpack
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.dlpack.from\_dlpack](https://pytorch.org/docs/2.13/dlpack.html#torch.utils.dlpack.from_dlpack)
+**原生文档**：[torch.utils.dlpack.from_dlpack](https://pytorch.org/docs/2.13/dlpack.html#torch.utils.dlpack.from_dlpack)
 
 **产品支持情况**：
 
@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.utils.dlpack.to\_dlpack
+### torch.utils.dlpack.to_dlpack
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.dlpack.to\_dlpack](https://pytorch.org/docs/2.13/dlpack.html#torch.utils.dlpack.to_dlpack)
+**原生文档**：[torch.utils.dlpack.to_dlpack](https://pytorch.org/docs/2.13/dlpack.html#torch.utils.dlpack.to_dlpack)
 
 **产品支持情况**：
 

@@ -118,11 +118,11 @@
 
 </div>
 
-### torch.linalg.solve\_triangular
+### torch.linalg.solve_triangular
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.linalg.solve\_triangular](https://pytorch.org/docs/2.14/generated/torch.linalg.solve_triangular.html)
+**原生文档**：[torch.linalg.solve_triangular](https://pytorch.org/docs/2.14/generated/torch.linalg.solve_triangular.html)
 
 **产品支持情况**：
 
@@ -169,11 +169,11 @@
 
 ## Experimental Functions
 
-### torch.linalg.ldl\_factor
+### torch.linalg.ldl_factor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.linalg.ldl\_factor](https://pytorch.org/docs/2.14/generated/torch.linalg.ldl_factor.html)
+**原生文档**：[torch.linalg.ldl_factor](https://pytorch.org/docs/2.14/generated/torch.linalg.ldl_factor.html)
 
 **产品支持情况**：
 

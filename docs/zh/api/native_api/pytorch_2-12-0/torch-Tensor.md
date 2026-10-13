@@ -122,11 +122,11 @@
 
 </div>
 
-> <font size="3">new\_tensor()</font>
+> <font size="3">new_tensor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.new\_tensor](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_tensor.html)
+**原生文档**：[Tensor.new_tensor](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_tensor.html)
 
 **产品支持情况**：
 
@@ -142,11 +142,11 @@
 
 </div>
 
-> <font size="3">new\_full()</font>
+> <font size="3">new_full()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.new\_full](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_full.html)
+**原生文档**：[Tensor.new_full](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_full.html)
 
 **产品支持情况**：
 
@@ -164,11 +164,11 @@
 
 </div>
 
-> <font size="3">new\_empty()</font>
+> <font size="3">new_empty()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.new\_empty](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_empty.html)
+**原生文档**：[Tensor.new_empty](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_empty.html)
 
 **产品支持情况**：
 
@@ -186,11 +186,11 @@
 
 </div>
 
-> <font size="3">new\_ones()</font>
+> <font size="3">new_ones()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.new\_ones](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_ones.html)
+**原生文档**：[Tensor.new_ones](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_ones.html)
 
 **产品支持情况**：
 
@@ -208,11 +208,11 @@
 
 </div>
 
-> <font size="3">new\_zeros()</font>
+> <font size="3">new_zeros()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.new\_zeros](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_zeros.html)
+**原生文档**：[Tensor.new_zeros](https://pytorch.org/docs/2.12/generated/torch.Tensor.new_zeros.html)
 
 **产品支持情况**：
 
@@ -230,11 +230,11 @@
 
 </div>
 
-> <font size="3">is\_cuda()</font>
+> <font size="3">is_cuda()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_cuda](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_cuda.html)
+**原生文档**：[Tensor.is_cuda](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_cuda.html)
 
 **产品支持情况**：
 
@@ -250,11 +250,11 @@
 
 </div>
 
-> <font size="3">is\_quantized()</font>
+> <font size="3">is_quantized()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_quantized](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_quantized.html)
+**原生文档**：[Tensor.is_quantized](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_quantized.html)
 
 **产品支持情况**：
 
@@ -270,11 +270,11 @@
 
 </div>
 
-> <font size="3">is\_meta()</font>
+> <font size="3">is_meta()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_meta](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_meta.html)
+**原生文档**：[Tensor.is_meta](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_meta.html)
 
 **产品支持情况**：
 
@@ -456,11 +456,11 @@
 
 </div>
 
-> <font size="3">abs\_()</font>
+> <font size="3">abs_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.abs\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.abs_.html)
+**原生文档**：[Tensor.abs_](https://pytorch.org/docs/2.12/generated/torch.Tensor.abs_.html)
 
 **产品支持情况**：
 
@@ -500,11 +500,11 @@
 
 </div>
 
-> <font size="3">absolute\_()</font>
+> <font size="3">absolute_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.absolute\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.absolute_.html)
+**原生文档**：[Tensor.absolute_](https://pytorch.org/docs/2.12/generated/torch.Tensor.absolute_.html)
 
 **产品支持情况**：
 
@@ -547,11 +547,11 @@
 
 </div>
 
-> <font size="3">acos\_()</font>
+> <font size="3">acos_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.acos\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.acos_.html)
+**原生文档**：[Tensor.acos_](https://pytorch.org/docs/2.12/generated/torch.Tensor.acos_.html)
 
 **产品支持情况**：
 
@@ -597,11 +597,11 @@
 
 </div>
 
-> <font size="3">arccos\_()</font>
+> <font size="3">arccos_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.arccos\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arccos_.html)
+**原生文档**：[Tensor.arccos_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arccos_.html)
 
 **产品支持情况**：
 
@@ -647,11 +647,11 @@
 
 </div>
 
-> <font size="3">add\_()</font>
+> <font size="3">add_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.add\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.add_.html)
+**原生文档**：[Tensor.add_](https://pytorch.org/docs/2.12/generated/torch.Tensor.add_.html)
 
 **产品支持情况**：
 
@@ -691,11 +691,11 @@
 
 </div>
 
-> <font size="3">addbmm\_()</font>
+> <font size="3">addbmm_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.addbmm\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addbmm_.html)
+**原生文档**：[Tensor.addbmm_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addbmm_.html)
 
 **产品支持情况**：
 
@@ -738,11 +738,11 @@
 
 </div>
 
-> <font size="3">addcdiv\_()</font>
+> <font size="3">addcdiv_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.addcdiv\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addcdiv_.html)
+**原生文档**：[Tensor.addcdiv_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addcdiv_.html)
 
 **产品支持情况**：
 
@@ -793,11 +793,11 @@
 
 </div>
 
-> <font size="3">addcmul\_()</font>
+> <font size="3">addcmul_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.addcmul\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addcmul_.html)
+**原生文档**：[Tensor.addcmul_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addcmul_.html)
 
 **产品支持情况**：
 
@@ -845,11 +845,11 @@
 
 </div>
 
-> <font size="3">addmm\_()</font>
+> <font size="3">addmm_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.addmm\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmm_.html)
+**原生文档**：[Tensor.addmm_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmm_.html)
 
 **产品支持情况**：
 
@@ -909,11 +909,11 @@
 
 </div>
 
-> <font size="3">addmv\_()</font>
+> <font size="3">addmv_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.addmv\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmv_.html)
+**原生文档**：[Tensor.addmv_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addmv_.html)
 
 **产品支持情况**：
 
@@ -953,11 +953,11 @@
 
 </div>
 
-> <font size="3">addr\_()</font>
+> <font size="3">addr_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.addr\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addr_.html)
+**原生文档**：[Tensor.addr_](https://pytorch.org/docs/2.12/generated/torch.Tensor.addr_.html)
 
 **产品支持情况**：
 
@@ -1105,11 +1105,11 @@
 
 </div>
 
-> <font size="3">apply\_()</font>
+> <font size="3">apply_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.apply\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.apply_.html)
+**原生文档**：[Tensor.apply_](https://pytorch.org/docs/2.12/generated/torch.Tensor.apply_.html)
 
 **产品支持情况**：
 
@@ -1243,11 +1243,11 @@
 
 </div>
 
-> <font size="3">asin\_()</font>
+> <font size="3">asin_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.asin\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.asin_.html)
+**原生文档**：[Tensor.asin_](https://pytorch.org/docs/2.12/generated/torch.Tensor.asin_.html)
 
 **产品支持情况**：
 
@@ -1287,11 +1287,11 @@
 
 </div>
 
-> <font size="3">arcsin\_()</font>
+> <font size="3">arcsin_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.arcsin\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arcsin_.html)
+**原生文档**：[Tensor.arcsin_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arcsin_.html)
 
 **产品支持情况**：
 
@@ -1309,11 +1309,11 @@
 
 </div>
 
-> <font size="3">as\_strided()</font>
+> <font size="3">as_strided()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.as\_strided](https://pytorch.org/docs/2.12/generated/torch.Tensor.as_strided.html)
+**原生文档**：[Tensor.as_strided](https://pytorch.org/docs/2.12/generated/torch.Tensor.as_strided.html)
 
 **产品支持情况**：
 
@@ -1353,11 +1353,11 @@
 
 </div>
 
-> <font size="3">atan\_()</font>
+> <font size="3">atan_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.atan\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.atan_.html)
+**原生文档**：[Tensor.atan_](https://pytorch.org/docs/2.12/generated/torch.Tensor.atan_.html)
 
 **产品支持情况**：
 
@@ -1397,11 +1397,11 @@
 
 </div>
 
-> <font size="3">arctan\_()</font>
+> <font size="3">arctan_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.arctan\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arctan_.html)
+**原生文档**：[Tensor.arctan_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arctan_.html)
 
 **产品支持情况**：
 
@@ -1441,11 +1441,11 @@
 
 </div>
 
-> <font size="3">atan2\_()</font>
+> <font size="3">atan2_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.atan2\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.atan2_.html)
+**原生文档**：[Tensor.atan2_](https://pytorch.org/docs/2.12/generated/torch.Tensor.atan2_.html)
 
 **产品支持情况**：
 
@@ -1488,11 +1488,11 @@
 
 </div>
 
-> <font size="3">arctan2\_()</font>
+> <font size="3">arctan2_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.arctan2\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arctan2_.html)
+**原生文档**：[Tensor.arctan2_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arctan2_.html)
 
 **产品支持情况**：
 
@@ -1598,11 +1598,11 @@
 
 </div>
 
-> <font size="3">baddbmm\_()</font>
+> <font size="3">baddbmm_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.baddbmm\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.baddbmm_.html)
+**原生文档**：[Tensor.baddbmm_](https://pytorch.org/docs/2.12/generated/torch.Tensor.baddbmm_.html)
 
 **产品支持情况**：
 
@@ -1645,11 +1645,11 @@
 
 </div>
 
-> <font size="3">bernoulli\_()</font>
+> <font size="3">bernoulli_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bernoulli\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bernoulli_.html)
+**原生文档**：[Tensor.bernoulli_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bernoulli_.html)
 
 **产品支持情况**：
 
@@ -1714,11 +1714,11 @@
 
 </div>
 
-> <font size="3">bitwise\_not()</font>
+> <font size="3">bitwise_not()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_not](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_not.html)
+**原生文档**：[Tensor.bitwise_not](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_not.html)
 
 **产品支持情况**：
 
@@ -1736,11 +1736,11 @@
 
 </div>
 
-> <font size="3">bitwise\_not\_()</font>
+> <font size="3">bitwise_not_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_not\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_not_.html)
+**原生文档**：[Tensor.bitwise_not_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_not_.html)
 
 **产品支持情况**：
 
@@ -1758,11 +1758,11 @@
 
 </div>
 
-> <font size="3">bitwise\_and()</font>
+> <font size="3">bitwise_and()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_and](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_and.html)
+**原生文档**：[Tensor.bitwise_and](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_and.html)
 
 **产品支持情况**：
 
@@ -1780,11 +1780,11 @@
 
 </div>
 
-> <font size="3">bitwise\_and\_()</font>
+> <font size="3">bitwise_and_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_and\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_and_.html)
+**原生文档**：[Tensor.bitwise_and_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_and_.html)
 
 **产品支持情况**：
 
@@ -1802,11 +1802,11 @@
 
 </div>
 
-> <font size="3">bitwise\_or()</font>
+> <font size="3">bitwise_or()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_or](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_or.html)
+**原生文档**：[Tensor.bitwise_or](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_or.html)
 
 **产品支持情况**：
 
@@ -1824,11 +1824,11 @@
 
 </div>
 
-> <font size="3">bitwise\_or\_()</font>
+> <font size="3">bitwise_or_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_or\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_or_.html)
+**原生文档**：[Tensor.bitwise_or_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_or_.html)
 
 **产品支持情况**：
 
@@ -1846,11 +1846,11 @@
 
 </div>
 
-> <font size="3">bitwise\_xor()</font>
+> <font size="3">bitwise_xor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_xor](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_xor.html)
+**原生文档**：[Tensor.bitwise_xor](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_xor.html)
 
 **产品支持情况**：
 
@@ -1868,11 +1868,11 @@
 
 </div>
 
-> <font size="3">bitwise\_xor\_()</font>
+> <font size="3">bitwise_xor_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.bitwise\_xor\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_xor_.html)
+**原生文档**：[Tensor.bitwise_xor_](https://pytorch.org/docs/2.12/generated/torch.Tensor.bitwise_xor_.html)
 
 **产品支持情况**：
 
@@ -1956,11 +1956,11 @@
 
 </div>
 
-> <font size="3">broadcast\_to()</font>
+> <font size="3">broadcast_to()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.broadcast\_to](https://pytorch.org/docs/2.12/generated/torch.Tensor.broadcast_to.html)
+**原生文档**：[Tensor.broadcast_to](https://pytorch.org/docs/2.12/generated/torch.Tensor.broadcast_to.html)
 
 **产品支持情况**：
 
@@ -2000,11 +2000,11 @@
 
 </div>
 
-> <font size="3">ceil\_()</font>
+> <font size="3">ceil_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.ceil\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ceil_.html)
+**原生文档**：[Tensor.ceil_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ceil_.html)
 
 **产品支持情况**：
 
@@ -2088,11 +2088,11 @@
 
 </div>
 
-> <font size="3">clamp\_()</font>
+> <font size="3">clamp_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.clamp\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.clamp_.html)
+**原生文档**：[Tensor.clamp_](https://pytorch.org/docs/2.12/generated/torch.Tensor.clamp_.html)
 
 **产品支持情况**：
 
@@ -2132,11 +2132,11 @@
 
 </div>
 
-> <font size="3">clip\_()</font>
+> <font size="3">clip_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.clip\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.clip_.html)
+**原生文档**：[Tensor.clip_](https://pytorch.org/docs/2.12/generated/torch.Tensor.clip_.html)
 
 **产品支持情况**：
 
@@ -2198,11 +2198,11 @@
 
 </div>
 
-> <font size="3">copy\_()</font>
+> <font size="3">copy_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.copy\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.copy_.html)
+**原生文档**：[Tensor.copy_](https://pytorch.org/docs/2.12/generated/torch.Tensor.copy_.html)
 
 **产品支持情况**：
 
@@ -2245,11 +2245,11 @@
 
 </div>
 
-> <font size="3">resolve\_conj()</font>
+> <font size="3">resolve_conj()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.resolve\_conj](https://pytorch.org/docs/2.12/generated/torch.Tensor.resolve_conj.html)
+**原生文档**：[Tensor.resolve_conj](https://pytorch.org/docs/2.12/generated/torch.Tensor.resolve_conj.html)
 
 **产品支持情况**：
 
@@ -2267,11 +2267,11 @@
 
 </div>
 
-> <font size="3">resolve\_neg()</font>
+> <font size="3">resolve_neg()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.resolve\_neg](https://pytorch.org/docs/2.12/generated/torch.Tensor.resolve_neg.html)
+**原生文档**：[Tensor.resolve_neg](https://pytorch.org/docs/2.12/generated/torch.Tensor.resolve_neg.html)
 
 **产品支持情况**：
 
@@ -2336,11 +2336,11 @@
 
 </div>
 
-> <font size="3">cos\_()</font>
+> <font size="3">cos_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.cos\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.cos_.html)
+**原生文档**：[Tensor.cos_](https://pytorch.org/docs/2.12/generated/torch.Tensor.cos_.html)
 
 **产品支持情况**：
 
@@ -2380,11 +2380,11 @@
 
 </div>
 
-> <font size="3">cosh\_()</font>
+> <font size="3">cosh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.cosh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.cosh_.html)
+**原生文档**：[Tensor.cosh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.cosh_.html)
 
 **产品支持情况**：
 
@@ -2402,11 +2402,11 @@
 
 </div>
 
-> <font size="3">count\_nonzero()</font>
+> <font size="3">count_nonzero()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.count\_nonzero](https://pytorch.org/docs/2.12/generated/torch.Tensor.count_nonzero.html)
+**原生文档**：[Tensor.count_nonzero](https://pytorch.org/docs/2.12/generated/torch.Tensor.count_nonzero.html)
 
 **产品支持情况**：
 
@@ -2471,11 +2471,11 @@
 
 </div>
 
-> <font size="3">acosh\_()</font>
+> <font size="3">acosh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.acosh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.acosh_.html)
+**原生文档**：[Tensor.acosh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.acosh_.html)
 
 **产品支持情况**：
 
@@ -2515,11 +2515,11 @@
 
 </div>
 
-> <font size="3">arccosh\_()</font>
+> <font size="3">arccosh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.arccosh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arccosh_.html)
+**原生文档**：[Tensor.arccosh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arccosh_.html)
 
 **产品支持情况**：
 
@@ -2600,7 +2600,7 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id355 -->
 
-**限制与说明**： NPU对应接口为`Tensor.npu`，其`memory_format`参数仅支持传入torch.contiguous\_format
+**限制与说明**： NPU对应接口为`Tensor.npu`，其`memory_format`参数仅支持传入torch.contiguous_format
 
 </div>
 
@@ -2676,11 +2676,11 @@
 
 </div>
 
-> <font size="3">cumsum\_()</font>
+> <font size="3">cumsum_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.cumsum\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.cumsum_.html)
+**原生文档**：[Tensor.cumsum_](https://pytorch.org/docs/2.12/generated/torch.Tensor.cumsum_.html)
 
 **产品支持情况**：
 
@@ -2758,11 +2758,11 @@
 
 </div>
 
-> <font size="3">data\_ptr()</font>
+> <font size="3">data_ptr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.data\_ptr](https://pytorch.org/docs/2.12/generated/torch.Tensor.data_ptr.html)
+**原生文档**：[Tensor.data_ptr](https://pytorch.org/docs/2.12/generated/torch.Tensor.data_ptr.html)
 
 **产品支持情况**：
 
@@ -2824,11 +2824,11 @@
 
 </div>
 
-> <font size="3">dense\_dim()</font>
+> <font size="3">dense_dim()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.dense\_dim](https://pytorch.org/docs/2.12/generated/torch.Tensor.dense_dim.html)
+**原生文档**：[Tensor.dense_dim](https://pytorch.org/docs/2.12/generated/torch.Tensor.dense_dim.html)
 
 **产品支持情况**：
 
@@ -2866,11 +2866,11 @@
 
 </div>
 
-> <font size="3">detach\_()</font>
+> <font size="3">detach_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.detach\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.detach_.html)
+**原生文档**：[Tensor.detach_](https://pytorch.org/docs/2.12/generated/torch.Tensor.detach_.html)
 
 **产品支持情况**：
 
@@ -2910,11 +2910,11 @@
 
 </div>
 
-> <font size="3">diag\_embed()</font>
+> <font size="3">diag_embed()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.diag\_embed](https://pytorch.org/docs/2.12/generated/torch.Tensor.diag_embed.html)
+**原生文档**：[Tensor.diag_embed](https://pytorch.org/docs/2.12/generated/torch.Tensor.diag_embed.html)
 
 **产品支持情况**：
 
@@ -2976,11 +2976,11 @@
 
 </div>
 
-> <font size="3">diagonal\_scatter()</font>
+> <font size="3">diagonal_scatter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.diagonal\_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.diagonal_scatter.html)
+**原生文档**：[Tensor.diagonal_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.diagonal_scatter.html)
 
 **产品支持情况**：
 
@@ -2998,11 +2998,11 @@
 
 </div>
 
-> <font size="3">fill\_diagonal\_()</font>
+> <font size="3">fill_diagonal_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.fill\_diagonal\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fill_diagonal_.html)
+**原生文档**：[Tensor.fill_diagonal_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fill_diagonal_.html)
 
 **产品支持情况**：
 
@@ -3064,11 +3064,11 @@
 
 </div>
 
-> <font size="3">dim\_order()</font>
+> <font size="3">dim_order()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.dim\_order](https://pytorch.org/docs/2.12/generated/torch.Tensor.dim_order.html)
+**原生文档**：[Tensor.dim_order](https://pytorch.org/docs/2.12/generated/torch.Tensor.dim_order.html)
 
 **产品支持情况**：
 
@@ -3130,11 +3130,11 @@
 
 </div>
 
-> <font size="3">div\_()</font>
+> <font size="3">div_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.div\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.div_.html)
+**原生文档**：[Tensor.div_](https://pytorch.org/docs/2.12/generated/torch.Tensor.div_.html)
 
 **产品支持情况**：
 
@@ -3174,11 +3174,11 @@
 
 </div>
 
-> <font size="3">divide\_()</font>
+> <font size="3">divide_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.divide\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.divide_.html)
+**原生文档**：[Tensor.divide_](https://pytorch.org/docs/2.12/generated/torch.Tensor.divide_.html)
 
 **产品支持情况**：
 
@@ -3266,11 +3266,11 @@
 
 </div>
 
-> <font size="3">element\_size()</font>
+> <font size="3">element_size()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.element\_size](https://pytorch.org/docs/2.12/generated/torch.Tensor.element_size.html)
+**原生文档**：[Tensor.element_size](https://pytorch.org/docs/2.12/generated/torch.Tensor.element_size.html)
 
 **产品支持情况**：
 
@@ -3310,11 +3310,11 @@
 
 </div>
 
-> <font size="3">eq\_()</font>
+> <font size="3">eq_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.eq\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.eq_.html)
+**原生文档**：[Tensor.eq_](https://pytorch.org/docs/2.12/generated/torch.Tensor.eq_.html)
 
 **产品支持情况**：
 
@@ -3376,11 +3376,11 @@
 
 </div>
 
-> <font size="3">erf\_()</font>
+> <font size="3">erf_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.erf\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.erf_.html)
+**原生文档**：[Tensor.erf_](https://pytorch.org/docs/2.12/generated/torch.Tensor.erf_.html)
 
 **产品支持情况**：
 
@@ -3420,11 +3420,11 @@
 
 </div>
 
-> <font size="3">erfc\_()</font>
+> <font size="3">erfc_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.erfc\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.erfc_.html)
+**原生文档**：[Tensor.erfc_](https://pytorch.org/docs/2.12/generated/torch.Tensor.erfc_.html)
 
 **产品支持情况**：
 
@@ -3464,11 +3464,11 @@
 
 </div>
 
-> <font size="3">erfinv\_()</font>
+> <font size="3">erfinv_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.erfinv\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.erfinv_.html)
+**原生文档**：[Tensor.erfinv_](https://pytorch.org/docs/2.12/generated/torch.Tensor.erfinv_.html)
 
 **产品支持情况**：
 
@@ -3508,11 +3508,11 @@
 
 </div>
 
-> <font size="3">exp\_()</font>
+> <font size="3">exp_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.exp\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.exp_.html)
+**原生文档**：[Tensor.exp_](https://pytorch.org/docs/2.12/generated/torch.Tensor.exp_.html)
 
 **产品支持情况**：
 
@@ -3552,11 +3552,11 @@
 
 </div>
 
-> <font size="3">expm1\_()</font>
+> <font size="3">expm1_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.expm1\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.expm1_.html)
+**原生文档**：[Tensor.expm1_](https://pytorch.org/docs/2.12/generated/torch.Tensor.expm1_.html)
 
 **产品支持情况**：
 
@@ -3596,11 +3596,11 @@
 
 </div>
 
-> <font size="3">expand\_as()</font>
+> <font size="3">expand_as()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.expand\_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.expand_as.html)
+**原生文档**：[Tensor.expand_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.expand_as.html)
 
 **产品支持情况**：
 
@@ -3618,11 +3618,11 @@
 
 </div>
 
-> <font size="3">exponential\_()</font>
+> <font size="3">exponential_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.exponential\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.exponential_.html)
+**原生文档**：[Tensor.exponential_](https://pytorch.org/docs/2.12/generated/torch.Tensor.exponential_.html)
 
 **产品支持情况**：
 
@@ -3662,11 +3662,11 @@
 
 </div>
 
-> <font size="3">fix\_()</font>
+> <font size="3">fix_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.fix\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fix_.html)
+**原生文档**：[Tensor.fix_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fix_.html)
 
 **产品支持情况**：
 
@@ -3684,11 +3684,11 @@
 
 </div>
 
-> <font size="3">fill\_()</font>
+> <font size="3">fill_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.fill\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fill_.html)
+**原生文档**：[Tensor.fill_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fill_.html)
 
 **产品支持情况**：
 
@@ -3816,11 +3816,11 @@
 
 </div>
 
-> <font size="3">float\_power()</font>
+> <font size="3">float_power()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.float\_power](https://pytorch.org/docs/2.12/generated/torch.Tensor.float_power.html)
+**原生文档**：[Tensor.float_power](https://pytorch.org/docs/2.12/generated/torch.Tensor.float_power.html)
 
 **产品支持情况**：
 
@@ -3838,11 +3838,11 @@
 
 </div>
 
-> <font size="3">float\_power\_()</font>
+> <font size="3">float_power_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.float\_power\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.float_power_.html)
+**原生文档**：[Tensor.float_power_](https://pytorch.org/docs/2.12/generated/torch.Tensor.float_power_.html)
 
 **产品支持情况**：
 
@@ -3882,11 +3882,11 @@
 
 </div>
 
-> <font size="3">floor\_()</font>
+> <font size="3">floor_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.floor\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.floor_.html)
+**原生文档**：[Tensor.floor_](https://pytorch.org/docs/2.12/generated/torch.Tensor.floor_.html)
 
 **产品支持情况**：
 
@@ -3904,11 +3904,11 @@
 
 </div>
 
-> <font size="3">floor\_divide()</font>
+> <font size="3">floor_divide()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.floor\_divide](https://pytorch.org/docs/2.12/generated/torch.Tensor.floor_divide.html)
+**原生文档**：[Tensor.floor_divide](https://pytorch.org/docs/2.12/generated/torch.Tensor.floor_divide.html)
 
 **产品支持情况**：
 
@@ -3926,11 +3926,11 @@
 
 </div>
 
-> <font size="3">floor\_divide\_()</font>
+> <font size="3">floor_divide_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.floor\_divide\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.floor_divide_.html)
+**原生文档**：[Tensor.floor_divide_](https://pytorch.org/docs/2.12/generated/torch.Tensor.floor_divide_.html)
 
 **产品支持情况**：
 
@@ -3970,11 +3970,11 @@
 
 </div>
 
-> <font size="3">fmod\_()</font>
+> <font size="3">fmod_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.fmod\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fmod_.html)
+**原生文档**：[Tensor.fmod_](https://pytorch.org/docs/2.12/generated/torch.Tensor.fmod_.html)
 
 **产品支持情况**：
 
@@ -4014,11 +4014,11 @@
 
 </div>
 
-> <font size="3">frac\_()</font>
+> <font size="3">frac_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.frac\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.frac_.html)
+**原生文档**：[Tensor.frac_](https://pytorch.org/docs/2.12/generated/torch.Tensor.frac_.html)
 
 **产品支持情况**：
 
@@ -4087,11 +4087,11 @@
 
 </div>
 
-> <font size="3">ge\_()</font>
+> <font size="3">ge_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.ge\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ge_.html)
+**原生文档**：[Tensor.ge_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ge_.html)
 
 **产品支持情况**：
 
@@ -4109,11 +4109,11 @@
 
 </div>
 
-> <font size="3">greater\_equal()</font>
+> <font size="3">greater_equal()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.greater\_equal](https://pytorch.org/docs/2.12/generated/torch.Tensor.greater_equal.html)
+**原生文档**：[Tensor.greater_equal](https://pytorch.org/docs/2.12/generated/torch.Tensor.greater_equal.html)
 
 **产品支持情况**：
 
@@ -4131,11 +4131,11 @@
 
 </div>
 
-> <font size="3">greater\_equal\_()</font>
+> <font size="3">greater_equal_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.greater\_equal\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.greater_equal_.html)
+**原生文档**：[Tensor.greater_equal_](https://pytorch.org/docs/2.12/generated/torch.Tensor.greater_equal_.html)
 
 **产品支持情况**：
 
@@ -4153,11 +4153,11 @@
 
 </div>
 
-> <font size="3">geometric\_()</font>
+> <font size="3">geometric_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.geometric\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.geometric_.html)
+**原生文档**：[Tensor.geometric_](https://pytorch.org/docs/2.12/generated/torch.Tensor.geometric_.html)
 
 **产品支持情况**：
 
@@ -4193,11 +4193,11 @@
 
 </div>
 
-> <font size="3">get\_device()</font>
+> <font size="3">get_device()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.get\_device](https://pytorch.org/docs/2.12/generated/torch.Tensor.get_device.html)
+**原生文档**：[Tensor.get_device](https://pytorch.org/docs/2.12/generated/torch.Tensor.get_device.html)
 
 **产品支持情况**：
 
@@ -4235,11 +4235,11 @@
 
 </div>
 
-> <font size="3">gt\_()</font>
+> <font size="3">gt_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.gt\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.gt_.html)
+**原生文档**：[Tensor.gt_](https://pytorch.org/docs/2.12/generated/torch.Tensor.gt_.html)
 
 **产品支持情况**：
 
@@ -4279,11 +4279,11 @@
 
 </div>
 
-> <font size="3">greater\_()</font>
+> <font size="3">greater_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.greater\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.greater_.html)
+**原生文档**：[Tensor.greater_](https://pytorch.org/docs/2.12/generated/torch.Tensor.greater_.html)
 
 **产品支持情况**：
 
@@ -4411,11 +4411,11 @@
 
 </div>
 
-> <font size="3">index\_add\_()</font>
+> <font size="3">index_add_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_add\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_add_.html)
+**原生文档**：[Tensor.index_add_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_add_.html)
 
 **产品支持情况**：
 
@@ -4433,11 +4433,11 @@
 
 </div>
 
-> <font size="3">index\_add()</font>
+> <font size="3">index_add()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_add](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_add.html)
+**原生文档**：[Tensor.index_add](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_add.html)
 
 **产品支持情况**：
 
@@ -4455,11 +4455,11 @@
 
 </div>
 
-> <font size="3">index\_copy\_()</font>
+> <font size="3">index_copy_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_copy\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_copy_.html)
+**原生文档**：[Tensor.index_copy_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_copy_.html)
 
 **产品支持情况**：
 
@@ -4477,11 +4477,11 @@
 
 </div>
 
-> <font size="3">index\_copy()</font>
+> <font size="3">index_copy()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_copy](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_copy.html)
+**原生文档**：[Tensor.index_copy](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_copy.html)
 
 **产品支持情况**：
 
@@ -4499,11 +4499,11 @@
 
 </div>
 
-> <font size="3">index\_fill\_()</font>
+> <font size="3">index_fill_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_fill\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_fill_.html)
+**原生文档**：[Tensor.index_fill_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_fill_.html)
 
 **产品支持情况**：
 
@@ -4521,11 +4521,11 @@
 
 </div>
 
-> <font size="3">index\_fill()</font>
+> <font size="3">index_fill()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_fill](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_fill.html)
+**原生文档**：[Tensor.index_fill](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_fill.html)
 
 **产品支持情况**：
 
@@ -4543,11 +4543,11 @@
 
 </div>
 
-> <font size="3">index\_put\_()</font>
+> <font size="3">index_put_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_put\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_put_.html)
+**原生文档**：[Tensor.index_put_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_put_.html)
 
 **产品支持情况**：
 
@@ -4571,11 +4571,11 @@
 
 </div>
 
-> <font size="3">index\_put()</font>
+> <font size="3">index_put()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_put](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_put.html)
+**原生文档**：[Tensor.index_put](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_put.html)
 
 **产品支持情况**：
 
@@ -4599,11 +4599,11 @@
 
 </div>
 
-> <font size="3">index\_reduce\_()</font>
+> <font size="3">index_reduce_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_reduce\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_reduce_.html)
+**原生文档**：[Tensor.index_reduce_](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_reduce_.html)
 
 **产品支持情况**：
 
@@ -4621,11 +4621,11 @@
 
 </div>
 
-> <font size="3">index\_reduce()</font>
+> <font size="3">index_reduce()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_reduce](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_reduce.html)
+**原生文档**：[Tensor.index_reduce](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_reduce.html)
 
 **产品支持情况**：
 
@@ -4643,11 +4643,11 @@
 
 </div>
 
-> <font size="3">index\_select()</font>
+> <font size="3">index_select()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.index\_select](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_select.html)
+**原生文档**：[Tensor.index_select](https://pytorch.org/docs/2.12/generated/torch.Tensor.index_select.html)
 
 **产品支持情况**：
 
@@ -4729,11 +4729,11 @@
 
 </div>
 
-> <font size="3">int\_repr()</font>
+> <font size="3">int_repr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.int\_repr](https://pytorch.org/docs/2.12/generated/torch.Tensor.int_repr.html)
+**原生文档**：[Tensor.int_repr](https://pytorch.org/docs/2.12/generated/torch.Tensor.int_repr.html)
 
 **产品支持情况**：
 
@@ -4881,11 +4881,11 @@
 
 </div>
 
-> <font size="3">is\_contiguous()</font>
+> <font size="3">is_contiguous()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_contiguous](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_contiguous.html)
+**原生文档**：[Tensor.is_contiguous](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_contiguous.html)
 
 **产品支持情况**：
 
@@ -4903,11 +4903,11 @@
 
 </div>
 
-> <font size="3">is\_complex()</font>
+> <font size="3">is_complex()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_complex](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_complex.html)
+**原生文档**：[Tensor.is_complex](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_complex.html)
 
 **产品支持情况**：
 
@@ -4925,11 +4925,11 @@
 
 </div>
 
-> <font size="3">is\_conj()</font>
+> <font size="3">is_conj()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_conj](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_conj.html)
+**原生文档**：[Tensor.is_conj](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_conj.html)
 
 **产品支持情况**：
 
@@ -4947,11 +4947,11 @@
 
 </div>
 
-> <font size="3">is\_floating\_point()</font>
+> <font size="3">is_floating_point()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_floating\_point](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_floating_point.html)
+**原生文档**：[Tensor.is_floating_point](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_floating_point.html)
 
 **产品支持情况**：
 
@@ -4969,11 +4969,11 @@
 
 </div>
 
-> <font size="3">is\_inference()</font>
+> <font size="3">is_inference()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_inference](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_inference.html)
+**原生文档**：[Tensor.is_inference](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_inference.html)
 
 **产品支持情况**：
 
@@ -4990,11 +4990,11 @@
 
 </div>
 
-> <font size="3">is\_leaf()</font>
+> <font size="3">is_leaf()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_leaf](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_leaf.html)
+**原生文档**：[Tensor.is_leaf](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_leaf.html)
 
 **产品支持情况**：
 
@@ -5010,11 +5010,11 @@
 
 </div>
 
-> <font size="3">is\_pinned()</font>
+> <font size="3">is_pinned()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_pinned](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_pinned.html)
+**原生文档**：[Tensor.is_pinned](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_pinned.html)
 
 **产品支持情况**：
 
@@ -5032,11 +5032,11 @@
 
 </div>
 
-> <font size="3">is\_set\_to()</font>
+> <font size="3">is_set_to()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_set\_to](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_set_to.html)
+**原生文档**：[Tensor.is_set_to](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_set_to.html)
 
 **产品支持情况**：
 
@@ -5054,11 +5054,11 @@
 
 </div>
 
-> <font size="3">is\_shared()</font>
+> <font size="3">is_shared()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_shared](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_shared.html)
+**原生文档**：[Tensor.is_shared](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_shared.html)
 
 **产品支持情况**：
 
@@ -5074,11 +5074,11 @@
 
 </div>
 
-> <font size="3">is\_signed()</font>
+> <font size="3">is_signed()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_signed](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_signed.html)
+**原生文档**：[Tensor.is_signed](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_signed.html)
 
 **产品支持情况**：
 
@@ -5096,11 +5096,11 @@
 
 </div>
 
-> <font size="3">is\_sparse()</font>
+> <font size="3">is_sparse()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is\_sparse](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_sparse.html)
+**原生文档**：[Tensor.is_sparse](https://pytorch.org/docs/2.12/generated/torch.Tensor.is_sparse.html)
 
 **产品支持情况**：
 
@@ -5205,11 +5205,11 @@
 
 </div>
 
-> <font size="3">ldexp\_()</font>
+> <font size="3">ldexp_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.ldexp\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ldexp_.html)
+**原生文档**：[Tensor.ldexp_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ldexp_.html)
 
 **产品支持情况**：
 
@@ -5249,11 +5249,11 @@
 
 </div>
 
-> <font size="3">le\_()</font>
+> <font size="3">le_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.le\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.le_.html)
+**原生文档**：[Tensor.le_](https://pytorch.org/docs/2.12/generated/torch.Tensor.le_.html)
 
 **产品支持情况**：
 
@@ -5271,11 +5271,11 @@
 
 </div>
 
-> <font size="3">less\_equal()</font>
+> <font size="3">less_equal()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.less\_equal](https://pytorch.org/docs/2.12/generated/torch.Tensor.less_equal.html)
+**原生文档**：[Tensor.less_equal](https://pytorch.org/docs/2.12/generated/torch.Tensor.less_equal.html)
 
 **产品支持情况**：
 
@@ -5293,11 +5293,11 @@
 
 </div>
 
-> <font size="3">less\_equal\_()</font>
+> <font size="3">less_equal_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.less\_equal\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.less_equal_.html)
+**原生文档**：[Tensor.less_equal_](https://pytorch.org/docs/2.12/generated/torch.Tensor.less_equal_.html)
 
 **产品支持情况**：
 
@@ -5337,11 +5337,11 @@
 
 </div>
 
-> <font size="3">lerp\_()</font>
+> <font size="3">lerp_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.lerp\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.lerp_.html)
+**原生文档**：[Tensor.lerp_](https://pytorch.org/docs/2.12/generated/torch.Tensor.lerp_.html)
 
 **产品支持情况**：
 
@@ -5381,11 +5381,11 @@
 
 </div>
 
-> <font size="3">log\_()</font>
+> <font size="3">log_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.log\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log_.html)
+**原生文档**：[Tensor.log_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log_.html)
 
 **产品支持情况**：
 
@@ -5425,11 +5425,11 @@
 
 </div>
 
-> <font size="3">log10\_()</font>
+> <font size="3">log10_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.log10\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log10_.html)
+**原生文档**：[Tensor.log10_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log10_.html)
 
 **产品支持情况**：
 
@@ -5469,11 +5469,11 @@
 
 </div>
 
-> <font size="3">log1p\_()</font>
+> <font size="3">log1p_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.log1p\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log1p_.html)
+**原生文档**：[Tensor.log1p_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log1p_.html)
 
 **产品支持情况**：
 
@@ -5513,11 +5513,11 @@
 
 </div>
 
-> <font size="3">log2\_()</font>
+> <font size="3">log2_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.log2\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log2_.html)
+**原生文档**：[Tensor.log2_](https://pytorch.org/docs/2.12/generated/torch.Tensor.log2_.html)
 
 **产品支持情况**：
 
@@ -5601,11 +5601,11 @@
 
 </div>
 
-> <font size="3">logical\_and()</font>
+> <font size="3">logical_and()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_and](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_and.html)
+**原生文档**：[Tensor.logical_and](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_and.html)
 
 **产品支持情况**：
 
@@ -5623,11 +5623,11 @@
 
 </div>
 
-> <font size="3">logical\_and\_()</font>
+> <font size="3">logical_and_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_and\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_and_.html)
+**原生文档**：[Tensor.logical_and_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_and_.html)
 
 **产品支持情况**：
 
@@ -5645,11 +5645,11 @@
 
 </div>
 
-> <font size="3">logical\_not()</font>
+> <font size="3">logical_not()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_not](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_not.html)
+**原生文档**：[Tensor.logical_not](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_not.html)
 
 **产品支持情况**：
 
@@ -5667,11 +5667,11 @@
 
 </div>
 
-> <font size="3">logical\_not\_()</font>
+> <font size="3">logical_not_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_not\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_not_.html)
+**原生文档**：[Tensor.logical_not_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_not_.html)
 
 **产品支持情况**：
 
@@ -5689,11 +5689,11 @@
 
 </div>
 
-> <font size="3">logical\_or()</font>
+> <font size="3">logical_or()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_or](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_or.html)
+**原生文档**：[Tensor.logical_or](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_or.html)
 
 **产品支持情况**：
 
@@ -5711,11 +5711,11 @@
 
 </div>
 
-> <font size="3">logical\_or\_()</font>
+> <font size="3">logical_or_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_or\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_or_.html)
+**原生文档**：[Tensor.logical_or_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_or_.html)
 
 **产品支持情况**：
 
@@ -5733,11 +5733,11 @@
 
 </div>
 
-> <font size="3">logical\_xor()</font>
+> <font size="3">logical_xor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_xor](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_xor.html)
+**原生文档**：[Tensor.logical_xor](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_xor.html)
 
 **产品支持情况**：
 
@@ -5758,11 +5758,11 @@
 
 </div>
 
-> <font size="3">logical\_xor\_()</font>
+> <font size="3">logical_xor_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logical\_xor\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_xor_.html)
+**原生文档**：[Tensor.logical_xor_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logical_xor_.html)
 
 **产品支持情况**：
 
@@ -5805,11 +5805,11 @@
 
 </div>
 
-> <font size="3">logit\_()</font>
+> <font size="3">logit_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.logit\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logit_.html)
+**原生文档**：[Tensor.logit_](https://pytorch.org/docs/2.12/generated/torch.Tensor.logit_.html)
 
 **产品支持情况**：
 
@@ -5874,11 +5874,11 @@
 
 </div>
 
-> <font size="3">lt\_()</font>
+> <font size="3">lt_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.lt\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.lt_.html)
+**原生文档**：[Tensor.lt_](https://pytorch.org/docs/2.12/generated/torch.Tensor.lt_.html)
 
 **产品支持情况**：
 
@@ -5918,11 +5918,11 @@
 
 </div>
 
-> <font size="3">less\_()</font>
+> <font size="3">less_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.less\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.less_.html)
+**原生文档**：[Tensor.less_](https://pytorch.org/docs/2.12/generated/torch.Tensor.less_.html)
 
 **产品支持情况**：
 
@@ -5940,11 +5940,11 @@
 
 </div>
 
-> <font size="3">as\_subclass()</font>
+> <font size="3">as_subclass()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.as\_subclass](https://pytorch.org/docs/2.12/generated/torch.Tensor.as_subclass.html)
+**原生文档**：[Tensor.as_subclass](https://pytorch.org/docs/2.12/generated/torch.Tensor.as_subclass.html)
 
 **产品支持情况**：
 
@@ -5960,11 +5960,11 @@
 
 </div>
 
-> <font size="3">map\_()</font>
+> <font size="3">map_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.map\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.map_.html)
+**原生文档**：[Tensor.map_](https://pytorch.org/docs/2.12/generated/torch.Tensor.map_.html)
 
 **产品支持情况**：
 
@@ -5982,11 +5982,11 @@
 
 </div>
 
-> <font size="3">masked\_scatter\_()</font>
+> <font size="3">masked_scatter_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.masked\_scatter\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_scatter_.html)
+**原生文档**：[Tensor.masked_scatter_](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_scatter_.html)
 
 **产品支持情况**：
 
@@ -6004,11 +6004,11 @@
 
 </div>
 
-> <font size="3">masked\_scatter()</font>
+> <font size="3">masked_scatter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.masked\_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_scatter.html)
+**原生文档**：[Tensor.masked_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_scatter.html)
 
 **产品支持情况**：
 
@@ -6026,11 +6026,11 @@
 
 </div>
 
-> <font size="3">masked\_fill\_()</font>
+> <font size="3">masked_fill_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.masked\_fill\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_fill_.html)
+**原生文档**：[Tensor.masked_fill_](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_fill_.html)
 
 **产品支持情况**：
 
@@ -6048,11 +6048,11 @@
 
 </div>
 
-> <font size="3">masked\_fill()</font>
+> <font size="3">masked_fill()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.masked\_fill](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_fill.html)
+**原生文档**：[Tensor.masked_fill](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_fill.html)
 
 **产品支持情况**：
 
@@ -6070,11 +6070,11 @@
 
 </div>
 
-> <font size="3">masked\_select()</font>
+> <font size="3">masked_select()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.masked\_select](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_select.html)
+**原生文档**：[Tensor.masked_select](https://pytorch.org/docs/2.12/generated/torch.Tensor.masked_select.html)
 
 **产品支持情况**：
 
@@ -6117,11 +6117,11 @@
 
 </div>
 
-> <font size="3">matrix\_power()</font>
+> <font size="3">matrix_power()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.matrix\_power](https://pytorch.org/docs/2.12/generated/torch.Tensor.matrix_power.html)
+**原生文档**：[Tensor.matrix_power](https://pytorch.org/docs/2.12/generated/torch.Tensor.matrix_power.html)
 
 **产品支持情况**：
 
@@ -6446,11 +6446,11 @@
 
 </div>
 
-> <font size="3">mul\_()</font>
+> <font size="3">mul_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.mul\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.mul_.html)
+**原生文档**：[Tensor.mul_](https://pytorch.org/docs/2.12/generated/torch.Tensor.mul_.html)
 
 **产品支持情况**：
 
@@ -6490,11 +6490,11 @@
 
 </div>
 
-> <font size="3">multiply\_()</font>
+> <font size="3">multiply_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.multiply\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.multiply_.html)
+**原生文档**：[Tensor.multiply_](https://pytorch.org/docs/2.12/generated/torch.Tensor.multiply_.html)
 
 **产品支持情况**：
 
@@ -6584,11 +6584,11 @@
 
 </div>
 
-> <font size="3">narrow\_copy()</font>
+> <font size="3">narrow_copy()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.narrow\_copy](https://pytorch.org/docs/2.12/generated/torch.Tensor.narrow_copy.html)
+**原生文档**：[Tensor.narrow_copy](https://pytorch.org/docs/2.12/generated/torch.Tensor.narrow_copy.html)
 
 **产品支持情况**：
 
@@ -6628,11 +6628,11 @@
 
 </div>
 
-> <font size="3">nan\_to\_num()</font>
+> <font size="3">nan_to_num()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.nan\_to\_num](https://pytorch.org/docs/2.12/generated/torch.Tensor.nan_to_num.html)
+**原生文档**：[Tensor.nan_to_num](https://pytorch.org/docs/2.12/generated/torch.Tensor.nan_to_num.html)
 
 **产品支持情况**：
 
@@ -6652,11 +6652,11 @@
 
 </div>
 
-> <font size="3">nan\_to\_num\_()</font>
+> <font size="3">nan_to_num_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.nan\_to\_num\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.nan_to_num_.html)
+**原生文档**：[Tensor.nan_to_num_](https://pytorch.org/docs/2.12/generated/torch.Tensor.nan_to_num_.html)
 
 **产品支持情况**：
 
@@ -6694,11 +6694,11 @@
 
 </div>
 
-> <font size="3">ne\_()</font>
+> <font size="3">ne_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.ne\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ne_.html)
+**原生文档**：[Tensor.ne_](https://pytorch.org/docs/2.12/generated/torch.Tensor.ne_.html)
 
 **产品支持情况**：
 
@@ -6716,11 +6716,11 @@
 
 </div>
 
-> <font size="3">nextafter\_()</font>
+> <font size="3">nextafter_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.nextafter\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.nextafter_.html)
+**原生文档**：[Tensor.nextafter_](https://pytorch.org/docs/2.12/generated/torch.Tensor.nextafter_.html)
 
 **产品支持情况**：
 
@@ -6738,11 +6738,11 @@
 
 </div>
 
-> <font size="3">not\_equal()</font>
+> <font size="3">not_equal()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.not\_equal](https://pytorch.org/docs/2.12/generated/torch.Tensor.not_equal.html)
+**原生文档**：[Tensor.not_equal](https://pytorch.org/docs/2.12/generated/torch.Tensor.not_equal.html)
 
 **产品支持情况**：
 
@@ -6763,11 +6763,11 @@
 
 </div>
 
-> <font size="3">not\_equal\_()</font>
+> <font size="3">not_equal_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.not\_equal\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.not_equal_.html)
+**原生文档**：[Tensor.not_equal_](https://pytorch.org/docs/2.12/generated/torch.Tensor.not_equal_.html)
 
 **产品支持情况**：
 
@@ -6807,11 +6807,11 @@
 
 </div>
 
-> <font size="3">neg\_()</font>
+> <font size="3">neg_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.neg\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.neg_.html)
+**原生文档**：[Tensor.neg_](https://pytorch.org/docs/2.12/generated/torch.Tensor.neg_.html)
 
 **产品支持情况**：
 
@@ -6854,11 +6854,11 @@
 
 </div>
 
-> <font size="3">negative\_()</font>
+> <font size="3">negative_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.negative\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.negative_.html)
+**原生文档**：[Tensor.negative_](https://pytorch.org/docs/2.12/generated/torch.Tensor.negative_.html)
 
 **产品支持情况**：
 
@@ -6951,11 +6951,11 @@
 
 </div>
 
-> <font size="3">normal\_()</font>
+> <font size="3">normal_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.normal\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.normal_.html)
+**原生文档**：[Tensor.normal_](https://pytorch.org/docs/2.12/generated/torch.Tensor.normal_.html)
 
 **产品支持情况**：
 
@@ -7108,11 +7108,11 @@
 
 </div>
 
-> <font size="3">pow\_()</font>
+> <font size="3">pow_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.pow\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.pow_.html)
+**原生文档**：[Tensor.pow_](https://pytorch.org/docs/2.12/generated/torch.Tensor.pow_.html)
 
 **产品支持情况**：
 
@@ -7152,11 +7152,11 @@
 
 </div>
 
-> <font size="3">put\_()</font>
+> <font size="3">put_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.put\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.put_.html)
+**原生文档**：[Tensor.put_](https://pytorch.org/docs/2.12/generated/torch.Tensor.put_.html)
 
 **产品支持情况**：
 
@@ -7236,11 +7236,11 @@
 
 </div>
 
-> <font size="3">random\_()</font>
+> <font size="3">random_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.random\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.random_.html)
+**原生文档**：[Tensor.random_](https://pytorch.org/docs/2.12/generated/torch.Tensor.random_.html)
 
 **产品支持情况**：
 
@@ -7302,11 +7302,11 @@
 
 </div>
 
-> <font size="3">reciprocal\_()</font>
+> <font size="3">reciprocal_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.reciprocal\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.reciprocal_.html)
+**原生文档**：[Tensor.reciprocal_](https://pytorch.org/docs/2.12/generated/torch.Tensor.reciprocal_.html)
 
 **产品支持情况**：
 
@@ -7324,11 +7324,11 @@
 
 </div>
 
-> <font size="3">record\_stream()</font>
+> <font size="3">record_stream()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.record\_stream](https://pytorch.org/docs/2.12/generated/torch.Tensor.record_stream.html)
+**原生文档**：[Tensor.record_stream](https://pytorch.org/docs/2.12/generated/torch.Tensor.record_stream.html)
 
 **产品支持情况**：
 
@@ -7346,11 +7346,11 @@
 
 </div>
 
-> <font size="3">register\_hook()</font>
+> <font size="3">register_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.register\_hook](https://pytorch.org/docs/2.12/generated/torch.Tensor.register_hook.html)
+**原生文档**：[Tensor.register_hook](https://pytorch.org/docs/2.12/generated/torch.Tensor.register_hook.html)
 
 **产品支持情况**：
 
@@ -7368,11 +7368,11 @@
 
 </div>
 
-> <font size="3">register\_post\_accumulate\_grad\_hook()</font>
+> <font size="3">register_post_accumulate_grad_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.register\_post\_accumulate\_grad\_hook](https://pytorch.org/docs/2.12/generated/torch.Tensor.register_post_accumulate_grad_hook.html)
+**原生文档**：[Tensor.register_post_accumulate_grad_hook](https://pytorch.org/docs/2.12/generated/torch.Tensor.register_post_accumulate_grad_hook.html)
 
 **产品支持情况**：
 
@@ -7410,11 +7410,11 @@
 
 </div>
 
-> <font size="3">remainder\_()</font>
+> <font size="3">remainder_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.remainder\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.remainder_.html)
+**原生文档**：[Tensor.remainder_](https://pytorch.org/docs/2.12/generated/torch.Tensor.remainder_.html)
 
 **产品支持情况**：
 
@@ -7454,11 +7454,11 @@
 
 </div>
 
-> <font size="3">repeat\_interleave()</font>
+> <font size="3">repeat_interleave()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.repeat\_interleave](https://pytorch.org/docs/2.12/generated/torch.Tensor.repeat_interleave.html)
+**原生文档**：[Tensor.repeat_interleave](https://pytorch.org/docs/2.12/generated/torch.Tensor.repeat_interleave.html)
 
 **产品支持情况**：
 
@@ -7479,11 +7479,11 @@
 
 </div>
 
-> <font size="3">requires\_grad()</font>
+> <font size="3">requires_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.requires\_grad](https://pytorch.org/docs/2.12/generated/torch.Tensor.requires_grad.html)
+**原生文档**：[Tensor.requires_grad](https://pytorch.org/docs/2.12/generated/torch.Tensor.requires_grad.html)
 
 **产品支持情况**：
 
@@ -7499,11 +7499,11 @@
 
 </div>
 
-> <font size="3">requires\_grad\_()</font>
+> <font size="3">requires_grad_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.requires\_grad\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.requires_grad_.html)
+**原生文档**：[Tensor.requires_grad_](https://pytorch.org/docs/2.12/generated/torch.Tensor.requires_grad_.html)
 
 **产品支持情况**：
 
@@ -7543,11 +7543,11 @@
 
 </div>
 
-> <font size="3">reshape\_as()</font>
+> <font size="3">reshape_as()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.reshape\_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.reshape_as.html)
+**原生文档**：[Tensor.reshape_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.reshape_as.html)
 
 **产品支持情况**：
 
@@ -7565,11 +7565,11 @@
 
 </div>
 
-> <font size="3">resize\_()</font>
+> <font size="3">resize_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.resize\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.resize_.html)
+**原生文档**：[Tensor.resize_](https://pytorch.org/docs/2.12/generated/torch.Tensor.resize_.html)
 
 **产品支持情况**：
 
@@ -7586,15 +7586,15 @@
 **限制与说明**：
 
 - `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
-- `memory_format`仅支持torch.contiguous\_format和torch.preserve\_format
+- `memory_format`仅支持torch.contiguous_format和torch.preserve_format
 
 </div>
 
-> <font size="3">resize\_as\_()</font>
+> <font size="3">resize_as_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.resize\_as\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.resize_as_.html)
+**原生文档**：[Tensor.resize_as_](https://pytorch.org/docs/2.12/generated/torch.Tensor.resize_as_.html)
 
 **产品支持情况**：
 
@@ -7611,15 +7611,15 @@
 **限制与说明**：
 
 - `self`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
-- `memory_format`仅支持torch.contiguous\_format和torch.preserve\_format
+- `memory_format`仅支持torch.contiguous_format和torch.preserve_format
 
 </div>
 
-> <font size="3">retain\_grad()</font>
+> <font size="3">retain_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.retain\_grad](https://pytorch.org/docs/2.12/generated/torch.Tensor.retain_grad.html)
+**原生文档**：[Tensor.retain_grad](https://pytorch.org/docs/2.12/generated/torch.Tensor.retain_grad.html)
 
 **产品支持情况**：
 
@@ -7637,11 +7637,11 @@
 
 </div>
 
-> <font size="3">retains\_grad()</font>
+> <font size="3">retains_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.retains\_grad](https://pytorch.org/docs/2.12/generated/torch.Tensor.retains_grad.html)
+**原生文档**：[Tensor.retains_grad](https://pytorch.org/docs/2.12/generated/torch.Tensor.retains_grad.html)
 
 **产品支持情况**：
 
@@ -7725,11 +7725,11 @@
 
 </div>
 
-> <font size="3">round\_()</font>
+> <font size="3">round_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.round\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.round_.html)
+**原生文档**：[Tensor.round_](https://pytorch.org/docs/2.12/generated/torch.Tensor.round_.html)
 
 **产品支持情况**：
 
@@ -7769,11 +7769,11 @@
 
 </div>
 
-> <font size="3">rsqrt\_()</font>
+> <font size="3">rsqrt_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.rsqrt\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.rsqrt_.html)
+**原生文档**：[Tensor.rsqrt_](https://pytorch.org/docs/2.12/generated/torch.Tensor.rsqrt_.html)
 
 **产品支持情况**：
 
@@ -7819,11 +7819,11 @@
 
 </div>
 
-> <font size="3">scatter\_()</font>
+> <font size="3">scatter_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.scatter\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_.html)
+**原生文档**：[Tensor.scatter_](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_.html)
 
 **产品支持情况**：
 
@@ -7848,11 +7848,11 @@
 
 </div>
 
-> <font size="3">scatter\_add\_()</font>
+> <font size="3">scatter_add_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.scatter\_add\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_add_.html)
+**原生文档**：[Tensor.scatter_add_](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_add_.html)
 
 **产品支持情况**：
 
@@ -7876,11 +7876,11 @@
 
 </div>
 
-> <font size="3">scatter\_add()</font>
+> <font size="3">scatter_add()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.scatter\_add](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_add.html)
+**原生文档**：[Tensor.scatter_add](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_add.html)
 
 **产品支持情况**：
 
@@ -7904,11 +7904,11 @@
 
 </div>
 
-> <font size="3">scatter\_reduce()</font>
+> <font size="3">scatter_reduce()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.scatter\_reduce](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_reduce.html)
+**原生文档**：[Tensor.scatter_reduce](https://pytorch.org/docs/2.12/generated/torch.Tensor.scatter_reduce.html)
 
 **产品支持情况**：
 
@@ -7958,11 +7958,11 @@
 
 </div>
 
-> <font size="3">select\_scatter()</font>
+> <font size="3">select_scatter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.select\_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.select_scatter.html)
+**原生文档**：[Tensor.select_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.select_scatter.html)
 
 **产品支持情况**：
 
@@ -7983,11 +7983,11 @@
 
 </div>
 
-> <font size="3">set\_()</font>
+> <font size="3">set_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.set\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.set_.html)
+**原生文档**：[Tensor.set_](https://pytorch.org/docs/2.12/generated/torch.Tensor.set_.html)
 
 **产品支持情况**：
 
@@ -8005,11 +8005,11 @@
 
 </div>
 
-> <font size="3">share\_memory\_()</font>
+> <font size="3">share_memory_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.share\_memory\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.share_memory_.html)
+**原生文档**：[Tensor.share_memory_](https://pytorch.org/docs/2.12/generated/torch.Tensor.share_memory_.html)
 
 **产品支持情况**：
 
@@ -8047,11 +8047,11 @@
 
 </div>
 
-> <font size="3">sigmoid\_()</font>
+> <font size="3">sigmoid_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sigmoid\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sigmoid_.html)
+**原生文档**：[Tensor.sigmoid_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sigmoid_.html)
 
 **产品支持情况**：
 
@@ -8091,11 +8091,11 @@
 
 </div>
 
-> <font size="3">sign\_()</font>
+> <font size="3">sign_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sign\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sign_.html)
+**原生文档**：[Tensor.sign_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sign_.html)
 
 **产品支持情况**：
 
@@ -8135,11 +8135,11 @@
 
 </div>
 
-> <font size="3">sgn\_()</font>
+> <font size="3">sgn_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sgn\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sgn_.html)
+**原生文档**：[Tensor.sgn_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sgn_.html)
 
 **产品支持情况**：
 
@@ -8179,11 +8179,11 @@
 
 </div>
 
-> <font size="3">sin\_()</font>
+> <font size="3">sin_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sin\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sin_.html)
+**原生文档**：[Tensor.sin_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sin_.html)
 
 **产品支持情况**：
 
@@ -8223,11 +8223,11 @@
 
 </div>
 
-> <font size="3">sinh\_()</font>
+> <font size="3">sinh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sinh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sinh_.html)
+**原生文档**：[Tensor.sinh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sinh_.html)
 
 **产品支持情况**：
 
@@ -8267,11 +8267,11 @@
 
 </div>
 
-> <font size="3">asinh\_()</font>
+> <font size="3">asinh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.asinh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.asinh_.html)
+**原生文档**：[Tensor.asinh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.asinh_.html)
 
 **产品支持情况**：
 
@@ -8311,11 +8311,11 @@
 
 </div>
 
-> <font size="3">arcsinh\_()</font>
+> <font size="3">arcsinh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.arcsinh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arcsinh_.html)
+**原生文档**：[Tensor.arcsinh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arcsinh_.html)
 
 **产品支持情况**：
 
@@ -8397,11 +8397,11 @@
 
 </div>
 
-> <font size="3">slice\_scatter()</font>
+> <font size="3">slice_scatter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.slice\_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.slice_scatter.html)
+**原生文档**：[Tensor.slice_scatter](https://pytorch.org/docs/2.12/generated/torch.Tensor.slice_scatter.html)
 
 **产品支持情况**：
 
@@ -8491,11 +8491,11 @@
 
 </div>
 
-> <font size="3">sparse\_mask()</font>
+> <font size="3">sparse_mask()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sparse\_mask](https://pytorch.org/docs/2.12/generated/torch.Tensor.sparse_mask.html)
+**原生文档**：[Tensor.sparse_mask](https://pytorch.org/docs/2.12/generated/torch.Tensor.sparse_mask.html)
 
 **产品支持情况**：
 
@@ -8511,11 +8511,11 @@
 
 </div>
 
-> <font size="3">sparse\_dim()</font>
+> <font size="3">sparse_dim()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sparse\_dim](https://pytorch.org/docs/2.12/generated/torch.Tensor.sparse_dim.html)
+**原生文档**：[Tensor.sparse_dim](https://pytorch.org/docs/2.12/generated/torch.Tensor.sparse_dim.html)
 
 **产品支持情况**：
 
@@ -8553,11 +8553,11 @@
 
 </div>
 
-> <font size="3">sqrt\_()</font>
+> <font size="3">sqrt_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sqrt\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sqrt_.html)
+**原生文档**：[Tensor.sqrt_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sqrt_.html)
 
 **产品支持情况**：
 
@@ -8597,11 +8597,11 @@
 
 </div>
 
-> <font size="3">square\_()</font>
+> <font size="3">square_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.square\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.square_.html)
+**原生文档**：[Tensor.square_](https://pytorch.org/docs/2.12/generated/torch.Tensor.square_.html)
 
 **产品支持情况**：
 
@@ -8641,11 +8641,11 @@
 
 </div>
 
-> <font size="3">squeeze\_()</font>
+> <font size="3">squeeze_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.squeeze\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.squeeze_.html)
+**原生文档**：[Tensor.squeeze_](https://pytorch.org/docs/2.12/generated/torch.Tensor.squeeze_.html)
 
 **产品支持情况**：
 
@@ -8711,11 +8711,11 @@
 
 </div>
 
-> <font size="3">untyped\_storage()</font>
+> <font size="3">untyped_storage()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.untyped\_storage](https://pytorch.org/docs/2.12/generated/torch.Tensor.untyped_storage.html)
+**原生文档**：[Tensor.untyped_storage](https://pytorch.org/docs/2.12/generated/torch.Tensor.untyped_storage.html)
 
 **产品支持情况**：
 
@@ -8733,11 +8733,11 @@
 
 </div>
 
-> <font size="3">storage\_offset()</font>
+> <font size="3">storage_offset()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.storage\_offset](https://pytorch.org/docs/2.12/generated/torch.Tensor.storage_offset.html)
+**原生文档**：[Tensor.storage_offset](https://pytorch.org/docs/2.12/generated/torch.Tensor.storage_offset.html)
 
 **产品支持情况**：
 
@@ -8755,11 +8755,11 @@
 
 </div>
 
-> <font size="3">storage\_type()</font>
+> <font size="3">storage_type()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.storage\_type](https://pytorch.org/docs/2.12/generated/torch.Tensor.storage_type.html)
+**原生文档**：[Tensor.storage_type](https://pytorch.org/docs/2.12/generated/torch.Tensor.storage_type.html)
 
 **产品支持情况**：
 
@@ -8821,11 +8821,11 @@
 
 </div>
 
-> <font size="3">sub\_()</font>
+> <font size="3">sub_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sub\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sub_.html)
+**原生文档**：[Tensor.sub_](https://pytorch.org/docs/2.12/generated/torch.Tensor.sub_.html)
 
 **产品支持情况**：
 
@@ -8843,11 +8843,11 @@
 
 </div>
 
-> <font size="3">subtract\_()</font>
+> <font size="3">subtract_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.subtract\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.subtract_.html)
+**原生文档**：[Tensor.subtract_](https://pytorch.org/docs/2.12/generated/torch.Tensor.subtract_.html)
 
 **产品支持情况**：
 
@@ -8887,11 +8887,11 @@
 
 </div>
 
-> <font size="3">sum\_to\_size()</font>
+> <font size="3">sum_to_size()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sum\_to\_size](https://pytorch.org/docs/2.12/generated/torch.Tensor.sum_to_size.html)
+**原生文档**：[Tensor.sum_to_size](https://pytorch.org/docs/2.12/generated/torch.Tensor.sum_to_size.html)
 
 **产品支持情况**：
 
@@ -8975,11 +8975,11 @@
 
 </div>
 
-> <font size="3">t\_()</font>
+> <font size="3">t_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.t\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.t_.html)
+**原生文档**：[Tensor.t_](https://pytorch.org/docs/2.12/generated/torch.Tensor.t_.html)
 
 **产品支持情况**：
 
@@ -8997,11 +8997,11 @@
 
 </div>
 
-> <font size="3">tensor\_split()</font>
+> <font size="3">tensor_split()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.tensor\_split](https://pytorch.org/docs/2.12/generated/torch.Tensor.tensor_split.html)
+**原生文档**：[Tensor.tensor_split](https://pytorch.org/docs/2.12/generated/torch.Tensor.tensor_split.html)
 
 **产品支持情况**：
 
@@ -9068,7 +9068,7 @@
 **限制与说明**：
 
 - `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
-- 当前NPU设备仅支持设置`memory_format`为torch.contiguous\_format或torch.preserve\_format
+- 当前NPU设备仅支持设置`memory_format`为torch.contiguous_format或torch.preserve_format
 
 <!-- npu="310p" id1238 -->
 - <term>Atlas推理系列产品</term>不支持跨NPU拷贝
@@ -9076,11 +9076,11 @@
 
 </div>
 
-> <font size="3">to\_mkldnn()</font>
+> <font size="3">to_mkldnn()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to\_mkldnn](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_mkldnn.html)
+**原生文档**：[Tensor.to_mkldnn](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_mkldnn.html)
 
 **产品支持情况**：
 
@@ -9118,11 +9118,11 @@
 
 </div>
 
-> <font size="3">take\_along\_dim()</font>
+> <font size="3">take_along_dim()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.take\_along\_dim](https://pytorch.org/docs/2.12/generated/torch.Tensor.take_along_dim.html)
+**原生文档**：[Tensor.take_along_dim](https://pytorch.org/docs/2.12/generated/torch.Tensor.take_along_dim.html)
 
 **产品支持情况**：
 
@@ -9162,11 +9162,11 @@
 
 </div>
 
-> <font size="3">tan\_()</font>
+> <font size="3">tan_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.tan\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.tan_.html)
+**原生文档**：[Tensor.tan_](https://pytorch.org/docs/2.12/generated/torch.Tensor.tan_.html)
 
 **产品支持情况**：
 
@@ -9212,11 +9212,11 @@
 
 </div>
 
-> <font size="3">tanh\_()</font>
+> <font size="3">tanh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.tanh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.tanh_.html)
+**原生文档**：[Tensor.tanh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.tanh_.html)
 
 **产品支持情况**：
 
@@ -9256,11 +9256,11 @@
 
 </div>
 
-> <font size="3">atanh\_()</font>
+> <font size="3">atanh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.atanh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.atanh_.html)
+**原生文档**：[Tensor.atanh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.atanh_.html)
 
 **产品支持情况**：
 
@@ -9300,11 +9300,11 @@
 
 </div>
 
-> <font size="3">arctanh\_()</font>
+> <font size="3">arctanh_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.arctanh\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arctanh_.html)
+**原生文档**：[Tensor.arctanh_](https://pytorch.org/docs/2.12/generated/torch.Tensor.arctanh_.html)
 
 **产品支持情况**：
 
@@ -9370,11 +9370,11 @@
 
 </div>
 
-> <font size="3">to\_dense()</font>
+> <font size="3">to_dense()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to\_dense](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_dense.html)
+**原生文档**：[Tensor.to_dense](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_dense.html)
 
 **产品支持情况**：
 
@@ -9390,11 +9390,11 @@
 
 </div>
 
-> <font size="3">to\_sparse()</font>
+> <font size="3">to_sparse()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to\_sparse](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse.html)
+**原生文档**：[Tensor.to_sparse](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse.html)
 
 **产品支持情况**：
 
@@ -9410,11 +9410,11 @@
 
 </div>
 
-> <font size="3">to\_sparse\_csr()</font>
+> <font size="3">to_sparse_csr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to\_sparse\_csr](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_csr.html)
+**原生文档**：[Tensor.to_sparse_csr](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_csr.html)
 
 **产品支持情况**：
 
@@ -9430,11 +9430,11 @@
 
 </div>
 
-> <font size="3">to\_sparse\_csc()</font>
+> <font size="3">to_sparse_csc()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to\_sparse\_csc](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_csc.html)
+**原生文档**：[Tensor.to_sparse_csc](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_csc.html)
 
 **产品支持情况**：
 
@@ -9450,11 +9450,11 @@
 
 </div>
 
-> <font size="3">to\_sparse\_bsr()</font>
+> <font size="3">to_sparse_bsr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to\_sparse\_bsr](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_bsr.html)
+**原生文档**：[Tensor.to_sparse_bsr](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_bsr.html)
 
 **产品支持情况**：
 
@@ -9470,11 +9470,11 @@
 
 </div>
 
-> <font size="3">to\_sparse\_bsc()</font>
+> <font size="3">to_sparse_bsc()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to\_sparse\_bsc](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_bsc.html)
+**原生文档**：[Tensor.to_sparse_bsc](https://pytorch.org/docs/2.12/generated/torch.Tensor.to_sparse_bsc.html)
 
 **产品支持情况**：
 
@@ -9512,11 +9512,11 @@
 
 </div>
 
-> <font size="3">transpose\_()</font>
+> <font size="3">transpose_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.transpose\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.transpose_.html)
+**原生文档**：[Tensor.transpose_](https://pytorch.org/docs/2.12/generated/torch.Tensor.transpose_.html)
 
 **产品支持情况**：
 
@@ -9556,11 +9556,11 @@
 
 </div>
 
-> <font size="3">tril\_()</font>
+> <font size="3">tril_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.tril\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.tril_.html)
+**原生文档**：[Tensor.tril_](https://pytorch.org/docs/2.12/generated/torch.Tensor.tril_.html)
 
 **产品支持情况**：
 
@@ -9600,11 +9600,11 @@
 
 </div>
 
-> <font size="3">triu\_()</font>
+> <font size="3">triu_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.triu\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.triu_.html)
+**原生文档**：[Tensor.triu_](https://pytorch.org/docs/2.12/generated/torch.Tensor.triu_.html)
 
 **产品支持情况**：
 
@@ -9622,11 +9622,11 @@
 
 </div>
 
-> <font size="3">true\_divide()</font>
+> <font size="3">true_divide()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.true\_divide](https://pytorch.org/docs/2.12/generated/torch.Tensor.true_divide.html)
+**原生文档**：[Tensor.true_divide](https://pytorch.org/docs/2.12/generated/torch.Tensor.true_divide.html)
 
 **产品支持情况**：
 
@@ -9644,11 +9644,11 @@
 
 </div>
 
-> <font size="3">true\_divide\_()</font>
+> <font size="3">true_divide_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.true\_divide\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.true_divide_.html)
+**原生文档**：[Tensor.true_divide_](https://pytorch.org/docs/2.12/generated/torch.Tensor.true_divide_.html)
 
 **产品支持情况**：
 
@@ -9688,11 +9688,11 @@
 
 </div>
 
-> <font size="3">trunc\_()</font>
+> <font size="3">trunc_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.trunc\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.trunc_.html)
+**原生文档**：[Tensor.trunc_](https://pytorch.org/docs/2.12/generated/torch.Tensor.trunc_.html)
 
 **产品支持情况**：
 
@@ -9732,11 +9732,11 @@
 
 </div>
 
-> <font size="3">type\_as()</font>
+> <font size="3">type_as()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.type\_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.type_as.html)
+**原生文档**：[Tensor.type_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.type_as.html)
 
 **产品支持情况**：
 
@@ -9820,11 +9820,11 @@
 
 </div>
 
-> <font size="3">uniform\_()</font>
+> <font size="3">uniform_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.uniform\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.uniform_.html)
+**原生文档**：[Tensor.uniform_](https://pytorch.org/docs/2.12/generated/torch.Tensor.uniform_.html)
 
 **产品支持情况**：
 
@@ -9870,11 +9870,11 @@
 
 </div>
 
-> <font size="3">unique\_consecutive()</font>
+> <font size="3">unique_consecutive()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.unique\_consecutive](https://pytorch.org/docs/2.12/generated/torch.Tensor.unique_consecutive.html)
+**原生文档**：[Tensor.unique_consecutive](https://pytorch.org/docs/2.12/generated/torch.Tensor.unique_consecutive.html)
 
 **产品支持情况**：
 
@@ -9912,11 +9912,11 @@
 
 </div>
 
-> <font size="3">unsqueeze\_()</font>
+> <font size="3">unsqueeze_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.unsqueeze\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.unsqueeze_.html)
+**原生文档**：[Tensor.unsqueeze_](https://pytorch.org/docs/2.12/generated/torch.Tensor.unsqueeze_.html)
 
 **产品支持情况**：
 
@@ -10003,11 +10003,11 @@
 
 </div>
 
-> <font size="3">view\_as()</font>
+> <font size="3">view_as()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.view\_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.view_as.html)
+**原生文档**：[Tensor.view_as](https://pytorch.org/docs/2.12/generated/torch.Tensor.view_as.html)
 
 **产品支持情况**：
 
@@ -10091,11 +10091,11 @@
 
 </div>
 
-> <font size="3">xlogy\_()</font>
+> <font size="3">xlogy_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.xlogy\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.xlogy_.html)
+**原生文档**：[Tensor.xlogy_](https://pytorch.org/docs/2.12/generated/torch.Tensor.xlogy_.html)
 
 **产品支持情况**：
 
@@ -10113,11 +10113,11 @@
 
 </div>
 
-> <font size="3">zero\_()</font>
+> <font size="3">zero_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.zero\_](https://pytorch.org/docs/2.12/generated/torch.Tensor.zero_.html)
+**原生文档**：[Tensor.zero_](https://pytorch.org/docs/2.12/generated/torch.Tensor.zero_.html)
 
 **产品支持情况**：
 

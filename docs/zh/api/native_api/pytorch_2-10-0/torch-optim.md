@@ -42,11 +42,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Optimizer.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.add_param_group.html)
+**原生文档**：[Optimizer.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.add_param_group.html)
 
 **产品支持情况**：
 
@@ -62,11 +62,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Optimizer.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.load_state_dict.html)
+**原生文档**：[Optimizer.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.load_state_dict.html)
 
 **产品支持情况**：
 
@@ -82,11 +82,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Optimizer.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.state_dict.html)
+**原生文档**：[Optimizer.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.state_dict.html)
 
 **产品支持情况**：
 
@@ -122,11 +122,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Optimizer.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.zero_grad.html)
+**原生文档**：[Optimizer.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Optimizer.zero_grad.html)
 
 **产品支持情况**：
 
@@ -174,11 +174,11 @@
   optimizer = torch.optim.Adadelta(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.add_param_group)
+**原生文档**：[torch.optim.Adadelta.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.add_param_group)
 
 **产品支持情况**：
 
@@ -194,11 +194,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.load_state_dict)
+**原生文档**：[torch.optim.Adadelta.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.load_state_dict)
 
 **产品支持情况**：
 
@@ -214,11 +214,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.Adadelta.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -234,11 +234,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adadelta.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -254,11 +254,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_state_dict_post_hook)
+**原生文档**：[torch.optim.Adadelta.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -274,11 +274,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adadelta.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -294,11 +294,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_step_post_hook)
+**原生文档**：[torch.optim.Adadelta.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -314,11 +314,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_step_pre_hook)
+**原生文档**：[torch.optim.Adadelta.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -334,11 +334,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.state_dict)
+**原生文档**：[torch.optim.Adadelta.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.state_dict)
 
 **产品支持情况**：
 
@@ -374,11 +374,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adadelta.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.zero_grad)
+**原生文档**：[torch.optim.Adadelta.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adadelta.html#torch.optim.Adadelta.zero_grad)
 
 **产品支持情况**：
 
@@ -424,11 +424,11 @@
   optimizer = torch.optim.Adagrad(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.add_param_group)
+**原生文档**：[torch.optim.Adagrad.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.add_param_group)
 
 **产品支持情况**：
 
@@ -444,11 +444,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.load_state_dict)
+**原生文档**：[torch.optim.Adagrad.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.load_state_dict)
 
 **产品支持情况**：
 
@@ -464,11 +464,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.Adagrad.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -484,11 +484,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adagrad.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -504,11 +504,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_state_dict_post_hook)
+**原生文档**：[torch.optim.Adagrad.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -524,11 +524,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adagrad.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -544,11 +544,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_step_post_hook)
+**原生文档**：[torch.optim.Adagrad.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -564,11 +564,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_step_pre_hook)
+**原生文档**：[torch.optim.Adagrad.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -584,11 +584,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.state_dict)
+**原生文档**：[torch.optim.Adagrad.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.state_dict)
 
 **产品支持情况**：
 
@@ -624,11 +624,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adagrad.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.zero_grad)
+**原生文档**：[torch.optim.Adagrad.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adagrad.html#torch.optim.Adagrad.zero_grad)
 
 **产品支持情况**：
 
@@ -679,11 +679,11 @@
 - <term>Atlas A2训练系列产品</term>和<term>Atlas A3训练系列产品</term>暂不支持将`fused`设置为`True`。
 <!-- end id652 -->
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.add_param_group)
+**原生文档**：[torch.optim.Adam.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.add_param_group)
 
 **产品支持情况**：
 
@@ -699,11 +699,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.load_state_dict)
+**原生文档**：[torch.optim.Adam.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.load_state_dict)
 
 **产品支持情况**：
 
@@ -719,11 +719,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.Adam.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -739,11 +739,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adam.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -759,11 +759,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_state_dict_post_hook)
+**原生文档**：[torch.optim.Adam.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -779,11 +779,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adam.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -799,11 +799,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_step_post_hook)
+**原生文档**：[torch.optim.Adam.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -819,11 +819,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_step_pre_hook)
+**原生文档**：[torch.optim.Adam.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -839,11 +839,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.state_dict)
+**原生文档**：[torch.optim.Adam.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.state_dict)
 
 **产品支持情况**：
 
@@ -879,11 +879,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adam.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.zero_grad)
+**原生文档**：[torch.optim.Adam.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adam.html#torch.optim.Adam.zero_grad)
 
 **产品支持情况**：
 
@@ -931,11 +931,11 @@
 
 - 优化器在启动`fused`的情况下（`fused=True`），暂不支持`grad_scale`和`found_inf`参数。对标`_single_tensor_adamw`实现，fp32与cpu/cuda一致，fp16和bf16采用升精度实现，与cpu/cuda不一致
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.add_param_group)
+**原生文档**：[torch.optim.AdamW.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.add_param_group)
 
 **产品支持情况**：
 
@@ -951,11 +951,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.load_state_dict)
+**原生文档**：[torch.optim.AdamW.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.load_state_dict)
 
 **产品支持情况**：
 
@@ -971,11 +971,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.AdamW.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -991,11 +991,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.AdamW.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1011,11 +1011,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_state_dict_post_hook)
+**原生文档**：[torch.optim.AdamW.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1031,11 +1031,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.AdamW.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1051,11 +1051,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_step_post_hook)
+**原生文档**：[torch.optim.AdamW.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -1071,11 +1071,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_step_pre_hook)
+**原生文档**：[torch.optim.AdamW.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -1091,11 +1091,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.state_dict)
+**原生文档**：[torch.optim.AdamW.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.state_dict)
 
 **产品支持情况**：
 
@@ -1133,11 +1133,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.AdamW.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.zero_grad)
+**原生文档**：[torch.optim.AdamW.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.AdamW.html#torch.optim.AdamW.zero_grad)
 
 **产品支持情况**：
 
@@ -1161,11 +1161,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.add_param_group)
+**原生文档**：[torch.optim.SparseAdam.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.add_param_group)
 
 **产品支持情况**：
 
@@ -1181,11 +1181,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.load_state_dict)
+**原生文档**：[torch.optim.SparseAdam.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.load_state_dict)
 
 **产品支持情况**：
 
@@ -1201,11 +1201,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.SparseAdam.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1221,11 +1221,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.SparseAdam.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1241,11 +1241,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_state_dict_post_hook)
+**原生文档**：[torch.optim.SparseAdam.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1261,11 +1261,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.SparseAdam.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1281,11 +1281,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_step_post_hook)
+**原生文档**：[torch.optim.SparseAdam.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -1301,11 +1301,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_step_pre_hook)
+**原生文档**：[torch.optim.SparseAdam.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -1341,11 +1341,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SparseAdam.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.zero_grad)
+**原生文档**：[torch.optim.SparseAdam.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.SparseAdam.html#torch.optim.SparseAdam.zero_grad)
 
 **产品支持情况**：
 
@@ -1391,11 +1391,11 @@
   optimizer = torch.optim.Adamax(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.add_param_group)
+**原生文档**：[torch.optim.Adamax.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.add_param_group)
 
 **产品支持情况**：
 
@@ -1413,11 +1413,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.load_state_dict)
+**原生文档**：[torch.optim.Adamax.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.load_state_dict)
 
 **产品支持情况**：
 
@@ -1435,11 +1435,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.Adamax.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1455,11 +1455,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adamax.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1475,11 +1475,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_state_dict_post_hook)
+**原生文档**：[torch.optim.Adamax.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1495,11 +1495,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.Adamax.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1515,11 +1515,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_step_post_hook)
+**原生文档**：[torch.optim.Adamax.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -1535,11 +1535,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_step_pre_hook)
+**原生文档**：[torch.optim.Adamax.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -1555,11 +1555,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.state_dict)
+**原生文档**：[torch.optim.Adamax.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.state_dict)
 
 **产品支持情况**：
 
@@ -1599,11 +1599,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Adamax.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.zero_grad)
+**原生文档**：[torch.optim.Adamax.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Adamax.html#torch.optim.Adamax.zero_grad)
 
 **产品支持情况**：
 
@@ -1643,11 +1643,11 @@
 
 **限制与说明**：`params`仅支持fp16，fp32
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.add_param_group)
+**原生文档**：[torch.optim.ASGD.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.add_param_group)
 
 **产品支持情况**：
 
@@ -1665,11 +1665,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.load_state_dict)
+**原生文档**：[torch.optim.ASGD.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.load_state_dict)
 
 **产品支持情况**：
 
@@ -1687,11 +1687,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.ASGD.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1707,11 +1707,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.ASGD.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1727,11 +1727,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_state_dict_post_hook)
+**原生文档**：[torch.optim.ASGD.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1747,11 +1747,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.ASGD.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1767,11 +1767,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_step_post_hook)
+**原生文档**：[torch.optim.ASGD.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -1787,11 +1787,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_step_pre_hook)
+**原生文档**：[torch.optim.ASGD.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -1807,11 +1807,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.state_dict)
+**原生文档**：[torch.optim.ASGD.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.state_dict)
 
 **产品支持情况**：
 
@@ -1851,11 +1851,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.ASGD.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.zero_grad)
+**原生文档**：[torch.optim.ASGD.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.ASGD.html#torch.optim.ASGD.zero_grad)
 
 **产品支持情况**：
 
@@ -1893,11 +1893,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id267 -->
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.add_param_group)
+**原生文档**：[torch.optim.LBFGS.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.add_param_group)
 
 **产品支持情况**：
 
@@ -1913,11 +1913,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.load_state_dict)
+**原生文档**：[torch.optim.LBFGS.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.load_state_dict)
 
 **产品支持情况**：
 
@@ -1933,11 +1933,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.LBFGS.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1953,11 +1953,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.LBFGS.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1973,11 +1973,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_state_dict_post_hook)
+**原生文档**：[torch.optim.LBFGS.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1993,11 +1993,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.LBFGS.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2013,11 +2013,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_step_post_hook)
+**原生文档**：[torch.optim.LBFGS.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -2033,11 +2033,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_step_pre_hook)
+**原生文档**：[torch.optim.LBFGS.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -2053,11 +2053,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.state_dict)
+**原生文档**：[torch.optim.LBFGS.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.state_dict)
 
 **产品支持情况**：
 
@@ -2093,11 +2093,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.LBFGS.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.zero_grad)
+**原生文档**：[torch.optim.LBFGS.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.LBFGS.html#torch.optim.LBFGS.zero_grad)
 
 **产品支持情况**：
 
@@ -2143,11 +2143,11 @@
   optimizer = torch.optim.NAdam(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.add_param_group)
+**原生文档**：[torch.optim.NAdam.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.add_param_group)
 
 **产品支持情况**：
 
@@ -2165,11 +2165,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.load_state_dict)
+**原生文档**：[torch.optim.NAdam.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.load_state_dict)
 
 **产品支持情况**：
 
@@ -2187,11 +2187,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.NAdam.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -2207,11 +2207,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.NAdam.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2227,11 +2227,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_state_dict_post_hook)
+**原生文档**：[torch.optim.NAdam.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -2247,11 +2247,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.NAdam.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2267,11 +2267,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_step_post_hook)
+**原生文档**：[torch.optim.NAdam.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -2287,11 +2287,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_step_pre_hook)
+**原生文档**：[torch.optim.NAdam.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -2307,11 +2307,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.state_dict)
+**原生文档**：[torch.optim.NAdam.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.state_dict)
 
 **产品支持情况**：
 
@@ -2351,11 +2351,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.NAdam.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.zero_grad)
+**原生文档**：[torch.optim.NAdam.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.NAdam.html#torch.optim.NAdam.zero_grad)
 
 **产品支持情况**：
 
@@ -2403,11 +2403,11 @@
   optimizer = torch.optim.RAdam(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.add_param_group)
+**原生文档**：[torch.optim.RAdam.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.add_param_group)
 
 **产品支持情况**：
 
@@ -2425,11 +2425,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.load_state_dict)
+**原生文档**：[torch.optim.RAdam.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.load_state_dict)
 
 **产品支持情况**：
 
@@ -2447,11 +2447,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.RAdam.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -2467,11 +2467,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.RAdam.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2487,11 +2487,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_state_dict_post_hook)
+**原生文档**：[torch.optim.RAdam.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -2507,11 +2507,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.RAdam.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2527,11 +2527,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_step_post_hook)
+**原生文档**：[torch.optim.RAdam.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -2547,11 +2547,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_step_pre_hook)
+**原生文档**：[torch.optim.RAdam.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -2567,11 +2567,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.state_dict)
+**原生文档**：[torch.optim.RAdam.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.state_dict)
 
 **产品支持情况**：
 
@@ -2611,11 +2611,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RAdam.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.zero_grad)
+**原生文档**：[torch.optim.RAdam.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.RAdam.html#torch.optim.RAdam.zero_grad)
 
 **产品支持情况**：
 
@@ -2663,11 +2663,11 @@
   optimizer = torch.optim.RMSprop(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.add_param_group)
+**原生文档**：[torch.optim.RMSprop.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.add_param_group)
 
 **产品支持情况**：
 
@@ -2683,11 +2683,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.load_state_dict)
+**原生文档**：[torch.optim.RMSprop.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.load_state_dict)
 
 **产品支持情况**：
 
@@ -2703,11 +2703,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.RMSprop.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -2723,11 +2723,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.RMSprop.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2743,11 +2743,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_state_dict_post_hook)
+**原生文档**：[torch.optim.RMSprop.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -2763,11 +2763,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.RMSprop.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2783,11 +2783,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_step_post_hook)
+**原生文档**：[torch.optim.RMSprop.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -2803,11 +2803,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_step_pre_hook)
+**原生文档**：[torch.optim.RMSprop.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -2823,11 +2823,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.state_dict)
+**原生文档**：[torch.optim.RMSprop.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.state_dict)
 
 **产品支持情况**：
 
@@ -2863,11 +2863,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.RMSprop.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.zero_grad)
+**原生文档**：[torch.optim.RMSprop.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.RMSprop.html#torch.optim.RMSprop.zero_grad)
 
 **产品支持情况**：
 
@@ -2903,11 +2903,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id411 -->
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.add_param_group)
+**原生文档**：[torch.optim.Rprop.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.add_param_group)
 
 **产品支持情况**：
 
@@ -2925,11 +2925,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.load_state_dict)
+**原生文档**：[torch.optim.Rprop.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.load_state_dict)
 
 **产品支持情况**：
 
@@ -2947,11 +2947,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.Rprop.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -2967,11 +2967,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.Rprop.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -2987,11 +2987,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_state_dict_post_hook)
+**原生文档**：[torch.optim.Rprop.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -3007,11 +3007,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.Rprop.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -3027,11 +3027,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_step_post_hook)
+**原生文档**：[torch.optim.Rprop.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -3047,11 +3047,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_step_pre_hook)
+**原生文档**：[torch.optim.Rprop.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -3067,11 +3067,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.state_dict)
+**原生文档**：[torch.optim.Rprop.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.state_dict)
 
 **产品支持情况**：
 
@@ -3111,11 +3111,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.Rprop.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.zero_grad)
+**原生文档**：[torch.optim.Rprop.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.Rprop.html#torch.optim.Rprop.zero_grad)
 
 **产品支持情况**：
 
@@ -3165,11 +3165,11 @@
 
 - 优化器支持启动`fused`，即(`fused=True`)。
 
-> <font size="3">add\_param\_group()</font>
+> <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.add\_param\_group](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.add_param_group)
+**原生文档**：[torch.optim.SGD.add_param_group](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.add_param_group)
 
 **产品支持情况**：
 
@@ -3187,11 +3187,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.load_state_dict)
+**原生文档**：[torch.optim.SGD.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.load_state_dict)
 
 **产品支持情况**：
 
@@ -3209,11 +3209,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_load_state_dict_post_hook)
+**原生文档**：[torch.optim.SGD.register_load_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -3229,11 +3229,11 @@
 
 </div>
 
-> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_load_state_dict_pre_hook)
+**原生文档**：[torch.optim.SGD.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -3249,11 +3249,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_post\_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_state_dict_post_hook)
+**原生文档**：[torch.optim.SGD.register_state_dict_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -3269,11 +3269,11 @@
 
 </div>
 
-> <font size="3">register\_state\_dict\_pre\_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_state_dict_pre_hook)
+**原生文档**：[torch.optim.SGD.register_state_dict_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -3289,11 +3289,11 @@
 
 </div>
 
-> <font size="3">register\_step\_post\_hook()</font>
+> <font size="3">register_step_post_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.register\_step\_post\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_step_post_hook)
+**原生文档**：[torch.optim.SGD.register_step_post_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_step_post_hook)
 
 **产品支持情况**：
 
@@ -3309,11 +3309,11 @@
 
 </div>
 
-> <font size="3">register\_step\_pre\_hook()</font>
+> <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.register\_step\_pre\_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_step_pre_hook)
+**原生文档**：[torch.optim.SGD.register_step_pre_hook](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.register_step_pre_hook)
 
 **产品支持情况**：
 
@@ -3329,11 +3329,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.state_dict)
+**原生文档**：[torch.optim.SGD.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.state_dict)
 
 **产品支持情况**：
 
@@ -3373,11 +3373,11 @@
 
 </div>
 
-> <font size="3">zero\_grad()</font>
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.SGD.zero\_grad](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.zero_grad)
+**原生文档**：[torch.optim.SGD.zero_grad](https://pytorch.org/docs/2.10/generated/torch.optim.SGD.html#torch.optim.SGD.zero_grad)
 
 **产品支持情况**：
 
@@ -3399,11 +3399,11 @@
 
 ## How to adjust learning rate
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.LambdaLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.LambdaLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LambdaLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html)
+**原生文档**：[torch.optim.lr_scheduler.LambdaLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html)
 
 **产品支持情况**：
 
@@ -3417,11 +3417,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id483 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LambdaLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html#torch.optim.lr_scheduler.LambdaLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.LambdaLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html#torch.optim.lr_scheduler.LambdaLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -3437,11 +3437,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LambdaLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html#torch.optim.lr_scheduler.LambdaLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.LambdaLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html#torch.optim.lr_scheduler.LambdaLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -3457,11 +3457,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LambdaLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html#torch.optim.lr_scheduler.LambdaLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.LambdaLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LambdaLR.html#torch.optim.lr_scheduler.LambdaLR.state_dict)
 
 **产品支持情况**：
 
@@ -3479,11 +3479,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.MultiplicativeLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.MultiplicativeLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiplicativeLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html)
+**原生文档**：[torch.optim.lr_scheduler.MultiplicativeLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html)
 
 **产品支持情况**：
 
@@ -3497,11 +3497,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id495 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiplicativeLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html#torch.optim.lr_scheduler.MultiplicativeLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.MultiplicativeLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html#torch.optim.lr_scheduler.MultiplicativeLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -3519,11 +3519,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiplicativeLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html#torch.optim.lr_scheduler.MultiplicativeLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.MultiplicativeLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html#torch.optim.lr_scheduler.MultiplicativeLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -3541,11 +3541,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiplicativeLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html#torch.optim.lr_scheduler.MultiplicativeLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.MultiplicativeLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiplicativeLR.html#torch.optim.lr_scheduler.MultiplicativeLR.state_dict)
 
 **产品支持情况**：
 
@@ -3565,11 +3565,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.StepLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.StepLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.StepLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html)
+**原生文档**：[torch.optim.lr_scheduler.StepLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html)
 
 **产品支持情况**：
 
@@ -3583,11 +3583,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id507 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.StepLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html#torch.optim.lr_scheduler.StepLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.StepLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html#torch.optim.lr_scheduler.StepLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -3605,11 +3605,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.StepLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html#torch.optim.lr_scheduler.StepLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.StepLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html#torch.optim.lr_scheduler.StepLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -3627,11 +3627,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.StepLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html#torch.optim.lr_scheduler.StepLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.StepLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.StepLR.html#torch.optim.lr_scheduler.StepLR.state_dict)
 
 **产品支持情况**：
 
@@ -3651,11 +3651,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.MultiStepLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.MultiStepLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiStepLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html)
+**原生文档**：[torch.optim.lr_scheduler.MultiStepLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html)
 
 **产品支持情况**：
 
@@ -3669,11 +3669,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id519 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiStepLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html#torch.optim.lr_scheduler.MultiStepLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.MultiStepLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html#torch.optim.lr_scheduler.MultiStepLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -3691,11 +3691,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiStepLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html#torch.optim.lr_scheduler.MultiStepLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.MultiStepLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html#torch.optim.lr_scheduler.MultiStepLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -3713,11 +3713,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.MultiStepLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html#torch.optim.lr_scheduler.MultiStepLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.MultiStepLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.MultiStepLR.html#torch.optim.lr_scheduler.MultiStepLR.state_dict)
 
 **产品支持情况**：
 
@@ -3737,11 +3737,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.ConstantLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.ConstantLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ConstantLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html)
+**原生文档**：[torch.optim.lr_scheduler.ConstantLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html)
 
 **产品支持情况**：
 
@@ -3755,11 +3755,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id531 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ConstantLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html#torch.optim.lr_scheduler.ConstantLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.ConstantLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html#torch.optim.lr_scheduler.ConstantLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -3777,11 +3777,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ConstantLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html#torch.optim.lr_scheduler.ConstantLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.ConstantLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html#torch.optim.lr_scheduler.ConstantLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -3799,11 +3799,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ConstantLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html#torch.optim.lr_scheduler.ConstantLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.ConstantLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ConstantLR.html#torch.optim.lr_scheduler.ConstantLR.state_dict)
 
 **产品支持情况**：
 
@@ -3823,11 +3823,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.LinearLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.LinearLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LinearLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html)
+**原生文档**：[torch.optim.lr_scheduler.LinearLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html)
 
 **产品支持情况**：
 
@@ -3841,11 +3841,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id543 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LinearLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html#torch.optim.lr_scheduler.LinearLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.LinearLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html#torch.optim.lr_scheduler.LinearLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -3861,11 +3861,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LinearLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html#torch.optim.lr_scheduler.LinearLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.LinearLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html#torch.optim.lr_scheduler.LinearLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -3881,11 +3881,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.LinearLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html#torch.optim.lr_scheduler.LinearLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.LinearLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.LinearLR.html#torch.optim.lr_scheduler.LinearLR.state_dict)
 
 **产品支持情况**：
 
@@ -3903,11 +3903,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.ExponentialLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.ExponentialLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ExponentialLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html)
+**原生文档**：[torch.optim.lr_scheduler.ExponentialLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html)
 
 **产品支持情况**：
 
@@ -3921,11 +3921,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id555 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ExponentialLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html#torch.optim.lr_scheduler.ExponentialLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.ExponentialLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html#torch.optim.lr_scheduler.ExponentialLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -3941,11 +3941,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ExponentialLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html#torch.optim.lr_scheduler.ExponentialLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.ExponentialLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html#torch.optim.lr_scheduler.ExponentialLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -3961,11 +3961,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ExponentialLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html#torch.optim.lr_scheduler.ExponentialLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.ExponentialLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ExponentialLR.html#torch.optim.lr_scheduler.ExponentialLR.state_dict)
 
 **产品支持情况**：
 
@@ -3983,11 +3983,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.PolynomialLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.PolynomialLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.PolynomialLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html)
+**原生文档**：[torch.optim.lr_scheduler.PolynomialLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html)
 
 **产品支持情况**：
 
@@ -4001,11 +4001,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id567 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.PolynomialLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html#torch.optim.lr_scheduler.PolynomialLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.PolynomialLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html#torch.optim.lr_scheduler.PolynomialLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -4021,11 +4021,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.PolynomialLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html#torch.optim.lr_scheduler.PolynomialLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.PolynomialLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html#torch.optim.lr_scheduler.PolynomialLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -4041,11 +4041,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.PolynomialLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html#torch.optim.lr_scheduler.PolynomialLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.PolynomialLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.PolynomialLR.html#torch.optim.lr_scheduler.PolynomialLR.state_dict)
 
 **产品支持情况**：
 
@@ -4063,11 +4063,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.CosineAnnealingLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.CosineAnnealingLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html)
 
 **产品支持情况**：
 
@@ -4081,11 +4081,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id579 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html#torch.optim.lr_scheduler.CosineAnnealingLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html#torch.optim.lr_scheduler.CosineAnnealingLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -4101,11 +4101,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html#torch.optim.lr_scheduler.CosineAnnealingLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html#torch.optim.lr_scheduler.CosineAnnealingLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -4121,11 +4121,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html#torch.optim.lr_scheduler.CosineAnnealingLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html#torch.optim.lr_scheduler.CosineAnnealingLR.state_dict)
 
 **产品支持情况**：
 
@@ -4143,11 +4143,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.ChainedScheduler
+### <code><i>class</i></code> torch.optim.lr_scheduler.ChainedScheduler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ChainedScheduler](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html)
+**原生文档**：[torch.optim.lr_scheduler.ChainedScheduler](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html)
 
 **产品支持情况**：
 
@@ -4161,11 +4161,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id591 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ChainedScheduler.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html#torch.optim.lr_scheduler.ChainedScheduler.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.ChainedScheduler.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html#torch.optim.lr_scheduler.ChainedScheduler.get_last_lr)
 
 **产品支持情况**：
 
@@ -4181,11 +4181,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ChainedScheduler.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html#torch.optim.lr_scheduler.ChainedScheduler.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.ChainedScheduler.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html#torch.optim.lr_scheduler.ChainedScheduler.load_state_dict)
 
 **产品支持情况**：
 
@@ -4201,11 +4201,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ChainedScheduler.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html#torch.optim.lr_scheduler.ChainedScheduler.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.ChainedScheduler.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ChainedScheduler.html#torch.optim.lr_scheduler.ChainedScheduler.state_dict)
 
 **产品支持情况**：
 
@@ -4223,11 +4223,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.SequentialLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.SequentialLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.SequentialLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html)
+**原生文档**：[torch.optim.lr_scheduler.SequentialLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html)
 
 **产品支持情况**：
 
@@ -4241,11 +4241,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id603 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.SequentialLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html#torch.optim.lr_scheduler.SequentialLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.SequentialLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html#torch.optim.lr_scheduler.SequentialLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -4261,11 +4261,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.SequentialLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html#torch.optim.lr_scheduler.SequentialLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.SequentialLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html#torch.optim.lr_scheduler.SequentialLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -4281,11 +4281,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.SequentialLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html#torch.optim.lr_scheduler.SequentialLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.SequentialLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.SequentialLR.html#torch.optim.lr_scheduler.SequentialLR.state_dict)
 
 **产品支持情况**：
 
@@ -4303,11 +4303,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.ReduceLROnPlateau
+### <code><i>class</i></code> torch.optim.lr_scheduler.ReduceLROnPlateau
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.ReduceLROnPlateau](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ReduceLROnPlateau.html)
+**原生文档**：[torch.optim.lr_scheduler.ReduceLROnPlateau](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.ReduceLROnPlateau.html)
 
 **产品支持情况**：
 
@@ -4323,11 +4323,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.CyclicLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.CyclicLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CyclicLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CyclicLR.html)
+**原生文档**：[torch.optim.lr_scheduler.CyclicLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CyclicLR.html)
 
 **产品支持情况**：
 
@@ -4341,11 +4341,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id618 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CyclicLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CyclicLR.html#torch.optim.lr_scheduler.CyclicLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.CyclicLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CyclicLR.html#torch.optim.lr_scheduler.CyclicLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -4361,11 +4361,11 @@
 
 </div>
 
-> <font size="3">get\_lr()</font>
+> <font size="3">get_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CyclicLR.get\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CyclicLR.html#torch.optim.lr_scheduler.CyclicLR.get_lr)
+**原生文档**：[torch.optim.lr_scheduler.CyclicLR.get_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CyclicLR.html#torch.optim.lr_scheduler.CyclicLR.get_lr)
 
 **产品支持情况**：
 
@@ -4383,11 +4383,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.OneCycleLR
+### <code><i>class</i></code> torch.optim.lr_scheduler.OneCycleLR
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.OneCycleLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html)
+**原生文档**：[torch.optim.lr_scheduler.OneCycleLR](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html)
 
 **产品支持情况**：
 
@@ -4401,11 +4401,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id627 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.OneCycleLR.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html#torch.optim.lr_scheduler.OneCycleLR.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.OneCycleLR.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html#torch.optim.lr_scheduler.OneCycleLR.get_last_lr)
 
 **产品支持情况**：
 
@@ -4421,11 +4421,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.OneCycleLR.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html#torch.optim.lr_scheduler.OneCycleLR.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.OneCycleLR.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html#torch.optim.lr_scheduler.OneCycleLR.load_state_dict)
 
 **产品支持情况**：
 
@@ -4441,11 +4441,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.OneCycleLR.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html#torch.optim.lr_scheduler.OneCycleLR.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.OneCycleLR.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.OneCycleLR.html#torch.optim.lr_scheduler.OneCycleLR.state_dict)
 
 **产品支持情况**：
 
@@ -4463,11 +4463,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.optim.lr\_scheduler.CosineAnnealingWarmRestarts
+### <code><i>class</i></code> torch.optim.lr_scheduler.CosineAnnealingWarmRestarts
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingWarmRestarts](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingWarmRestarts](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html)
 
 **产品支持情况**：
 
@@ -4481,11 +4481,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id639 -->
 
-> <font size="3">get\_last\_lr()</font>
+> <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingWarmRestarts.get\_last\_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.get_last_lr)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.get_last_lr](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.get_last_lr)
 
 **产品支持情况**：
 
@@ -4501,11 +4501,11 @@
 
 </div>
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingWarmRestarts.load\_state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.load_state_dict)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.load_state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.load_state_dict)
 
 **产品支持情况**：
 
@@ -4521,11 +4521,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingWarmRestarts.state\_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.state_dict)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.state_dict](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.state_dict)
 
 **产品支持情况**：
 
@@ -4545,7 +4545,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.optim.lr\_scheduler.CosineAnnealingWarmRestarts.step](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.step)
+**原生文档**：[torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.step](https://pytorch.org/docs/2.10/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html#torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.step)
 
 **产品支持情况**：
 

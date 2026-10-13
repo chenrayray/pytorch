@@ -23,11 +23,11 @@
 
 ## Function Transforms
 
-### torch.func.grad\_and\_value
+### torch.func.grad_and_value
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.func.grad\_and\_value](https://pytorch.org/docs/2.7/generated/torch.func.grad_and_value.html)
+**原生文档**：[torch.func.grad_and_value](https://pytorch.org/docs/2.7/generated/torch.func.grad_and_value.html)
 
 **产品支持情况**：
 
@@ -225,11 +225,11 @@
 
 ## Utilities for working with torch.nn.Modules
 
-### torch.func.functional\_call
+### torch.func.functional_call
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.func.functional\_call](https://pytorch.org/docs/2.7/generated/torch.func.functional_call.html)
+**原生文档**：[torch.func.functional_call](https://pytorch.org/docs/2.7/generated/torch.func.functional_call.html)
 
 **产品支持情况**：
 
@@ -245,11 +245,11 @@
 
 </div>
 
-### torch.func.stack\_module\_state
+### torch.func.stack_module_state
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.func.stack\_module\_state](https://pytorch.org/docs/2.7/generated/torch.func.stack_module_state.html)
+**原生文档**：[torch.func.stack_module_state](https://pytorch.org/docs/2.7/generated/torch.func.stack_module_state.html)
 
 **产品支持情况**：
 
@@ -265,11 +265,11 @@
 
 </div>
 
-### torch.func.replace\_all\_batch\_norm\_modules\_
+### torch.func.replace_all_batch_norm_modules_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.func.replace\_all\_batch\_norm\_modules\_](https://pytorch.org/docs/2.7/generated/torch.func.replace_all_batch_norm_modules_.html)
+**原生文档**：[torch.func.replace_all_batch_norm_modules_](https://pytorch.org/docs/2.7/generated/torch.func.replace_all_batch_norm_modules_.html)
 
 **产品支持情况**：
 

@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.utils.model\_zoo.load\_url
+### torch.utils.model_zoo.load_url
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.model\_zoo.load\_url](https://pytorch.org/docs/2.7/model_zoo.html#torch.utils.model_zoo.load_url)
+**原生文档**：[torch.utils.model_zoo.load_url](https://pytorch.org/docs/2.7/model_zoo.html#torch.utils.model_zoo.load_url)
 
 **产品支持情况**：
 

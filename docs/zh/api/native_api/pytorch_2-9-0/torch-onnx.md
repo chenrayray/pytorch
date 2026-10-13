@@ -44,11 +44,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id3 -->
 
-> <font size="3">model\_proto()</font>
+> <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.ONNXProgram.model\_proto](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.ONNXProgram.model_proto)
+**原生文档**：[torch.onnx.ONNXProgram.model_proto](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.ONNXProgram.model_proto)
 
 **产品支持情况**：
 
@@ -84,11 +84,11 @@
 
 </div>
 
-> <font size="3">initialize\_inference\_session()</font>
+> <font size="3">initialize_inference_session()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.ONNXProgram.initialize\_inference\_session](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.ONNXProgram.initialize_inference_session)
+**原生文档**：[torch.onnx.ONNXProgram.initialize_inference_session](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.ONNXProgram.initialize_inference_session)
 
 **产品支持情况**：
 
@@ -166,11 +166,11 @@
 
 </div>
 
-### torch.onnx.register\_custom\_op\_symbolic
+### torch.onnx.register_custom_op_symbolic
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.register\_custom\_op\_symbolic](https://docs.pytorch.org/docs/2.9/onnx.html#torch.onnx.register_custom_op_symbolic)
+**原生文档**：[torch.onnx.register_custom_op_symbolic](https://docs.pytorch.org/docs/2.9/onnx.html#torch.onnx.register_custom_op_symbolic)
 
 **版本说明**：该旧版TorchScript导出辅助接口已废弃；新导出流程请使用`torch.onnx.export`。
 
@@ -188,11 +188,11 @@
 
 </div>
 
-### torch.onnx.unregister\_custom\_op\_symbolic
+### torch.onnx.unregister_custom_op_symbolic
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.unregister\_custom\_op\_symbolic](https://docs.pytorch.org/docs/2.9/onnx.html#torch.onnx.unregister_custom_op_symbolic)
+**原生文档**：[torch.onnx.unregister_custom_op_symbolic](https://docs.pytorch.org/docs/2.9/onnx.html#torch.onnx.unregister_custom_op_symbolic)
 
 **版本说明**：该旧版TorchScript导出辅助接口已废弃；新导出流程请使用`torch.onnx.export`。
 
@@ -210,11 +210,11 @@
 
 </div>
 
-### torch.onnx.select\_model\_mode\_for\_export
+### torch.onnx.select_model_mode_for_export
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.select\_model\_mode\_for\_export](https://docs.pytorch.org/docs/2.9/onnx.html#torch.onnx.select_model_mode_for_export)
+**原生文档**：[torch.onnx.select_model_mode_for_export](https://docs.pytorch.org/docs/2.9/onnx.html#torch.onnx.select_model_mode_for_export)
 
 **版本说明**：该接口已废弃，请在导出前设置模型训练或推理模式。
 
@@ -232,11 +232,11 @@
 
 </div>
 
-### torch.onnx.is\_in\_onnx\_export
+### torch.onnx.is_in_onnx_export
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.is\_in\_onnx\_export](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.is_in_onnx_export)
+**原生文档**：[torch.onnx.is_in_onnx_export](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.is_in_onnx_export)
 
 **产品支持情况**：
 
@@ -256,11 +256,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">apply\_weights()</font>
+> <font size="3">apply_weights()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.ONNXProgram.apply\_weights](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.ONNXProgram.apply_weights)
+**原生文档**：[torch.onnx.ONNXProgram.apply_weights](https://docs.pytorch.org/docs/2.9/onnx_export.html#torch.onnx.ONNXProgram.apply_weights)
 
 **支持情况**：
 
@@ -278,11 +278,11 @@
 
 </div>
 
-### torch.onnx.verification.verify\_onnx\_program
+### torch.onnx.verification.verify_onnx_program
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.verification.verify\_onnx\_program](https://pytorch.org/docs/2.9/onnx_verification.html#torch.onnx.verification.verify_onnx_program)
+**原生文档**：[torch.onnx.verification.verify_onnx_program](https://pytorch.org/docs/2.9/onnx_verification.html#torch.onnx.verification.verify_onnx_program)
 
 **支持情况**：
 

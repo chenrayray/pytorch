@@ -22,11 +22,11 @@
 
 ## Additional resources
 
-### torch.distributed.checkpoint.optimizer.load\_sharded\_optimizer\_state\_dict
+### torch.distributed.checkpoint.optimizer.load_sharded_optimizer_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.optimizer.load\_sharded\_optimizer\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.optimizer.load_sharded_optimizer_state_dict)
+**原生文档**：[torch.distributed.checkpoint.optimizer.load_sharded_optimizer_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.optimizer.load_sharded_optimizer_state_dict)
 
 **产品支持情况**：
 
@@ -42,11 +42,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict\_saver.save
+### torch.distributed.checkpoint.state_dict_saver.save
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict\_saver.save](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_saver.save)
+**原生文档**：[torch.distributed.checkpoint.state_dict_saver.save](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_saver.save)
 
 **产品支持情况**：
 
@@ -62,11 +62,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict\_saver.save\_state\_dict
+### torch.distributed.checkpoint.state_dict_saver.save_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict\_saver.save\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_saver.save_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict_saver.save_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_saver.save_state_dict)
 
 **产品支持情况**：
 
@@ -82,11 +82,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict\_loader.load\_state\_dict
+### torch.distributed.checkpoint.state_dict_loader.load_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict\_loader.load\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_loader.load_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict_loader.load_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_loader.load_state_dict)
 
 **产品支持情况**：
 
@@ -120,11 +120,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id15 -->
 
-> <font size="3">load\_state\_dict()</font>
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.stateful.Stateful.load\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.stateful.Stateful.load_state_dict)
+**原生文档**：[torch.distributed.checkpoint.stateful.Stateful.load_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.stateful.Stateful.load_state_dict)
 
 **产品支持情况**：
 
@@ -140,11 +140,11 @@
 
 </div>
 
-> <font size="3">state\_dict()</font>
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.stateful.Stateful.state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.stateful.Stateful.state_dict)
+**原生文档**：[torch.distributed.checkpoint.stateful.Stateful.state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.stateful.Stateful.state_dict)
 
 **产品支持情况**：
 
@@ -240,11 +240,11 @@
 
 </div>
 
-> <font size="3">synchronize\_staging()</font>
+> <font size="3">synchronize_staging()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.staging.BlockingAsyncStager.synchronize\_staging](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.BlockingAsyncStager.synchronize_staging)
+**原生文档**：[torch.distributed.checkpoint.staging.BlockingAsyncStager.synchronize_staging](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.BlockingAsyncStager.synchronize_staging)
 
 **产品支持情况**：
 
@@ -280,11 +280,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id39 -->
 
-> <font size="3">lookup\_object()</font>
+> <font size="3">lookup_object()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.DefaultSavePlanner.lookup\_object](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultSavePlanner.lookup_object)
+**原生文档**：[torch.distributed.checkpoint.DefaultSavePlanner.lookup_object](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultSavePlanner.lookup_object)
 
 **产品支持情况**：
 
@@ -300,11 +300,11 @@
 
 </div>
 
-> <font size="3">transform\_object()</font>
+> <font size="3">transform_object()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.DefaultSavePlanner.transform\_object](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultSavePlanner.transform_object)
+**原生文档**：[torch.distributed.checkpoint.DefaultSavePlanner.transform_object](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultSavePlanner.transform_object)
 
 **产品支持情况**：
 
@@ -340,11 +340,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id48 -->
 
-> <font size="3">lookup\_tensor()</font>
+> <font size="3">lookup_tensor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.DefaultLoadPlanner.lookup\_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultLoadPlanner.lookup_tensor)
+**原生文档**：[torch.distributed.checkpoint.DefaultLoadPlanner.lookup_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultLoadPlanner.lookup_tensor)
 
 **产品支持情况**：
 
@@ -360,11 +360,11 @@
 
 </div>
 
-> <font size="3">transform\_tensor()</font>
+> <font size="3">transform_tensor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.DefaultLoadPlanner.transform\_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultLoadPlanner.transform_tensor)
+**原生文档**：[torch.distributed.checkpoint.DefaultLoadPlanner.transform_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.DefaultLoadPlanner.transform_tensor)
 
 **产品支持情况**：
 
@@ -382,11 +382,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict.get\_state\_dict
+### torch.distributed.checkpoint.state_dict.get_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict.get\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict.get_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_state_dict)
 
 **产品支持情况**：
 
@@ -402,11 +402,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict.get\_model\_state\_dict
+### torch.distributed.checkpoint.state_dict.get_model_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict.get\_model\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_model_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict.get_model_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_model_state_dict)
 
 **产品支持情况**：
 
@@ -422,11 +422,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict.get\_optimizer\_state\_dict
+### torch.distributed.checkpoint.state_dict.get_optimizer_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict.get\_optimizer\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_optimizer_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict.get_optimizer_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.get_optimizer_state_dict)
 
 **产品支持情况**：
 
@@ -442,11 +442,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict.set\_state\_dict
+### torch.distributed.checkpoint.state_dict.set_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict.set\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.set_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict.set_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.set_state_dict)
 
 **产品支持情况**：
 
@@ -462,11 +462,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict.set\_model\_state\_dict
+### torch.distributed.checkpoint.state_dict.set_model_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict.set\_model\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.set_model_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict.set_model_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.set_model_state_dict)
 
 **产品支持情况**：
 
@@ -482,11 +482,11 @@
 
 </div>
 
-### torch.distributed.checkpoint.state\_dict.set\_optimizer\_state\_dict
+### torch.distributed.checkpoint.state_dict.set_optimizer_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict.set\_optimizer\_state\_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.set_optimizer_state_dict)
+**原生文档**：[torch.distributed.checkpoint.state_dict.set_optimizer_state_dict](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.set_optimizer_state_dict)
 
 **产品支持情况**：
 
@@ -502,11 +502,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader
+### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader)
 
 **产品支持情况**：
 
@@ -520,11 +520,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id75 -->
 
-> <font size="3">read\_metadata()</font>
+> <font size="3">read_metadata()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader.read\_metadata](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.read_metadata)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.read_metadata](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.read_metadata)
 
 **产品支持情况**：
 
@@ -540,11 +540,11 @@
 
 </div>
 
-> <font size="3">prepare\_local\_plan()</font>
+> <font size="3">prepare_local_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader.prepare\_local\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.prepare_local_plan)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.prepare_local_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.prepare_local_plan)
 
 **产品支持情况**：
 
@@ -560,11 +560,11 @@
 
 </div>
 
-> <font size="3">prepare\_global\_plan()</font>
+> <font size="3">prepare_global_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader.prepare\_global\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.prepare_global_plan)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.prepare_global_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.prepare_global_plan)
 
 **产品支持情况**：
 
@@ -580,11 +580,11 @@
 
 </div>
 
-> <font size="3">read\_data()</font>
+> <font size="3">read_data()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader.read\_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.read_data)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.read_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.read_data)
 
 **产品支持情况**：
 
@@ -604,7 +604,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader.reset](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.reset)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.reset](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.reset)
 
 **产品支持情况**：
 
@@ -620,11 +620,11 @@
 
 </div>
 
-> <font size="3">set\_up\_storage\_reader()</font>
+> <font size="3">set_up_storage_reader()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader.set\_up\_storage\_reader](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.set_up_storage_reader)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.set_up_storage_reader](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.set_up_storage_reader)
 
 **产品支持情况**：
 
@@ -640,11 +640,11 @@
 
 </div>
 
-> <font size="3">validate\_checkpoint\_id()</font>
+> <font size="3">validate_checkpoint_id()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.BroadcastingTorchSaveReader.validate\_checkpoint\_id](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.validate_checkpoint_id)
+**原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.validate_checkpoint_id](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader.validate_checkpoint_id)
 
 **产品支持情况**：
 
@@ -662,11 +662,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.checkpoint.format\_utils.DynamicMetaLoadPlanner
+### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.DynamicMetaLoadPlanner
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.format\_utils.DynamicMetaLoadPlanner](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.DynamicMetaLoadPlanner)
+**原生文档**：[torch.distributed.checkpoint.format_utils.DynamicMetaLoadPlanner](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.DynamicMetaLoadPlanner)
 
 **产品支持情况**：
 
@@ -700,11 +700,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id102 -->
 
-> <font size="3">prepare\_global\_plan()</font>
+> <font size="3">prepare_global_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageReader.prepare\_global\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.prepare_global_plan)
+**原生文档**：[torch.distributed.checkpoint.StorageReader.prepare_global_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.prepare_global_plan)
 
 **产品支持情况**：
 
@@ -720,11 +720,11 @@
 
 </div>
 
-> <font size="3">prepare\_local\_plan()</font>
+> <font size="3">prepare_local_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageReader.prepare\_local\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.prepare_local_plan)
+**原生文档**：[torch.distributed.checkpoint.StorageReader.prepare_local_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.prepare_local_plan)
 
 **产品支持情况**：
 
@@ -740,11 +740,11 @@
 
 </div>
 
-> <font size="3">read\_data()</font>
+> <font size="3">read_data()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageReader.read\_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.read_data)
+**原生文档**：[torch.distributed.checkpoint.StorageReader.read_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.read_data)
 
 **产品支持情况**：
 
@@ -760,11 +760,11 @@
 
 </div>
 
-> <font size="3">read\_metadata()</font>
+> <font size="3">read_metadata()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageReader.read\_metadata](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.read_metadata)
+**原生文档**：[torch.distributed.checkpoint.StorageReader.read_metadata](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.read_metadata)
 
 **产品支持情况**：
 
@@ -800,11 +800,11 @@
 
 </div>
 
-> <font size="3">set\_up\_storage\_reader()</font>
+> <font size="3">set_up_storage_reader()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageReader.set\_up\_storage\_reader](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.set_up_storage_reader)
+**原生文档**：[torch.distributed.checkpoint.StorageReader.set_up_storage_reader](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.set_up_storage_reader)
 
 **产品支持情况**：
 
@@ -820,11 +820,11 @@
 
 </div>
 
-> <font size="3">validate\_checkpoint\_id()</font>
+> <font size="3">validate_checkpoint_id()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageReader.validate\_checkpoint\_id](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.validate_checkpoint_id)
+**原生文档**：[torch.distributed.checkpoint.StorageReader.validate_checkpoint_id](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageReader.validate_checkpoint_id)
 
 **产品支持情况**：
 
@@ -880,11 +880,11 @@
 
 </div>
 
-> <font size="3">prepare\_global\_plan()</font>
+> <font size="3">prepare_global_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageWriter.prepare\_global\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.prepare_global_plan)
+**原生文档**：[torch.distributed.checkpoint.StorageWriter.prepare_global_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.prepare_global_plan)
 
 **产品支持情况**：
 
@@ -900,11 +900,11 @@
 
 </div>
 
-> <font size="3">prepare\_local\_plan()</font>
+> <font size="3">prepare_local_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageWriter.prepare\_local\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.prepare_local_plan)
+**原生文档**：[torch.distributed.checkpoint.StorageWriter.prepare_local_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.prepare_local_plan)
 
 **产品支持情况**：
 
@@ -940,11 +940,11 @@
 
 </div>
 
-> <font size="3">set\_up\_storage\_writer()</font>
+> <font size="3">set_up_storage_writer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageWriter.set\_up\_storage\_writer](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.set_up_storage_writer)
+**原生文档**：[torch.distributed.checkpoint.StorageWriter.set_up_storage_writer](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.set_up_storage_writer)
 
 **产品支持情况**：
 
@@ -960,11 +960,11 @@
 
 </div>
 
-> <font size="3">storage\_meta()</font>
+> <font size="3">storage_meta()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageWriter.storage\_meta](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.storage_meta)
+**原生文档**：[torch.distributed.checkpoint.StorageWriter.storage_meta](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.storage_meta)
 
 **产品支持情况**：
 
@@ -980,11 +980,11 @@
 
 </div>
 
-> <font size="3">validate\_checkpoint\_id()</font>
+> <font size="3">validate_checkpoint_id()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageWriter.validate\_checkpoint\_id](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.validate_checkpoint_id)
+**原生文档**：[torch.distributed.checkpoint.StorageWriter.validate_checkpoint_id](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.validate_checkpoint_id)
 
 **产品支持情况**：
 
@@ -1000,11 +1000,11 @@
 
 </div>
 
-> <font size="3">write\_data()</font>
+> <font size="3">write_data()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.StorageWriter.write\_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.write_data)
+**原生文档**：[torch.distributed.checkpoint.StorageWriter.write_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.StorageWriter.write_data)
 
 **产品支持情况**：
 
@@ -1060,11 +1060,11 @@
 - <term>Ascend 950DT</term>：支持
 <!-- end id231 -->
 
-> <font size="3">create\_from\_tensor()</font>
+> <font size="3">create_from_tensor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.metadata.TensorProperties.create\_from\_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.metadata.TensorProperties)
+**原生文档**：[torch.distributed.checkpoint.metadata.TensorProperties.create_from_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.metadata.TensorProperties)
 
 **产品支持情况**：
 
@@ -1100,11 +1100,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id156 -->
 
-> <font size="3">commit\_tensor()</font>
+> <font size="3">commit_tensor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.LoadPlanner.commit\_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.commit_tensor)
+**原生文档**：[torch.distributed.checkpoint.LoadPlanner.commit_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.commit_tensor)
 
 **产品支持情况**：
 
@@ -1120,11 +1120,11 @@
 
 </div>
 
-> <font size="3">create\_global\_plan()</font>
+> <font size="3">create_global_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.LoadPlanner.create\_global\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.create_global_plan)
+**原生文档**：[torch.distributed.checkpoint.LoadPlanner.create_global_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.create_global_plan)
 
 **产品支持情况**：
 
@@ -1140,11 +1140,11 @@
 
 </div>
 
-> <font size="3">create\_local\_plan()</font>
+> <font size="3">create_local_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.LoadPlanner.create\_local\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.create_local_plan)
+**原生文档**：[torch.distributed.checkpoint.LoadPlanner.create_local_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.create_local_plan)
 
 **产品支持情况**：
 
@@ -1160,11 +1160,11 @@
 
 </div>
 
-> <font size="3">finish\_plan()</font>
+> <font size="3">finish_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.LoadPlanner.finish\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.finish_plan)
+**原生文档**：[torch.distributed.checkpoint.LoadPlanner.finish_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.finish_plan)
 
 **产品支持情况**：
 
@@ -1180,11 +1180,11 @@
 
 </div>
 
-> <font size="3">load\_bytes()</font>
+> <font size="3">load_bytes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.LoadPlanner.load\_bytes](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.load_bytes)
+**原生文档**：[torch.distributed.checkpoint.LoadPlanner.load_bytes](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.load_bytes)
 
 **产品支持情况**：
 
@@ -1200,11 +1200,11 @@
 
 </div>
 
-> <font size="3">resolve\_tensor()</font>
+> <font size="3">resolve_tensor()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.LoadPlanner.resolve\_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.resolve_tensor)
+**原生文档**：[torch.distributed.checkpoint.LoadPlanner.resolve_tensor](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.resolve_tensor)
 
 **产品支持情况**：
 
@@ -1220,11 +1220,11 @@
 
 </div>
 
-> <font size="3">set\_up\_planner()</font>
+> <font size="3">set_up_planner()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.LoadPlanner.set\_up\_planner](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.set_up_planner)
+**原生文档**：[torch.distributed.checkpoint.LoadPlanner.set_up_planner](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.LoadPlanner.set_up_planner)
 
 **产品支持情况**：
 
@@ -1320,11 +1320,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id189 -->
 
-> <font size="3">create\_global\_plan()</font>
+> <font size="3">create_global_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.SavePlanner.create\_global\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.create_global_plan)
+**原生文档**：[torch.distributed.checkpoint.SavePlanner.create_global_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.create_global_plan)
 
 **产品支持情况**：
 
@@ -1340,11 +1340,11 @@
 
 </div>
 
-> <font size="3">create\_local\_plan()</font>
+> <font size="3">create_local_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.SavePlanner.create\_local\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.create_local_plan)
+**原生文档**：[torch.distributed.checkpoint.SavePlanner.create_local_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.create_local_plan)
 
 **产品支持情况**：
 
@@ -1360,11 +1360,11 @@
 
 </div>
 
-> <font size="3">finish\_plan()</font>
+> <font size="3">finish_plan()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.SavePlanner.finish\_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.finish_plan)
+**原生文档**：[torch.distributed.checkpoint.SavePlanner.finish_plan](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.finish_plan)
 
 **产品支持情况**：
 
@@ -1380,11 +1380,11 @@
 
 </div>
 
-> <font size="3">resolve\_data()</font>
+> <font size="3">resolve_data()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.SavePlanner.resolve\_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.resolve_data)
+**原生文档**：[torch.distributed.checkpoint.SavePlanner.resolve_data](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.resolve_data)
 
 **产品支持情况**：
 
@@ -1400,11 +1400,11 @@
 
 </div>
 
-> <font size="3">set\_up\_planner()</font>
+> <font size="3">set_up_planner()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.SavePlanner.set\_up\_planner](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.set_up_planner)
+**原生文档**：[torch.distributed.checkpoint.SavePlanner.set_up_planner](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.SavePlanner.set_up_planner)
 
 **产品支持情况**：
 
@@ -1460,11 +1460,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id210 -->
 
-> <font size="3">tensor\_storage\_size()</font>
+> <font size="3">tensor_storage_size()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.planner.WriteItem.tensor\_storage\_size](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.planner.WriteItem.tensor_storage_size)
+**原生文档**：[torch.distributed.checkpoint.planner.WriteItem.tensor_storage_size](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.planner.WriteItem.tensor_storage_size)
 
 **产品支持情况**：
 
@@ -1500,11 +1500,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id216 -->
 
-> <font size="3">should\_synchronize\_after\_execute()</font>
+> <font size="3">should_synchronize_after_execute()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.staging.AsyncStager.should\_synchronize\_after\_execute](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.AsyncStager.should_synchronize_after_execute)
+**原生文档**：[torch.distributed.checkpoint.staging.AsyncStager.should_synchronize_after_execute](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.AsyncStager.should_synchronize_after_execute)
 
 **产品支持情况**：
 
@@ -1540,11 +1540,11 @@
 
 </div>
 
-> <font size="3">synchronize\_staging()</font>
+> <font size="3">synchronize_staging()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.staging.AsyncStager.synchronize\_staging](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.AsyncStager.synchronize_staging)
+**原生文档**：[torch.distributed.checkpoint.staging.AsyncStager.synchronize_staging](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.AsyncStager.synchronize_staging)
 
 **产品支持情况**：
 
@@ -1620,11 +1620,11 @@
 
 </div>
 
-> <font size="3">synchronize\_staging()</font>
+> <font size="3">synchronize_staging()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.staging.DefaultStager.synchronize\_staging](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.DefaultStager.synchronize_staging)
+**原生文档**：[torch.distributed.checkpoint.staging.DefaultStager.synchronize_staging](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.DefaultStager.synchronize_staging)
 
 **产品支持情况**：
 
@@ -1642,11 +1642,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.checkpoint.state\_dict.StateDictOptions
+### <code><i>class</i></code> torch.distributed.checkpoint.state_dict.StateDictOptions
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.checkpoint.state\_dict.StateDictOptions](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.StateDictOptions)
+**原生文档**：[torch.distributed.checkpoint.state_dict.StateDictOptions](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict.StateDictOptions)
 
 **产品支持情况**：
 

@@ -100,11 +100,11 @@
 
 </div>
 
-> <font size="3">add\_dependency()</font>
+> <font size="3">add_dependency()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.add\_dependency](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.add_dependency)
+**原生文档**：[torch.package.PackageExporter.add_dependency](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.add_dependency)
 
 **产品支持情况**：
 
@@ -120,11 +120,11 @@
 
 </div>
 
-> <font size="3">all\_paths()</font>
+> <font size="3">all_paths()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.all\_paths](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.all_paths)
+**原生文档**：[torch.package.PackageExporter.all_paths](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.all_paths)
 
 **产品支持情况**：
 
@@ -160,11 +160,11 @@
 
 </div>
 
-> <font size="3">denied\_modules()</font>
+> <font size="3">denied_modules()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.denied\_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.denied_modules)
+**原生文档**：[torch.package.PackageExporter.denied_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.denied_modules)
 
 **产品支持情况**：
 
@@ -200,11 +200,11 @@
 
 </div>
 
-> <font size="3">dependency\_graph\_string()</font>
+> <font size="3">dependency_graph_string()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.dependency\_graph\_string](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.dependency_graph_string)
+**原生文档**：[torch.package.PackageExporter.dependency_graph_string](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.dependency_graph_string)
 
 **产品支持情况**：
 
@@ -240,11 +240,11 @@
 
 </div>
 
-> <font size="3">externed\_modules()</font>
+> <font size="3">externed_modules()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.externed\_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.externed_modules)
+**原生文档**：[torch.package.PackageExporter.externed_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.externed_modules)
 
 **产品支持情况**：
 
@@ -260,11 +260,11 @@
 
 </div>
 
-> <font size="3">get\_rdeps()</font>
+> <font size="3">get_rdeps()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.get\_rdeps](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.get_rdeps)
+**原生文档**：[torch.package.PackageExporter.get_rdeps](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.get_rdeps)
 
 **产品支持情况**：
 
@@ -280,11 +280,11 @@
 
 </div>
 
-> <font size="3">get\_unique\_id()</font>
+> <font size="3">get_unique_id()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.get\_unique\_id](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.get_unique_id)
+**原生文档**：[torch.package.PackageExporter.get_unique_id](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.get_unique_id)
 
 **产品支持情况**：
 
@@ -320,11 +320,11 @@
 
 </div>
 
-> <font size="3">interned\_modules()</font>
+> <font size="3">interned_modules()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.interned\_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.interned_modules)
+**原生文档**：[torch.package.PackageExporter.interned_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.interned_modules)
 
 **产品支持情况**：
 
@@ -360,11 +360,11 @@
 
 </div>
 
-> <font size="3">mocked\_modules()</font>
+> <font size="3">mocked_modules()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.mocked\_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.mocked_modules)
+**原生文档**：[torch.package.PackageExporter.mocked_modules](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.mocked_modules)
 
 **产品支持情况**：
 
@@ -380,11 +380,11 @@
 
 </div>
 
-> <font size="3">register\_extern\_hook()</font>
+> <font size="3">register_extern_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.register\_extern\_hook](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.register_extern_hook)
+**原生文档**：[torch.package.PackageExporter.register_extern_hook](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.register_extern_hook)
 
 **产品支持情况**：
 
@@ -400,11 +400,11 @@
 
 </div>
 
-> <font size="3">register\_intern\_hook()</font>
+> <font size="3">register_intern_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.register\_intern\_hook](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.register_intern_hook)
+**原生文档**：[torch.package.PackageExporter.register_intern_hook](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.register_intern_hook)
 
 **产品支持情况**：
 
@@ -420,11 +420,11 @@
 
 </div>
 
-> <font size="3">register\_mock\_hook()</font>
+> <font size="3">register_mock_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.register\_mock\_hook](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.register_mock_hook)
+**原生文档**：[torch.package.PackageExporter.register_mock_hook](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.register_mock_hook)
 
 **产品支持情况**：
 
@@ -440,11 +440,11 @@
 
 </div>
 
-> <font size="3">save\_binary()</font>
+> <font size="3">save_binary()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.save\_binary](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_binary)
+**原生文档**：[torch.package.PackageExporter.save_binary](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_binary)
 
 **产品支持情况**：
 
@@ -460,11 +460,11 @@
 
 </div>
 
-> <font size="3">save\_module()</font>
+> <font size="3">save_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.save\_module](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_module)
+**原生文档**：[torch.package.PackageExporter.save_module](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_module)
 
 **产品支持情况**：
 
@@ -480,11 +480,11 @@
 
 </div>
 
-> <font size="3">save\_pickle()</font>
+> <font size="3">save_pickle()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.save\_pickle](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_pickle)
+**原生文档**：[torch.package.PackageExporter.save_pickle](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_pickle)
 
 **产品支持情况**：
 
@@ -500,11 +500,11 @@
 
 </div>
 
-> <font size="3">save\_source\_file()</font>
+> <font size="3">save_source_file()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.save\_source\_file](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_source_file)
+**原生文档**：[torch.package.PackageExporter.save_source_file](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_source_file)
 
 **产品支持情况**：
 
@@ -520,11 +520,11 @@
 
 </div>
 
-> <font size="3">save\_source\_string()</font>
+> <font size="3">save_source_string()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.save\_source\_string](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_source_string)
+**原生文档**：[torch.package.PackageExporter.save_source_string](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_source_string)
 
 **产品支持情况**：
 
@@ -540,11 +540,11 @@
 
 </div>
 
-> <font size="3">save\_text()</font>
+> <font size="3">save_text()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageExporter.save\_text](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_text)
+**原生文档**：[torch.package.PackageExporter.save_text](https://pytorch.org/docs/2.14/package.html#torch.package.PackageExporter.save_text)
 
 **产品支持情况**：
 
@@ -600,11 +600,11 @@
 
 </div>
 
-> <font size="3">file\_structure()</font>
+> <font size="3">file_structure()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageImporter.file\_structure](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.file_structure)
+**原生文档**：[torch.package.PackageImporter.file_structure](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.file_structure)
 
 **产品支持情况**：
 
@@ -640,11 +640,11 @@
 
 </div>
 
-> <font size="3">import\_module()</font>
+> <font size="3">import_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageImporter.import\_module](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.import_module)
+**原生文档**：[torch.package.PackageImporter.import_module](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.import_module)
 
 **产品支持情况**：
 
@@ -660,11 +660,11 @@
 
 </div>
 
-> <font size="3">load\_binary()</font>
+> <font size="3">load_binary()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageImporter.load\_binary](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.load_binary)
+**原生文档**：[torch.package.PackageImporter.load_binary](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.load_binary)
 
 **产品支持情况**：
 
@@ -680,11 +680,11 @@
 
 </div>
 
-> <font size="3">load\_pickle()</font>
+> <font size="3">load_pickle()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageImporter.load\_pickle](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.load_pickle)
+**原生文档**：[torch.package.PackageImporter.load_pickle](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.load_pickle)
 
 **产品支持情况**：
 
@@ -700,11 +700,11 @@
 
 </div>
 
-> <font size="3">load\_text()</font>
+> <font size="3">load_text()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageImporter.load\_text](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.load_text)
+**原生文档**：[torch.package.PackageImporter.load_text](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.load_text)
 
 **产品支持情况**：
 
@@ -720,11 +720,11 @@
 
 </div>
 
-> <font size="3">python\_version()</font>
+> <font size="3">python_version()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.PackageImporter.python\_version](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.python_version)
+**原生文档**：[torch.package.PackageImporter.python_version](https://pytorch.org/docs/2.14/package.html#torch.package.PackageImporter.python_version)
 
 **产品支持情况**：
 
@@ -760,11 +760,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id111 -->
 
-> <font size="3">has\_file()</font>
+> <font size="3">has_file()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.package.Directory.has\_file](https://pytorch.org/docs/2.14/package.html#torch.package.Directory.has_file)
+**原生文档**：[torch.package.Directory.has_file](https://pytorch.org/docs/2.14/package.html#torch.package.Directory.has_file)
 
 **产品支持情况**：
 

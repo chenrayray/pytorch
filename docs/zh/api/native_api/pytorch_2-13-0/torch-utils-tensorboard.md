@@ -51,11 +51,11 @@
 
 </div>
 
-> <font size="3">add\_scalar()</font>
+> <font size="3">add_scalar()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_scalar](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_scalar)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_scalar](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_scalar)
 
 **产品支持情况**：
 
@@ -71,11 +71,11 @@
 
 </div>
 
-> <font size="3">add\_scalars()</font>
+> <font size="3">add_scalars()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_scalars](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_scalars)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_scalars](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_scalars)
 
 **产品支持情况**：
 
@@ -91,11 +91,11 @@
 
 </div>
 
-> <font size="3">add\_histogram()</font>
+> <font size="3">add_histogram()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_histogram](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_histogram)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_histogram](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_histogram)
 
 **产品支持情况**：
 
@@ -111,11 +111,11 @@
 
 </div>
 
-> <font size="3">add\_image()</font>
+> <font size="3">add_image()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_image](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_image)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_image](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_image)
 
 **产品支持情况**：
 
@@ -133,11 +133,11 @@
 
 </div>
 
-> <font size="3">add\_images()</font>
+> <font size="3">add_images()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_images](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_images)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_images](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_images)
 
 **产品支持情况**：
 
@@ -155,11 +155,11 @@
 
 </div>
 
-> <font size="3">add\_figure()</font>
+> <font size="3">add_figure()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_figure](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_figure)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_figure](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_figure)
 
 **产品支持情况**：
 
@@ -175,11 +175,11 @@
 
 </div>
 
-> <font size="3">add\_video()</font>
+> <font size="3">add_video()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_video](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_video)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_video](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_video)
 
 **产品支持情况**：
 
@@ -197,11 +197,11 @@
 
 </div>
 
-> <font size="3">add\_audio()</font>
+> <font size="3">add_audio()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_audio](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_audio)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_audio](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_audio)
 
 **产品支持情况**：
 
@@ -219,11 +219,11 @@
 
 </div>
 
-> <font size="3">add\_text()</font>
+> <font size="3">add_text()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_text](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_text)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_text](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_text)
 
 **产品支持情况**：
 
@@ -239,11 +239,11 @@
 
 </div>
 
-> <font size="3">add\_graph()</font>
+> <font size="3">add_graph()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_graph](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_graph)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_graph](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_graph)
 
 **产品支持情况**：
 
@@ -261,11 +261,11 @@
 
 </div>
 
-> <font size="3">add\_embedding()</font>
+> <font size="3">add_embedding()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_embedding](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_embedding)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_embedding](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_embedding)
 
 **产品支持情况**：
 
@@ -283,11 +283,11 @@
 
 </div>
 
-> <font size="3">add\_pr\_curve()</font>
+> <font size="3">add_pr_curve()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_pr\_curve](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_pr_curve)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_pr_curve](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_pr_curve)
 
 **产品支持情况**：
 
@@ -305,11 +305,11 @@
 
 </div>
 
-> <font size="3">add\_custom\_scalars()</font>
+> <font size="3">add_custom_scalars()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_custom\_scalars](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_custom_scalars)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_custom_scalars](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_custom_scalars)
 
 **产品支持情况**：
 
@@ -325,11 +325,11 @@
 
 </div>
 
-> <font size="3">add\_mesh()</font>
+> <font size="3">add_mesh()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_mesh](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_mesh)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_mesh](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_mesh)
 
 **产品支持情况**：
 
@@ -347,11 +347,11 @@
 
 </div>
 
-> <font size="3">add\_hparams()</font>
+> <font size="3">add_hparams()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add\_hparams](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_hparams)
+**原生文档**：[torch.utils.tensorboard.writer.SummaryWriter.add_hparams](https://pytorch.org/docs/2.13/tensorboard.html#torch.utils.tensorboard.writer.SummaryWriter.add_hparams)
 
 **产品支持情况**：
 

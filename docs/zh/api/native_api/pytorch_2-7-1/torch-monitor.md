@@ -302,11 +302,11 @@
 
 </div>
 
-### torch.monitor.log\_event
+### torch.monitor.log_event
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.monitor.log\_event](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.log_event)
+**原生文档**：[torch.monitor.log_event](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.log_event)
 
 **产品支持情况**：
 
@@ -322,11 +322,11 @@
 
 </div>
 
-### torch.monitor.register\_event\_handler
+### torch.monitor.register_event_handler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.monitor.register\_event\_handler](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.register_event_handler)
+**原生文档**：[torch.monitor.register_event_handler](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.register_event_handler)
 
 **产品支持情况**：
 
@@ -342,11 +342,11 @@
 
 </div>
 
-### torch.monitor.unregister\_event\_handler
+### torch.monitor.unregister_event_handler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.monitor.unregister\_event\_handler](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.unregister_event_handler)
+**原生文档**：[torch.monitor.unregister_event_handler](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.unregister_event_handler)
 
 **产品支持情况**：
 
@@ -402,11 +402,11 @@
 
 </div>
 
-### torch.monitor.data\_value\_t
+### torch.monitor.data_value_t
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.monitor.data\_value\_t](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.data_value_t)
+**原生文档**：[torch.monitor.data_value_t](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.data_value_t)
 
 **产品支持情况**：
 

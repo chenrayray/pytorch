@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.testing.assert\_close
+### torch.testing.assert_close
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.testing.assert\_close](https://pytorch.org/docs/2.12/testing.html#torch.testing.assert_close)
+**原生文档**：[torch.testing.assert_close](https://pytorch.org/docs/2.12/testing.html#torch.testing.assert_close)
 
 **产品支持情况**：
 
@@ -35,11 +35,11 @@
 
 </div>
 
-### torch.testing.make\_tensor
+### torch.testing.make_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.testing.make\_tensor](https://pytorch.org/docs/2.12/testing.html#torch.testing.make_tensor)
+**原生文档**：[torch.testing.make_tensor](https://pytorch.org/docs/2.12/testing.html#torch.testing.make_tensor)
 
 **产品支持情况**：
 
@@ -57,11 +57,11 @@
 
 </div>
 
-### torch.testing.assert\_allclose
+### torch.testing.assert_allclose
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.testing.assert\_allclose](https://pytorch.org/docs/2.12/testing.html#torch.testing.assert_allclose)
+**原生文档**：[torch.testing.assert_allclose](https://pytorch.org/docs/2.12/testing.html#torch.testing.assert_allclose)
 
 **产品支持情况**：
 

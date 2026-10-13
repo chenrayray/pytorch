@@ -102,11 +102,11 @@
 
 </div>
 
-### torch.utils.data.\_utils.collate.collate
+### torch.utils.data._utils.collate.collate
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.\_utils.collate.collate](https://pytorch.org/docs/2.9/data.html#torch.utils.data._utils.collate.collate)
+**原生文档**：[torch.utils.data._utils.collate.collate](https://pytorch.org/docs/2.9/data.html#torch.utils.data._utils.collate.collate)
 
 **产品支持情况**：
 
@@ -124,11 +124,11 @@
 
 </div>
 
-### torch.utils.data.default\_convert
+### torch.utils.data.default_convert
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.default\_convert](https://pytorch.org/docs/2.9/data.html#torch.utils.data.default_convert)
+**原生文档**：[torch.utils.data.default_convert](https://pytorch.org/docs/2.9/data.html#torch.utils.data.default_convert)
 
 **产品支持情况**：
 
@@ -144,11 +144,11 @@
 
 </div>
 
-### torch.utils.data.random\_split
+### torch.utils.data.random_split
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.random\_split](https://pytorch.org/docs/2.9/data.html#torch.utils.data.random_split)
+**原生文档**：[torch.utils.data.random_split](https://pytorch.org/docs/2.9/data.html#torch.utils.data.random_split)
 
 **产品支持情况**：
 
@@ -383,11 +383,11 @@
 
 </div>
 
-### torch.utils.data.default\_collate
+### torch.utils.data.default_collate
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.default\_collate](https://pytorch.org/docs/2.9/data.html#torch.utils.data.default_collate)
+**原生文档**：[torch.utils.data.default_collate](https://pytorch.org/docs/2.9/data.html#torch.utils.data.default_collate)
 
 **产品支持情况**：
 
@@ -405,11 +405,11 @@
 
 </div>
 
-### torch.utils.data.get\_worker\_info
+### torch.utils.data.get_worker_info
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.data.get\_worker\_info](https://pytorch.org/docs/2.9/data.html#torch.utils.data.get_worker_info)
+**原生文档**：[torch.utils.data.get_worker_info](https://pytorch.org/docs/2.9/data.html#torch.utils.data.get_worker_info)
 
 **产品支持情况**：
 

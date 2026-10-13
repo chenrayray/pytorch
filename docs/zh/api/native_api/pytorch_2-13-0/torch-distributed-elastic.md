@@ -47,11 +47,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id3 -->
 
-> <font size="3">get\_worker\_group()</font>
+> <font size="3">get_worker_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.ElasticAgent.get\_worker\_group](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.ElasticAgent.get_worker_group)
+**原生文档**：[torch.distributed.elastic.agent.server.ElasticAgent.get_worker_group](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.ElasticAgent.get_worker_group)
 
 **产品支持情况**：
 
@@ -107,11 +107,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id12 -->
 
-> <font size="3">get\_entrypoint\_name()</font>
+> <font size="3">get_entrypoint_name()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.WorkerSpec.get\_entrypoint\_name](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.WorkerSpec.get_entrypoint_name)
+**原生文档**：[torch.distributed.elastic.agent.server.WorkerSpec.get_entrypoint_name](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.WorkerSpec.get_entrypoint_name)
 
 **产品支持情况**：
 
@@ -147,11 +147,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id18 -->
 
-> <font size="3">is\_running()</font>
+> <font size="3">is_running()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.WorkerState.is\_running](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.WorkerState.is_running)
+**原生文档**：[torch.distributed.elastic.agent.server.WorkerState.is_running](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.WorkerState.is_running)
 
 **产品支持情况**：
 
@@ -209,11 +209,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.agent.server.local\_elastic\_agent.LocalElasticAgent
+### <code><i>class</i></code> torch.distributed.elastic.agent.server.local_elastic_agent.LocalElasticAgent
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.local\_elastic\_agent.LocalElasticAgent](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.local_elastic_agent.LocalElasticAgent)
+**原生文档**：[torch.distributed.elastic.agent.server.local_elastic_agent.LocalElasticAgent](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.local_elastic_agent.LocalElasticAgent)
 
 **产品支持情况**：
 
@@ -247,11 +247,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id33 -->
 
-> <font size="3">\_assign\_worker\_ranks()</font>
+> <font size="3">_assign_worker_ranks()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_assign\_worker\_ranks](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._assign_worker_ranks)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._assign_worker_ranks](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._assign_worker_ranks)
 
 **产品支持情况**：
 
@@ -267,11 +267,11 @@
 
 </div>
 
-> <font size="3">\_exit\_barrier()</font>
+> <font size="3">_exit_barrier()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_exit\_barrier](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._exit_barrier)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._exit_barrier](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._exit_barrier)
 
 **产品支持情况**：
 
@@ -287,11 +287,11 @@
 
 </div>
 
-> <font size="3">\_initialize\_workers()</font>
+> <font size="3">_initialize_workers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_initialize\_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._initialize_workers)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._initialize_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._initialize_workers)
 
 **产品支持情况**：
 
@@ -307,11 +307,11 @@
 
 </div>
 
-> <font size="3">\_monitor\_workers()</font>
+> <font size="3">_monitor_workers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_monitor\_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._monitor_workers)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._monitor_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._monitor_workers)
 
 **产品支持情况**：
 
@@ -327,11 +327,11 @@
 
 </div>
 
-> <font size="3">\_rendezvous()</font>
+> <font size="3">_rendezvous()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_rendezvous](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._rendezvous)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._rendezvous](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._rendezvous)
 
 **产品支持情况**：
 
@@ -347,11 +347,11 @@
 
 </div>
 
-> <font size="3">\_restart\_workers()</font>
+> <font size="3">_restart_workers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_restart\_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._restart_workers)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._restart_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._restart_workers)
 
 **产品支持情况**：
 
@@ -367,11 +367,11 @@
 
 </div>
 
-> <font size="3">\_shutdown()</font>
+> <font size="3">_shutdown()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_shutdown](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._shutdown)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._shutdown](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._shutdown)
 
 **产品支持情况**：
 
@@ -387,11 +387,11 @@
 
 </div>
 
-> <font size="3">\_start\_workers()</font>
+> <font size="3">_start_workers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_start\_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._start_workers)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._start_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._start_workers)
 
 **产品支持情况**：
 
@@ -407,11 +407,11 @@
 
 </div>
 
-> <font size="3">\_stop\_workers()</font>
+> <font size="3">_stop_workers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent.\_stop\_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._stop_workers)
+**原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent._stop_workers](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent._stop_workers)
 
 **产品支持情况**：
 
@@ -449,11 +449,11 @@
 
 </div>
 
-### torch.distributed.elastic.agent.server.health\_check\_server.create\_healthcheck\_server
+### torch.distributed.elastic.agent.server.health_check_server.create_healthcheck_server
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.health\_check\_server.create\_healthcheck\_server](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.create_healthcheck_server)
+**原生文档**：[torch.distributed.elastic.agent.server.health_check_server.create_healthcheck_server](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.create_healthcheck_server)
 
 **产品支持情况**：
 
@@ -469,11 +469,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.agent.server.health\_check\_server.HealthCheckServer
+### <code><i>class</i></code> torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.health\_check\_server.HealthCheckServer](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer)
+**原生文档**：[torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer)
 
 **产品支持情况**：
 
@@ -491,7 +491,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.health\_check\_server.HealthCheckServer.start](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer.start)
+**原生文档**：[torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer.start](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer.start)
 
 **产品支持情况**：
 
@@ -511,7 +511,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.agent.server.health\_check\_server.HealthCheckServer.stop](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer.stop)
+**原生文档**：[torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer.stop](https://pytorch.org/docs/2.13/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer.stop)
 
 **产品支持情况**：
 
@@ -531,11 +531,11 @@
 
 ## Multiprocessing
 
-### torch.distributed.elastic.multiprocessing.start\_processes
+### torch.distributed.elastic.multiprocessing.start_processes
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.multiprocessing.start\_processes](https://pytorch.org/docs/2.13/elastic/multiprocessing.html#torch.distributed.elastic.multiprocessing.start_processes)
+**原生文档**：[torch.distributed.elastic.multiprocessing.start_processes](https://pytorch.org/docs/2.13/elastic/multiprocessing.html#torch.distributed.elastic.multiprocessing.start_processes)
 
 **产品支持情况**：
 
@@ -853,11 +853,11 @@
 
 </div>
 
-> <font size="3">get\_as\_bool()</font>
+> <font size="3">get_as_bool()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousParameters.get\_as\_bool](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousParameters.get_as_bool)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousParameters.get_as_bool](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousParameters.get_as_bool)
 
 **产品支持情况**：
 
@@ -873,11 +873,11 @@
 
 </div>
 
-> <font size="3">get\_as\_int()</font>
+> <font size="3">get_as_int()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousParameters.get\_as\_int](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousParameters.get_as_int)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousParameters.get_as_int](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousParameters.get_as_int)
 
 **产品支持情况**：
 
@@ -915,11 +915,11 @@
 
 </div>
 
-### torch.distributed.elastic.rendezvous.registry.get\_rendezvous\_handler
+### torch.distributed.elastic.rendezvous.registry.get_rendezvous_handler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.registry.get\_rendezvous\_handler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.registry.get_rendezvous_handler)
+**原生文档**：[torch.distributed.elastic.rendezvous.registry.get_rendezvous_handler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.registry.get_rendezvous_handler)
 
 **产品支持情况**：
 
@@ -975,11 +975,11 @@
 
 </div>
 
-### torch.distributed.elastic.rendezvous.dynamic\_rendezvous.create\_handler
+### torch.distributed.elastic.rendezvous.dynamic_rendezvous.create_handler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.create\_handler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.create_handler)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.create_handler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.create_handler)
 
 **产品支持情况**：
 
@@ -995,11 +995,11 @@
 
 </div>
 
-### torch.distributed.elastic.rendezvous.c10d\_rendezvous\_backend.create\_backend
+### torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.create_backend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.c10d\_rendezvous\_backend.create\_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.create_backend)
+**原生文档**：[torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.create_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.create_backend)
 
 **产品支持情况**：
 
@@ -1015,11 +1015,11 @@
 
 </div>
 
-### torch.distributed.elastic.rendezvous.etcd\_rendezvous\_backend.create\_backend
+### torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.create_backend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_rendezvous\_backend.create\_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.create_backend)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.create_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.create_backend)
 
 **产品支持情况**：
 
@@ -1035,11 +1035,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd\_rendezvous.EtcdRendezvousHandler
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_rendezvous.EtcdRendezvousHandler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_rendezvous.EtcdRendezvousHandler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous.EtcdRendezvousHandler)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_rendezvous.EtcdRendezvousHandler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous.EtcdRendezvousHandler)
 
 **产品支持情况**：
 
@@ -1055,11 +1055,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd\_store.EtcdStore
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_store.EtcdStore
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_store.EtcdStore](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_store.EtcdStore](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore)
 
 **产品支持情况**：
 
@@ -1077,7 +1077,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_store.EtcdStore.add](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.add)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.add](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.add)
 
 **产品支持情况**：
 
@@ -1097,7 +1097,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_store.EtcdStore.check](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.check)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.check](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.check)
 
 **产品支持情况**：
 
@@ -1117,7 +1117,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_store.EtcdStore.get](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.get)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.get](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.get)
 
 **产品支持情况**：
 
@@ -1137,7 +1137,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_store.EtcdStore.set](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.set)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.set](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.set)
 
 **产品支持情况**：
 
@@ -1157,7 +1157,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_store.EtcdStore.wait](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.wait)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.wait](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore.wait)
 
 **产品支持情况**：
 
@@ -1175,11 +1175,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd\_server.EtcdServer
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_server.EtcdServer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_server.EtcdServer](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_server.EtcdServer)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_server.EtcdServer](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_server.EtcdServer)
 
 **产品支持情况**：
 
@@ -1213,11 +1213,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id177 -->
 
-> <font size="3">get\_backend()</font>
+> <font size="3">get_backend()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.get\_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.get_backend)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.get_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.get_backend)
 
 **产品支持情况**：
 
@@ -1233,11 +1233,11 @@
 
 </div>
 
-> <font size="3">get\_run\_id()</font>
+> <font size="3">get_run_id()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.get\_run\_id](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.get_run_id)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.get_run_id](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.get_run_id)
 
 **产品支持情况**：
 
@@ -1253,11 +1253,11 @@
 
 </div>
 
-> <font size="3">is\_closed()</font>
+> <font size="3">is_closed()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.is\_closed](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.is_closed)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.is_closed](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.is_closed)
 
 **产品支持情况**：
 
@@ -1273,11 +1273,11 @@
 
 </div>
 
-> <font size="3">next\_rendezvous()</font>
+> <font size="3">next_rendezvous()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.next\_rendezvous](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.next_rendezvous)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.next_rendezvous](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.next_rendezvous)
 
 **产品支持情况**：
 
@@ -1293,11 +1293,11 @@
 
 </div>
 
-> <font size="3">num\_nodes\_waiting()</font>
+> <font size="3">num_nodes_waiting()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.num\_nodes\_waiting](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.num_nodes_waiting)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.num_nodes_waiting](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.num_nodes_waiting)
 
 **产品支持情况**：
 
@@ -1313,11 +1313,11 @@
 
 </div>
 
-> <font size="3">set\_closed()</font>
+> <font size="3">set_closed()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.set\_closed](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.set_closed)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.set_closed](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.set_closed)
 
 **产品支持情况**：
 
@@ -1353,11 +1353,11 @@
 
 </div>
 
-> <font size="3">use\_agent\_store()</font>
+> <font size="3">use_agent_store()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.use\_agent\_store](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.use_agent_store)
+**原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler.use_agent_store](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler.use_agent_store)
 
 **产品支持情况**：
 
@@ -1515,11 +1515,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic\_rendezvous.DynamicRendezvousHandler
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.DynamicRendezvousHandler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler)
 
 **产品支持情况**：
 
@@ -1533,11 +1533,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id225 -->
 
-> <font size="3">from\_backend()</font>
+> <font size="3">from_backend()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.DynamicRendezvousHandler.from\_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler.from_backend)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler.from_backend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler.from_backend)
 
 **产品支持情况**：
 
@@ -1555,11 +1555,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousBackend
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousBackend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend)
 
 **产品支持情况**：
 
@@ -1573,11 +1573,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id231 -->
 
-> <font size="3">get\_state()</font>
+> <font size="3">get_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousBackend.get\_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.get_state)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.get_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.get_state)
 
 **产品支持情况**：
 
@@ -1597,7 +1597,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousBackend.name](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.name)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.name](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.name)
 
 **产品支持情况**：
 
@@ -1613,11 +1613,11 @@
 
 </div>
 
-> <font size="3">set\_state()</font>
+> <font size="3">set_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousBackend.set\_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.set_state)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.set_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend.set_state)
 
 **产品支持情况**：
 
@@ -1635,11 +1635,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousTimeout
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousTimeout](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout)
 
 **产品支持情况**：
 
@@ -1657,7 +1657,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousTimeout.close](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.close)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.close](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.close)
 
 **产品支持情况**：
 
@@ -1677,7 +1677,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousTimeout.heartbeat](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.heartbeat)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.heartbeat](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.heartbeat)
 
 **产品支持情况**：
 
@@ -1697,7 +1697,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousTimeout.join](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.join)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.join](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.join)
 
 **产品支持情况**：
 
@@ -1713,11 +1713,11 @@
 
 </div>
 
-> <font size="3">last\_call()</font>
+> <font size="3">last_call()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.dynamic\_rendezvous.RendezvousTimeout.last\_call](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.last_call)
+**原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.last_call](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout.last_call)
 
 **产品支持情况**：
 
@@ -1735,11 +1735,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.c10d\_rendezvous\_backend.C10dRendezvousBackend
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.c10d\_rendezvous\_backend.C10dRendezvousBackend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend)
+**原生文档**：[torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend)
 
 **产品支持情况**：
 
@@ -1753,11 +1753,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id258 -->
 
-> <font size="3">get\_state()</font>
+> <font size="3">get_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.c10d\_rendezvous\_backend.C10dRendezvousBackend.get\_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.get_state)
+**原生文档**：[torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.get_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.get_state)
 
 **产品支持情况**：
 
@@ -1777,7 +1777,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.c10d\_rendezvous\_backend.C10dRendezvousBackend.name](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.name)
+**原生文档**：[torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.name](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.name)
 
 **产品支持情况**：
 
@@ -1793,11 +1793,11 @@
 
 </div>
 
-> <font size="3">set\_state()</font>
+> <font size="3">set_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.c10d\_rendezvous\_backend.C10dRendezvousBackend.set\_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.set_state)
+**原生文档**：[torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.set_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend.set_state)
 
 **产品支持情况**：
 
@@ -1815,11 +1815,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd\_rendezvous\_backend.EtcdRendezvousBackend
+### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_rendezvous\_backend.EtcdRendezvousBackend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend)
 
 **产品支持情况**：
 
@@ -1833,11 +1833,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id270 -->
 
-> <font size="3">get\_state()</font>
+> <font size="3">get_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_rendezvous\_backend.EtcdRendezvousBackend.get\_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.get_state)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.get_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.get_state)
 
 **产品支持情况**：
 
@@ -1857,7 +1857,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_rendezvous\_backend.EtcdRendezvousBackend.name](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.name)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.name](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.name)
 
 **产品支持情况**：
 
@@ -1873,11 +1873,11 @@
 
 </div>
 
-> <font size="3">set\_state()</font>
+> <font size="3">set_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd\_rendezvous\_backend.EtcdRendezvousBackend.set\_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.set_state)
+**原生文档**：[torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.set_state](https://pytorch.org/docs/2.13/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend.set_state)
 
 **产品支持情况**：
 
@@ -1917,11 +1917,11 @@
 
 </div>
 
-### torch.distributed.elastic.timer.debug\_info\_logging.log\_debug\_info\_for\_expired\_timers
+### torch.distributed.elastic.timer.debug_info_logging.log_debug_info_for_expired_timers
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.timer.debug\_info\_logging.log\_debug\_info\_for\_expired\_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.debug_info_logging.log_debug_info_for_expired_timers)
+**原生文档**：[torch.distributed.elastic.timer.debug_info_logging.log_debug_info_for_expired_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.debug_info_logging.log_debug_info_for_expired_timers)
 
 **产品支持情况**：
 
@@ -2075,11 +2075,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id306 -->
 
-> <font size="3">clear\_timers()</font>
+> <font size="3">clear_timers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.timer.TimerServer.clear\_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.TimerServer.clear_timers)
+**原生文档**：[torch.distributed.elastic.timer.TimerServer.clear_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.TimerServer.clear_timers)
 
 **产品支持情况**：
 
@@ -2095,11 +2095,11 @@
 
 </div>
 
-> <font size="3">get\_expired\_timers()</font>
+> <font size="3">get_expired_timers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.timer.TimerServer.get\_expired\_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.TimerServer.get_expired_timers)
+**原生文档**：[torch.distributed.elastic.timer.TimerServer.get_expired_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.TimerServer.get_expired_timers)
 
 **产品支持情况**：
 
@@ -2115,11 +2115,11 @@
 
 </div>
 
-> <font size="3">register\_timers()</font>
+> <font size="3">register_timers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.timer.TimerServer.register\_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.TimerServer.register_timers)
+**原生文档**：[torch.distributed.elastic.timer.TimerServer.register_timers](https://pytorch.org/docs/2.13/elastic/timer.html#torch.distributed.elastic.timer.TimerServer.register_timers)
 
 **产品支持情况**：
 
@@ -2299,11 +2299,11 @@
 
 </div>
 
-### torch.distributed.elastic.metrics.put\_metric
+### torch.distributed.elastic.metrics.put_metric
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.metrics.put\_metric](https://pytorch.org/docs/2.13/elastic/metrics.html#torch.distributed.elastic.metrics.put_metric)
+**原生文档**：[torch.distributed.elastic.metrics.put_metric](https://pytorch.org/docs/2.13/elastic/metrics.html#torch.distributed.elastic.metrics.put_metric)
 
 **产品支持情况**：
 
@@ -2341,11 +2341,11 @@
 
 </div>
 
-### torch.distributed.elastic.events.get\_logging\_handler
+### torch.distributed.elastic.events.get_logging_handler
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.events.get\_logging\_handler](https://pytorch.org/docs/2.13/elastic/events.html#torch.distributed.elastic.events.get_logging_handler)
+**原生文档**：[torch.distributed.elastic.events.get_logging_handler](https://pytorch.org/docs/2.13/elastic/events.html#torch.distributed.elastic.events.get_logging_handler)
 
 **产品支持情况**：
 
@@ -2421,11 +2421,11 @@
 
 </div>
 
-### torch.distributed.elastic.events.construct\_and\_record\_rdzv\_event
+### torch.distributed.elastic.events.construct_and_record_rdzv_event
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.events.construct\_and\_record\_rdzv\_event](https://pytorch.org/docs/2.13/elastic/events.html#torch.distributed.elastic.events.construct_and_record_rdzv_event)
+**原生文档**：[torch.distributed.elastic.events.construct_and_record_rdzv_event](https://pytorch.org/docs/2.13/elastic/events.html#torch.distributed.elastic.events.construct_and_record_rdzv_event)
 
 **产品支持情况**：
 
@@ -2443,11 +2443,11 @@
 
 ## Control Plane
 
-### torch.distributed.elastic.control\_plane.worker\_main
+### torch.distributed.elastic.control_plane.worker_main
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.elastic.control\_plane.worker\_main](https://pytorch.org/docs/2.13/elastic/control_plane.html#torch.distributed.elastic.control_plane.worker_main)
+**原生文档**：[torch.distributed.elastic.control_plane.worker_main](https://pytorch.org/docs/2.13/elastic/control_plane.html#torch.distributed.elastic.control_plane.worker_main)
 
 **产品支持情况**：
 

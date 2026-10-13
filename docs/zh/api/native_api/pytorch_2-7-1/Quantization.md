@@ -12,11 +12,11 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [torch.ao.quantization](#torchaoquantization)
-- [torch.ao.quantization.qconfig\_mapping](#torchaoquantizationqconfig_mapping)
-- [torch.ao.quantization.backend\_config](#torchaoquantizationbackend_config)
-- [torch.ao.quantization.fx.custom\_config](#torchaoquantizationfxcustom_config)
+- [torch.ao.quantization.qconfig_mapping](#torchaoquantizationqconfig_mapping)
+- [torch.ao.quantization.backend_config](#torchaoquantizationbackend_config)
+- [torch.ao.quantization.fx.custom_config](#torchaoquantizationfxcustom_config)
 - [torch.ao.quantization.observer](#torchaoquantizationobserver)
-- [torch.ao.quantization.fake\_quantize](#torchaoquantizationfake_quantize)
+- [torch.ao.quantization.fake_quantize](#torchaoquantizationfake_quantize)
 - [torch.ao.quantization.qconfig](#torchaoquantizationqconfig)
 - [torch.ao.nn.intrinsic](#torchaonnintrinsic)
 - [torch.ao.nn.intrinsic.qat](#torchaonnintrinsicqat)
@@ -35,11 +35,11 @@
 
 ## torch.ao.quantization
 
-### torch.ao.quantization.prepare\_qat
+### torch.ao.quantization.prepare_qat
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.prepare\_qat](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.prepare_qat.html)
+**原生文档**：[torch.ao.quantization.prepare_qat](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.prepare_qat.html)
 
 **产品支持情况**：
 
@@ -135,13 +135,13 @@
 
 </div>
 
-## torch.ao.quantization.qconfig\_mapping
+## torch.ao.quantization.qconfig_mapping
 
-### <code><i>class</i></code> torch.ao.quantization.qconfig\_mapping.QConfigMapping
+### <code><i>class</i></code> torch.ao.quantization.qconfig_mapping.QConfigMapping
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html)
 
 **产品支持情况**：
 
@@ -155,11 +155,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
 
-> <font size="3">from\_dict()</font>
+> <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping.from\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.from_dict)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping.from_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.from_dict)
 
 **产品支持情况**：
 
@@ -175,11 +175,11 @@
 
 </div>
 
-> <font size="3">set\_global()</font>
+> <font size="3">set_global()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping.set\_global](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_global)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping.set_global](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_global)
 
 **产品支持情况**：
 
@@ -195,11 +195,11 @@
 
 </div>
 
-> <font size="3">set\_module\_name()</font>
+> <font size="3">set_module_name()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping.set\_module\_name](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name)
 
 **产品支持情况**：
 
@@ -215,11 +215,11 @@
 
 </div>
 
-> <font size="3">set\_module\_name\_object\_type\_order()</font>
+> <font size="3">set_module_name_object_type_order()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping.set\_module\_name\_object\_type\_order](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_object_type_order)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_object_type_order](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_object_type_order)
 
 **产品支持情况**：
 
@@ -235,11 +235,11 @@
 
 </div>
 
-> <font size="3">set\_module\_name\_regex()</font>
+> <font size="3">set_module_name_regex()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping.set\_module\_name\_regex](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_regex)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_regex](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_module_name_regex)
 
 **产品支持情况**：
 
@@ -255,11 +255,11 @@
 
 </div>
 
-> <font size="3">set\_object\_type()</font>
+> <font size="3">set_object_type()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping.set\_object\_type](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_object_type)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping.set_object_type](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.set_object_type)
 
 **产品支持情况**：
 
@@ -275,11 +275,11 @@
 
 </div>
 
-> <font size="3">to\_dict()</font>
+> <font size="3">to_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.QConfigMapping.to\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.to_dict)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping.to_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html#torch.ao.quantization.qconfig_mapping.QConfigMapping.to_dict)
 
 **产品支持情况**：
 
@@ -297,11 +297,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig\_mapping.get\_default\_qconfig\_mapping
+### torch.ao.quantization.qconfig_mapping.get_default_qconfig_mapping
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.get\_default\_qconfig\_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.get_default_qconfig_mapping.html)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.get_default_qconfig_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.get_default_qconfig_mapping.html)
 
 **产品支持情况**：
 
@@ -317,11 +317,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig\_mapping.get\_default\_qat\_qconfig\_mapping
+### torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig\_mapping.get\_default\_qat\_qconfig\_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping.html)
+**原生文档**：[torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping.html)
 
 **产品支持情况**：
 
@@ -337,13 +337,13 @@
 
 </div>
 
-## torch.ao.quantization.backend\_config
+## torch.ao.quantization.backend_config
 
-### <code><i>class</i></code> torch.ao.quantization.backend\_config.BackendConfig
+### <code><i>class</i></code> torch.ao.quantization.backend_config.BackendConfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html)
+**原生文档**：[torch.ao.quantization.backend_config.BackendConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html)
 
 **产品支持情况**：
 
@@ -361,7 +361,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendConfig.configs](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.configs)
+**原生文档**：[torch.ao.quantization.backend_config.BackendConfig.configs](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.configs)
 
 **产品支持情况**：
 
@@ -377,11 +377,11 @@
 
 </div>
 
-> <font size="3">from\_dict()</font>
+> <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendConfig.from\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.from_dict)
+**原生文档**：[torch.ao.quantization.backend_config.BackendConfig.from_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.from_dict)
 
 **产品支持情况**：
 
@@ -397,11 +397,11 @@
 
 </div>
 
-> <font size="3">set\_backend\_pattern\_config()</font>
+> <font size="3">set_backend_pattern_config()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendConfig.set\_backend\_pattern\_config](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_config)
+**原生文档**：[torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_config](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_config)
 
 **产品支持情况**：
 
@@ -417,11 +417,11 @@
 
 </div>
 
-> <font size="3">set\_backend\_pattern\_configs()</font>
+> <font size="3">set_backend_pattern_configs()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendConfig.set\_backend\_pattern\_configs](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_configs)
+**原生文档**：[torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_configs](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.set_backend_pattern_configs)
 
 **产品支持情况**：
 
@@ -437,11 +437,11 @@
 
 </div>
 
-> <font size="3">set\_name()</font>
+> <font size="3">set_name()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendConfig.set\_name](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.set_name)
+**原生文档**：[torch.ao.quantization.backend_config.BackendConfig.set_name](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.set_name)
 
 **产品支持情况**：
 
@@ -457,11 +457,11 @@
 
 </div>
 
-> <font size="3">to\_dict()</font>
+> <font size="3">to_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendConfig.to\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.to_dict)
+**原生文档**：[torch.ao.quantization.backend_config.BackendConfig.to_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html#torch.ao.quantization.backend_config.BackendConfig.to_dict)
 
 **产品支持情况**：
 
@@ -479,11 +479,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.backend\_config.BackendPatternConfig
+### <code><i>class</i></code> torch.ao.quantization.backend_config.BackendPatternConfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html)
 
 **产品支持情况**：
 
@@ -497,11 +497,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id69 -->
 
-> <font size="3">add\_dtype\_config()</font>
+> <font size="3">add_dtype_config()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.add\_dtype\_config](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.add_dtype_config)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.add_dtype_config](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.add_dtype_config)
 
 **产品支持情况**：
 
@@ -517,11 +517,11 @@
 
 </div>
 
-> <font size="3">from\_dict()</font>
+> <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.from\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.from_dict)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.from_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.from_dict)
 
 **产品支持情况**：
 
@@ -537,11 +537,11 @@
 
 </div>
 
-> <font size="3">set\_dtype\_configs()</font>
+> <font size="3">set_dtype_configs()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_dtype\_configs](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_dtype_configs)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_dtype_configs](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_dtype_configs)
 
 **产品支持情况**：
 
@@ -557,11 +557,11 @@
 
 </div>
 
-> <font size="3">set\_fused\_module()</font>
+> <font size="3">set_fused_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_fused\_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_fused_module)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_fused_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_fused_module)
 
 **产品支持情况**：
 
@@ -577,11 +577,11 @@
 
 </div>
 
-> <font size="3">set\_fuser\_method()</font>
+> <font size="3">set_fuser_method()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_fuser\_method](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_fuser_method)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_fuser_method](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_fuser_method)
 
 **产品支持情况**：
 
@@ -597,11 +597,11 @@
 
 </div>
 
-> <font size="3">set\_observation\_type()</font>
+> <font size="3">set_observation_type()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_observation\_type](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_observation_type)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_observation_type](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_observation_type)
 
 **产品支持情况**：
 
@@ -617,11 +617,11 @@
 
 </div>
 
-> <font size="3">set\_pattern()</font>
+> <font size="3">set_pattern()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_pattern](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_pattern)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_pattern](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_pattern)
 
 **产品支持情况**：
 
@@ -637,11 +637,11 @@
 
 </div>
 
-> <font size="3">set\_qat\_module()</font>
+> <font size="3">set_qat_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_qat\_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_qat_module)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_qat_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_qat_module)
 
 **产品支持情况**：
 
@@ -657,11 +657,11 @@
 
 </div>
 
-> <font size="3">set\_reference\_quantized\_module()</font>
+> <font size="3">set_reference_quantized_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_reference\_quantized\_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_reference_quantized_module)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_reference_quantized_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_reference_quantized_module)
 
 **产品支持情况**：
 
@@ -677,11 +677,11 @@
 
 </div>
 
-> <font size="3">set\_root\_module()</font>
+> <font size="3">set_root_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.set\_root\_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_root_module)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.set_root_module](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.set_root_module)
 
 **产品支持情况**：
 
@@ -697,11 +697,11 @@
 
 </div>
 
-> <font size="3">to\_dict()</font>
+> <font size="3">to_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.BackendPatternConfig.to\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.to_dict)
+**原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig.to_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html#torch.ao.quantization.backend_config.BackendPatternConfig.to_dict)
 
 **产品支持情况**：
 
@@ -719,11 +719,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.backend\_config.DTypeConfig
+### <code><i>class</i></code> torch.ao.quantization.backend_config.DTypeConfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.DTypeConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeConfig.html)
+**原生文档**：[torch.ao.quantization.backend_config.DTypeConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeConfig.html)
 
 **产品支持情况**：
 
@@ -737,11 +737,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id105 -->
 
-> <font size="3">from\_dict()</font>
+> <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.DTypeConfig.from\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeConfig.html#torch.ao.quantization.backend_config.DTypeConfig.from_dict)
+**原生文档**：[torch.ao.quantization.backend_config.DTypeConfig.from_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeConfig.html#torch.ao.quantization.backend_config.DTypeConfig.from_dict)
 
 **产品支持情况**：
 
@@ -757,11 +757,11 @@
 
 </div>
 
-> <font size="3">to\_dict()</font>
+> <font size="3">to_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.DTypeConfig.to\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeConfig.html#torch.ao.quantization.backend_config.DTypeConfig.to_dict)
+**原生文档**：[torch.ao.quantization.backend_config.DTypeConfig.to_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeConfig.html#torch.ao.quantization.backend_config.DTypeConfig.to_dict)
 
 **产品支持情况**：
 
@@ -779,11 +779,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.backend\_config.DTypeWithConstraints
+### <code><i>class</i></code> torch.ao.quantization.backend_config.DTypeWithConstraints
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.DTypeWithConstraints](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeWithConstraints.html)
+**原生文档**：[torch.ao.quantization.backend_config.DTypeWithConstraints](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeWithConstraints.html)
 
 **产品支持情况**：
 
@@ -799,11 +799,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.backend\_config.ObservationType
+### <code><i>class</i></code> torch.ao.quantization.backend_config.ObservationType
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.ObservationType](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html)
+**原生文档**：[torch.ao.quantization.backend_config.ObservationType](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html)
 
 **产品支持情况**：
 
@@ -817,11 +817,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id117 -->
 
-> <font size="3">INPUT\_OUTPUT\_NOT\_OBSERVED()</font>
+> <font size="3">INPUT_OUTPUT_NOT_OBSERVED()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.ObservationType.INPUT\_OUTPUT\_NOT\_OBSERVED](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html#torch.ao.quantization.backend_config.ObservationType.INPUT_OUTPUT_NOT_OBSERVED)
+**原生文档**：[torch.ao.quantization.backend_config.ObservationType.INPUT_OUTPUT_NOT_OBSERVED](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html#torch.ao.quantization.backend_config.ObservationType.INPUT_OUTPUT_NOT_OBSERVED)
 
 **产品支持情况**：
 
@@ -837,11 +837,11 @@
 
 </div>
 
-> <font size="3">OUTPUT\_SHARE\_OBSERVER\_WITH\_INPUT()</font>
+> <font size="3">OUTPUT_SHARE_OBSERVER_WITH_INPUT()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.ObservationType.OUTPUT\_SHARE\_OBSERVER\_WITH\_INPUT](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html#torch.ao.quantization.backend_config.ObservationType.OUTPUT_SHARE_OBSERVER_WITH_INPUT)
+**原生文档**：[torch.ao.quantization.backend_config.ObservationType.OUTPUT_SHARE_OBSERVER_WITH_INPUT](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html#torch.ao.quantization.backend_config.ObservationType.OUTPUT_SHARE_OBSERVER_WITH_INPUT)
 
 **产品支持情况**：
 
@@ -857,11 +857,11 @@
 
 </div>
 
-> <font size="3">OUTPUT\_USE\_DIFFERENT\_OBSERVER\_AS\_INPUT()</font>
+> <font size="3">OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.backend\_config.ObservationType.OUTPUT\_USE\_DIFFERENT\_OBSERVER\_AS\_INPUT](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html#torch.ao.quantization.backend_config.ObservationType.OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT)
+**原生文档**：[torch.ao.quantization.backend_config.ObservationType.OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html#torch.ao.quantization.backend_config.ObservationType.OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT)
 
 **产品支持情况**：
 
@@ -879,13 +879,13 @@
 
 </div>
 
-## torch.ao.quantization.fx.custom\_config
+## torch.ao.quantization.fx.custom_config
 
-### <code><i>class</i></code> torch.ao.quantization.fx.custom\_config.FuseCustomConfig
+### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.FuseCustomConfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.FuseCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html)
+**原生文档**：[torch.ao.quantization.fx.custom_config.FuseCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html)
 
 **产品支持情况**：
 
@@ -899,11 +899,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id129 -->
 
-> <font size="3">from\_dict()</font>
+> <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.FuseCustomConfig.from\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html#torch.ao.quantization.fx.custom_config.FuseCustomConfig.from_dict)
+**原生文档**：[torch.ao.quantization.fx.custom_config.FuseCustomConfig.from_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html#torch.ao.quantization.fx.custom_config.FuseCustomConfig.from_dict)
 
 **产品支持情况**：
 
@@ -919,11 +919,11 @@
 
 </div>
 
-> <font size="3">set\_preserved\_attributes()</font>
+> <font size="3">set_preserved_attributes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.FuseCustomConfig.set\_preserved\_attributes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html#torch.ao.quantization.fx.custom_config.FuseCustomConfig.set_preserved_attributes)
+**原生文档**：[torch.ao.quantization.fx.custom_config.FuseCustomConfig.set_preserved_attributes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html#torch.ao.quantization.fx.custom_config.FuseCustomConfig.set_preserved_attributes)
 
 **产品支持情况**：
 
@@ -939,11 +939,11 @@
 
 </div>
 
-> <font size="3">to\_dict()</font>
+> <font size="3">to_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.FuseCustomConfig.to\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html#torch.ao.quantization.fx.custom_config.FuseCustomConfig.to_dict)
+**原生文档**：[torch.ao.quantization.fx.custom_config.FuseCustomConfig.to_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html#torch.ao.quantization.fx.custom_config.FuseCustomConfig.to_dict)
 
 **产品支持情况**：
 
@@ -961,11 +961,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.fx.custom\_config.PrepareCustomConfig
+### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.PrepareCustomConfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html)
 
 **产品支持情况**：
 
@@ -979,11 +979,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id141 -->
 
-> <font size="3">from\_dict()</font>
+> <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.from\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.from_dict)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.from_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.from_dict)
 
 **产品支持情况**：
 
@@ -999,11 +999,11 @@
 
 </div>
 
-> <font size="3">set\_float\_to\_observed\_mapping()</font>
+> <font size="3">set_float_to_observed_mapping()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_float\_to\_observed\_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_float_to_observed_mapping)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_float_to_observed_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_float_to_observed_mapping)
 
 **产品支持情况**：
 
@@ -1019,11 +1019,11 @@
 
 </div>
 
-> <font size="3">set\_input\_quantized\_indexes()</font>
+> <font size="3">set_input_quantized_indexes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_input\_quantized\_indexes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_input_quantized_indexes)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_input_quantized_indexes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_input_quantized_indexes)
 
 **产品支持情况**：
 
@@ -1039,11 +1039,11 @@
 
 </div>
 
-> <font size="3">set\_non\_traceable\_module\_classes()</font>
+> <font size="3">set_non_traceable_module_classes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_non\_traceable\_module\_classes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_classes)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_classes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_classes)
 
 **产品支持情况**：
 
@@ -1059,11 +1059,11 @@
 
 </div>
 
-> <font size="3">set\_non\_traceable\_module\_names()</font>
+> <font size="3">set_non_traceable_module_names()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_non\_traceable\_module\_names](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_names)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_names](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_non_traceable_module_names)
 
 **产品支持情况**：
 
@@ -1079,11 +1079,11 @@
 
 </div>
 
-> <font size="3">set\_output\_quantized\_indexes()</font>
+> <font size="3">set_output_quantized_indexes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_output\_quantized\_indexes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_output_quantized_indexes)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_output_quantized_indexes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_output_quantized_indexes)
 
 **产品支持情况**：
 
@@ -1099,11 +1099,11 @@
 
 </div>
 
-> <font size="3">set\_preserved\_attributes()</font>
+> <font size="3">set_preserved_attributes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_preserved\_attributes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_preserved_attributes)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_preserved_attributes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_preserved_attributes)
 
 **产品支持情况**：
 
@@ -1119,11 +1119,11 @@
 
 </div>
 
-> <font size="3">set\_standalone\_module\_class()</font>
+> <font size="3">set_standalone_module_class()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_standalone\_module\_class](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_class)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_class](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_class)
 
 **产品支持情况**：
 
@@ -1139,11 +1139,11 @@
 
 </div>
 
-> <font size="3">set\_standalone\_module\_name()</font>
+> <font size="3">set_standalone_module_name()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.set\_standalone\_module\_name](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_name)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_name](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.set_standalone_module_name)
 
 **产品支持情况**：
 
@@ -1159,11 +1159,11 @@
 
 </div>
 
-> <font size="3">to\_dict()</font>
+> <font size="3">to_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.PrepareCustomConfig.to\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.to_dict)
+**原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig.to_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html#torch.ao.quantization.fx.custom_config.PrepareCustomConfig.to_dict)
 
 **产品支持情况**：
 
@@ -1181,11 +1181,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.fx.custom\_config.ConvertCustomConfig
+### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.ConvertCustomConfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.ConvertCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html)
+**原生文档**：[torch.ao.quantization.fx.custom_config.ConvertCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html)
 
 **产品支持情况**：
 
@@ -1199,11 +1199,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id174 -->
 
-> <font size="3">from\_dict()</font>
+> <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.ConvertCustomConfig.from\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.from_dict)
+**原生文档**：[torch.ao.quantization.fx.custom_config.ConvertCustomConfig.from_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.from_dict)
 
 **产品支持情况**：
 
@@ -1219,11 +1219,11 @@
 
 </div>
 
-> <font size="3">set\_observed\_to\_quantized\_mapping()</font>
+> <font size="3">set_observed_to_quantized_mapping()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.ConvertCustomConfig.set\_observed\_to\_quantized\_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_observed_to_quantized_mapping)
+**原生文档**：[torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_observed_to_quantized_mapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_observed_to_quantized_mapping)
 
 **产品支持情况**：
 
@@ -1239,11 +1239,11 @@
 
 </div>
 
-> <font size="3">set\_preserved\_attributes()</font>
+> <font size="3">set_preserved_attributes()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.ConvertCustomConfig.set\_preserved\_attributes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_preserved_attributes)
+**原生文档**：[torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_preserved_attributes](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.set_preserved_attributes)
 
 **产品支持情况**：
 
@@ -1259,11 +1259,11 @@
 
 </div>
 
-> <font size="3">to\_dict()</font>
+> <font size="3">to_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.ConvertCustomConfig.to\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.to_dict)
+**原生文档**：[torch.ao.quantization.fx.custom_config.ConvertCustomConfig.to_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html#torch.ao.quantization.fx.custom_config.ConvertCustomConfig.to_dict)
 
 **产品支持情况**：
 
@@ -1281,11 +1281,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.fx.custom\_config.StandaloneModuleConfigEntry
+### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.StandaloneModuleConfigEntry
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fx.custom\_config.StandaloneModuleConfigEntry](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.StandaloneModuleConfigEntry.html)
+**原生文档**：[torch.ao.quantization.fx.custom_config.StandaloneModuleConfigEntry](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.StandaloneModuleConfigEntry.html)
 
 **产品支持情况**：
 
@@ -1321,11 +1321,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id192 -->
 
-> <font size="3">with\_args()</font>
+> <font size="3">with_args()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.ObserverBase.with\_args](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.ObserverBase.html#torch.ao.quantization.observer.ObserverBase.with_args)
+**原生文档**：[torch.ao.quantization.observer.ObserverBase.with_args](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.ObserverBase.html#torch.ao.quantization.observer.ObserverBase.with_args)
 
 **产品支持情况**：
 
@@ -1341,11 +1341,11 @@
 
 </div>
 
-> <font size="3">with\_callable\_args()</font>
+> <font size="3">with_callable_args()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.ObserverBase.with\_callable\_args](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.ObserverBase.html#torch.ao.quantization.observer.ObserverBase.with_callable_args)
+**原生文档**：[torch.ao.quantization.observer.ObserverBase.with_callable_args](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.ObserverBase.html#torch.ao.quantization.observer.ObserverBase.with_callable_args)
 
 **产品支持情况**：
 
@@ -1381,11 +1381,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id201 -->
 
-> <font size="3">calculate\_qparams()</font>
+> <font size="3">calculate_qparams()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.MinMaxObserver.calculate\_qparams](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.MinMaxObserver.html#torch.ao.quantization.observer.MinMaxObserver.calculate_qparams)
+**原生文档**：[torch.ao.quantization.observer.MinMaxObserver.calculate_qparams](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.MinMaxObserver.html#torch.ao.quantization.observer.MinMaxObserver.calculate_qparams)
 
 **产品支持情况**：
 
@@ -1421,11 +1421,11 @@
 
 </div>
 
-> <font size="3">reset\_min\_max\_vals()</font>
+> <font size="3">reset_min_max_vals()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.MinMaxObserver.reset\_min\_max\_vals](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.MinMaxObserver.html#torch.ao.quantization.observer.MinMaxObserver.reset_min_max_vals)
+**原生文档**：[torch.ao.quantization.observer.MinMaxObserver.reset_min_max_vals](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.MinMaxObserver.html#torch.ao.quantization.observer.MinMaxObserver.reset_min_max_vals)
 
 **产品支持情况**：
 
@@ -1481,11 +1481,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id216 -->
 
-> <font size="3">reset\_min\_max\_vals()</font>
+> <font size="3">reset_min_max_vals()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.PerChannelMinMaxObserver.reset\_min\_max\_vals](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.PerChannelMinMaxObserver.html#torch.ao.quantization.observer.PerChannelMinMaxObserver.reset_min_max_vals)
+**原生文档**：[torch.ao.quantization.observer.PerChannelMinMaxObserver.reset_min_max_vals](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.PerChannelMinMaxObserver.html#torch.ao.quantization.observer.PerChannelMinMaxObserver.reset_min_max_vals)
 
 **产品支持情况**：
 
@@ -1605,11 +1605,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.get\_observer\_state\_dict
+### torch.ao.quantization.observer.get_observer_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.get\_observer\_state\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.get_observer_state_dict.html)
+**原生文档**：[torch.ao.quantization.observer.get_observer_state_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.get_observer_state_dict.html)
 
 **产品支持情况**：
 
@@ -1625,11 +1625,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.load\_observer\_state\_dict
+### torch.ao.quantization.observer.load_observer_state_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.load\_observer\_state\_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.load_observer_state_dict.html)
+**原生文档**：[torch.ao.quantization.observer.load_observer_state_dict](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.load_observer_state_dict.html)
 
 **产品支持情况**：
 
@@ -1645,11 +1645,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_observer
+### torch.ao.quantization.observer.default_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_observer.html)
 
 **产品支持情况**：
 
@@ -1665,11 +1665,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_placeholder\_observer
+### torch.ao.quantization.observer.default_placeholder_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_placeholder\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_placeholder_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_placeholder_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_placeholder_observer.html)
 
 **产品支持情况**：
 
@@ -1685,11 +1685,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_debug\_observer
+### torch.ao.quantization.observer.default_debug_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_debug\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_debug_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_debug_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_debug_observer.html)
 
 **产品支持情况**：
 
@@ -1705,11 +1705,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_weight\_observer
+### torch.ao.quantization.observer.default_weight_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_weight\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_weight_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_weight_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_weight_observer.html)
 
 **产品支持情况**：
 
@@ -1725,11 +1725,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_histogram\_observer
+### torch.ao.quantization.observer.default_histogram_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_histogram\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_histogram_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_histogram_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_histogram_observer.html)
 
 **产品支持情况**：
 
@@ -1745,11 +1745,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_per\_channel\_weight\_observer
+### torch.ao.quantization.observer.default_per_channel_weight_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_per\_channel\_weight\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_per_channel_weight_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_per_channel_weight_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_per_channel_weight_observer.html)
 
 **产品支持情况**：
 
@@ -1765,11 +1765,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_dynamic\_quant\_observer
+### torch.ao.quantization.observer.default_dynamic_quant_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_dynamic\_quant\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_dynamic_quant_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_dynamic_quant_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_dynamic_quant_observer.html)
 
 **产品支持情况**：
 
@@ -1785,11 +1785,11 @@
 
 </div>
 
-### torch.ao.quantization.observer.default\_float\_qparams\_observer
+### torch.ao.quantization.observer.default_float_qparams_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.observer.default\_float\_qparams\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_float_qparams_observer.html)
+**原生文档**：[torch.ao.quantization.observer.default_float_qparams_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.default_float_qparams_observer.html)
 
 **产品支持情况**：
 
@@ -1805,13 +1805,13 @@
 
 </div>
 
-## torch.ao.quantization.fake\_quantize
+## torch.ao.quantization.fake_quantize
 
-### <code><i>class</i></code> torch.ao.quantization.fake\_quantize.FakeQuantize
+### <code><i>class</i></code> torch.ao.quantization.fake_quantize.FakeQuantize
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fake\_quantize.FakeQuantize](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.FakeQuantize.html)
+**原生文档**：[torch.ao.quantization.fake_quantize.FakeQuantize](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.FakeQuantize.html)
 
 **产品支持情况**：
 
@@ -1829,11 +1829,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.fake\_quantize.FixedQParamsFakeQuantize
+### <code><i>class</i></code> torch.ao.quantization.fake_quantize.FixedQParamsFakeQuantize
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fake\_quantize.FixedQParamsFakeQuantize](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.FixedQParamsFakeQuantize.html)
+**原生文档**：[torch.ao.quantization.fake_quantize.FixedQParamsFakeQuantize](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.FixedQParamsFakeQuantize.html)
 
 **产品支持情况**：
 
@@ -1849,11 +1849,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.fake\_quantize.FusedMovingAvgObsFakeQuantize
+### <code><i>class</i></code> torch.ao.quantization.fake_quantize.FusedMovingAvgObsFakeQuantize
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fake\_quantize.FusedMovingAvgObsFakeQuantize](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.FusedMovingAvgObsFakeQuantize.html)
+**原生文档**：[torch.ao.quantization.fake_quantize.FusedMovingAvgObsFakeQuantize](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.FusedMovingAvgObsFakeQuantize.html)
 
 **产品支持情况**：
 
@@ -1871,11 +1871,11 @@
 
 </div>
 
-### torch.ao.quantization.fake\_quantize.disable\_fake\_quant
+### torch.ao.quantization.fake_quantize.disable_fake_quant
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fake\_quantize.disable\_fake\_quant](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.disable_fake_quant.html)
+**原生文档**：[torch.ao.quantization.fake_quantize.disable_fake_quant](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.disable_fake_quant.html)
 
 **产品支持情况**：
 
@@ -1891,11 +1891,11 @@
 
 </div>
 
-### torch.ao.quantization.fake\_quantize.enable\_fake\_quant
+### torch.ao.quantization.fake_quantize.enable_fake_quant
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fake\_quantize.enable\_fake\_quant](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.enable_fake_quant.html)
+**原生文档**：[torch.ao.quantization.fake_quantize.enable_fake_quant](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.enable_fake_quant.html)
 
 **产品支持情况**：
 
@@ -1911,11 +1911,11 @@
 
 </div>
 
-### torch.ao.quantization.fake\_quantize.disable\_observer
+### torch.ao.quantization.fake_quantize.disable_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fake\_quantize.disable\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.disable_observer.html)
+**原生文档**：[torch.ao.quantization.fake_quantize.disable_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.disable_observer.html)
 
 **产品支持情况**：
 
@@ -1931,11 +1931,11 @@
 
 </div>
 
-### torch.ao.quantization.fake\_quantize.enable\_observer
+### torch.ao.quantization.fake_quantize.enable_observer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.fake\_quantize.enable\_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.enable_observer.html)
+**原生文档**：[torch.ao.quantization.fake_quantize.enable_observer](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fake_quantize.enable_observer.html)
 
 **产品支持情况**：
 
@@ -1973,11 +1973,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_qconfig
+### torch.ao.quantization.qconfig.default_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_qconfig.html)
 
 **产品支持情况**：
 
@@ -1993,11 +1993,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_debug\_qconfig
+### torch.ao.quantization.qconfig.default_debug_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_debug\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_debug_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_debug_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_debug_qconfig.html)
 
 **产品支持情况**：
 
@@ -2013,11 +2013,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_per\_channel\_qconfig
+### torch.ao.quantization.qconfig.default_per_channel_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_per\_channel\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_per_channel_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_per_channel_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_per_channel_qconfig.html)
 
 **产品支持情况**：
 
@@ -2033,11 +2033,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_dynamic\_qconfig
+### torch.ao.quantization.qconfig.default_dynamic_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_dynamic\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_dynamic_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_dynamic_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_dynamic_qconfig.html)
 
 **产品支持情况**：
 
@@ -2053,11 +2053,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.float16\_dynamic\_qconfig
+### torch.ao.quantization.qconfig.float16_dynamic_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.float16\_dynamic\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.float16_dynamic_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.float16_dynamic_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.float16_dynamic_qconfig.html)
 
 **产品支持情况**：
 
@@ -2073,11 +2073,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.float16\_static\_qconfig
+### torch.ao.quantization.qconfig.float16_static_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.float16\_static\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.float16_static_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.float16_static_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.float16_static_qconfig.html)
 
 **产品支持情况**：
 
@@ -2093,11 +2093,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.per\_channel\_dynamic\_qconfig
+### torch.ao.quantization.qconfig.per_channel_dynamic_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.per\_channel\_dynamic\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.per_channel_dynamic_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.per_channel_dynamic_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.per_channel_dynamic_qconfig.html)
 
 **产品支持情况**：
 
@@ -2113,11 +2113,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.float\_qparams\_weight\_only\_qconfig
+### torch.ao.quantization.qconfig.float_qparams_weight_only_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.float\_qparams\_weight\_only\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.float_qparams_weight_only_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.float_qparams_weight_only_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.float_qparams_weight_only_qconfig.html)
 
 **产品支持情况**：
 
@@ -2133,11 +2133,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_qat\_qconfig
+### torch.ao.quantization.qconfig.default_qat_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_qat\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_qat_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_qat_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_qat_qconfig.html)
 
 **产品支持情况**：
 
@@ -2153,11 +2153,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_weight\_only\_qconfig
+### torch.ao.quantization.qconfig.default_weight_only_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_weight\_only\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_weight_only_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_weight_only_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_weight_only_qconfig.html)
 
 **产品支持情况**：
 
@@ -2173,11 +2173,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_activation\_only\_qconfig
+### torch.ao.quantization.qconfig.default_activation_only_qconfig
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_activation\_only\_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_activation_only_qconfig.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_activation_only_qconfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_activation_only_qconfig.html)
 
 **产品支持情况**：
 
@@ -2193,11 +2193,11 @@
 
 </div>
 
-### torch.ao.quantization.qconfig.default\_qat\_qconfig\_v2
+### torch.ao.quantization.qconfig.default_qat_qconfig_v2
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.quantization.qconfig.default\_qat\_qconfig\_v2](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_qat_qconfig_v2.html)
+**原生文档**：[torch.ao.quantization.qconfig.default_qat_qconfig_v2](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig.default_qat_qconfig_v2.html)
 
 **产品支持情况**：
 
@@ -2317,11 +2317,11 @@
 
 </div>
 
-### torch.ao.nn.intrinsic.qat.update\_bn\_stats
+### torch.ao.nn.intrinsic.qat.update_bn_stats
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.nn.intrinsic.qat.update\_bn\_stats](https://pytorch.org/docs/2.7/generated/torch.ao.nn.intrinsic.qat.update_bn_stats.html)
+**原生文档**：[torch.ao.nn.intrinsic.qat.update_bn_stats](https://pytorch.org/docs/2.7/generated/torch.ao.nn.intrinsic.qat.update_bn_stats.html)
 
 **产品支持情况**：
 
@@ -2337,11 +2337,11 @@
 
 </div>
 
-### torch.ao.nn.intrinsic.qat.freeze\_bn\_stats
+### torch.ao.nn.intrinsic.qat.freeze_bn_stats
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.nn.intrinsic.qat.freeze\_bn\_stats](https://pytorch.org/docs/2.7/generated/torch.ao.nn.intrinsic.qat.freeze_bn_stats.html)
+**原生文档**：[torch.ao.nn.intrinsic.qat.freeze_bn_stats](https://pytorch.org/docs/2.7/generated/torch.ao.nn.intrinsic.qat.freeze_bn_stats.html)
 
 **产品支持情况**：
 
@@ -2537,11 +2537,11 @@
 
 ## Numerical Debugging Tooling
 
-### torch.ao.ns.\_numeric\_suite.compare\_weights
+### torch.ao.ns._numeric_suite.compare_weights
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.compare\_weights](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.compare_weights)
+**原生文档**：[torch.ao.ns._numeric_suite.compare_weights](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.compare_weights)
 
 **产品支持情况**：
 
@@ -2557,11 +2557,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite.get\_logger\_dict
+### torch.ao.ns._numeric_suite.get_logger_dict
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.get\_logger\_dict](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.get_logger_dict)
+**原生文档**：[torch.ao.ns._numeric_suite.get_logger_dict](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.get_logger_dict)
 
 **产品支持情况**：
 
@@ -2577,11 +2577,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.ns.\_numeric\_suite.Logger
+### <code><i>class</i></code> torch.ao.ns._numeric_suite.Logger
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Logger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Logger)
+**原生文档**：[torch.ao.ns._numeric_suite.Logger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Logger)
 
 **产品支持情况**：
 
@@ -2599,7 +2599,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Logger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Logger.forward)
+**原生文档**：[torch.ao.ns._numeric_suite.Logger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Logger.forward)
 
 **产品支持情况**：
 
@@ -2617,11 +2617,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.ns.\_numeric\_suite.ShadowLogger
+### <code><i>class</i></code> torch.ao.ns._numeric_suite.ShadowLogger
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.ShadowLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.ShadowLogger)
+**原生文档**：[torch.ao.ns._numeric_suite.ShadowLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.ShadowLogger)
 
 **产品支持情况**：
 
@@ -2639,7 +2639,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.ShadowLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.ShadowLogger.forward)
+**原生文档**：[torch.ao.ns._numeric_suite.ShadowLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.ShadowLogger.forward)
 
 **产品支持情况**：
 
@@ -2657,11 +2657,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.ns.\_numeric\_suite.OutputLogger
+### <code><i>class</i></code> torch.ao.ns._numeric_suite.OutputLogger
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.OutputLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.OutputLogger)
+**原生文档**：[torch.ao.ns._numeric_suite.OutputLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.OutputLogger)
 
 **产品支持情况**：
 
@@ -2679,7 +2679,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.OutputLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.OutputLogger.forward)
+**原生文档**：[torch.ao.ns._numeric_suite.OutputLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.OutputLogger.forward)
 
 **产品支持情况**：
 
@@ -2697,11 +2697,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.ns.\_numeric\_suite.Shadow
+### <code><i>class</i></code> torch.ao.ns._numeric_suite.Shadow
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow)
 
 **产品支持情况**：
 
@@ -2719,7 +2719,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.forward)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.forward)
 
 **产品支持情况**：
 
@@ -2739,7 +2739,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow.add](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.add)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow.add](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.add)
 
 **产品支持情况**：
 
@@ -2757,11 +2757,11 @@
 
 </div>
 
-> <font size="3">add\_scalar()</font>
+> <font size="3">add_scalar()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow.add\_scalar](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.add_scalar)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow.add_scalar](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.add_scalar)
 
 **产品支持情况**：
 
@@ -2783,7 +2783,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow.mul](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.mul)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow.mul](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.mul)
 
 **产品支持情况**：
 
@@ -2801,11 +2801,11 @@
 
 </div>
 
-> <font size="3">mul\_scalar()</font>
+> <font size="3">mul_scalar()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow.mul\_scalar](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.mul_scalar)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow.mul_scalar](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.mul_scalar)
 
 **产品支持情况**：
 
@@ -2827,7 +2827,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow.cat](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.cat)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow.cat](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.cat)
 
 **产品支持情况**：
 
@@ -2845,11 +2845,11 @@
 
 </div>
 
-> <font size="3">add\_relu()</font>
+> <font size="3">add_relu()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.Shadow.add\_relu](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.add_relu)
+**原生文档**：[torch.ao.ns._numeric_suite.Shadow.add_relu](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.add_relu)
 
 **产品支持情况**：
 
@@ -2869,11 +2869,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite.prepare\_model\_with\_stubs
+### torch.ao.ns._numeric_suite.prepare_model_with_stubs
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.prepare\_model\_with\_stubs](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.prepare_model_with_stubs)
+**原生文档**：[torch.ao.ns._numeric_suite.prepare_model_with_stubs](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.prepare_model_with_stubs)
 
 **产品支持情况**：
 
@@ -2889,11 +2889,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite.compare\_model\_stub
+### torch.ao.ns._numeric_suite.compare_model_stub
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.compare\_model\_stub](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.compare_model_stub)
+**原生文档**：[torch.ao.ns._numeric_suite.compare_model_stub](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.compare_model_stub)
 
 **产品支持情况**：
 
@@ -2909,11 +2909,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite.get\_matching\_activations
+### torch.ao.ns._numeric_suite.get_matching_activations
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.get\_matching\_activations](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.get_matching_activations)
+**原生文档**：[torch.ao.ns._numeric_suite.get_matching_activations](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.get_matching_activations)
 
 **产品支持情况**：
 
@@ -2929,11 +2929,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite.prepare\_model\_outputs
+### torch.ao.ns._numeric_suite.prepare_model_outputs
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.prepare\_model\_outputs](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.prepare_model_outputs)
+**原生文档**：[torch.ao.ns._numeric_suite.prepare_model_outputs](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.prepare_model_outputs)
 
 **产品支持情况**：
 
@@ -2949,11 +2949,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite.compare\_model\_outputs
+### torch.ao.ns._numeric_suite.compare_model_outputs
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite.compare\_model\_outputs](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.compare_model_outputs)
+**原生文档**：[torch.ao.ns._numeric_suite.compare_model_outputs](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.compare_model_outputs)
 
 **产品支持情况**：
 
@@ -2969,11 +2969,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.ns.\_numeric\_suite\_fx.OutputLogger
+### <code><i>class</i></code> torch.ao.ns._numeric_suite_fx.OutputLogger
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.OutputLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputLogger)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.OutputLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputLogger)
 
 **产品支持情况**：
 
@@ -2991,7 +2991,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.OutputLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputLogger.forward)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.OutputLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputLogger.forward)
 
 **产品支持情况**：
 
@@ -3009,11 +3009,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.ns.\_numeric\_suite\_fx.OutputComparisonLogger
+### <code><i>class</i></code> torch.ao.ns._numeric_suite_fx.OutputComparisonLogger
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.OutputComparisonLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputComparisonLogger)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.OutputComparisonLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputComparisonLogger)
 
 **产品支持情况**：
 
@@ -3031,7 +3031,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.OutputComparisonLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputComparisonLogger.forward)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.OutputComparisonLogger.forward](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputComparisonLogger.forward)
 
 **产品支持情况**：
 
@@ -3049,11 +3049,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.ns.\_numeric\_suite\_fx.NSTracer
+### <code><i>class</i></code> torch.ao.ns._numeric_suite_fx.NSTracer
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.NSTracer](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.NSTracer)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.NSTracer](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.NSTracer)
 
 **产品支持情况**：
 
@@ -3067,11 +3067,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id447 -->
 
-> <font size="3">is\_leaf\_module()</font>
+> <font size="3">is_leaf_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.NSTracer.is\_leaf\_module](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.NSTracer.is_leaf_module)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.NSTracer.is_leaf_module](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.NSTracer.is_leaf_module)
 
 **产品支持情况**：
 
@@ -3089,11 +3089,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.extract\_weights
+### torch.ao.ns._numeric_suite_fx.extract_weights
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.extract\_weights](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_weights)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.extract_weights](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_weights)
 
 **产品支持情况**：
 
@@ -3109,11 +3109,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.add\_loggers
+### torch.ao.ns._numeric_suite_fx.add_loggers
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.add\_loggers](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.add_loggers)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.add_loggers](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.add_loggers)
 
 **产品支持情况**：
 
@@ -3129,11 +3129,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.extract\_logger\_info
+### torch.ao.ns._numeric_suite_fx.extract_logger_info
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.extract\_logger\_info](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_logger_info)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.extract_logger_info](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_logger_info)
 
 **产品支持情况**：
 
@@ -3149,11 +3149,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.add\_shadow\_loggers
+### torch.ao.ns._numeric_suite_fx.add_shadow_loggers
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.add\_shadow\_loggers](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.add_shadow_loggers)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.add_shadow_loggers](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.add_shadow_loggers)
 
 **产品支持情况**：
 
@@ -3169,11 +3169,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.extract\_shadow\_logger\_info
+### torch.ao.ns._numeric_suite_fx.extract_shadow_logger_info
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.extract\_shadow\_logger\_info](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_shadow_logger_info)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.extract_shadow_logger_info](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_shadow_logger_info)
 
 **产品支持情况**：
 
@@ -3189,11 +3189,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.extend\_logger\_results\_with\_comparison
+### torch.ao.ns._numeric_suite_fx.extend_logger_results_with_comparison
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.extend\_logger\_results\_with\_comparison](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extend_logger_results_with_comparison)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.extend_logger_results_with_comparison](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extend_logger_results_with_comparison)
 
 **产品支持情况**：
 
@@ -3209,11 +3209,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.prepare\_n\_shadows\_model
+### torch.ao.ns._numeric_suite_fx.prepare_n_shadows_model
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.prepare\_n\_shadows\_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.prepare_n_shadows_model)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.prepare_n_shadows_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.prepare_n_shadows_model)
 
 **产品支持情况**：
 
@@ -3229,11 +3229,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.loggers\_set\_enabled
+### torch.ao.ns._numeric_suite_fx.loggers_set_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.loggers\_set\_enabled](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.loggers_set_enabled)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.loggers_set_enabled](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.loggers_set_enabled)
 
 **产品支持情况**：
 
@@ -3249,11 +3249,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.loggers\_set\_save\_activations
+### torch.ao.ns._numeric_suite_fx.loggers_set_save_activations
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.loggers\_set\_save\_activations](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.loggers_set_save_activations)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.loggers_set_save_activations](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.loggers_set_save_activations)
 
 **产品支持情况**：
 
@@ -3269,11 +3269,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.convert\_n\_shadows\_model
+### torch.ao.ns._numeric_suite_fx.convert_n_shadows_model
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.convert\_n\_shadows\_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.convert_n_shadows_model)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.convert_n_shadows_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.convert_n_shadows_model)
 
 **产品支持情况**：
 
@@ -3289,11 +3289,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.extract\_results\_n\_shadows\_model
+### torch.ao.ns._numeric_suite_fx.extract_results_n_shadows_model
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.extract\_results\_n\_shadows\_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_results_n_shadows_model)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.extract_results_n_shadows_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.extract_results_n_shadows_model)
 
 **产品支持情况**：
 
@@ -3309,11 +3309,11 @@
 
 </div>
 
-### torch.ao.ns.\_numeric\_suite\_fx.print\_comparisons\_n\_shadows\_model
+### torch.ao.ns._numeric_suite_fx.print_comparisons_n_shadows_model
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.\_numeric\_suite\_fx.print\_comparisons\_n\_shadows\_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.print_comparisons_n_shadows_model)
+**原生文档**：[torch.ao.ns._numeric_suite_fx.print_comparisons_n_shadows_model](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.print_comparisons_n_shadows_model)
 
 **产品支持情况**：
 
@@ -3329,11 +3329,11 @@
 
 </div>
 
-### torch.ao.ns.fx.utils.compute\_sqnr
+### torch.ao.ns.fx.utils.compute_sqnr
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ao.ns.fx.utils.compute\_sqnr](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns.fx.utils.compute_sqnr)
+**原生文档**：[torch.ao.ns.fx.utils.compute_sqnr](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns.fx.utils.compute_sqnr)
 
 **产品支持情况**：
 

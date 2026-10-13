@@ -82,11 +82,11 @@
 
 </div>
 
-### torch.library.fallthrough\_kernel
+### torch.library.fallthrough_kernel
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.library.fallthrough\_kernel](https://pytorch.org/docs/2.13/library.html#torch.library.fallthrough_kernel)
+**原生文档**：[torch.library.fallthrough_kernel](https://pytorch.org/docs/2.13/library.html#torch.library.fallthrough_kernel)
 
 **产品支持情况**：
 

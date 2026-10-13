@@ -26,11 +26,11 @@
 
 </div>
 
-### torch.onnx.is\_onnxrt\_backend\_supported
+### torch.onnx.is_onnxrt_backend_supported
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.is\_onnxrt\_backend\_supported](https://pytorch.org/docs/2.7/onnx_dynamo_onnxruntime_backend.html#torch.onnx.is_onnxrt_backend_supported)
+**原生文档**：[torch.onnx.is_onnxrt_backend_supported](https://pytorch.org/docs/2.7/onnx_dynamo_onnxruntime_backend.html#torch.onnx.is_onnxrt_backend_supported)
 
 **产品支持情况**：
 
@@ -46,11 +46,11 @@
 
 </div>
 
-### torch.onnx.verification.find\_mismatch
+### torch.onnx.verification.find_mismatch
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.verification.find\_mismatch](https://pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.find_mismatch)
+**原生文档**：[torch.onnx.verification.find_mismatch](https://pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.find_mismatch)
 
 **产品支持情况**：
 
@@ -86,11 +86,11 @@
 
 </div>
 
-### torch.onnx.verification.verify\_aten\_graph
+### torch.onnx.verification.verify_aten_graph
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.verification.verify\_aten\_graph](https://pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.verify_aten_graph)
+**原生文档**：[torch.onnx.verification.verify_aten_graph](https://pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.verify_aten_graph)
 
 **产品支持情况**：
 
@@ -148,11 +148,11 @@
 
 ## TorchDynamo-based ONNX Exporter
 
-### torch.onnx.dynamo\_export
+### torch.onnx.dynamo_export
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.dynamo\_export](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.dynamo_export)
+**原生文档**：[torch.onnx.dynamo_export](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.dynamo_export)
 
 **产品支持情况**：
 
@@ -188,11 +188,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id24 -->
 
-> <font size="3">compute\_values()</font>
+> <font size="3">compute_values()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.ONNXProgram.compute\_values](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.compute_values)
+**原生文档**：[torch.onnx.ONNXProgram.compute_values](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.compute_values)
 
 **产品支持情况**：
 
@@ -208,11 +208,11 @@
 
 </div>
 
-> <font size="3">model\_proto()</font>
+> <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.ONNXProgram.model\_proto](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.model_proto)
+**原生文档**：[torch.onnx.ONNXProgram.model_proto](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.model_proto)
 
 **产品支持情况**：
 
@@ -248,11 +248,11 @@
 
 </div>
 
-> <font size="3">initialize\_inference\_session()</font>
+> <font size="3">initialize_inference_session()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.ONNXProgram.initialize\_inference\_session](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.initialize_inference_session)
+**原生文档**：[torch.onnx.ONNXProgram.initialize_inference_session](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.initialize_inference_session)
 
 **产品支持情况**：
 
@@ -310,11 +310,11 @@
 
 </div>
 
-### torch.onnx.enable\_fake\_mode
+### torch.onnx.enable_fake_mode
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.enable\_fake\_mode](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.enable_fake_mode)
+**原生文档**：[torch.onnx.enable_fake_mode](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.enable_fake_mode)
 
 **产品支持情况**：
 
@@ -368,11 +368,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id45 -->
 
-> <font size="3">get\_op\_functions()</font>
+> <font size="3">get_op_functions()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.OnnxRegistry.get\_op\_functions](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.get_op_functions)
+**原生文档**：[torch.onnx.OnnxRegistry.get_op_functions](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.get_op_functions)
 
 **产品支持情况**：
 
@@ -388,11 +388,11 @@
 
 </div>
 
-> <font size="3">is\_registered\_op()</font>
+> <font size="3">is_registered_op()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.OnnxRegistry.is\_registered\_op](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.is_registered_op)
+**原生文档**：[torch.onnx.OnnxRegistry.is_registered_op](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.is_registered_op)
 
 **产品支持情况**：
 
@@ -408,11 +408,11 @@
 
 </div>
 
-> <font size="3"><code><i>property</i></code> opset\_version</font>
+> <font size="3"><code><i>property</i></code> opset_version</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.OnnxRegistry.opset\_version](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.opset_version)
+**原生文档**：[torch.onnx.OnnxRegistry.opset_version](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.opset_version)
 
 **产品支持情况**：
 
@@ -428,11 +428,11 @@
 
 </div>
 
-> <font size="3">register\_op()</font>
+> <font size="3">register_op()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.OnnxRegistry.register\_op](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.register_op)
+**原生文档**：[torch.onnx.OnnxRegistry.register_op](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.OnnxRegistry.register_op)
 
 **产品支持情况**：
 
@@ -492,11 +492,11 @@
 
 </div>
 
-### torch.onnx.register\_custom\_op\_symbolic
+### torch.onnx.register_custom_op_symbolic
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.register\_custom\_op\_symbolic](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.register_custom_op_symbolic)
+**原生文档**：[torch.onnx.register_custom_op_symbolic](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.register_custom_op_symbolic)
 
 **产品支持情况**：
 
@@ -512,11 +512,11 @@
 
 </div>
 
-### torch.onnx.unregister\_custom\_op\_symbolic
+### torch.onnx.unregister_custom_op_symbolic
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.unregister\_custom\_op\_symbolic](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.unregister_custom_op_symbolic)
+**原生文档**：[torch.onnx.unregister_custom_op_symbolic](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.unregister_custom_op_symbolic)
 
 **产品支持情况**：
 
@@ -532,11 +532,11 @@
 
 </div>
 
-### torch.onnx.select\_model\_mode\_for\_export
+### torch.onnx.select_model_mode_for_export
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.select\_model\_mode\_for\_export](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.select_model_mode_for_export)
+**原生文档**：[torch.onnx.select_model_mode_for_export](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.select_model_mode_for_export)
 
 **产品支持情况**：
 
@@ -552,11 +552,11 @@
 
 </div>
 
-### torch.onnx.is\_in\_onnx\_export
+### torch.onnx.is_in_onnx_export
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.is\_in\_onnx\_export](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.is_in_onnx_export)
+**原生文档**：[torch.onnx.is_in_onnx_export](https://pytorch.org/docs/2.7/onnx_torchscript.html#torch.onnx.is_in_onnx_export)
 
 **产品支持情况**：
 
@@ -610,11 +610,11 @@
 
 </div>
 
-> <font size="3">from\_dtype()</font>
+> <font size="3">from_dtype()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.JitScalarType.from\_dtype](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.from_dtype)
+**原生文档**：[torch.onnx.JitScalarType.from_dtype](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.from_dtype)
 
 **产品支持情况**：
 
@@ -632,11 +632,11 @@
 
 </div>
 
-> <font size="3">from\_value()</font>
+> <font size="3">from_value()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.JitScalarType.from\_value](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.from_value)
+**原生文档**：[torch.onnx.JitScalarType.from_value](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.from_value)
 
 **产品支持情况**：
 
@@ -654,11 +654,11 @@
 
 </div>
 
-> <font size="3">onnx\_compatible()</font>
+> <font size="3">onnx_compatible()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.JitScalarType.onnx\_compatible](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.onnx_compatible)
+**原生文档**：[torch.onnx.JitScalarType.onnx_compatible](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.onnx_compatible)
 
 **产品支持情况**：
 
@@ -674,11 +674,11 @@
 
 </div>
 
-> <font size="3">onnx\_type()</font>
+> <font size="3">onnx_type()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.JitScalarType.onnx\_type](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.onnx_type)
+**原生文档**：[torch.onnx.JitScalarType.onnx_type](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.onnx_type)
 
 **产品支持情况**：
 
@@ -694,11 +694,11 @@
 
 </div>
 
-> <font size="3">scalar\_name()</font>
+> <font size="3">scalar_name()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.JitScalarType.scalar\_name](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.scalar_name)
+**原生文档**：[torch.onnx.JitScalarType.scalar_name](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.scalar_name)
 
 **产品支持情况**：
 
@@ -714,11 +714,11 @@
 
 </div>
 
-> <font size="3">torch\_name()</font>
+> <font size="3">torch_name()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.JitScalarType.torch\_name](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.torch_name)
+**原生文档**：[torch.onnx.JitScalarType.torch_name](https://pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.torch_name)
 
 **产品支持情况**：
 
@@ -740,11 +740,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">apply\_weights()</font>
+> <font size="3">apply_weights()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.ONNXProgram.apply\_weights](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.apply_weights)
+**原生文档**：[torch.onnx.ONNXProgram.apply_weights](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.apply_weights)
 
 **支持情况**：
 
@@ -762,11 +762,11 @@
 
 </div>
 
-### torch.onnx.verification.verify\_onnx\_program
+### torch.onnx.verification.verify_onnx_program
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.onnx.verification.verify\_onnx\_program](https://pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.verify_onnx_program)
+**原生文档**：[torch.onnx.verification.verify_onnx_program](https://pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.verify_onnx_program)
 
 **支持情况**：
 

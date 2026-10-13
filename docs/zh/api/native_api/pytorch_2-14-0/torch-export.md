@@ -113,11 +113,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.export.exported\_program.ModuleCallSignature
+### <code><i>class</i></code> torch.export.exported_program.ModuleCallSignature
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.export.exported\_program.ModuleCallSignature](https://pytorch.org/docs/2.14/user_guide/torch_compiler/export/api_reference.html#torch.export.exported_program.ModuleCallSignature)
+**原生文档**：[torch.export.exported_program.ModuleCallSignature](https://pytorch.org/docs/2.14/user_guide/torch_compiler/export/api_reference.html#torch.export.exported_program.ModuleCallSignature)
 
 **产品支持情况**：
 
@@ -133,11 +133,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.export.exported\_program.ModuleCallEntry
+### <code><i>class</i></code> torch.export.exported_program.ModuleCallEntry
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.export.exported\_program.ModuleCallEntry](https://pytorch.org/docs/2.14/user_guide/torch_compiler/export/api_reference.html#torch.export.exported_program.ModuleCallEntry)
+**原生文档**：[torch.export.exported_program.ModuleCallEntry](https://pytorch.org/docs/2.14/user_guide/torch_compiler/export/api_reference.html#torch.export.exported_program.ModuleCallEntry)
 
 **产品支持情况**：
 

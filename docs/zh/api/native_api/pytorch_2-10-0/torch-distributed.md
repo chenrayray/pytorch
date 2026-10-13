@@ -29,11 +29,11 @@
 
 ## Initialization
 
-### torch.distributed.is\_available
+### torch.distributed.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.is\_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_available)
+**原生文档**：[torch.distributed.is_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_available)
 
 **产品支持情况**：
 
@@ -49,11 +49,11 @@
 
 </div>
 
-### torch.distributed.is\_mpi\_available
+### torch.distributed.is_mpi_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.is\_mpi\_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_mpi_available)
+**原生文档**：[torch.distributed.is_mpi_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_mpi_available)
 
 **产品支持情况**：
 
@@ -69,11 +69,11 @@
 
 </div>
 
-### torch.distributed.is\_nccl\_available
+### torch.distributed.is_nccl_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.is\_nccl\_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_nccl_available)
+**原生文档**：[torch.distributed.is_nccl_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_nccl_available)
 
 **产品支持情况**：
 
@@ -111,11 +111,11 @@
 
 </div>
 
-### torch.distributed.is\_gloo\_available
+### torch.distributed.is_gloo_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.is\_gloo\_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_gloo_available)
+**原生文档**：[torch.distributed.is_gloo_available](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_gloo_available)
 
 **产品支持情况**：
 
@@ -131,11 +131,11 @@
 
 </div>
 
-### torch.distributed.distributed\_c10d.is\_ucc\_available
+### torch.distributed.distributed_c10d.is_ucc_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.distributed\_c10d.is\_ucc\_available](https://docs.pytorch.org/docs/2.10/distributed.html#torch.distributed.distributed_c10d.is_ucc_available)
+**原生文档**：[torch.distributed.distributed_c10d.is_ucc_available](https://docs.pytorch.org/docs/2.10/distributed.html#torch.distributed.distributed_c10d.is_ucc_available)
 
 **产品支持情况**：
 
@@ -151,11 +151,11 @@
 
 </div>
 
-### torch.distributed.is\_torchelastic\_launched
+### torch.distributed.is_torchelastic_launched
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.is\_torchelastic\_launched](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_torchelastic_launched)
+**原生文档**：[torch.distributed.is_torchelastic_launched](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_torchelastic_launched)
 
 **产品支持情况**：
 
@@ -171,11 +171,11 @@
 
 </div>
 
-### torch.distributed.init\_process\_group
+### torch.distributed.init_process_group
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.init\_process\_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.init_process_group)
+**原生文档**：[torch.distributed.init_process_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.init_process_group)
 
 **产品支持情况**：
 
@@ -189,15 +189,15 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
 
-**限制与说明**： 当`pg_options`参数传入类型为`torch_npu._C._distributed_c10d.ProcessGroupHCCL.Options()`时，可通过配置该变量的`hccl_config`属性控制HCCL通信域缓冲区大小。具体示例可参考[通过pg\_options配置HCCL通信域参数](../../../developer_notes/distributed/parameter_configuration/setting_HCCL_communicator_parameter.md)中的`hccl_buffer_size`配置说明。可通过配置变量`hccl_config`的`group_name`字段设置HCCL通信域的通信组自定义名称，取值为长度不超过32的字符串。
+**限制与说明**： 当`pg_options`参数传入类型为`torch_npu._C._distributed_c10d.ProcessGroupHCCL.Options()`时，可通过配置该变量的`hccl_config`属性控制HCCL通信域缓冲区大小。具体示例可参考[通过pg_options配置HCCL通信域参数](../../../developer_notes/distributed/parameter_configuration/setting_HCCL_communicator_parameter.md)中的`hccl_buffer_size`配置说明。可通过配置变量`hccl_config`的`group_name`字段设置HCCL通信域的通信组自定义名称，取值为长度不超过32的字符串。
 
 </div>
 
-### torch.distributed.is\_initialized
+### torch.distributed.is_initialized
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.is\_initialized](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_initialized)
+**原生文档**：[torch.distributed.is_initialized](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.is_initialized)
 
 **产品支持情况**：
 
@@ -215,11 +215,11 @@
 
 ## Post-Initialization
 
-### torch.distributed.get\_backend
+### torch.distributed.get_backend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.get\_backend](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_backend)
+**原生文档**：[torch.distributed.get_backend](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_backend)
 
 **产品支持情况**：
 
@@ -235,11 +235,11 @@
 
 </div>
 
-### torch.distributed.get\_rank
+### torch.distributed.get_rank
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.get\_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_rank)
+**原生文档**：[torch.distributed.get_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_rank)
 
 **产品支持情况**：
 
@@ -255,11 +255,11 @@
 
 </div>
 
-### torch.distributed.get\_world\_size
+### torch.distributed.get_world_size
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.get\_world\_size](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_world_size)
+**原生文档**：[torch.distributed.get_world_size](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_world_size)
 
 **产品支持情况**：
 
@@ -293,11 +293,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id36 -->
 
-> <font size="3">register\_backend()</font>
+> <font size="3">register_backend()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Backend.register\_backend](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Backend.register_backend)
+**原生文档**：[torch.distributed.Backend.register_backend](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Backend.register_backend)
 
 **产品支持情况**：
 
@@ -317,11 +317,11 @@
 
 ## Groups
 
-### torch.distributed.get\_group\_rank
+### torch.distributed.get_group_rank
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.get\_group\_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_group_rank)
+**原生文档**：[torch.distributed.get_group_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_group_rank)
 
 **产品支持情况**：
 
@@ -337,11 +337,11 @@
 
 </div>
 
-### torch.distributed.get\_global\_rank
+### torch.distributed.get_global_rank
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.get\_global\_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_global_rank)
+**原生文档**：[torch.distributed.get_global_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_global_rank)
 
 **产品支持情况**：
 
@@ -357,11 +357,11 @@
 
 </div>
 
-### torch.distributed.get\_process\_group\_ranks
+### torch.distributed.get_process_group_ranks
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.get\_process\_group\_ranks](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_process_group_ranks)
+**原生文档**：[torch.distributed.get_process_group_ranks](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.get_process_group_ranks)
 
 **产品支持情况**：
 
@@ -377,11 +377,11 @@
 
 </div>
 
-### torch.distributed.new\_group
+### torch.distributed.new_group
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.new\_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.new_group)
+**原生文档**：[torch.distributed.new_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.new_group)
 
 **产品支持情况**：
 
@@ -395,17 +395,17 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id51 -->
 
-**限制与说明**： 当`pg_options`参数传入类型为`torch_npu._C._distributed_c10d.ProcessGroupHCCL.Options()`时，可通过配置该变量的`hccl_config`属性控制HCCL通信域缓冲区大小。具体示例可参考[通过pg\_options配置HCCL通信域参数](../../../developer_notes/distributed/parameter_configuration/setting_HCCL_communicator_parameter.md)中的`hccl_buffer_size`配置说明。可通过配置变量`hccl_config`的`group_name`字段设置HCCL通信域的通信组自定义名称，取值为长度不超过32的字符串。
+**限制与说明**： 当`pg_options`参数传入类型为`torch_npu._C._distributed_c10d.ProcessGroupHCCL.Options()`时，可通过配置该变量的`hccl_config`属性控制HCCL通信域缓冲区大小。具体示例可参考[通过pg_options配置HCCL通信域参数](../../../developer_notes/distributed/parameter_configuration/setting_HCCL_communicator_parameter.md)中的`hccl_buffer_size`配置说明。可通过配置变量`hccl_config`的`group_name`字段设置HCCL通信域的通信组自定义名称，取值为长度不超过32的字符串。
 
 </div>
 
 ## DeviceMesh
 
-### <code><i>class</i></code> torch.distributed.device\_mesh.DeviceMesh
+### <code><i>class</i></code> torch.distributed.device_mesh.DeviceMesh
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.device\_mesh.DeviceMesh](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh)
+**原生文档**：[torch.distributed.device_mesh.DeviceMesh](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh)
 
 **产品支持情况**：
 
@@ -419,11 +419,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id54 -->
 
-> <font size="3">from\_group()</font>
+> <font size="3">from_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.device\_mesh.DeviceMesh.from\_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.from_group)
+**原生文档**：[torch.distributed.device_mesh.DeviceMesh.from_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.from_group)
 
 **产品支持情况**：
 
@@ -439,11 +439,11 @@
 
 </div>
 
-> <font size="3">get\_all\_groups()</font>
+> <font size="3">get_all_groups()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.device\_mesh.DeviceMesh.get\_all\_groups](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_all_groups)
+**原生文档**：[torch.distributed.device_mesh.DeviceMesh.get_all_groups](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_all_groups)
 
 **产品支持情况**：
 
@@ -459,11 +459,11 @@
 
 </div>
 
-> <font size="3">get\_coordinate()</font>
+> <font size="3">get_coordinate()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.device\_mesh.DeviceMesh.get\_coordinate](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_coordinate)
+**原生文档**：[torch.distributed.device_mesh.DeviceMesh.get_coordinate](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_coordinate)
 
 **产品支持情况**：
 
@@ -479,11 +479,11 @@
 
 </div>
 
-> <font size="3">get\_group()</font>
+> <font size="3">get_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.device\_mesh.DeviceMesh.get\_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_group)
+**原生文档**：[torch.distributed.device_mesh.DeviceMesh.get_group](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_group)
 
 **产品支持情况**：
 
@@ -499,11 +499,11 @@
 
 </div>
 
-> <font size="3">get\_local\_rank()</font>
+> <font size="3">get_local_rank()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.device\_mesh.DeviceMesh.get\_local\_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_local_rank)
+**原生文档**：[torch.distributed.device_mesh.DeviceMesh.get_local_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_local_rank)
 
 **产品支持情况**：
 
@@ -519,11 +519,11 @@
 
 </div>
 
-> <font size="3">get\_rank()</font>
+> <font size="3">get_rank()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.device\_mesh.DeviceMesh.get\_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_rank)
+**原生文档**：[torch.distributed.device_mesh.DeviceMesh.get_rank](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.device_mesh.DeviceMesh.get_rank)
 
 **产品支持情况**：
 
@@ -543,11 +543,11 @@
 
 ## Point-to-point communication
 
-### torch.distributed.batch\_isend\_irecv
+### torch.distributed.batch_isend_irecv
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.batch\_isend\_irecv](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.batch_isend_irecv)
+**原生文档**：[torch.distributed.batch_isend_irecv](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.batch_isend_irecv)
 
 **产品支持情况**：
 
@@ -677,11 +677,11 @@
 
 ## Collective functions
 
-### torch.distributed.all\_gather\_into\_tensor
+### torch.distributed.all_gather_into_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.all\_gather\_into\_tensor](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather_into_tensor)
+**原生文档**：[torch.distributed.all_gather_into_tensor](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather_into_tensor)
 
 **产品支持情况**：
 
@@ -702,11 +702,11 @@
 
 </div>
 
-### torch.distributed.reduce\_scatter
+### torch.distributed.reduce_scatter
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.reduce\_scatter](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.reduce_scatter)
+**原生文档**：[torch.distributed.reduce_scatter](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.reduce_scatter)
 
 **产品支持情况**：
 
@@ -724,11 +724,11 @@
 
 </div>
 
-### torch.distributed.reduce\_scatter\_tensor
+### torch.distributed.reduce_scatter_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.reduce\_scatter\_tensor](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.reduce_scatter_tensor)
+**原生文档**：[torch.distributed.reduce_scatter_tensor](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.reduce_scatter_tensor)
 
 **产品支持情况**：
 
@@ -753,11 +753,11 @@
 
 </div>
 
-### torch.distributed.all\_to\_all\_single
+### torch.distributed.all_to_all_single
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.all\_to\_all\_single](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_to_all_single)
+**原生文档**：[torch.distributed.all_to_all_single](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_to_all_single)
 
 **产品支持情况**：
 
@@ -775,11 +775,11 @@
 
 </div>
 
-### torch.distributed.all\_to\_all
+### torch.distributed.all_to_all
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.all\_to\_all](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_to_all)
+**原生文档**：[torch.distributed.all_to_all](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_to_all)
 
 **产品支持情况**：
 
@@ -805,11 +805,11 @@
 
 </div>
 
-### torch.distributed.reduce\_op
+### torch.distributed.reduce_op
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.reduce\_op](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.reduce_op)
+**原生文档**：[torch.distributed.reduce_op](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.reduce_op)
 
 **产品支持情况**：
 
@@ -849,11 +849,11 @@
 
 </div>
 
-### torch.distributed.broadcast\_object\_list
+### torch.distributed.broadcast_object_list
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.broadcast\_object\_list](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.broadcast_object_list)
+**原生文档**：[torch.distributed.broadcast_object_list](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.broadcast_object_list)
 
 **产品支持情况**：
 
@@ -891,11 +891,11 @@
 
 </div>
 
-### torch.distributed.all\_gather
+### torch.distributed.all_gather
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.all\_gather](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather)
+**原生文档**：[torch.distributed.all_gather](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather)
 
 **产品支持情况**：
 
@@ -913,11 +913,11 @@
 
 </div>
 
-### torch.distributed.all\_gather\_object
+### torch.distributed.all_gather_object
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.all\_gather\_object](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather_object)
+**原生文档**：[torch.distributed.all_gather_object](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_gather_object)
 
 **产品支持情况**：
 
@@ -963,11 +963,11 @@
 
 </div>
 
-### torch.distributed.gather\_object
+### torch.distributed.gather_object
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.gather\_object](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.gather_object)
+**原生文档**：[torch.distributed.gather_object](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.gather_object)
 
 **产品支持情况**：
 
@@ -1015,11 +1015,11 @@
 
 </div>
 
-### torch.distributed.scatter\_object\_list
+### torch.distributed.scatter_object_list
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.scatter\_object\_list](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.scatter_object_list)
+**原生文档**：[torch.distributed.scatter_object_list](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.scatter_object_list)
 
 **产品支持情况**：
 
@@ -1059,11 +1059,11 @@
 
 </div>
 
-### torch.distributed.all\_reduce
+### torch.distributed.all_reduce
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.all\_reduce](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_reduce)
+**原生文档**：[torch.distributed.all_reduce](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.all_reduce)
 
 **产品支持情况**：
 
@@ -1101,11 +1101,11 @@
 
 </div>
 
-### torch.distributed.monitored\_barrier
+### torch.distributed.monitored_barrier
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.monitored\_barrier](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.monitored_barrier)
+**原生文档**：[torch.distributed.monitored_barrier](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.monitored_barrier)
 
 **产品支持情况**：
 
@@ -1161,11 +1161,11 @@
 
 </div>
 
-> <font size="3">underlying\_store()</font>
+> <font size="3">underlying_store()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.PrefixStore.underlying\_store](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.PrefixStore.underlying_store)
+**原生文档**：[torch.distributed.PrefixStore.underlying_store](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.PrefixStore.underlying_store)
 
 **产品支持情况**：
 
@@ -1281,11 +1281,11 @@
 
 </div>
 
-> <font size="3">compare\_set()</font>
+> <font size="3">compare_set()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Store.compare\_set](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.compare_set)
+**原生文档**：[torch.distributed.Store.compare_set](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.compare_set)
 
 **产品支持情况**：
 
@@ -1321,11 +1321,11 @@
 
 </div>
 
-> <font size="3">num\_keys()</font>
+> <font size="3">num_keys()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Store.num\_keys](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.num_keys)
+**原生文档**：[torch.distributed.Store.num_keys](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.num_keys)
 
 **产品支持情况**：
 
@@ -1341,11 +1341,11 @@
 
 </div>
 
-> <font size="3">delete\_key()</font>
+> <font size="3">delete_key()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Store.delete\_key](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.delete_key)
+**原生文档**：[torch.distributed.Store.delete_key](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.delete_key)
 
 **产品支持情况**：
 
@@ -1361,11 +1361,11 @@
 
 </div>
 
-> <font size="3">set\_timeout()</font>
+> <font size="3">set_timeout()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Store.set\_timeout](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.set_timeout)
+**原生文档**：[torch.distributed.Store.set_timeout](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.set_timeout)
 
 **产品支持情况**：
 
@@ -1421,11 +1421,11 @@
 
 </div>
 
-> <font size="3">has\_extended\_api()</font>
+> <font size="3">has_extended_api()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Store.has\_extended\_api](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.has_extended_api)
+**原生文档**：[torch.distributed.Store.has_extended_api](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.has_extended_api)
 
 **产品支持情况**：
 
@@ -1441,11 +1441,11 @@
 
 </div>
 
-> <font size="3">multi\_set()</font>
+> <font size="3">multi_set()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Store.multi\_set](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.multi_set)
+**原生文档**：[torch.distributed.Store.multi_set](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.multi_set)
 
 **产品支持情况**：
 
@@ -1461,11 +1461,11 @@
 
 </div>
 
-> <font size="3">multi\_get()</font>
+> <font size="3">multi_get()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.Store.multi\_get](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.multi_get)
+**原生文档**：[torch.distributed.Store.multi_get](https://pytorch.org/docs/2.10/distributed.html#torch.distributed.Store.multi_get)
 
 **产品支持情况**：
 

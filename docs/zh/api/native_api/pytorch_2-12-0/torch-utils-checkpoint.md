@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.utils.checkpoint.get\_device\_states
+### torch.utils.checkpoint.get_device_states
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.checkpoint.get\_device\_states](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.get_device_states)
+**原生文档**：[torch.utils.checkpoint.get_device_states](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.get_device_states)
 
 **产品支持情况**：
 
@@ -93,11 +93,11 @@
 
 </div>
 
-### torch.utils.checkpoint.create\_selective\_checkpoint\_contexts
+### torch.utils.checkpoint.create_selective_checkpoint_contexts
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.checkpoint.create\_selective\_checkpoint\_contexts](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.create_selective_checkpoint_contexts)
+**原生文档**：[torch.utils.checkpoint.create_selective_checkpoint_contexts](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.create_selective_checkpoint_contexts)
 
 **产品支持情况**：
 
@@ -113,11 +113,11 @@
 
 </div>
 
-### torch.utils.checkpoint.set\_checkpoint\_debug\_enabled
+### torch.utils.checkpoint.set_checkpoint_debug_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.checkpoint.set\_checkpoint\_debug\_enabled](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.set_checkpoint_debug_enabled)
+**原生文档**：[torch.utils.checkpoint.set_checkpoint_debug_enabled](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.set_checkpoint_debug_enabled)
 
 **产品支持情况**：
 
@@ -133,11 +133,11 @@
 
 </div>
 
-### torch.utils.checkpoint.checkpoint\_sequential
+### torch.utils.checkpoint.checkpoint_sequential
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.checkpoint.checkpoint\_sequential](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.checkpoint_sequential)
+**原生文档**：[torch.utils.checkpoint.checkpoint_sequential](https://pytorch.org/docs/2.12/checkpoint.html#torch.utils.checkpoint.checkpoint_sequential)
 
 **产品支持情况**：
 

@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.\_\_config\_\_.parallel\_info
+### torch.\_\_config\_\_.parallel_info
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.\_\_config\_\_.parallel\_info](https://pytorch.org/docs/2.14/config_mod.html#torch.__config__.parallel_info)
+**原生文档**：[torch.\_\_config\_\_.parallel_info](https://pytorch.org/docs/2.14/config_mod.html#torch.__config__.parallel_info)
 
 **产品支持情况**：
 

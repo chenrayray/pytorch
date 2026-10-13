@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.nn.init.calculate\_gain
+### torch.nn.init.calculate_gain
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.calculate\_gain](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.calculate_gain)
+**原生文档**：[torch.nn.init.calculate_gain](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.calculate_gain)
 
 **产品支持情况**：
 
@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.nn.init.uniform\_
+### torch.nn.init.uniform_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.uniform\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.uniform_)
+**原生文档**：[torch.nn.init.uniform_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.uniform_)
 
 **产品支持情况**：
 
@@ -55,11 +55,11 @@
 
 </div>
 
-### torch.nn.init.normal\_
+### torch.nn.init.normal_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.normal\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.normal_)
+**原生文档**：[torch.nn.init.normal_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.normal_)
 
 **产品支持情况**：
 
@@ -77,11 +77,11 @@
 
 </div>
 
-### torch.nn.init.constant\_
+### torch.nn.init.constant_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.constant\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.constant_)
+**原生文档**：[torch.nn.init.constant_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.constant_)
 
 **产品支持情况**：
 
@@ -99,11 +99,11 @@
 
 </div>
 
-### torch.nn.init.ones\_
+### torch.nn.init.ones_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.ones\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.ones_)
+**原生文档**：[torch.nn.init.ones_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.ones_)
 
 **产品支持情况**：
 
@@ -121,11 +121,11 @@
 
 </div>
 
-### torch.nn.init.zeros\_
+### torch.nn.init.zeros_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.zeros\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.zeros_)
+**原生文档**：[torch.nn.init.zeros_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.zeros_)
 
 **产品支持情况**：
 
@@ -143,11 +143,11 @@
 
 </div>
 
-### torch.nn.init.eye\_
+### torch.nn.init.eye_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.eye\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.eye_)
+**原生文档**：[torch.nn.init.eye_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.eye_)
 
 **产品支持情况**：
 
@@ -165,11 +165,11 @@
 
 </div>
 
-### torch.nn.init.dirac\_
+### torch.nn.init.dirac_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.dirac\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.dirac_)
+**原生文档**：[torch.nn.init.dirac_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.dirac_)
 
 **产品支持情况**：
 
@@ -187,11 +187,11 @@
 
 </div>
 
-### torch.nn.init.xavier\_uniform\_
+### torch.nn.init.xavier_uniform_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.xavier\_uniform\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.xavier_uniform_)
+**原生文档**：[torch.nn.init.xavier_uniform_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.xavier_uniform_)
 
 **产品支持情况**：
 
@@ -209,11 +209,11 @@
 
 </div>
 
-### torch.nn.init.xavier\_normal\_
+### torch.nn.init.xavier_normal_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.xavier\_normal\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.xavier_normal_)
+**原生文档**：[torch.nn.init.xavier_normal_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.xavier_normal_)
 
 **产品支持情况**：
 
@@ -231,11 +231,11 @@
 
 </div>
 
-### torch.nn.init.kaiming\_uniform\_
+### torch.nn.init.kaiming_uniform_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.kaiming\_uniform\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.kaiming_uniform_)
+**原生文档**：[torch.nn.init.kaiming_uniform_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.kaiming_uniform_)
 
 **产品支持情况**：
 
@@ -253,11 +253,11 @@
 
 </div>
 
-### torch.nn.init.kaiming\_normal\_
+### torch.nn.init.kaiming_normal_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.kaiming\_normal\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.kaiming_normal_)
+**原生文档**：[torch.nn.init.kaiming_normal_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.kaiming_normal_)
 
 **产品支持情况**：
 
@@ -275,11 +275,11 @@
 
 </div>
 
-### torch.nn.init.trunc\_normal\_
+### torch.nn.init.trunc_normal_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.trunc\_normal\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.trunc_normal_)
+**原生文档**：[torch.nn.init.trunc_normal_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.trunc_normal_)
 
 **产品支持情况**：
 
@@ -295,11 +295,11 @@
 
 </div>
 
-### torch.nn.init.orthogonal\_
+### torch.nn.init.orthogonal_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.orthogonal\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.orthogonal_)
+**原生文档**：[torch.nn.init.orthogonal_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.orthogonal_)
 
 **产品支持情况**：
 
@@ -317,11 +317,11 @@
 
 </div>
 
-### torch.nn.init.sparse\_
+### torch.nn.init.sparse_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.init.sparse\_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.sparse_)
+**原生文档**：[torch.nn.init.sparse_](https://pytorch.org/docs/2.10/nn.init.html#torch.nn.init.sparse_)
 
 **产品支持情况**：
 

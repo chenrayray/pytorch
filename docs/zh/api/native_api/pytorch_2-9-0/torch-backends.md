@@ -17,7 +17,7 @@
 - [torch.backends.mkl](#torchbackendsmkl)
 - [torch.backends.mkldnn](#torchbackendsmkldnn)
 - [torch.backends.openmp](#torchbackendsopenmp)
-- [torch.backends.opt\_einsum](#torchbackendsopt_einsum)
+- [torch.backends.opt_einsum](#torchbackendsopt_einsum)
 
 </div>
 
@@ -29,11 +29,11 @@
 
 ## torch.backends.cpu
 
-### torch.backends.cpu.get\_cpu\_capability
+### torch.backends.cpu.get_cpu_capability
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cpu.get\_cpu\_capability](https://pytorch.org/docs/2.9/backends.html#torch.backends.cpu.get_cpu_capability)
+**原生文档**：[torch.backends.cpu.get_cpu_capability](https://pytorch.org/docs/2.9/backends.html#torch.backends.cpu.get_cpu_capability)
 
 **产品支持情况**：
 
@@ -51,11 +51,11 @@
 
 ## torch.backends.cuda
 
-### torch.backends.cuda.is\_built
+### torch.backends.cuda.is_built
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.is\_built](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.is_built)
+**原生文档**：[torch.backends.cuda.is_built](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.is_built)
 
 **产品支持情况**：
 
@@ -71,11 +71,11 @@
 
 </div>
 
-### torch.backends.cuda.matmul.allow\_tf32
+### torch.backends.cuda.matmul.allow_tf32
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.matmul.allow\_tf32](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.matmul.allow_tf32)
+**原生文档**：[torch.backends.cuda.matmul.allow_tf32](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.matmul.allow_tf32)
 
 **产品支持情况**：
 
@@ -89,17 +89,17 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id9 -->
 
-**限制与说明**：`input`仅支持fp32；此API虽然可以在NPU上调用，但实际功能不生效，如需实现类似功能，可使用[torch\_npu.npu.matmul.allow\_hf32](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch_npu-npu-matmul-allow_hf32.md)。
+**限制与说明**：`input`仅支持fp32；此API虽然可以在NPU上调用，但实际功能不生效，如需实现类似功能，可使用[torch_npu.npu.matmul.allow_hf32](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch_npu-npu-matmul-allow_hf32.md)。
 
 </div>
 
-### torch.backends.cuda.cufft\_plan\_cache
+### torch.backends.cuda.cufft_plan_cache
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.cufft\_plan\_cache](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache)
+**原生文档**：[torch.backends.cuda.cufft_plan_cache](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache)
 
-**NPU 形式名称**：torch.npu.backends.fft\_plan\_cache
+**NPU 形式名称**：torch.npu.backends.fft_plan_cache
 
 **产品支持情况**：
 
@@ -115,13 +115,13 @@
 
 </div>
 
-### torch.backends.cuda.cufft\_plan\_cache.size
+### torch.backends.cuda.cufft_plan_cache.size
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.cufft\_plan\_cache.size](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache.size)
+**原生文档**：[torch.backends.cuda.cufft_plan_cache.size](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache.size)
 
-**NPU 形式名称**：torch.npu.backends.fft\_plan\_cache.size
+**NPU 形式名称**：torch.npu.backends.fft_plan_cache.size
 
 **产品支持情况**：
 
@@ -137,13 +137,13 @@
 
 </div>
 
-### torch.backends.cuda.cufft\_plan\_cache.max\_size
+### torch.backends.cuda.cufft_plan_cache.max_size
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.cufft\_plan\_cache.max\_size](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache.max_size)
+**原生文档**：[torch.backends.cuda.cufft_plan_cache.max_size](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache.max_size)
 
-**NPU 形式名称**：torch.npu.backends.fft\_plan\_cache.max\_size
+**NPU 形式名称**：torch.npu.backends.fft_plan_cache.max_size
 
 **产品支持情况**：
 
@@ -161,13 +161,13 @@
 
 </div>
 
-### torch.backends.cuda.cufft\_plan\_cache.clear
+### torch.backends.cuda.cufft_plan_cache.clear
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.cufft\_plan\_cache.clear](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache.clear)
+**原生文档**：[torch.backends.cuda.cufft_plan_cache.clear](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.cufft_plan_cache.clear)
 
-**NPU 形式名称**：torch.npu.backends.fft\_plan\_cache.clear
+**NPU 形式名称**：torch.npu.backends.fft_plan_cache.clear
 
 **产品支持情况**：
 
@@ -183,11 +183,11 @@
 
 </div>
 
-### torch.backends.cuda.preferred\_linalg\_library
+### torch.backends.cuda.preferred_linalg_library
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.preferred\_linalg\_library](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.preferred_linalg_library)
+**原生文档**：[torch.backends.cuda.preferred_linalg_library](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.preferred_linalg_library)
 
 **产品支持情况**：
 
@@ -203,11 +203,11 @@
 
 </div>
 
-### torch.backends.cuda.flash\_sdp\_enabled
+### torch.backends.cuda.flash_sdp_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.flash\_sdp\_enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.flash_sdp_enabled)
+**原生文档**：[torch.backends.cuda.flash_sdp_enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.flash_sdp_enabled)
 
 **产品支持情况**：
 
@@ -223,11 +223,11 @@
 
 </div>
 
-### torch.backends.cuda.enable\_mem\_efficient\_sdp
+### torch.backends.cuda.enable_mem_efficient_sdp
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.enable\_mem\_efficient\_sdp](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.enable_mem_efficient_sdp)
+**原生文档**：[torch.backends.cuda.enable_mem_efficient_sdp](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.enable_mem_efficient_sdp)
 
 **产品支持情况**：
 
@@ -243,11 +243,11 @@
 
 </div>
 
-### torch.backends.cuda.mem\_efficient\_sdp\_enabled
+### torch.backends.cuda.mem_efficient_sdp_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.mem\_efficient\_sdp\_enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.mem_efficient_sdp_enabled)
+**原生文档**：[torch.backends.cuda.mem_efficient_sdp_enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.mem_efficient_sdp_enabled)
 
 **产品支持情况**：
 
@@ -263,11 +263,11 @@
 
 </div>
 
-### torch.backends.cuda.enable\_flash\_sdp
+### torch.backends.cuda.enable_flash_sdp
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.enable\_flash\_sdp](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.enable_flash_sdp)
+**原生文档**：[torch.backends.cuda.enable_flash_sdp](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.enable_flash_sdp)
 
 **产品支持情况**：
 
@@ -283,11 +283,11 @@
 
 </div>
 
-### torch.backends.cuda.math\_sdp\_enabled
+### torch.backends.cuda.math_sdp_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.math\_sdp\_enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.math_sdp_enabled)
+**原生文档**：[torch.backends.cuda.math_sdp_enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.math_sdp_enabled)
 
 **产品支持情况**：
 
@@ -303,11 +303,11 @@
 
 </div>
 
-### torch.backends.cuda.enable\_math\_sdp
+### torch.backends.cuda.enable_math_sdp
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.enable\_math\_sdp](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.enable_math_sdp)
+**原生文档**：[torch.backends.cuda.enable_math_sdp](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.enable_math_sdp)
 
 **产品支持情况**：
 
@@ -323,11 +323,11 @@
 
 </div>
 
-### torch.backends.cuda.sdp\_kernel
+### torch.backends.cuda.sdp_kernel
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cuda.sdp\_kernel](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.sdp_kernel)
+**原生文档**：[torch.backends.cuda.sdp_kernel](https://pytorch.org/docs/2.9/backends.html#torch.backends.cuda.sdp_kernel)
 
 **产品支持情况**：
 
@@ -345,11 +345,11 @@
 
 ## torch.backends.cudnn
 
-### torch.backends.cudnn.is\_available
+### torch.backends.cudnn.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cudnn.is\_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.cudnn.is_available)
+**原生文档**：[torch.backends.cudnn.is_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.cudnn.is_available)
 
 **产品支持情况**：
 
@@ -389,11 +389,11 @@
 
 </div>
 
-### torch.backends.cudnn.allow\_tf32
+### torch.backends.cudnn.allow_tf32
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cudnn.allow\_tf32](https://pytorch.org/docs/2.9/backends.html#torch.backends.cudnn.allow_tf32)
+**原生文档**：[torch.backends.cudnn.allow_tf32](https://pytorch.org/docs/2.9/backends.html#torch.backends.cudnn.allow_tf32)
 
 **产品支持情况**：
 
@@ -453,11 +453,11 @@
 
 </div>
 
-### torch.backends.cudnn.benchmark\_limit
+### torch.backends.cudnn.benchmark_limit
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.cudnn.benchmark\_limit](https://pytorch.org/docs/2.9/backends.html#torch.backends.cudnn.benchmark_limit)
+**原生文档**：[torch.backends.cudnn.benchmark_limit](https://pytorch.org/docs/2.9/backends.html#torch.backends.cudnn.benchmark_limit)
 
 **产品支持情况**：
 
@@ -475,11 +475,11 @@
 
 ## torch.backends.mps
 
-### torch.backends.mps.is\_available
+### torch.backends.mps.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.mps.is\_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.mps.is_available)
+**原生文档**：[torch.backends.mps.is_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.mps.is_available)
 
 **产品支持情况**：
 
@@ -495,11 +495,11 @@
 
 </div>
 
-### torch.backends.mps.is\_built
+### torch.backends.mps.is_built
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.mps.is\_built](https://pytorch.org/docs/2.9/backends.html#torch.backends.mps.is_built)
+**原生文档**：[torch.backends.mps.is_built](https://pytorch.org/docs/2.9/backends.html#torch.backends.mps.is_built)
 
 **产品支持情况**：
 
@@ -517,11 +517,11 @@
 
 ## torch.backends.mkl
 
-### torch.backends.mkl.is\_available
+### torch.backends.mkl.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.mkl.is\_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.mkl.is_available)
+**原生文档**：[torch.backends.mkl.is_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.mkl.is_available)
 
 **产品支持情况**：
 
@@ -559,11 +559,11 @@
 
 ## torch.backends.mkldnn
 
-### torch.backends.mkldnn.is\_available
+### torch.backends.mkldnn.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.mkldnn.is\_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.mkldnn.is_available)
+**原生文档**：[torch.backends.mkldnn.is_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.mkldnn.is_available)
 
 **产品支持情况**：
 
@@ -604,11 +604,11 @@
 
 ## torch.backends.openmp
 
-### torch.backends.openmp.is\_available
+### torch.backends.openmp.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.openmp.is\_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.openmp.is_available)
+**原生文档**：[torch.backends.openmp.is_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.openmp.is_available)
 
 **产品支持情况**：
 
@@ -626,13 +626,13 @@
 
 </div>
 
-## torch.backends.opt\_einsum
+## torch.backends.opt_einsum
 
-### torch.backends.opt\_einsum.is\_available
+### torch.backends.opt_einsum.is_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.opt\_einsum.is\_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.is_available)
+**原生文档**：[torch.backends.opt_einsum.is_available](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.is_available)
 
 **产品支持情况**：
 
@@ -650,11 +650,11 @@
 
 </div>
 
-### torch.backends.opt\_einsum.get\_opt\_einsum
+### torch.backends.opt_einsum.get_opt_einsum
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.opt\_einsum.get\_opt\_einsum](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.get_opt_einsum)
+**原生文档**：[torch.backends.opt_einsum.get_opt_einsum](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.get_opt_einsum)
 
 **产品支持情况**：
 
@@ -672,11 +672,11 @@
 
 </div>
 
-### torch.backends.opt\_einsum.enabled
+### torch.backends.opt_einsum.enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.opt\_einsum.enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.enabled)
+**原生文档**：[torch.backends.opt_einsum.enabled](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.enabled)
 
 **产品支持情况**：
 
@@ -692,11 +692,11 @@
 
 </div>
 
-### torch.backends.opt\_einsum.strategy
+### torch.backends.opt_einsum.strategy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.backends.opt\_einsum.strategy](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.strategy)
+**原生文档**：[torch.backends.opt_einsum.strategy](https://pytorch.org/docs/2.9/backends.html#torch.backends.opt_einsum.strategy)
 
 **产品支持情况**：
 

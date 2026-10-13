@@ -29,7 +29,7 @@
 
 **原生文档**：[torch.cuda.amp.autocast](https://pytorch.org/docs/2.7/amp.html#torch.cuda.amp.autocast)
 
-**NPU 形式名称**：torch\_npu.npu.amp.autocast
+**NPU 形式名称**：torch_npu.npu.amp.autocast
 
 **产品支持情况**：
 
@@ -45,13 +45,13 @@
 
 </div>
 
-### torch.cuda.amp.custom\_bwd
+### torch.cuda.amp.custom_bwd
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cuda.amp.custom\_bwd](https://pytorch.org/docs/2.7/amp.html#torch.cuda.amp.custom_bwd)
+**原生文档**：[torch.cuda.amp.custom_bwd](https://pytorch.org/docs/2.7/amp.html#torch.cuda.amp.custom_bwd)
 
-**NPU 形式名称**：torch\_npu.npu.amp.custom\_bwd
+**NPU 形式名称**：torch_npu.npu.amp.custom_bwd
 
 **产品支持情况**：
 
@@ -111,13 +111,13 @@
 
 </div>
 
-### torch.cuda.amp.custom\_fwd
+### torch.cuda.amp.custom_fwd
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cuda.amp.custom\_fwd](https://pytorch.org/docs/2.7/amp.html#torch.cuda.amp.custom_fwd)
+**原生文档**：[torch.cuda.amp.custom_fwd](https://pytorch.org/docs/2.7/amp.html#torch.cuda.amp.custom_fwd)
 
-**NPU 形式名称**：torch\_npu.npu.amp.custom\_fwd
+**NPU 形式名称**：torch_npu.npu.amp.custom_fwd
 
 **产品支持情况**：
 
@@ -141,7 +141,7 @@
 
 **原生文档**：[torch.cuda.amp.GradScaler](https://pytorch.org/docs/2.7/amp.html#torch.cuda.amp.GradScaler)
 
-**NPU 形式名称**：torch\_npu.npu.amp.GradScaler
+**NPU 形式名称**：torch_npu.npu.amp.GradScaler
 
 **产品支持情况**：
 
