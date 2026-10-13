@@ -13,11 +13,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.utils.cpp_extension.CppExtension
+### <code><i>class</i></code> torch.utils.cpp\_extension.CppExtension
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.CppExtension](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.CppExtension)
+**原生文档**：[torch.utils.cpp\_extension.CppExtension](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.CppExtension)
 
 **产品支持情况**：
 
@@ -33,11 +33,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.utils.cpp_extension.CUDAExtension
+### <code><i>class</i></code> torch.utils.cpp\_extension.CUDAExtension
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.CUDAExtension](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.CUDAExtension)
+**原生文档**：[torch.utils.cpp\_extension.CUDAExtension](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.CUDAExtension)
 
 **产品支持情况**：
 
@@ -53,11 +53,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.utils.cpp_extension.BuildExtension
+### <code><i>class</i></code> torch.utils.cpp\_extension.BuildExtension
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.BuildExtension](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.BuildExtension)
+**原生文档**：[torch.utils.cpp\_extension.BuildExtension](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.BuildExtension)
 
 **产品支持情况**：
 
@@ -73,11 +73,11 @@
 
 </div>
 
-### torch.utils.cpp_extension.load
+### torch.utils.cpp\_extension.load
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.load](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.load)
+**原生文档**：[torch.utils.cpp\_extension.load](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.load)
 
 **产品支持情况**：
 
@@ -93,11 +93,11 @@
 
 </div>
 
-### torch.utils.cpp_extension.load_inline
+### torch.utils.cpp\_extension.load\_inline
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.load_inline](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.load_inline)
+**原生文档**：[torch.utils.cpp\_extension.load\_inline](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.load_inline)
 
 **产品支持情况**：
 
@@ -113,11 +113,11 @@
 
 </div>
 
-### torch.utils.cpp_extension.include_paths
+### torch.utils.cpp\_extension.include\_paths
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.include_paths](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.include_paths)
+**原生文档**：[torch.utils.cpp\_extension.include\_paths](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.include_paths)
 
 **产品支持情况**：
 
@@ -133,11 +133,11 @@
 
 </div>
 
-### torch.utils.cpp_extension.get_compiler_abi_compatibility_and_version
+### torch.utils.cpp\_extension.get\_compiler\_abi\_compatibility\_and\_version
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.get_compiler_abi_compatibility_and_version](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.get_compiler_abi_compatibility_and_version)
+**原生文档**：[torch.utils.cpp\_extension.get\_compiler\_abi\_compatibility\_and\_version](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.get_compiler_abi_compatibility_and_version)
 
 **产品支持情况**：
 
@@ -153,11 +153,11 @@
 
 </div>
 
-### torch.utils.cpp_extension.verify_ninja_availability
+### torch.utils.cpp\_extension.verify\_ninja\_availability
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.verify_ninja_availability](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.verify_ninja_availability)
+**原生文档**：[torch.utils.cpp\_extension.verify\_ninja\_availability](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.verify_ninja_availability)
 
 **产品支持情况**：
 
@@ -173,11 +173,11 @@
 
 </div>
 
-### torch.utils.cpp_extension.is_ninja_available
+### torch.utils.cpp\_extension.is\_ninja\_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.cpp_extension.is_ninja_available](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.is_ninja_available)
+**原生文档**：[torch.utils.cpp\_extension.is\_ninja\_available](https://pytorch.org/docs/2.11/cpp_extension.html#torch.utils.cpp_extension.is_ninja_available)
 
 **产品支持情况**：
 

@@ -32,11 +32,11 @@
 
 ## Tensors
 
-### torch.is_tensor
+### torch.is\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_tensor](https://pytorch.org/docs/2.14/generated/torch.is_tensor.html)
+**原生文档**：[torch.is\_tensor](https://pytorch.org/docs/2.14/generated/torch.is_tensor.html)
 
 **产品支持情况**：
 
@@ -52,11 +52,11 @@
 
 </div>
 
-### torch.is_storage
+### torch.is\_storage
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_storage](https://pytorch.org/docs/2.14/generated/torch.is_storage.html)
+**原生文档**：[torch.is\_storage](https://pytorch.org/docs/2.14/generated/torch.is_storage.html)
 
 **产品支持情况**：
 
@@ -72,11 +72,11 @@
 
 </div>
 
-### torch.is_complex
+### torch.is\_complex
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_complex](https://pytorch.org/docs/2.14/generated/torch.is_complex.html)
+**原生文档**：[torch.is\_complex](https://pytorch.org/docs/2.14/generated/torch.is_complex.html)
 
 **产品支持情况**：
 
@@ -94,11 +94,11 @@
 
 </div>
 
-### torch.is_conj
+### torch.is\_conj
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_conj](https://pytorch.org/docs/2.14/generated/torch.is_conj.html)
+**原生文档**：[torch.is\_conj](https://pytorch.org/docs/2.14/generated/torch.is_conj.html)
 
 **产品支持情况**：
 
@@ -114,11 +114,11 @@
 
 </div>
 
-### torch.is_floating_point
+### torch.is\_floating\_point
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_floating_point](https://pytorch.org/docs/2.14/generated/torch.is_floating_point.html)
+**原生文档**：[torch.is\_floating\_point](https://pytorch.org/docs/2.14/generated/torch.is_floating_point.html)
 
 **产品支持情况**：
 
@@ -134,11 +134,11 @@
 
 </div>
 
-### torch.is_nonzero
+### torch.is\_nonzero
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_nonzero](https://pytorch.org/docs/2.14/generated/torch.is_nonzero.html)
+**原生文档**：[torch.is\_nonzero](https://pytorch.org/docs/2.14/generated/torch.is_nonzero.html)
 
 **产品支持情况**：
 
@@ -154,11 +154,11 @@
 
 </div>
 
-### torch.set_default_dtype
+### torch.set\_default\_dtype
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_default_dtype](https://pytorch.org/docs/2.14/generated/torch.set_default_dtype.html)
+**原生文档**：[torch.set\_default\_dtype](https://pytorch.org/docs/2.14/generated/torch.set_default_dtype.html)
 
 **产品支持情况**：
 
@@ -174,11 +174,11 @@
 
 </div>
 
-### torch.get_default_dtype
+### torch.get\_default\_dtype
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.get_default_dtype](https://pytorch.org/docs/2.14/generated/torch.get_default_dtype.html)
+**原生文档**：[torch.get\_default\_dtype](https://pytorch.org/docs/2.14/generated/torch.get_default_dtype.html)
 
 **产品支持情况**：
 
@@ -194,11 +194,11 @@
 
 </div>
 
-### torch.set_default_device
+### torch.set\_default\_device
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_default_device](https://pytorch.org/docs/2.14/generated/torch.set_default_device.html)
+**原生文档**：[torch.set\_default\_device](https://pytorch.org/docs/2.14/generated/torch.set_default_device.html)
 
 **产品支持情况**：
 
@@ -214,11 +214,11 @@
 
 </div>
 
-### torch.set_default_tensor_type
+### torch.set\_default\_tensor\_type
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_default_tensor_type](https://pytorch.org/docs/2.14/generated/torch.set_default_tensor_type.html)
+**原生文档**：[torch.set\_default\_tensor\_type](https://pytorch.org/docs/2.14/generated/torch.set_default_tensor_type.html)
 
 **版本说明**：该接口已废弃，请分别使用`torch.set_default_dtype`和`torch.set_default_device`。
 
@@ -258,11 +258,11 @@
 
 </div>
 
-### torch.set_printoptions
+### torch.set\_printoptions
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_printoptions](https://pytorch.org/docs/2.14/generated/torch.set_printoptions.html)
+**原生文档**：[torch.set\_printoptions](https://pytorch.org/docs/2.14/generated/torch.set_printoptions.html)
 
 **产品支持情况**：
 
@@ -278,11 +278,11 @@
 
 </div>
 
-### torch.set_flush_denormal
+### torch.set\_flush\_denormal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_flush_denormal](https://pytorch.org/docs/2.14/generated/torch.set_flush_denormal.html)
+**原生文档**：[torch.set\_flush\_denormal](https://pytorch.org/docs/2.14/generated/torch.set_flush_denormal.html)
 
 **产品支持情况**：
 
@@ -318,11 +318,11 @@
 
 </div>
 
-### torch.sparse_coo_tensor
+### torch.sparse\_coo\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse_coo_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_coo_tensor.html)
+**原生文档**：[torch.sparse\_coo\_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_coo_tensor.html)
 
 **产品支持情况**：
 
@@ -344,11 +344,11 @@
 
 </div>
 
-### torch.sparse_csr_tensor
+### torch.sparse\_csr\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse_csr_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_csr_tensor.html)
+**原生文档**：[torch.sparse\_csr\_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_csr_tensor.html)
 
 **产品支持情况**：
 
@@ -364,11 +364,11 @@
 
 </div>
 
-### torch.sparse_csc_tensor
+### torch.sparse\_csc\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse_csc_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_csc_tensor.html)
+**原生文档**：[torch.sparse\_csc\_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_csc_tensor.html)
 
 **产品支持情况**：
 
@@ -384,11 +384,11 @@
 
 </div>
 
-### torch.sparse_bsr_tensor
+### torch.sparse\_bsr\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse_bsr_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_bsr_tensor.html)
+**原生文档**：[torch.sparse\_bsr\_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_bsr_tensor.html)
 
 **产品支持情况**：
 
@@ -404,11 +404,11 @@
 
 </div>
 
-### torch.sparse_bsc_tensor
+### torch.sparse\_bsc\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse_bsc_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_bsc_tensor.html)
+**原生文档**：[torch.sparse\_bsc\_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_bsc_tensor.html)
 
 **产品支持情况**：
 
@@ -446,11 +446,11 @@
 
 </div>
 
-### torch.as_tensor
+### torch.as\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.as_tensor](https://pytorch.org/docs/2.14/generated/torch.as_tensor.html)
+**原生文档**：[torch.as\_tensor](https://pytorch.org/docs/2.14/generated/torch.as_tensor.html)
 
 **产品支持情况**：
 
@@ -468,11 +468,11 @@
 
 </div>
 
-### torch.as_strided
+### torch.as\_strided
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.as_strided](https://pytorch.org/docs/2.14/generated/torch.as_strided.html)
+**原生文档**：[torch.as\_strided](https://pytorch.org/docs/2.14/generated/torch.as_strided.html)
 
 **产品支持情况**：
 
@@ -490,11 +490,11 @@
 
 </div>
 
-### torch.from_numpy
+### torch.from\_numpy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.from_numpy](https://pytorch.org/docs/2.14/generated/torch.from_numpy.html)
+**原生文档**：[torch.from\_numpy](https://pytorch.org/docs/2.14/generated/torch.from_numpy.html)
 
 **产品支持情况**：
 
@@ -512,11 +512,11 @@
 
 </div>
 
-### torch.from_dlpack
+### torch.from\_dlpack
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.from_dlpack](https://pytorch.org/docs/2.14/generated/torch.from_dlpack.html)
+**原生文档**：[torch.from\_dlpack](https://pytorch.org/docs/2.14/generated/torch.from_dlpack.html)
 
 **产品支持情况**：
 
@@ -574,11 +574,11 @@
 
 </div>
 
-### torch.zeros_like
+### torch.zeros\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.zeros_like](https://pytorch.org/docs/2.14/generated/torch.zeros_like.html)
+**原生文档**：[torch.zeros\_like](https://pytorch.org/docs/2.14/generated/torch.zeros_like.html)
 
 **产品支持情况**：
 
@@ -618,11 +618,11 @@
 
 </div>
 
-### torch.ones_like
+### torch.ones\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.ones_like](https://pytorch.org/docs/2.14/generated/torch.ones_like.html)
+**原生文档**：[torch.ones\_like](https://pytorch.org/docs/2.14/generated/torch.ones_like.html)
 
 **产品支持情况**：
 
@@ -753,11 +753,11 @@
 
 </div>
 
-### torch.empty_like
+### torch.empty\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.empty_like](https://pytorch.org/docs/2.14/generated/torch.empty_like.html)
+**原生文档**：[torch.empty\_like](https://pytorch.org/docs/2.14/generated/torch.empty_like.html)
 
 **产品支持情况**：
 
@@ -775,11 +775,11 @@
 
 </div>
 
-### torch.empty_strided
+### torch.empty\_strided
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.empty_strided](https://pytorch.org/docs/2.14/generated/torch.empty_strided.html)
+**原生文档**：[torch.empty\_strided](https://pytorch.org/docs/2.14/generated/torch.empty_strided.html)
 
 **产品支持情况**：
 
@@ -817,11 +817,11 @@
 
 </div>
 
-### torch.full_like
+### torch.full\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.full_like](https://pytorch.org/docs/2.14/generated/torch.full_like.html)
+**原生文档**：[torch.full\_like](https://pytorch.org/docs/2.14/generated/torch.full_like.html)
 
 **产品支持情况**：
 
@@ -839,11 +839,11 @@
 
 </div>
 
-### torch.quantize_per_tensor
+### torch.quantize\_per\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.quantize_per_tensor](https://pytorch.org/docs/2.14/generated/torch.quantize_per_tensor.html)
+**原生文档**：[torch.quantize\_per\_tensor](https://pytorch.org/docs/2.14/generated/torch.quantize_per_tensor.html)
 
 **产品支持情况**：
 
@@ -859,11 +859,11 @@
 
 </div>
 
-### torch.quantize_per_channel
+### torch.quantize\_per\_channel
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.quantize_per_channel](https://pytorch.org/docs/2.14/generated/torch.quantize_per_channel.html)
+**原生文档**：[torch.quantize\_per\_channel](https://pytorch.org/docs/2.14/generated/torch.quantize_per_channel.html)
 
 **产品支持情况**：
 
@@ -1234,11 +1234,11 @@
 
 </div>
 
-### torch.index_add
+### torch.index\_add
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.index_add](https://pytorch.org/docs/2.14/generated/torch.index_add.html)
+**原生文档**：[torch.index\_add](https://pytorch.org/docs/2.14/generated/torch.index_add.html)
 
 **产品支持情况**：
 
@@ -1256,11 +1256,11 @@
 
 </div>
 
-### torch.index_copy
+### torch.index\_copy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.index_copy](https://pytorch.org/docs/2.14/generated/torch.index_copy.html)
+**原生文档**：[torch.index\_copy](https://pytorch.org/docs/2.14/generated/torch.index_copy.html)
 
 **产品支持情况**：
 
@@ -1278,11 +1278,11 @@
 
 </div>
 
-### torch.index_reduce
+### torch.index\_reduce
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.index_reduce](https://pytorch.org/docs/2.14/generated/torch.index_reduce.html)
+**原生文档**：[torch.index\_reduce](https://pytorch.org/docs/2.14/generated/torch.index_reduce.html)
 
 **产品支持情况**：
 
@@ -1300,11 +1300,11 @@
 
 </div>
 
-### torch.index_select
+### torch.index\_select
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.index_select](https://pytorch.org/docs/2.14/generated/torch.index_select.html)
+**原生文档**：[torch.index\_select](https://pytorch.org/docs/2.14/generated/torch.index_select.html)
 
 **产品支持情况**：
 
@@ -1335,11 +1335,11 @@
 
 </div>
 
-### torch.masked_select
+### torch.masked\_select
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.masked_select](https://pytorch.org/docs/2.14/generated/torch.masked_select.html)
+**原生文档**：[torch.masked\_select](https://pytorch.org/docs/2.14/generated/torch.masked_select.html)
 
 **产品支持情况**：
 
@@ -1423,11 +1423,11 @@
 
 </div>
 
-### torch.narrow_copy
+### torch.narrow\_copy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.narrow_copy](https://pytorch.org/docs/2.14/generated/torch.narrow_copy.html)
+**原生文档**：[torch.narrow\_copy](https://pytorch.org/docs/2.14/generated/torch.narrow_copy.html)
 
 **产品支持情况**：
 
@@ -1514,11 +1514,11 @@
 
 </div>
 
-### torch.row_stack
+### torch.row\_stack
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.row_stack](https://pytorch.org/docs/2.14/generated/torch.row_stack.html)
+**原生文档**：[torch.row\_stack](https://pytorch.org/docs/2.14/generated/torch.row_stack.html)
 
 **产品支持情况**：
 
@@ -1573,11 +1573,11 @@
 
 </div>
 
-### torch.diagonal_scatter
+### torch.diagonal\_scatter
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.diagonal_scatter](https://pytorch.org/docs/2.14/generated/torch.diagonal_scatter.html)
+**原生文档**：[torch.diagonal\_scatter](https://pytorch.org/docs/2.14/generated/torch.diagonal_scatter.html)
 
 **产品支持情况**：
 
@@ -1595,11 +1595,11 @@
 
 </div>
 
-### torch.select_scatter
+### torch.select\_scatter
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.select_scatter](https://pytorch.org/docs/2.14/generated/torch.select_scatter.html)
+**原生文档**：[torch.select\_scatter](https://pytorch.org/docs/2.14/generated/torch.select_scatter.html)
 
 **产品支持情况**：
 
@@ -1617,11 +1617,11 @@
 
 </div>
 
-### torch.slice_scatter
+### torch.slice\_scatter
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.slice_scatter](https://pytorch.org/docs/2.14/generated/torch.slice_scatter.html)
+**原生文档**：[torch.slice\_scatter](https://pytorch.org/docs/2.14/generated/torch.slice_scatter.html)
 
 **产品支持情况**：
 
@@ -1639,11 +1639,11 @@
 
 </div>
 
-### torch.scatter_reduce
+### torch.scatter\_reduce
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.scatter_reduce](https://pytorch.org/docs/2.14/generated/torch.scatter_reduce.html)
+**原生文档**：[torch.scatter\_reduce](https://pytorch.org/docs/2.14/generated/torch.scatter_reduce.html)
 
 **产品支持情况**：
 
@@ -1813,11 +1813,11 @@
 
 </div>
 
-### torch.take_along_dim
+### torch.take\_along\_dim
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.take_along_dim](https://pytorch.org/docs/2.14/generated/torch.take_along_dim.html)
+**原生文档**：[torch.take\_along\_dim](https://pytorch.org/docs/2.14/generated/torch.take_along_dim.html)
 
 **产品支持情况**：
 
@@ -1835,11 +1835,11 @@
 
 </div>
 
-### torch.tensor_split
+### torch.tensor\_split
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.tensor_split](https://pytorch.org/docs/2.14/generated/torch.tensor_split.html)
+**原生文档**：[torch.tensor\_split](https://pytorch.org/docs/2.14/generated/torch.tensor_split.html)
 
 **产品支持情况**：
 
@@ -2038,11 +2038,11 @@
 
 </div>
 
-> <font size="3">get_state()</font>
+> <font size="3">get\_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Generator.get_state](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.get_state)
+**原生文档**：[torch.Generator.get\_state](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.get_state)
 
 **产品支持情况**：
 
@@ -2058,11 +2058,11 @@
 
 </div>
 
-> <font size="3">initial_seed()</font>
+> <font size="3">initial\_seed()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Generator.initial_seed](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.initial_seed)
+**原生文档**：[torch.Generator.initial\_seed](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.initial_seed)
 
 **产品支持情况**：
 
@@ -2078,11 +2078,11 @@
 
 </div>
 
-> <font size="3">manual_seed()</font>
+> <font size="3">manual\_seed()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Generator.manual_seed](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.manual_seed)
+**原生文档**：[torch.Generator.manual\_seed](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.manual_seed)
 
 **产品支持情况**：
 
@@ -2118,11 +2118,11 @@
 
 </div>
 
-> <font size="3">set_state()</font>
+> <font size="3">set\_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Generator.set_state](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.set_state)
+**原生文档**：[torch.Generator.set\_state](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.set_state)
 
 **产品支持情况**：
 
@@ -2138,11 +2138,11 @@
 
 </div>
 
-> <font size="3">clone_state()</font>
+> <font size="3">clone\_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.Generator.clone_state](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.clone_state)
+**原生文档**：[torch.Generator.clone\_state](https://pytorch.org/docs/2.14/generated/torch.Generator.html#torch.Generator.clone_state)
 
 **产品支持情况**：
 
@@ -2162,11 +2162,11 @@
 
 ## Random sampling
 
-### torch.default_generator
+### torch.default\_generator
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.torch.default_generator](https://pytorch.org/docs/2.14/torch.html#torch.torch.default_generator)
+**原生文档**：[torch.torch.default\_generator](https://pytorch.org/docs/2.14/torch.html#torch.torch.default_generator)
 
 **产品支持情况**：
 
@@ -2202,11 +2202,11 @@
 
 </div>
 
-### torch.rand_like
+### torch.rand\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.rand_like](https://pytorch.org/docs/2.14/generated/torch.rand_like.html)
+**原生文档**：[torch.rand\_like](https://pytorch.org/docs/2.14/generated/torch.rand_like.html)
 
 **产品支持情况**：
 
@@ -2247,11 +2247,11 @@
 
 </div>
 
-### torch.randint_like
+### torch.randint\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.randint_like](https://pytorch.org/docs/2.14/generated/torch.randint_like.html)
+**原生文档**：[torch.randint\_like](https://pytorch.org/docs/2.14/generated/torch.randint_like.html)
 
 **产品支持情况**：
 
@@ -2289,11 +2289,11 @@
 
 </div>
 
-### torch.randn_like
+### torch.randn\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.randn_like](https://pytorch.org/docs/2.14/generated/torch.randn_like.html)
+**原生文档**：[torch.randn\_like](https://pytorch.org/docs/2.14/generated/torch.randn_like.html)
 
 **产品支持情况**：
 
@@ -2351,11 +2351,11 @@
 
 </div>
 
-### torch.manual_seed
+### torch.manual\_seed
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.manual_seed](https://pytorch.org/docs/2.14/generated/torch.manual_seed.html)
+**原生文档**：[torch.manual\_seed](https://pytorch.org/docs/2.14/generated/torch.manual_seed.html)
 
 **产品支持情况**：
 
@@ -2371,11 +2371,11 @@
 
 </div>
 
-### torch.initial_seed
+### torch.initial\_seed
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.initial_seed](https://pytorch.org/docs/2.14/generated/torch.initial_seed.html)
+**原生文档**：[torch.initial\_seed](https://pytorch.org/docs/2.14/generated/torch.initial_seed.html)
 
 **产品支持情况**：
 
@@ -2391,11 +2391,11 @@
 
 </div>
 
-### torch.get_rng_state
+### torch.get\_rng\_state
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.get_rng_state](https://pytorch.org/docs/2.14/generated/torch.get_rng_state.html)
+**原生文档**：[torch.get\_rng\_state](https://pytorch.org/docs/2.14/generated/torch.get_rng_state.html)
 
 **产品支持情况**：
 
@@ -2411,11 +2411,11 @@
 
 </div>
 
-### torch.set_rng_state
+### torch.set\_rng\_state
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_rng_state](https://pytorch.org/docs/2.14/generated/torch.set_rng_state.html)
+**原生文档**：[torch.set\_rng\_state](https://pytorch.org/docs/2.14/generated/torch.set_rng_state.html)
 
 **产品支持情况**：
 
@@ -2587,11 +2587,11 @@
 
 </div>
 
-### torch.serialization.get_safe_globals
+### torch.serialization.get\_safe\_globals
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.serialization.get_safe_globals](https://pytorch.org/docs/2.14/notes/serialization.html#torch.serialization.get_safe_globals)
+**原生文档**：[torch.serialization.get\_safe\_globals](https://pytorch.org/docs/2.14/notes/serialization.html#torch.serialization.get_safe_globals)
 
 **产品支持情况**：
 
@@ -2607,11 +2607,11 @@
 
 </div>
 
-### torch.serialization.default_restore_location
+### torch.serialization.default\_restore\_location
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.serialization.default_restore_location](https://pytorch.org/docs/2.14/torch.html#torch.serialization.default_restore_location)
+**原生文档**：[torch.serialization.default\_restore\_location](https://pytorch.org/docs/2.14/torch.html#torch.serialization.default_restore_location)
 
 **产品支持情况**：
 
@@ -2627,11 +2627,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.serialization.safe_globals
+### <code><i>class</i></code> torch.serialization.safe\_globals
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.serialization.safe_globals](https://pytorch.org/docs/2.14/notes/serialization.html#torch.serialization.safe_globals)
+**原生文档**：[torch.serialization.safe\_globals](https://pytorch.org/docs/2.14/notes/serialization.html#torch.serialization.safe_globals)
 
 **支持情况**：
 
@@ -2649,11 +2649,11 @@
 
 ## Parallelism
 
-### torch.get_num_threads
+### torch.get\_num\_threads
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.get_num_threads](https://pytorch.org/docs/2.14/generated/torch.get_num_threads.html)
+**原生文档**：[torch.get\_num\_threads](https://pytorch.org/docs/2.14/generated/torch.get_num_threads.html)
 
 **产品支持情况**：
 
@@ -2669,11 +2669,11 @@
 
 </div>
 
-### torch.set_num_threads
+### torch.set\_num\_threads
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_num_threads](https://pytorch.org/docs/2.14/generated/torch.set_num_threads.html)
+**原生文档**：[torch.set\_num\_threads](https://pytorch.org/docs/2.14/generated/torch.set_num_threads.html)
 
 **产品支持情况**：
 
@@ -2689,11 +2689,11 @@
 
 </div>
 
-### torch.get_num_interop_threads
+### torch.get\_num\_interop\_threads
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.get_num_interop_threads](https://pytorch.org/docs/2.14/generated/torch.get_num_interop_threads.html)
+**原生文档**：[torch.get\_num\_interop\_threads](https://pytorch.org/docs/2.14/generated/torch.get_num_interop_threads.html)
 
 **产品支持情况**：
 
@@ -2709,11 +2709,11 @@
 
 </div>
 
-### torch.set_num_interop_threads
+### torch.set\_num\_interop\_threads
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_num_interop_threads](https://pytorch.org/docs/2.14/generated/torch.set_num_interop_threads.html)
+**原生文档**：[torch.set\_num\_interop\_threads](https://pytorch.org/docs/2.14/generated/torch.set_num_interop_threads.html)
 
 **产品支持情况**：
 
@@ -2731,11 +2731,11 @@
 
 ## Locally disabling gradient computation
 
-### torch.no_grad
+### torch.no\_grad
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.no_grad](https://pytorch.org/docs/2.14/generated/torch.no_grad.html)
+**原生文档**：[torch.no\_grad](https://pytorch.org/docs/2.14/generated/torch.no_grad.html)
 
 **产品支持情况**：
 
@@ -2751,11 +2751,11 @@
 
 </div>
 
-### torch.enable_grad
+### torch.enable\_grad
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.enable_grad](https://pytorch.org/docs/2.14/generated/torch.enable_grad.html)
+**原生文档**：[torch.enable\_grad](https://pytorch.org/docs/2.14/generated/torch.enable_grad.html)
 
 **产品支持情况**：
 
@@ -2771,11 +2771,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.autograd.grad_mode.set_grad_enabled
+### <code><i>class</i></code> torch.autograd.grad\_mode.set\_grad\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.grad_mode.set_grad_enabled](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.set_grad_enabled.html)
+**原生文档**：[torch.autograd.grad\_mode.set\_grad\_enabled](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.set_grad_enabled.html)
 
 **产品支持情况**：
 
@@ -2793,7 +2793,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.grad_mode.set_grad_enabled.clone](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.set_grad_enabled.html#torch.autograd.grad_mode.set_grad_enabled.clone)
+**原生文档**：[torch.autograd.grad\_mode.set\_grad\_enabled.clone](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.set_grad_enabled.html#torch.autograd.grad_mode.set_grad_enabled.clone)
 
 **产品支持情况**：
 
@@ -2811,11 +2811,11 @@
 
 </div>
 
-### torch.is_autocast_cpu_enabled
+### torch.is\_autocast\_cpu\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_autocast_cpu_enabled](https://pytorch.org/docs/2.14/generated/torch.is_autocast_cpu_enabled.html)
+**原生文档**：[torch.is\_autocast\_cpu\_enabled](https://pytorch.org/docs/2.14/generated/torch.is_autocast_cpu_enabled.html)
 
 **产品支持情况**：
 
@@ -2831,11 +2831,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.is_grad_enabled
+### <code><i>class</i></code> torch.is\_grad\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_grad_enabled](https://pytorch.org/docs/2.14/generated/torch.is_grad_enabled.html)
+**原生文档**：[torch.is\_grad\_enabled](https://pytorch.org/docs/2.14/generated/torch.is_grad_enabled.html)
 
 **产品支持情况**：
 
@@ -2851,11 +2851,11 @@
 
 </div>
 
-### torch.autograd.grad_mode.inference_mode
+### torch.autograd.grad\_mode.inference\_mode
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.grad_mode.inference_mode](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.inference_mode.html)
+**原生文档**：[torch.autograd.grad\_mode.inference\_mode](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.inference_mode.html)
 
 **产品支持情况**：
 
@@ -2873,7 +2873,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.grad_mode.inference_mode.clone](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.inference_mode.html#torch.autograd.grad_mode.inference_mode.clone)
+**原生文档**：[torch.autograd.grad\_mode.inference\_mode.clone](https://pytorch.org/docs/2.14/generated/torch.autograd.grad_mode.inference_mode.html#torch.autograd.grad_mode.inference_mode.clone)
 
 **产品支持情况**：
 
@@ -2891,11 +2891,11 @@
 
 </div>
 
-### torch.is_inference_mode_enabled
+### torch.is\_inference\_mode\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_inference_mode_enabled](https://pytorch.org/docs/2.14/generated/torch.is_inference_mode_enabled.html)
+**原生文档**：[torch.is\_inference\_mode\_enabled](https://pytorch.org/docs/2.14/generated/torch.is_inference_mode_enabled.html)
 
 **产品支持情况**：
 
@@ -3383,11 +3383,11 @@
 
 </div>
 
-### torch.bitwise_not
+### torch.bitwise\_not
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.bitwise_not](https://pytorch.org/docs/2.14/generated/torch.bitwise_not.html)
+**原生文档**：[torch.bitwise\_not](https://pytorch.org/docs/2.14/generated/torch.bitwise_not.html)
 
 **产品支持情况**：
 
@@ -3405,11 +3405,11 @@
 
 </div>
 
-### torch.bitwise_and
+### torch.bitwise\_and
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.bitwise_and](https://pytorch.org/docs/2.14/generated/torch.bitwise_and.html)
+**原生文档**：[torch.bitwise\_and](https://pytorch.org/docs/2.14/generated/torch.bitwise_and.html)
 
 **产品支持情况**：
 
@@ -3427,11 +3427,11 @@
 
 </div>
 
-### torch.bitwise_or
+### torch.bitwise\_or
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.bitwise_or](https://pytorch.org/docs/2.14/generated/torch.bitwise_or.html)
+**原生文档**：[torch.bitwise\_or](https://pytorch.org/docs/2.14/generated/torch.bitwise_or.html)
 
 **产品支持情况**：
 
@@ -3449,11 +3449,11 @@
 
 </div>
 
-### torch.bitwise_xor
+### torch.bitwise\_xor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.bitwise_xor](https://pytorch.org/docs/2.14/generated/torch.bitwise_xor.html)
+**原生文档**：[torch.bitwise\_xor](https://pytorch.org/docs/2.14/generated/torch.bitwise_xor.html)
 
 **产品支持情况**：
 
@@ -3471,11 +3471,11 @@
 
 </div>
 
-### torch.bitwise_right_shift
+### torch.bitwise\_right\_shift
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.bitwise_right_shift](https://pytorch.org/docs/2.14/generated/torch.bitwise_right_shift.html)
+**原生文档**：[torch.bitwise\_right\_shift](https://pytorch.org/docs/2.14/generated/torch.bitwise_right_shift.html)
 
 **产品支持情况**：
 
@@ -3497,11 +3497,11 @@
 
 </div>
 
-### torch.bitwise_left_shift
+### torch.bitwise\_left\_shift
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.bitwise_left_shift](https://pytorch.org/docs/2.14/generated/torch.bitwise_left_shift.html)
+**原生文档**：[torch.bitwise\_left\_shift](https://pytorch.org/docs/2.14/generated/torch.bitwise_left_shift.html)
 
 **产品支持情况**：
 
@@ -3878,11 +3878,11 @@
 
 </div>
 
-### torch.float_power
+### torch.float\_power
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.float_power](https://pytorch.org/docs/2.14/generated/torch.float_power.html)
+**原生文档**：[torch.float\_power](https://pytorch.org/docs/2.14/generated/torch.float_power.html)
 
 **产品支持情况**：
 
@@ -3922,11 +3922,11 @@
 
 </div>
 
-### torch.floor_divide
+### torch.floor\_divide
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.floor_divide](https://pytorch.org/docs/2.14/generated/torch.floor_divide.html)
+**原生文档**：[torch.floor\_divide](https://pytorch.org/docs/2.14/generated/torch.floor_divide.html)
 
 **产品支持情况**：
 
@@ -4168,11 +4168,11 @@
 
 </div>
 
-### torch.logical_and
+### torch.logical\_and
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.logical_and](https://pytorch.org/docs/2.14/generated/torch.logical_and.html)
+**原生文档**：[torch.logical\_and](https://pytorch.org/docs/2.14/generated/torch.logical_and.html)
 
 **产品支持情况**：
 
@@ -4190,11 +4190,11 @@
 
 </div>
 
-### torch.logical_not
+### torch.logical\_not
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.logical_not](https://pytorch.org/docs/2.14/generated/torch.logical_not.html)
+**原生文档**：[torch.logical\_not](https://pytorch.org/docs/2.14/generated/torch.logical_not.html)
 
 **产品支持情况**：
 
@@ -4212,11 +4212,11 @@
 
 </div>
 
-### torch.logical_or
+### torch.logical\_or
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.logical_or](https://pytorch.org/docs/2.14/generated/torch.logical_or.html)
+**原生文档**：[torch.logical\_or](https://pytorch.org/docs/2.14/generated/torch.logical_or.html)
 
 **产品支持情况**：
 
@@ -4234,11 +4234,11 @@
 
 </div>
 
-### torch.logical_xor
+### torch.logical\_xor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.logical_xor](https://pytorch.org/docs/2.14/generated/torch.logical_xor.html)
+**原生文档**：[torch.logical\_xor](https://pytorch.org/docs/2.14/generated/torch.logical_xor.html)
 
 **产品支持情况**：
 
@@ -4325,11 +4325,11 @@
 
 </div>
 
-### torch.nan_to_num
+### torch.nan\_to\_num
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nan_to_num](https://pytorch.org/docs/2.14/generated/torch.nan_to_num.html)
+**原生文档**：[torch.nan\_to\_num](https://pytorch.org/docs/2.14/generated/torch.nan_to_num.html)
 
 **产品支持情况**：
 
@@ -4793,11 +4793,11 @@
 
 </div>
 
-### torch.true_divide
+### torch.true\_divide
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.true_divide](https://pytorch.org/docs/2.14/generated/torch.true_divide.html)
+**原生文档**：[torch.true\_divide](https://pytorch.org/docs/2.14/generated/torch.true_divide.html)
 
 **产品支持情况**：
 
@@ -5283,11 +5283,11 @@
 
 </div>
 
-### torch.std_mean
+### torch.std\_mean
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.std_mean](https://pytorch.org/docs/2.14/generated/torch.std_mean.html)
+**原生文档**：[torch.std\_mean](https://pytorch.org/docs/2.14/generated/torch.std_mean.html)
 
 **产品支持情况**：
 
@@ -5354,11 +5354,11 @@
 
 </div>
 
-### torch.unique_consecutive
+### torch.unique\_consecutive
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.unique_consecutive](https://pytorch.org/docs/2.14/generated/torch.unique_consecutive.html)
+**原生文档**：[torch.unique\_consecutive](https://pytorch.org/docs/2.14/generated/torch.unique_consecutive.html)
 
 **产品支持情况**：
 
@@ -5396,11 +5396,11 @@
 
 </div>
 
-### torch.var_mean
+### torch.var\_mean
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.var_mean](https://pytorch.org/docs/2.14/generated/torch.var_mean.html)
+**原生文档**：[torch.var\_mean](https://pytorch.org/docs/2.14/generated/torch.var_mean.html)
 
 **产品支持情况**：
 
@@ -5416,11 +5416,11 @@
 
 </div>
 
-### torch.count_nonzero
+### torch.count\_nonzero
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.count_nonzero](https://pytorch.org/docs/2.14/generated/torch.count_nonzero.html)
+**原生文档**：[torch.count\_nonzero](https://pytorch.org/docs/2.14/generated/torch.count_nonzero.html)
 
 **产品支持情况**：
 
@@ -5554,11 +5554,11 @@
 
 </div>
 
-### torch.greater_equal
+### torch.greater\_equal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.greater_equal](https://pytorch.org/docs/2.14/generated/torch.greater_equal.html)
+**原生文档**：[torch.greater\_equal](https://pytorch.org/docs/2.14/generated/torch.greater_equal.html)
 
 **产品支持情况**：
 
@@ -5825,11 +5825,11 @@
 
 </div>
 
-### torch.less_equal
+### torch.less\_equal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.less_equal](https://pytorch.org/docs/2.14/generated/torch.less_equal.html)
+**原生文档**：[torch.less\_equal](https://pytorch.org/docs/2.14/generated/torch.less_equal.html)
 
 **产品支持情况**：
 
@@ -5957,11 +5957,11 @@
 
 </div>
 
-### torch.not_equal
+### torch.not\_equal
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.not_equal](https://pytorch.org/docs/2.14/generated/torch.not_equal.html)
+**原生文档**：[torch.not\_equal](https://pytorch.org/docs/2.14/generated/torch.not_equal.html)
 
 **产品支持情况**：
 
@@ -6081,11 +6081,11 @@
 
 </div>
 
-### torch.hann_window
+### torch.hann\_window
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.hann_window](https://pytorch.org/docs/2.14/generated/torch.hann_window.html)
+**原生文档**：[torch.hann\_window](https://pytorch.org/docs/2.14/generated/torch.hann_window.html)
 
 **产品支持情况**：
 
@@ -6106,11 +6106,11 @@
 
 </div>
 
-### torch.atleast_1d
+### torch.atleast\_1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.atleast_1d](https://pytorch.org/docs/2.14/generated/torch.atleast_1d.html)
+**原生文档**：[torch.atleast\_1d](https://pytorch.org/docs/2.14/generated/torch.atleast_1d.html)
 
 **产品支持情况**：
 
@@ -6128,11 +6128,11 @@
 
 </div>
 
-### torch.atleast_2d
+### torch.atleast\_2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.atleast_2d](https://pytorch.org/docs/2.14/generated/torch.atleast_2d.html)
+**原生文档**：[torch.atleast\_2d](https://pytorch.org/docs/2.14/generated/torch.atleast_2d.html)
 
 **产品支持情况**：
 
@@ -6150,11 +6150,11 @@
 
 </div>
 
-### torch.atleast_3d
+### torch.atleast\_3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.atleast_3d](https://pytorch.org/docs/2.14/generated/torch.atleast_3d.html)
+**原生文档**：[torch.atleast\_3d](https://pytorch.org/docs/2.14/generated/torch.atleast_3d.html)
 
 **产品支持情况**：
 
@@ -6197,11 +6197,11 @@
 
 </div>
 
-### torch.block_diag
+### torch.block\_diag
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.block_diag](https://pytorch.org/docs/2.14/generated/torch.block_diag.html)
+**原生文档**：[torch.block\_diag](https://pytorch.org/docs/2.14/generated/torch.block_diag.html)
 
 **产品支持情况**：
 
@@ -6219,11 +6219,11 @@
 
 </div>
 
-### torch.broadcast_tensors
+### torch.broadcast\_tensors
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.broadcast_tensors](https://pytorch.org/docs/2.14/generated/torch.broadcast_tensors.html)
+**原生文档**：[torch.broadcast\_tensors](https://pytorch.org/docs/2.14/generated/torch.broadcast_tensors.html)
 
 **产品支持情况**：
 
@@ -6241,11 +6241,11 @@
 
 </div>
 
-### torch.broadcast_to
+### torch.broadcast\_to
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.broadcast_to](https://pytorch.org/docs/2.14/generated/torch.broadcast_to.html)
+**原生文档**：[torch.broadcast\_to](https://pytorch.org/docs/2.14/generated/torch.broadcast_to.html)
 
 **产品支持情况**：
 
@@ -6263,11 +6263,11 @@
 
 </div>
 
-### torch.broadcast_shapes
+### torch.broadcast\_shapes
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.broadcast_shapes](https://pytorch.org/docs/2.14/generated/torch.broadcast_shapes.html)
+**原生文档**：[torch.broadcast\_shapes](https://pytorch.org/docs/2.14/generated/torch.broadcast_shapes.html)
 
 **产品支持情况**：
 
@@ -6304,7 +6304,7 @@
 **限制与说明**：
 
 - `x1`、`x2`仅支持bf16，fp16，fp32
-- 当`p=2.0`时，`compute_mode`仅支持"donot_use_mm_for_euclid_dist"模式，传入其他值时，会自动修改为此模式
+- 当`p=2.0`时，`compute_mode`仅支持"donot\_use\_mm\_for\_euclid\_dist"模式，传入其他值时，会自动修改为此模式
 
 <!-- npu="950,A3,910b" id854 -->
 - 针对<term>Ascend 950DT系列产品</term>，输入为fp16时，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
@@ -6521,11 +6521,11 @@
 
 </div>
 
-### torch.diag_embed
+### torch.diag\_embed
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.diag_embed](https://pytorch.org/docs/2.14/generated/torch.diag_embed.html)
+**原生文档**：[torch.diag\_embed](https://pytorch.org/docs/2.14/generated/torch.diag_embed.html)
 
 **产品支持情况**：
 
@@ -6788,11 +6788,11 @@
 
 </div>
 
-### torch.repeat_interleave
+### torch.repeat\_interleave
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.repeat_interleave](https://pytorch.org/docs/2.14/generated/torch.repeat_interleave.html)
+**原生文档**：[torch.repeat\_interleave](https://pytorch.org/docs/2.14/generated/torch.repeat_interleave.html)
 
 **产品支持情况**：
 
@@ -6901,11 +6901,11 @@
 
 </div>
 
-### torch.tril_indices
+### torch.tril\_indices
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.tril_indices](https://pytorch.org/docs/2.14/generated/torch.tril_indices.html)
+**原生文档**：[torch.tril\_indices](https://pytorch.org/docs/2.14/generated/torch.tril_indices.html)
 
 **产品支持情况**：
 
@@ -6943,11 +6943,11 @@
 
 </div>
 
-### torch.triu_indices
+### torch.triu\_indices
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.triu_indices](https://pytorch.org/docs/2.14/generated/torch.triu_indices.html)
+**原生文档**：[torch.triu\_indices](https://pytorch.org/docs/2.14/generated/torch.triu_indices.html)
 
 **产品支持情况**：
 
@@ -6983,11 +6983,11 @@
 
 </div>
 
-### torch.view_as_real
+### torch.view\_as\_real
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.view_as_real](https://pytorch.org/docs/2.14/generated/torch.view_as_real.html)
+**原生文档**：[torch.view\_as\_real](https://pytorch.org/docs/2.14/generated/torch.view_as_real.html)
 
 **产品支持情况**：
 
@@ -7005,11 +7005,11 @@
 
 </div>
 
-### torch.view_as_complex
+### torch.view\_as\_complex
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.view_as_complex](https://pytorch.org/docs/2.14/generated/torch.view_as_complex.html)
+**原生文档**：[torch.view\_as\_complex](https://pytorch.org/docs/2.14/generated/torch.view_as_complex.html)
 
 **产品支持情况**：
 
@@ -7027,11 +7027,11 @@
 
 </div>
 
-### torch.resolve_conj
+### torch.resolve\_conj
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.resolve_conj](https://pytorch.org/docs/2.14/generated/torch.resolve_conj.html)
+**原生文档**：[torch.resolve\_conj](https://pytorch.org/docs/2.14/generated/torch.resolve_conj.html)
 
 **产品支持情况**：
 
@@ -7049,11 +7049,11 @@
 
 </div>
 
-### torch.resolve_neg
+### torch.resolve\_neg
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.resolve_neg](https://pytorch.org/docs/2.14/generated/torch.resolve_neg.html)
+**原生文档**：[torch.resolve\_neg](https://pytorch.org/docs/2.14/generated/torch.resolve_neg.html)
 
 **产品支持情况**：
 
@@ -7342,11 +7342,11 @@
 
 </div>
 
-### torch.cumulative_trapezoid
+### torch.cumulative\_trapezoid
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cumulative_trapezoid](https://pytorch.org/docs/2.14/generated/torch.cumulative_trapezoid.html)
+**原生文档**：[torch.cumulative\_trapezoid](https://pytorch.org/docs/2.14/generated/torch.cumulative_trapezoid.html)
 
 **产品支持情况**：
 
@@ -7408,11 +7408,11 @@
 
 </div>
 
-### torch.cartesian_prod
+### torch.cartesian\_prod
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cartesian_prod](https://pytorch.org/docs/2.14/generated/torch.cartesian_prod.html)
+**原生文档**：[torch.cartesian\_prod](https://pytorch.org/docs/2.14/generated/torch.cartesian_prod.html)
 
 **产品支持情况**：
 
@@ -7452,11 +7452,11 @@
 
 </div>
 
-### torch._foreach_sqrt
+### torch.\_foreach\_sqrt
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch._foreach_sqrt](https://pytorch.org/docs/2.14/generated/torch._foreach_sqrt.html)
+**原生文档**：[torch.\_foreach\_sqrt](https://pytorch.org/docs/2.14/generated/torch._foreach_sqrt.html)
 
 **产品支持情况**：
 
@@ -7474,11 +7474,11 @@
 
 </div>
 
-### torch._foreach_asin
+### torch.\_foreach\_asin
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch._foreach_asin](https://pytorch.org/docs/2.14/generated/torch._foreach_asin.html)
+**原生文档**：[torch.\_foreach\_asin](https://pytorch.org/docs/2.14/generated/torch._foreach_asin.html)
 
 **产品支持情况**：
 
@@ -7496,11 +7496,11 @@
 
 </div>
 
-### torch._foreach_neg_
+### torch.\_foreach\_neg\_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch._foreach_neg_](https://pytorch.org/docs/2.14/generated/torch._foreach_neg_.html#torch._foreach_neg_)
+**原生文档**：[torch.\_foreach\_neg\_](https://pytorch.org/docs/2.14/generated/torch._foreach_neg_.html#torch._foreach_neg_)
 
 **产品支持情况**：
 
@@ -7542,11 +7542,11 @@
 
 ## Utilities
 
-### torch.compiled_with_cxx11_abi
+### torch.compiled\_with\_cxx11\_abi
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.compiled_with_cxx11_abi](https://pytorch.org/docs/2.14/generated/torch.compiled_with_cxx11_abi.html)
+**原生文档**：[torch.compiled\_with\_cxx11\_abi](https://pytorch.org/docs/2.14/generated/torch.compiled_with_cxx11_abi.html)
 
 **产品支持情况**：
 
@@ -7562,11 +7562,11 @@
 
 </div>
 
-### torch.result_type
+### torch.result\_type
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.result_type](https://pytorch.org/docs/2.14/generated/torch.result_type.html)
+**原生文档**：[torch.result\_type](https://pytorch.org/docs/2.14/generated/torch.result_type.html)
 
 **产品支持情况**：
 
@@ -7584,11 +7584,11 @@
 
 </div>
 
-### torch.can_cast
+### torch.can\_cast
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.can_cast](https://pytorch.org/docs/2.14/generated/torch.can_cast.html)
+**原生文档**：[torch.can\_cast](https://pytorch.org/docs/2.14/generated/torch.can_cast.html)
 
 **产品支持情况**：
 
@@ -7604,11 +7604,11 @@
 
 </div>
 
-### torch.promote_types
+### torch.promote\_types
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.promote_types](https://pytorch.org/docs/2.14/generated/torch.promote_types.html)
+**原生文档**：[torch.promote\_types](https://pytorch.org/docs/2.14/generated/torch.promote_types.html)
 
 **产品支持情况**：
 
@@ -7624,11 +7624,11 @@
 
 </div>
 
-### torch.use_deterministic_algorithms
+### torch.use\_deterministic\_algorithms
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.use_deterministic_algorithms](https://pytorch.org/docs/2.14/generated/torch.use_deterministic_algorithms.html)
+**原生文档**：[torch.use\_deterministic\_algorithms](https://pytorch.org/docs/2.14/generated/torch.use_deterministic_algorithms.html)
 
 **产品支持情况**：
 
@@ -7644,16 +7644,16 @@
 
 **限制与说明**：
 
-- 同时设置HCCL_DETERMINISTIC和`torch.use_deterministic_algorithms`时，若HCCL_DETERMINISTIC开启确定性则HCCL接口启用确定性，否则HCCL确定性由`torch.use_deterministic_algorithms`接口控制
+- 同时设置HCCL\_DETERMINISTIC和`torch.use_deterministic_algorithms`时，若HCCL\_DETERMINISTIC开启确定性则HCCL接口启用确定性，否则HCCL确定性由`torch.use_deterministic_algorithms`接口控制
 - 设置`torch.use_deterministic_algorithms`时，PyTorch默认会填充未初始化内存（`torch.utils.deterministic.fill_uninitialized_memory`默认值为True），而TorchNPU默认不填充。如需填充生效，需手动将`torch.utils.deterministic.fill_uninitialized_memory`设置为True
 
 </div>
 
-### torch.are_deterministic_algorithms_enabled
+### torch.are\_deterministic\_algorithms\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.are_deterministic_algorithms_enabled](https://pytorch.org/docs/2.14/generated/torch.are_deterministic_algorithms_enabled.html)
+**原生文档**：[torch.are\_deterministic\_algorithms\_enabled](https://pytorch.org/docs/2.14/generated/torch.are_deterministic_algorithms_enabled.html)
 
 **产品支持情况**：
 
@@ -7669,11 +7669,11 @@
 
 </div>
 
-### torch.is_deterministic_algorithms_warn_only_enabled
+### torch.is\_deterministic\_algorithms\_warn\_only\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_deterministic_algorithms_warn_only_enabled](https://pytorch.org/docs/2.14/generated/torch.is_deterministic_algorithms_warn_only_enabled.html)
+**原生文档**：[torch.is\_deterministic\_algorithms\_warn\_only\_enabled](https://pytorch.org/docs/2.14/generated/torch.is_deterministic_algorithms_warn_only_enabled.html)
 
 **产品支持情况**：
 
@@ -7689,11 +7689,11 @@
 
 </div>
 
-### torch.set_deterministic_debug_mode
+### torch.set\_deterministic\_debug\_mode
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_deterministic_debug_mode](https://pytorch.org/docs/2.14/generated/torch.set_deterministic_debug_mode.html)
+**原生文档**：[torch.set\_deterministic\_debug\_mode](https://pytorch.org/docs/2.14/generated/torch.set_deterministic_debug_mode.html)
 
 **产品支持情况**：
 
@@ -7709,11 +7709,11 @@
 
 </div>
 
-### torch.get_deterministic_debug_mode
+### torch.get\_deterministic\_debug\_mode
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.get_deterministic_debug_mode](https://pytorch.org/docs/2.14/generated/torch.get_deterministic_debug_mode.html)
+**原生文档**：[torch.get\_deterministic\_debug\_mode](https://pytorch.org/docs/2.14/generated/torch.get_deterministic_debug_mode.html)
 
 **产品支持情况**：
 
@@ -7729,11 +7729,11 @@
 
 </div>
 
-### torch.set_float32_matmul_precision
+### torch.set\_float32\_matmul\_precision
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_float32_matmul_precision](https://pytorch.org/docs/2.14/generated/torch.set_float32_matmul_precision.html)
+**原生文档**：[torch.set\_float32\_matmul\_precision](https://pytorch.org/docs/2.14/generated/torch.set_float32_matmul_precision.html)
 
 **产品支持情况**：
 
@@ -7751,11 +7751,11 @@
 
 </div>
 
-### torch.get_float32_matmul_precision
+### torch.get\_float32\_matmul\_precision
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.get_float32_matmul_precision](https://pytorch.org/docs/2.14/generated/torch.get_float32_matmul_precision.html)
+**原生文档**：[torch.get\_float32\_matmul\_precision](https://pytorch.org/docs/2.14/generated/torch.get_float32_matmul_precision.html)
 
 **产品支持情况**：
 
@@ -7771,11 +7771,11 @@
 
 </div>
 
-### torch.set_warn_always
+### torch.set\_warn\_always
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.set_warn_always](https://pytorch.org/docs/2.14/generated/torch.set_warn_always.html)
+**原生文档**：[torch.set\_warn\_always](https://pytorch.org/docs/2.14/generated/torch.set_warn_always.html)
 
 **产品支持情况**：
 
@@ -7791,11 +7791,11 @@
 
 </div>
 
-### torch.is_warn_always_enabled
+### torch.is\_warn\_always\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.is_warn_always_enabled](https://pytorch.org/docs/2.14/generated/torch.is_warn_always_enabled.html)
+**原生文档**：[torch.is\_warn\_always\_enabled](https://pytorch.org/docs/2.14/generated/torch.is_warn_always_enabled.html)
 
 **产品支持情况**：
 
@@ -7831,11 +7831,11 @@
 
 </div>
 
-### torch._assert
+### torch.\_assert
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch._assert](https://pytorch.org/docs/2.14/generated/torch._assert.html)
+**原生文档**：[torch.\_assert](https://pytorch.org/docs/2.14/generated/torch._assert.html)
 
 **产品支持情况**：
 
@@ -7919,11 +7919,11 @@
 
 </div>
 
-### torch.sym_float
+### torch.sym\_float
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sym_float](https://pytorch.org/docs/2.14/generated/torch.sym_float.html)
+**原生文档**：[torch.sym\_float](https://pytorch.org/docs/2.14/generated/torch.sym_float.html)
 
 **产品支持情况**：
 
@@ -7941,11 +7941,11 @@
 
 </div>
 
-### torch.sym_int
+### torch.sym\_int
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sym_int](https://pytorch.org/docs/2.14/generated/torch.sym_int.html)
+**原生文档**：[torch.sym\_int](https://pytorch.org/docs/2.14/generated/torch.sym_int.html)
 
 **产品支持情况**：
 
@@ -7963,11 +7963,11 @@
 
 </div>
 
-### torch.sym_ite
+### torch.sym\_ite
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sym_ite](https://pytorch.org/docs/2.14/generated/torch.sym_ite.html)
+**原生文档**：[torch.sym\_ite](https://pytorch.org/docs/2.14/generated/torch.sym_ite.html)
 
 **产品支持情况**：
 
@@ -7983,11 +7983,11 @@
 
 </div>
 
-### torch.sym_max
+### torch.sym\_max
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sym_max](https://pytorch.org/docs/2.14/generated/torch.sym_max.html)
+**原生文档**：[torch.sym\_max](https://pytorch.org/docs/2.14/generated/torch.sym_max.html)
 
 **产品支持情况**：
 
@@ -8005,11 +8005,11 @@
 
 </div>
 
-### torch.sym_min
+### torch.sym\_min
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sym_min](https://pytorch.org/docs/2.14/generated/torch.sym_min.html)
+**原生文档**：[torch.sym\_min](https://pytorch.org/docs/2.14/generated/torch.sym_min.html)
 
 **产品支持情况**：
 
@@ -8025,11 +8025,11 @@
 
 </div>
 
-### torch.sym_not
+### torch.sym\_not
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sym_not](https://pytorch.org/docs/2.14/generated/torch.sym_not.html)
+**原生文档**：[torch.sym\_not](https://pytorch.org/docs/2.14/generated/torch.sym_not.html)
 
 **产品支持情况**：
 

@@ -21,11 +21,11 @@
 
 </div>
 
-### torch.jit.is_scripting
+### torch.jit.is\_scripting
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.is_scripting](https://docs.pytorch.org/docs/2.7/jit_language_reference.html#torch.jit.is_scripting)
+**原生文档**：[torch.jit.is\_scripting](https://docs.pytorch.org/docs/2.7/jit_language_reference.html#torch.jit.is_scripting)
 
 **产品支持情况**：
 
@@ -41,11 +41,11 @@
 
 </div>
 
-### torch.jit.is_tracing
+### torch.jit.is\_tracing
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.is_tracing](https://docs.pytorch.org/docs/2.7/jit_language_reference.html#torch.jit.is_tracing)
+**原生文档**：[torch.jit.is\_tracing](https://docs.pytorch.org/docs/2.7/jit_language_reference.html#torch.jit.is_tracing)
 
 **产品支持情况**：
 
@@ -105,11 +105,11 @@
 
 </div>
 
-### torch.jit.script_if_tracing
+### torch.jit.script\_if\_tracing
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.script_if_tracing](https://pytorch.org/docs/2.7/generated/torch.jit.script_if_tracing.html)
+**原生文档**：[torch.jit.script\_if\_tracing](https://pytorch.org/docs/2.7/generated/torch.jit.script_if_tracing.html)
 
 **产品支持情况**：
 
@@ -127,11 +127,11 @@
 
 </div>
 
-### torch.jit.trace_module
+### torch.jit.trace\_module
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.trace_module](https://pytorch.org/docs/2.7/generated/torch.jit.trace_module.html)
+**原生文档**：[torch.jit.trace\_module](https://pytorch.org/docs/2.7/generated/torch.jit.trace_module.html)
 
 **产品支持情况**：
 
@@ -209,11 +209,11 @@
 
 **限制与说明**：`input`仅支持fp32
 
-> <font size="3">add_module()</font>
+> <font size="3">add\_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.add_module](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.add_module)
+**原生文档**：[torch.jit.ScriptModule.add\_module](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.add_module)
 
 **产品支持情况**：
 
@@ -333,11 +333,11 @@
 
 </div>
 
-> <font size="3">code_with_constants()</font>
+> <font size="3">code\_with\_constants()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.code_with_constants](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.code_with_constants)
+**原生文档**：[torch.jit.ScriptModule.code\_with\_constants](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.code_with_constants)
 
 **产品支持情况**：
 
@@ -461,11 +461,11 @@
 
 </div>
 
-> <font size="3">extra_repr()</font>
+> <font size="3">extra\_repr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.extra_repr](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.extra_repr)
+**原生文档**：[torch.jit.ScriptModule.extra\_repr](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.extra_repr)
 
 **产品支持情况**：
 
@@ -505,11 +505,11 @@
 
 </div>
 
-> <font size="3">get_buffer()</font>
+> <font size="3">get\_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.get_buffer](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_buffer)
+**原生文档**：[torch.jit.ScriptModule.get\_buffer](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_buffer)
 
 **产品支持情况**：
 
@@ -527,11 +527,11 @@
 
 </div>
 
-> <font size="3">get_extra_state()</font>
+> <font size="3">get\_extra\_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.get_extra_state](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_extra_state)
+**原生文档**：[torch.jit.ScriptModule.get\_extra\_state](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_extra_state)
 
 **产品支持情况**：
 
@@ -547,11 +547,11 @@
 
 </div>
 
-> <font size="3">get_parameter()</font>
+> <font size="3">get\_parameter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.get_parameter](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_parameter)
+**原生文档**：[torch.jit.ScriptModule.get\_parameter](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_parameter)
 
 **产品支持情况**：
 
@@ -569,11 +569,11 @@
 
 </div>
 
-> <font size="3">get_submodule()</font>
+> <font size="3">get\_submodule()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.get_submodule](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_submodule)
+**原生文档**：[torch.jit.ScriptModule.get\_submodule](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.get_submodule)
 
 **产品支持情况**：
 
@@ -633,11 +633,11 @@
 
 </div>
 
-> <font size="3">inlined_graph()</font>
+> <font size="3">inlined\_graph()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.inlined_graph](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.inlined_graph)
+**原生文档**：[torch.jit.ScriptModule.inlined\_graph](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.inlined_graph)
 
 **产品支持情况**：
 
@@ -675,11 +675,11 @@
 
 </div>
 
-> <font size="3">load_state_dict()</font>
+> <font size="3">load\_state\_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.load_state_dict](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.load_state_dict)
+**原生文档**：[torch.jit.ScriptModule.load\_state\_dict](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.load_state_dict)
 
 **产品支持情况**：
 
@@ -719,11 +719,11 @@
 
 </div>
 
-> <font size="3">named_buffers()</font>
+> <font size="3">named\_buffers()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.named_buffers](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_buffers)
+**原生文档**：[torch.jit.ScriptModule.named\_buffers](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_buffers)
 
 **产品支持情况**：
 
@@ -741,11 +741,11 @@
 
 </div>
 
-> <font size="3">named_children()</font>
+> <font size="3">named\_children()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.named_children](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_children)
+**原生文档**：[torch.jit.ScriptModule.named\_children](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_children)
 
 **产品支持情况**：
 
@@ -763,11 +763,11 @@
 
 </div>
 
-> <font size="3">named_modules()</font>
+> <font size="3">named\_modules()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.named_modules](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_modules)
+**原生文档**：[torch.jit.ScriptModule.named\_modules](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_modules)
 
 **产品支持情况**：
 
@@ -785,11 +785,11 @@
 
 </div>
 
-> <font size="3">named_parameters()</font>
+> <font size="3">named\_parameters()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.named_parameters](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_parameters)
+**原生文档**：[torch.jit.ScriptModule.named\_parameters](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.named_parameters)
 
 **产品支持情况**：
 
@@ -829,11 +829,11 @@
 
 </div>
 
-> <font size="3">register_backward_hook()</font>
+> <font size="3">register\_backward\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_backward_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_backward_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_backward\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_backward_hook)
 
 **产品支持情况**：
 
@@ -851,11 +851,11 @@
 
 </div>
 
-> <font size="3">register_buffer()</font>
+> <font size="3">register\_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_buffer](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_buffer)
+**原生文档**：[torch.jit.ScriptModule.register\_buffer](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_buffer)
 
 **产品支持情况**：
 
@@ -871,11 +871,11 @@
 
 </div>
 
-> <font size="3">register_forward_hook()</font>
+> <font size="3">register\_forward\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_forward_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_forward_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_forward\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_forward_hook)
 
 **产品支持情况**：
 
@@ -893,11 +893,11 @@
 
 </div>
 
-> <font size="3">register_forward_pre_hook()</font>
+> <font size="3">register\_forward\_pre\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_forward_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_forward_pre_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_forward\_pre\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_forward_pre_hook)
 
 **产品支持情况**：
 
@@ -915,11 +915,11 @@
 
 </div>
 
-> <font size="3">register_full_backward_hook()</font>
+> <font size="3">register\_full\_backward\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_full_backward_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_full_backward_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_full\_backward\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_full_backward_hook)
 
 **产品支持情况**：
 
@@ -937,11 +937,11 @@
 
 </div>
 
-> <font size="3">register_full_backward_pre_hook()</font>
+> <font size="3">register\_full\_backward\_pre\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_full_backward_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_full_backward_pre_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_full\_backward\_pre\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_full_backward_pre_hook)
 
 **产品支持情况**：
 
@@ -959,11 +959,11 @@
 
 </div>
 
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register\_load\_state\_dict\_pre\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_load_state_dict_pre_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_load\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -981,11 +981,11 @@
 
 </div>
 
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register\_load\_state\_dict\_post\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_load_state_dict_post_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_load_state_dict_post_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_load\_state\_dict\_post\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_load_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1003,11 +1003,11 @@
 
 </div>
 
-> <font size="3">register_module()</font>
+> <font size="3">register\_module()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_module](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_module)
+**原生文档**：[torch.jit.ScriptModule.register\_module](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_module)
 
 **产品支持情况**：
 
@@ -1023,11 +1023,11 @@
 
 </div>
 
-> <font size="3">register_parameter()</font>
+> <font size="3">register\_parameter()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_parameter](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_parameter)
+**原生文档**：[torch.jit.ScriptModule.register\_parameter](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_parameter)
 
 **产品支持情况**：
 
@@ -1043,11 +1043,11 @@
 
 </div>
 
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register\_state\_dict\_pre\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_state_dict_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_state_dict_pre_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_state\_dict\_pre\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_state_dict_pre_hook)
 
 **产品支持情况**：
 
@@ -1065,11 +1065,11 @@
 
 </div>
 
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register\_state\_dict\_post\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_state_dict_post_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_state_dict_post_hook)
+**原生文档**：[torch.jit.ScriptModule.register\_state\_dict\_post\_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_state_dict_post_hook)
 
 **产品支持情况**：
 
@@ -1087,11 +1087,11 @@
 
 </div>
 
-> <font size="3">requires_grad_()</font>
+> <font size="3">requires\_grad\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.requires_grad_](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.requires_grad_)
+**原生文档**：[torch.jit.ScriptModule.requires\_grad\_](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.requires_grad_)
 
 **产品支持情况**：
 
@@ -1131,11 +1131,11 @@
 
 </div>
 
-> <font size="3">set_extra_state()</font>
+> <font size="3">set\_extra\_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.set_extra_state](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.set_extra_state)
+**原生文档**：[torch.jit.ScriptModule.set\_extra\_state](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.set_extra_state)
 
 **产品支持情况**：
 
@@ -1151,11 +1151,11 @@
 
 </div>
 
-> <font size="3">set_submodule()</font>
+> <font size="3">set\_submodule()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.set_submodule](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.set_submodule)
+**原生文档**：[torch.jit.ScriptModule.set\_submodule](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.set_submodule)
 
 **产品支持情况**：
 
@@ -1171,11 +1171,11 @@
 
 </div>
 
-> <font size="3">share_memory()</font>
+> <font size="3">share\_memory()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.share_memory](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.share_memory)
+**原生文档**：[torch.jit.ScriptModule.share\_memory](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.share_memory)
 
 **产品支持情况**：
 
@@ -1191,11 +1191,11 @@
 
 </div>
 
-> <font size="3">state_dict()</font>
+> <font size="3">state\_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.state_dict](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.state_dict)
+**原生文档**：[torch.jit.ScriptModule.state\_dict](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.state_dict)
 
 **产品支持情况**：
 
@@ -1235,11 +1235,11 @@
 
 </div>
 
-> <font size="3">to_empty()</font>
+> <font size="3">to\_empty()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.to_empty](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.to_empty)
+**原生文档**：[torch.jit.ScriptModule.to\_empty](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.to_empty)
 
 **产品支持情况**：
 
@@ -1323,11 +1323,11 @@
 
 </div>
 
-> <font size="3">zero_grad()</font>
+> <font size="3">zero\_grad()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.zero_grad](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.zero_grad)
+**原生文档**：[torch.jit.ScriptModule.zero\_grad](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.zero_grad)
 
 **产品支持情况**：
 
@@ -1367,11 +1367,11 @@
 
 **限制与说明**：`input`仅支持fp32
 
-> <font size="3">get_debug_state()</font>
+> <font size="3">get\_debug\_state()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptFunction.get_debug_state](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptFunction.html#torch.jit.ScriptFunction.get_debug_state)
+**原生文档**：[torch.jit.ScriptFunction.get\_debug\_state](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptFunction.html#torch.jit.ScriptFunction.get_debug_state)
 
 **产品支持情况**：
 
@@ -1411,11 +1411,11 @@
 
 </div>
 
-> <font size="3">save_to_buffer()</font>
+> <font size="3">save\_to\_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptFunction.save_to_buffer](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptFunction.html#torch.jit.ScriptFunction.save_to_buffer)
+**原生文档**：[torch.jit.ScriptFunction.save\_to\_buffer](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptFunction.html#torch.jit.ScriptFunction.save_to_buffer)
 
 **产品支持情况**：
 
@@ -1453,11 +1453,11 @@
 
 </div>
 
-### torch.jit.optimize_for_inference
+### torch.jit.optimize\_for\_inference
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.optimize_for_inference](https://pytorch.org/docs/2.7/generated/torch.jit.optimize_for_inference.html)
+**原生文档**：[torch.jit.optimize\_for\_inference](https://pytorch.org/docs/2.7/generated/torch.jit.optimize_for_inference.html)
 
 **产品支持情况**：
 
@@ -1473,11 +1473,11 @@
 
 </div>
 
-### torch.jit.enable_onednn_fusion
+### torch.jit.enable\_onednn\_fusion
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.enable_onednn_fusion](https://pytorch.org/docs/2.7/generated/torch.jit.enable_onednn_fusion.html)
+**原生文档**：[torch.jit.enable\_onednn\_fusion](https://pytorch.org/docs/2.7/generated/torch.jit.enable_onednn_fusion.html)
 
 **产品支持情况**：
 
@@ -1493,11 +1493,11 @@
 
 </div>
 
-### torch.jit.onednn_fusion_enabled
+### torch.jit.onednn\_fusion\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.onednn_fusion_enabled](https://pytorch.org/docs/2.7/generated/torch.jit.onednn_fusion_enabled.html)
+**原生文档**：[torch.jit.onednn\_fusion\_enabled](https://pytorch.org/docs/2.7/generated/torch.jit.onednn_fusion_enabled.html)
 
 **产品支持情况**：
 
@@ -1513,11 +1513,11 @@
 
 </div>
 
-### torch.jit.set_fusion_strategy
+### torch.jit.set\_fusion\_strategy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.set_fusion_strategy](https://pytorch.org/docs/2.7/generated/torch.jit.set_fusion_strategy.html)
+**原生文档**：[torch.jit.set\_fusion\_strategy](https://pytorch.org/docs/2.7/generated/torch.jit.set_fusion_strategy.html)
 
 **产品支持情况**：
 
@@ -1533,11 +1533,11 @@
 
 </div>
 
-### torch.jit.strict_fusion
+### torch.jit.strict\_fusion
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.strict_fusion](https://pytorch.org/docs/2.7/generated/torch.jit.strict_fusion.html)
+**原生文档**：[torch.jit.strict\_fusion](https://pytorch.org/docs/2.7/generated/torch.jit.strict_fusion.html)
 
 **产品支持情况**：
 

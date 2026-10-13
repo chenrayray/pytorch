@@ -22,11 +22,11 @@
 
 ## Functions
 
-### torch.overrides.get_ignored_functions
+### torch.overrides.get\_ignored\_functions
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.get_ignored_functions](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.get_ignored_functions)
+**原生文档**：[torch.overrides.get\_ignored\_functions](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.get_ignored_functions)
 
 **产品支持情况**：
 
@@ -42,11 +42,11 @@
 
 </div>
 
-### torch.overrides.get_overridable_functions
+### torch.overrides.get\_overridable\_functions
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.get_overridable_functions](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.get_overridable_functions)
+**原生文档**：[torch.overrides.get\_overridable\_functions](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.get_overridable_functions)
 
 **产品支持情况**：
 
@@ -62,11 +62,11 @@
 
 </div>
 
-### torch.overrides.resolve_name
+### torch.overrides.resolve\_name
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.resolve_name](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.resolve_name)
+**原生文档**：[torch.overrides.resolve\_name](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.resolve_name)
 
 **产品支持情况**：
 
@@ -82,11 +82,11 @@
 
 </div>
 
-### torch.overrides.get_testing_overrides
+### torch.overrides.get\_testing\_overrides
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.get_testing_overrides](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.get_testing_overrides)
+**原生文档**：[torch.overrides.get\_testing\_overrides](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.get_testing_overrides)
 
 **产品支持情况**：
 
@@ -102,11 +102,11 @@
 
 </div>
 
-### torch.overrides.has_torch_function
+### torch.overrides.has\_torch\_function
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.has_torch_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.has_torch_function)
+**原生文档**：[torch.overrides.has\_torch\_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.has_torch_function)
 
 **产品支持情况**：
 
@@ -122,11 +122,11 @@
 
 </div>
 
-### torch.overrides.is_tensor_method_or_property
+### torch.overrides.is\_tensor\_method\_or\_property
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.is_tensor_method_or_property](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.is_tensor_method_or_property)
+**原生文档**：[torch.overrides.is\_tensor\_method\_or\_property](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.is_tensor_method_or_property)
 
 **产品支持情况**：
 
@@ -142,11 +142,11 @@
 
 </div>
 
-### torch.overrides.wrap_torch_function
+### torch.overrides.wrap\_torch\_function
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.wrap_torch_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.wrap_torch_function)
+**原生文档**：[torch.overrides.wrap\_torch\_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.wrap_torch_function)
 
 **产品支持情况**：
 
@@ -162,11 +162,11 @@
 
 </div>
 
-### torch.overrides.handle_torch_function
+### torch.overrides.handle\_torch\_function
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.handle_torch_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.handle_torch_function)
+**原生文档**：[torch.overrides.handle\_torch\_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.handle_torch_function)
 
 **产品支持情况**：
 
@@ -182,11 +182,11 @@
 
 </div>
 
-### torch.overrides.is_tensor_like
+### torch.overrides.is\_tensor\_like
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.overrides.is_tensor_like](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.is_tensor_like)
+**原生文档**：[torch.overrides.is\_tensor\_like](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.is_tensor_like)
 
 **产品支持情况**：
 

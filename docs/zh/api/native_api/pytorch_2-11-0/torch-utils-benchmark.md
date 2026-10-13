@@ -31,11 +31,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">adaptive_autorange()</font>
+> <font size="3">adaptive\_autorange()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.benchmark.Timer.adaptive_autorange](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Timer.adaptive_autorange)
+**原生文档**：[torch.utils.benchmark.Timer.adaptive\_autorange](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Timer.adaptive_autorange)
 
 **产品支持情况**：
 
@@ -51,11 +51,11 @@
 
 </div>
 
-> <font size="3">blocked_autorange()</font>
+> <font size="3">blocked\_autorange()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.benchmark.Timer.blocked_autorange](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Timer.blocked_autorange)
+**原生文档**：[torch.utils.benchmark.Timer.blocked\_autorange](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Timer.blocked_autorange)
 
 **产品支持情况**：
 
@@ -71,11 +71,11 @@
 
 </div>
 
-> <font size="3">collect_callgrind()</font>
+> <font size="3">collect\_callgrind()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.benchmark.Timer.collect_callgrind](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Timer.collect_callgrind)
+**原生文档**：[torch.utils.benchmark.Timer.collect\_callgrind](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Timer.collect_callgrind)
 
 **产品支持情况**：
 
@@ -149,11 +149,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
 
-> <font size="3">as_standardized()</font>
+> <font size="3">as\_standardized()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.benchmark.CallgrindStats.as_standardized](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.CallgrindStats.as_standardized)
+**原生文档**：[torch.utils.benchmark.CallgrindStats.as\_standardized](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.CallgrindStats.as_standardized)
 
 **产品支持情况**：
 
@@ -349,11 +349,11 @@
 
 </div>
 
-> <font size="3">trim_significant_figures()</font>
+> <font size="3">trim\_significant\_figures()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.benchmark.Compare.trim_significant_figures](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Compare.trim_significant_figures)
+**原生文档**：[torch.utils.benchmark.Compare.trim\_significant\_figures](https://pytorch.org/docs/2.11/benchmark_utils.html#torch.utils.benchmark.Compare.trim_significant_figures)
 
 **产品支持情况**：
 

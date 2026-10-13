@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.distributed.tensor.parallel.parallelize_module
+### torch.distributed.tensor.parallel.parallelize\_module
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.parallel.parallelize_module](https://pytorch.org/docs/2.9/distributed.tensor.parallel.html#torch.distributed.tensor.parallel.parallelize_module)
+**原生文档**：[torch.distributed.tensor.parallel.parallelize\_module](https://pytorch.org/docs/2.9/distributed.tensor.parallel.html#torch.distributed.tensor.parallel.parallelize_module)
 
 **产品支持情况**：
 
@@ -115,11 +115,11 @@
 
 </div>
 
-### torch.distributed.tensor.parallel.loss_parallel
+### torch.distributed.tensor.parallel.loss\_parallel
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.parallel.loss_parallel](https://pytorch.org/docs/2.9/distributed.tensor.parallel.html#torch.distributed.tensor.parallel.loss_parallel)
+**原生文档**：[torch.distributed.tensor.parallel.loss\_parallel](https://pytorch.org/docs/2.9/distributed.tensor.parallel.html#torch.distributed.tensor.parallel.loss_parallel)
 
 **产品支持情况**：
 

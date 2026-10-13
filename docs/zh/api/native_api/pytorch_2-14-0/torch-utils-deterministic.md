@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.utils.deterministic.fill_uninitialized_memory
+### torch.utils.deterministic.fill\_uninitialized\_memory
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.deterministic.fill_uninitialized_memory](https://pytorch.org/docs/2.14/deterministic.html#torch.utils.deterministic.fill_uninitialized_memory)
+**原生文档**：[torch.utils.deterministic.fill\_uninitialized\_memory](https://pytorch.org/docs/2.14/deterministic.html#torch.utils.deterministic.fill_uninitialized_memory)
 
 **产品支持情况**：
 

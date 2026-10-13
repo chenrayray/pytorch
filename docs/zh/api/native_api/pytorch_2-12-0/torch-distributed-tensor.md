@@ -44,11 +44,11 @@
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
-> <font size="3">from_local()</font>
+> <font size="3">from\_local()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.DTensor.from_local](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.DTensor.from_local)
+**原生文档**：[torch.distributed.tensor.DTensor.from\_local](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.DTensor.from_local)
 
 **产品支持情况**：
 
@@ -90,11 +90,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.tensor.placement_types.Shard
+### <code><i>class</i></code> torch.distributed.tensor.placement\_types.Shard
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.placement_types.Shard](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types.Shard)
+**原生文档**：[torch.distributed.tensor.placement\_types.Shard](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types.Shard)
 
 **产品支持情况**：
 
@@ -112,11 +112,11 @@
 
 </div>
 
-### torch.distributed.tensor.placement_types._StridedShard
+### torch.distributed.tensor.placement\_types.\_StridedShard
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.placement_types._StridedShard](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types._StridedShard)
+**原生文档**：[torch.distributed.tensor.placement\_types.\_StridedShard](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types._StridedShard)
 
 **产品支持情况**：
 
@@ -134,11 +134,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.tensor.placement_types.Placement
+### <code><i>class</i></code> torch.distributed.tensor.placement\_types.Placement
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.placement_types.Placement](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types.Placement)
+**原生文档**：[torch.distributed.tensor.placement\_types.Placement](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types.Placement)
 
 **产品支持情况**：
 
@@ -152,11 +152,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
 
-> <font size="3">is_replicate()</font>
+> <font size="3">is\_replicate()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.placement_types.Placement.is_replicate](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types.Placement.is_replicate)
+**原生文档**：[torch.distributed.tensor.placement\_types.Placement.is\_replicate](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.placement_types.Placement.is_replicate)
 
 **产品支持情况**：
 
@@ -176,11 +176,11 @@
 
 ## Different ways to create a DTensor
 
-### torch.distributed.tensor.distribute_module
+### torch.distributed.tensor.distribute\_module
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.distribute_module](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.distribute_module)
+**原生文档**：[torch.distributed.tensor.distribute\_module](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.distribute_module)
 
 **产品支持情况**：
 
@@ -198,11 +198,11 @@
 
 </div>
 
-### torch.distributed.tensor.distribute_tensor
+### torch.distributed.tensor.distribute\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.distribute_tensor](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.distribute_tensor)
+**原生文档**：[torch.distributed.tensor.distribute\_tensor](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.distribute_tensor)
 
 **产品支持情况**：
 
@@ -222,11 +222,11 @@
 
 ## Experimental Features
 
-### torch.distributed.tensor.experimental.context_parallel
+### torch.distributed.tensor.experimental.context\_parallel
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.tensor.experimental.context_parallel](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.experimental.context_parallel)
+**原生文档**：[torch.distributed.tensor.experimental.context\_parallel](https://pytorch.org/docs/2.12/distributed.tensor.html#torch.distributed.tensor.experimental.context_parallel)
 
 **产品支持情况**：
 

@@ -62,11 +62,11 @@
 
 </div>
 
-### torch.distributed.pipelining.pipe_split
+### torch.distributed.pipelining.pipe\_split
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.pipelining.pipe_split](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.pipe_split)
+**原生文档**：[torch.distributed.pipelining.pipe\_split](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.pipe_split)
 
 **产品支持情况**：
 
@@ -82,11 +82,11 @@
 
 </div>
 
-### torch.distributed.pipelining.microbatch.split_args_kwargs_into_chunks
+### torch.distributed.pipelining.microbatch.split\_args\_kwargs\_into\_chunks
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.pipelining.microbatch.split_args_kwargs_into_chunks](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.microbatch.split_args_kwargs_into_chunks)
+**原生文档**：[torch.distributed.pipelining.microbatch.split\_args\_kwargs\_into\_chunks](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.microbatch.split_args_kwargs_into_chunks)
 
 **产品支持情况**：
 
@@ -102,11 +102,11 @@
 
 </div>
 
-### torch.distributed.pipelining.microbatch.merge_chunks
+### torch.distributed.pipelining.microbatch.merge\_chunks
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.pipelining.microbatch.merge_chunks](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.microbatch.merge_chunks)
+**原生文档**：[torch.distributed.pipelining.microbatch.merge\_chunks](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.microbatch.merge_chunks)
 
 **产品支持情况**：
 
@@ -142,11 +142,11 @@
 
 </div>
 
-### torch.distributed.pipelining.stage.build_stage
+### torch.distributed.pipelining.stage.build\_stage
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.pipelining.stage.build_stage](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.stage.build_stage)
+**原生文档**：[torch.distributed.pipelining.stage.build\_stage](https://pytorch.org/docs/2.14/distributed.pipelining.html#torch.distributed.pipelining.stage.build_stage)
 
 **产品支持情况**：
 

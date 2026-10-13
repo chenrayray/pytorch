@@ -29,11 +29,11 @@
 
 </div>
 
-### torch.nn.parallel.data_parallel
+### torch.nn.parallel.data\_parallel
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.parallel.data_parallel](https://pytorch.org/docs/2.9/generated/torch.nn.functional.torch.nn.parallel.data_parallel.html)
+**原生文档**：[torch.nn.parallel.data\_parallel](https://pytorch.org/docs/2.9/generated/torch.nn.functional.torch.nn.parallel.data_parallel.html)
 
 **产品支持情况**：
 
@@ -117,11 +117,11 @@
 
 </div>
 
-### torch.nn.functional.conv_transpose1d
+### torch.nn.functional.conv\_transpose1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.conv_transpose1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.conv_transpose1d.html)
+**原生文档**：[torch.nn.functional.conv\_transpose1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.conv_transpose1d.html)
 
 **产品支持情况**：
 
@@ -139,11 +139,11 @@
 
 </div>
 
-### torch.nn.functional.conv_transpose2d
+### torch.nn.functional.conv\_transpose2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.conv_transpose2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.conv_transpose2d.html)
+**原生文档**：[torch.nn.functional.conv\_transpose2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.conv_transpose2d.html)
 
 **产品支持情况**：
 
@@ -161,11 +161,11 @@
 
 </div>
 
-### torch.nn.functional.conv_transpose3d
+### torch.nn.functional.conv\_transpose3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.conv_transpose3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.conv_transpose3d.html)
+**原生文档**：[torch.nn.functional.conv\_transpose3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.conv_transpose3d.html)
 
 **产品支持情况**：
 
@@ -229,11 +229,11 @@
 
 ## Pooling functions
 
-### torch.nn.functional.avg_pool1d
+### torch.nn.functional.avg\_pool1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.avg_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.avg_pool1d.html)
+**原生文档**：[torch.nn.functional.avg\_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.avg_pool1d.html)
 
 **产品支持情况**：
 
@@ -251,11 +251,11 @@
 
 </div>
 
-### torch.nn.functional.avg_pool2d
+### torch.nn.functional.avg\_pool2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.avg_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.avg_pool2d.html)
+**原生文档**：[torch.nn.functional.avg\_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.avg_pool2d.html)
 
 **产品支持情况**：
 
@@ -273,11 +273,11 @@
 
 </div>
 
-### torch.nn.functional.avg_pool3d
+### torch.nn.functional.avg\_pool3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.avg_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.avg_pool3d.html)
+**原生文档**：[torch.nn.functional.avg\_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.avg_pool3d.html)
 
 **产品支持情况**：
 
@@ -293,11 +293,11 @@
 
 </div>
 
-### torch.nn.functional.max_pool1d
+### torch.nn.functional.max\_pool1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.max_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_pool1d.html)
+**原生文档**：[torch.nn.functional.max\_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_pool1d.html)
 
 **产品支持情况**：
 
@@ -326,11 +326,11 @@
 
 </div>
 
-### torch.nn.functional.max_pool2d
+### torch.nn.functional.max\_pool2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.max_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_pool2d.html)
+**原生文档**：[torch.nn.functional.max\_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_pool2d.html)
 
 **产品支持情况**：
 
@@ -359,11 +359,11 @@
 
 </div>
 
-### torch.nn.functional.max_pool3d
+### torch.nn.functional.max\_pool3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.max_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_pool3d.html)
+**原生文档**：[torch.nn.functional.max\_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_pool3d.html)
 
 **产品支持情况**：
 
@@ -385,11 +385,11 @@
 
 </div>
 
-### torch.nn.functional.max_unpool1d
+### torch.nn.functional.max\_unpool1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.max_unpool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_unpool1d.html)
+**原生文档**：[torch.nn.functional.max\_unpool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_unpool1d.html)
 
 **产品支持情况**：
 
@@ -407,11 +407,11 @@
 
 </div>
 
-### torch.nn.functional.max_unpool2d
+### torch.nn.functional.max\_unpool2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.max_unpool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_unpool2d.html)
+**原生文档**：[torch.nn.functional.max\_unpool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_unpool2d.html)
 
 **产品支持情况**：
 
@@ -432,11 +432,11 @@
 
 </div>
 
-### torch.nn.functional.max_unpool3d
+### torch.nn.functional.max\_unpool3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.max_unpool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_unpool3d.html)
+**原生文档**：[torch.nn.functional.max\_unpool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.max_unpool3d.html)
 
 **产品支持情况**：
 
@@ -452,11 +452,11 @@
 
 </div>
 
-### torch.nn.functional.lp_pool1d
+### torch.nn.functional.lp\_pool1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.lp_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.lp_pool1d.html)
+**原生文档**：[torch.nn.functional.lp\_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.lp_pool1d.html)
 
 **产品支持情况**：
 
@@ -474,11 +474,11 @@
 
 </div>
 
-### torch.nn.functional.lp_pool2d
+### torch.nn.functional.lp\_pool2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.lp_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.lp_pool2d.html)
+**原生文档**：[torch.nn.functional.lp\_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.lp_pool2d.html)
 
 **产品支持情况**：
 
@@ -496,11 +496,11 @@
 
 </div>
 
-### torch.nn.functional.adaptive_max_pool1d
+### torch.nn.functional.adaptive\_max\_pool1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.adaptive_max_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_max_pool1d.html)
+**原生文档**：[torch.nn.functional.adaptive\_max\_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_max_pool1d.html)
 
 **产品支持情况**：
 
@@ -516,11 +516,11 @@
 
 </div>
 
-### torch.nn.functional.adaptive_max_pool2d
+### torch.nn.functional.adaptive\_max\_pool2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.adaptive_max_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_max_pool2d.html)
+**原生文档**：[torch.nn.functional.adaptive\_max\_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_max_pool2d.html)
 
 **产品支持情况**：
 
@@ -536,11 +536,11 @@
 
 </div>
 
-### torch.nn.functional.adaptive_max_pool3d
+### torch.nn.functional.adaptive\_max\_pool3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.adaptive_max_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_max_pool3d.html)
+**原生文档**：[torch.nn.functional.adaptive\_max\_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_max_pool3d.html)
 
 **产品支持情况**：
 
@@ -558,11 +558,11 @@
 
 </div>
 
-### torch.nn.functional.adaptive_avg_pool1d
+### torch.nn.functional.adaptive\_avg\_pool1d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.adaptive_avg_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_avg_pool1d.html)
+**原生文档**：[torch.nn.functional.adaptive\_avg\_pool1d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_avg_pool1d.html)
 
 **产品支持情况**：
 
@@ -580,11 +580,11 @@
 
 </div>
 
-### torch.nn.functional.adaptive_avg_pool2d
+### torch.nn.functional.adaptive\_avg\_pool2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.adaptive_avg_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_avg_pool2d.html)
+**原生文档**：[torch.nn.functional.adaptive\_avg\_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_avg_pool2d.html)
 
 **产品支持情况**：
 
@@ -602,11 +602,11 @@
 
 </div>
 
-### torch.nn.functional.adaptive_avg_pool3d
+### torch.nn.functional.adaptive\_avg\_pool3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.adaptive_avg_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_avg_pool3d.html)
+**原生文档**：[torch.nn.functional.adaptive\_avg\_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.adaptive_avg_pool3d.html)
 
 **产品支持情况**：
 
@@ -624,11 +624,11 @@
 
 </div>
 
-### torch.nn.functional.fractional_max_pool2d
+### torch.nn.functional.fractional\_max\_pool2d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.fractional_max_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.fractional_max_pool2d.html)
+**原生文档**：[torch.nn.functional.fractional\_max\_pool2d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.fractional_max_pool2d.html)
 
 **产品支持情况**：
 
@@ -646,11 +646,11 @@
 
 </div>
 
-### torch.nn.functional.fractional_max_pool3d
+### torch.nn.functional.fractional\_max\_pool3d
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.fractional_max_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.fractional_max_pool3d.html)
+**原生文档**：[torch.nn.functional.fractional\_max\_pool3d](https://pytorch.org/docs/2.9/generated/torch.nn.functional.fractional_max_pool3d.html)
 
 **产品支持情况**：
 
@@ -668,11 +668,11 @@
 
 ## Attention Mechanisms
 
-### torch.nn.functional.scaled_dot_product_attention
+### torch.nn.functional.scaled\_dot\_product\_attention
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.scaled_dot_product_attention](https://pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention)
+**原生文档**：[torch.nn.functional.scaled\_dot\_product\_attention](https://pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention)
 
 **产品支持情况**：
 
@@ -691,13 +691,13 @@
 - `query`、`key`、`value`仅支持bf16、fp16和fp32。所有参数输入均符合以下约束
 - **约束**：
 - 所有参数输入符合规格：
-  - 输入`query`、`key`、`value`的N：batch size，当前只支持[N，head_num, S(L), E(Ev)]的排布方式，取值范围1~2K
+  - 输入`query`、`key`、`value`的N：batch size，当前只支持[N，head\_num, S(L), E(Ev)]的排布方式，取值范围1~2K
   - 输入`query`的head num和`key`/`value`的head num必须成比例关系，即Nq/Nkv必须是非0整数，取值范围1~256
   - 输入`query`的L：Target sequence length，取值范围1~512K
   - 输入`key`、`value`的S：Source sequence length，取值范围1~512K
 - 输入`query`、`key`、`value`的E：Embedding dimension of the query and key，取值范围1~512
   - 输入`value`的Ev：Embedding dimension of the value，必须与E相等
-  - 输入`attn_mask`：当前支持[N, 1, L, S]、[N, head_num, L, S]、[1, 1, L, S]、[L, S]，以及可广播到[N, head_num, L, S]的bool类型mask，例如[L, 1]、[1, S]、[1, 1]等排布方式
+  - 输入`attn_mask`：当前支持[N, 1, L, S]、[N, head\_num, L, S]、[1, 1, L, S]、[L, S]，以及可广播到[N, head\_num, L, S]的bool类型mask，例如[L, 1]、[1, S]、[1, 1]等排布方式
   - 在开启`is_causal`计算时，`attn_mask`必须为None；不开启`is_causal`时，若`attn_mask`输入有效数据，输入数据类型必须是bool类型
   - 输入`query`、`key`、`value`的数据类型为bf16、fp16、fp32
   - 通过设置`torch_npu.npu.use_compatible_impl(True)`，支持按SDPA后端选择上下文指定MATH后端，例如：
@@ -742,11 +742,11 @@
 
 </div>
 
-### torch.nn.functional.threshold_
+### torch.nn.functional.threshold\_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.threshold_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.threshold_.html)
+**原生文档**：[torch.nn.functional.threshold\_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.threshold_.html)
 
 **产品支持情况**：
 
@@ -789,11 +789,11 @@
 
 </div>
 
-### torch.nn.functional.relu_
+### torch.nn.functional.relu\_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.relu_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.relu_.html)
+**原生文档**：[torch.nn.functional.relu\_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.relu_.html)
 
 **产品支持情况**：
 
@@ -833,11 +833,11 @@
 
 </div>
 
-### torch.nn.functional.hardtanh_
+### torch.nn.functional.hardtanh\_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.hardtanh_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.hardtanh_.html)
+**原生文档**：[torch.nn.functional.hardtanh\_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.hardtanh_.html)
 
 **产品支持情况**：
 
@@ -924,11 +924,11 @@
 
 </div>
 
-### torch.nn.functional.elu_
+### torch.nn.functional.elu\_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.elu_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.elu_.html)
+**原生文档**：[torch.nn.functional.elu\_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.elu_.html)
 
 **产品支持情况**：
 
@@ -994,11 +994,11 @@
 
 </div>
 
-### torch.nn.functional.leaky_relu
+### torch.nn.functional.leaky\_relu
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.leaky_relu](https://pytorch.org/docs/2.9/generated/torch.nn.functional.leaky_relu.html)
+**原生文档**：[torch.nn.functional.leaky\_relu](https://pytorch.org/docs/2.9/generated/torch.nn.functional.leaky_relu.html)
 
 **产品支持情况**：
 
@@ -1016,11 +1016,11 @@
 
 </div>
 
-### torch.nn.functional.leaky_relu_
+### torch.nn.functional.leaky\_relu\_
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.leaky_relu_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.leaky_relu_.html)
+**原生文档**：[torch.nn.functional.leaky\_relu\_](https://pytorch.org/docs/2.9/generated/torch.nn.functional.leaky_relu_.html)
 
 **产品支持情况**：
 
@@ -1264,11 +1264,11 @@
 
 </div>
 
-### torch.nn.functional.gumbel_softmax
+### torch.nn.functional.gumbel\_softmax
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.gumbel_softmax](https://pytorch.org/docs/2.9/generated/torch.nn.functional.gumbel_softmax.html)
+**原生文档**：[torch.nn.functional.gumbel\_softmax](https://pytorch.org/docs/2.9/generated/torch.nn.functional.gumbel_softmax.html)
 
 **产品支持情况**：
 
@@ -1284,11 +1284,11 @@
 
 </div>
 
-### torch.nn.functional.log_softmax
+### torch.nn.functional.log\_softmax
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.log_softmax](https://pytorch.org/docs/2.9/generated/torch.nn.functional.log_softmax.html)
+**原生文档**：[torch.nn.functional.log\_softmax](https://pytorch.org/docs/2.9/generated/torch.nn.functional.log_softmax.html)
 
 **产品支持情况**：
 
@@ -1416,11 +1416,11 @@
 
 </div>
 
-### torch.nn.functional.batch_norm
+### torch.nn.functional.batch\_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.batch_norm](https://pytorch.org/docs/2.9/generated/torch.nn.functional.batch_norm.html)
+**原生文档**：[torch.nn.functional.batch\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.functional.batch_norm.html)
 
 **产品支持情况**：
 
@@ -1442,11 +1442,11 @@
 
 </div>
 
-### torch.nn.functional.group_norm
+### torch.nn.functional.group\_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.group_norm](https://pytorch.org/docs/2.9/generated/torch.nn.functional.group_norm.html)
+**原生文档**：[torch.nn.functional.group\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.functional.group_norm.html)
 
 **产品支持情况**：
 
@@ -1468,11 +1468,11 @@
 
 </div>
 
-### torch.nn.functional.layer_norm
+### torch.nn.functional.layer\_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.layer_norm](https://pytorch.org/docs/2.9/generated/torch.nn.functional.layer_norm.html)
+**原生文档**：[torch.nn.functional.layer\_norm](https://pytorch.org/docs/2.9/generated/torch.nn.functional.layer_norm.html)
 
 **产品支持情况**：
 
@@ -1582,11 +1582,11 @@
 
 </div>
 
-### torch.nn.functional.alpha_dropout
+### torch.nn.functional.alpha\_dropout
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.alpha_dropout](https://pytorch.org/docs/2.9/generated/torch.nn.functional.alpha_dropout.html)
+**原生文档**：[torch.nn.functional.alpha\_dropout](https://pytorch.org/docs/2.9/generated/torch.nn.functional.alpha_dropout.html)
 
 **产品支持情况**：
 
@@ -1604,11 +1604,11 @@
 
 </div>
 
-### torch.nn.functional.feature_alpha_dropout
+### torch.nn.functional.feature\_alpha\_dropout
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.feature_alpha_dropout](https://pytorch.org/docs/2.9/generated/torch.nn.functional.feature_alpha_dropout.html)
+**原生文档**：[torch.nn.functional.feature\_alpha\_dropout](https://pytorch.org/docs/2.9/generated/torch.nn.functional.feature_alpha_dropout.html)
 
 **产品支持情况**：
 
@@ -1681,11 +1681,11 @@
 
 </div>
 
-### torch.nn.functional.embedding_bag
+### torch.nn.functional.embedding\_bag
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.embedding_bag](https://pytorch.org/docs/2.9/generated/torch.nn.functional.embedding_bag.html)
+**原生文档**：[torch.nn.functional.embedding\_bag](https://pytorch.org/docs/2.9/generated/torch.nn.functional.embedding_bag.html)
 
 **产品支持情况**：
 
@@ -1701,11 +1701,11 @@
 
 </div>
 
-### torch.nn.functional.one_hot
+### torch.nn.functional.one\_hot
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.one_hot](https://pytorch.org/docs/2.9/generated/torch.nn.functional.one_hot.html)
+**原生文档**：[torch.nn.functional.one\_hot](https://pytorch.org/docs/2.9/generated/torch.nn.functional.one_hot.html)
 
 **产品支持情况**：
 
@@ -1725,11 +1725,11 @@
 
 ## Distance functions
 
-### torch.nn.functional.cosine_similarity
+### torch.nn.functional.cosine\_similarity
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.cosine_similarity](https://pytorch.org/docs/2.9/generated/torch.nn.functional.cosine_similarity.html)
+**原生文档**：[torch.nn.functional.cosine\_similarity](https://pytorch.org/docs/2.9/generated/torch.nn.functional.cosine_similarity.html)
 
 **产品支持情况**：
 
@@ -1769,11 +1769,11 @@
 
 ## Loss functions
 
-### torch.nn.functional.binary_cross_entropy
+### torch.nn.functional.binary\_cross\_entropy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.binary_cross_entropy](https://pytorch.org/docs/2.9/generated/torch.nn.functional.binary_cross_entropy.html)
+**原生文档**：[torch.nn.functional.binary\_cross\_entropy](https://pytorch.org/docs/2.9/generated/torch.nn.functional.binary_cross_entropy.html)
 
 **产品支持情况**：
 
@@ -1791,11 +1791,11 @@
 
 </div>
 
-### torch.nn.functional.binary_cross_entropy_with_logits
+### torch.nn.functional.binary\_cross\_entropy\_with\_logits
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.binary_cross_entropy_with_logits](https://pytorch.org/docs/2.9/generated/torch.nn.functional.binary_cross_entropy_with_logits.html)
+**原生文档**：[torch.nn.functional.binary\_cross\_entropy\_with\_logits](https://pytorch.org/docs/2.9/generated/torch.nn.functional.binary_cross_entropy_with_logits.html)
 
 **产品支持情况**：
 
@@ -1813,11 +1813,11 @@
 
 </div>
 
-### torch.nn.functional.poisson_nll_loss
+### torch.nn.functional.poisson\_nll\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.poisson_nll_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.poisson_nll_loss.html)
+**原生文档**：[torch.nn.functional.poisson\_nll\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.poisson_nll_loss.html)
 
 **产品支持情况**：
 
@@ -1838,11 +1838,11 @@
 
 </div>
 
-### torch.nn.functional.cross_entropy
+### torch.nn.functional.cross\_entropy
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.cross_entropy](https://pytorch.org/docs/2.9/generated/torch.nn.functional.cross_entropy.html)
+**原生文档**：[torch.nn.functional.cross\_entropy](https://pytorch.org/docs/2.9/generated/torch.nn.functional.cross_entropy.html)
 
 **产品支持情况**：
 
@@ -1860,11 +1860,11 @@
 
 </div>
 
-### torch.nn.functional.ctc_loss
+### torch.nn.functional.ctc\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.ctc_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.ctc_loss.html)
+**原生文档**：[torch.nn.functional.ctc\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.ctc_loss.html)
 
 **产品支持情况**：
 
@@ -1885,11 +1885,11 @@
 
 </div>
 
-### torch.nn.functional.gaussian_nll_loss
+### torch.nn.functional.gaussian\_nll\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.gaussian_nll_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.gaussian_nll_loss.html)
+**原生文档**：[torch.nn.functional.gaussian\_nll\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.gaussian_nll_loss.html)
 
 **产品支持情况**：
 
@@ -1907,11 +1907,11 @@
 
 </div>
 
-### torch.nn.functional.kl_div
+### torch.nn.functional.kl\_div
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.kl_div](https://pytorch.org/docs/2.9/generated/torch.nn.functional.kl_div.html)
+**原生文档**：[torch.nn.functional.kl\_div](https://pytorch.org/docs/2.9/generated/torch.nn.functional.kl_div.html)
 
 **产品支持情况**：
 
@@ -1933,11 +1933,11 @@
 
 </div>
 
-### torch.nn.functional.l1_loss
+### torch.nn.functional.l1\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.l1_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.l1_loss.html)
+**原生文档**：[torch.nn.functional.l1\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.l1_loss.html)
 
 **产品支持情况**：
 
@@ -1955,11 +1955,11 @@
 
 </div>
 
-### torch.nn.functional.mse_loss
+### torch.nn.functional.mse\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.mse_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.mse_loss.html)
+**原生文档**：[torch.nn.functional.mse\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.mse_loss.html)
 
 **产品支持情况**：
 
@@ -1977,11 +1977,11 @@
 
 </div>
 
-### torch.nn.functional.margin_ranking_loss
+### torch.nn.functional.margin\_ranking\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.margin_ranking_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.margin_ranking_loss.html)
+**原生文档**：[torch.nn.functional.margin\_ranking\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.margin_ranking_loss.html)
 
 **产品支持情况**：
 
@@ -1999,11 +1999,11 @@
 
 </div>
 
-### torch.nn.functional.multilabel_margin_loss
+### torch.nn.functional.multilabel\_margin\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.multilabel_margin_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.multilabel_margin_loss.html)
+**原生文档**：[torch.nn.functional.multilabel\_margin\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.multilabel_margin_loss.html)
 
 **产品支持情况**：
 
@@ -2024,11 +2024,11 @@
 
 </div>
 
-### torch.nn.functional.multilabel_soft_margin_loss
+### torch.nn.functional.multilabel\_soft\_margin\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.multilabel_soft_margin_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.multilabel_soft_margin_loss.html)
+**原生文档**：[torch.nn.functional.multilabel\_soft\_margin\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.multilabel_soft_margin_loss.html)
 
 **产品支持情况**：
 
@@ -2046,11 +2046,11 @@
 
 </div>
 
-### torch.nn.functional.nll_loss
+### torch.nn.functional.nll\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.nll_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.nll_loss.html)
+**原生文档**：[torch.nn.functional.nll\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.nll_loss.html)
 
 **产品支持情况**：
 
@@ -2071,11 +2071,11 @@
 
 </div>
 
-### torch.nn.functional.smooth_l1_loss
+### torch.nn.functional.smooth\_l1\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.smooth_l1_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.smooth_l1_loss.html)
+**原生文档**：[torch.nn.functional.smooth\_l1\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.smooth_l1_loss.html)
 
 **产品支持情况**：
 
@@ -2093,11 +2093,11 @@
 
 </div>
 
-### torch.nn.functional.soft_margin_loss
+### torch.nn.functional.soft\_margin\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.soft_margin_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.soft_margin_loss.html)
+**原生文档**：[torch.nn.functional.soft\_margin\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.soft_margin_loss.html)
 
 **产品支持情况**：
 
@@ -2115,11 +2115,11 @@
 
 </div>
 
-### torch.nn.functional.triplet_margin_loss
+### torch.nn.functional.triplet\_margin\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.triplet_margin_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.triplet_margin_loss.html)
+**原生文档**：[torch.nn.functional.triplet\_margin\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.triplet_margin_loss.html)
 
 **产品支持情况**：
 
@@ -2135,11 +2135,11 @@
 
 </div>
 
-### torch.nn.functional.triplet_margin_with_distance_loss
+### torch.nn.functional.triplet\_margin\_with\_distance\_loss
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.triplet_margin_with_distance_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.triplet_margin_with_distance_loss.html)
+**原生文档**：[torch.nn.functional.triplet\_margin\_with\_distance\_loss](https://pytorch.org/docs/2.9/generated/torch.nn.functional.triplet_margin_with_distance_loss.html)
 
 **产品支持情况**：
 
@@ -2157,11 +2157,11 @@
 
 ## Vision functions
 
-### torch.nn.functional.pixel_shuffle
+### torch.nn.functional.pixel\_shuffle
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.pixel_shuffle](https://pytorch.org/docs/2.9/generated/torch.nn.functional.pixel_shuffle.html)
+**原生文档**：[torch.nn.functional.pixel\_shuffle](https://pytorch.org/docs/2.9/generated/torch.nn.functional.pixel_shuffle.html)
 
 **产品支持情况**：
 
@@ -2179,11 +2179,11 @@
 
 </div>
 
-### torch.nn.functional.pixel_unshuffle
+### torch.nn.functional.pixel\_unshuffle
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.pixel_unshuffle](https://pytorch.org/docs/2.9/generated/torch.nn.functional.pixel_unshuffle.html)
+**原生文档**：[torch.nn.functional.pixel\_unshuffle](https://pytorch.org/docs/2.9/generated/torch.nn.functional.pixel_unshuffle.html)
 
 **产品支持情况**：
 
@@ -2284,11 +2284,11 @@
 
 </div>
 
-### torch.nn.functional.upsample_nearest
+### torch.nn.functional.upsample\_nearest
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.upsample_nearest](https://pytorch.org/docs/2.9/generated/torch.nn.functional.upsample_nearest.html)
+**原生文档**：[torch.nn.functional.upsample\_nearest](https://pytorch.org/docs/2.9/generated/torch.nn.functional.upsample_nearest.html)
 
 **版本说明**：该接口已废弃，请使用`torch.nn.functional.interpolate(..., mode="nearest")`。
 
@@ -2311,11 +2311,11 @@
 
 </div>
 
-### torch.nn.functional.upsample_bilinear
+### torch.nn.functional.upsample\_bilinear
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.upsample_bilinear](https://pytorch.org/docs/2.9/generated/torch.nn.functional.upsample_bilinear.html)
+**原生文档**：[torch.nn.functional.upsample\_bilinear](https://pytorch.org/docs/2.9/generated/torch.nn.functional.upsample_bilinear.html)
 
 **版本说明**：该接口已废弃，请使用`torch.nn.functional.interpolate(..., mode="bilinear", align_corners=True)`。
 
@@ -2335,11 +2335,11 @@
 
 </div>
 
-### torch.nn.functional.grid_sample
+### torch.nn.functional.grid\_sample
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.grid_sample](https://pytorch.org/docs/2.9/generated/torch.nn.functional.grid_sample.html)
+**原生文档**：[torch.nn.functional.grid\_sample](https://pytorch.org/docs/2.9/generated/torch.nn.functional.grid_sample.html)
 
 **产品支持情况**：
 
@@ -2357,11 +2357,11 @@
 
 </div>
 
-### torch.nn.functional.affine_grid
+### torch.nn.functional.affine\_grid
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.functional.affine_grid](https://pytorch.org/docs/2.9/generated/torch.nn.functional.affine_grid.html)
+**原生文档**：[torch.nn.functional.affine\_grid](https://pytorch.org/docs/2.9/generated/torch.nn.functional.affine_grid.html)
 
 **产品支持情况**：
 

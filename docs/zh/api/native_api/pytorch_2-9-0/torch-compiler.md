@@ -53,11 +53,11 @@
 
 </div>
 
-### torch.compiler.allow_in_graph
+### torch.compiler.allow\_in\_graph
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.compiler.allow_in_graph](https://pytorch.org/docs/2.9/generated/torch.compiler.allow_in_graph.html)
+**原生文档**：[torch.compiler.allow\_in\_graph](https://pytorch.org/docs/2.9/generated/torch.compiler.allow_in_graph.html)
 
 **产品支持情况**：
 
@@ -73,11 +73,11 @@
 
 </div>
 
-### torch.compiler.set_stance
+### torch.compiler.set\_stance
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.compiler.set_stance](https://pytorch.org/docs/2.9/generated/torch.compiler.set_stance.html)
+**原生文档**：[torch.compiler.set\_stance](https://pytorch.org/docs/2.9/generated/torch.compiler.set_stance.html)
 
 **产品支持情况**：
 
@@ -93,11 +93,11 @@
 
 </div>
 
-### torch.compiler.assume_constant_result
+### torch.compiler.assume\_constant\_result
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.compiler.assume_constant_result](https://pytorch.org/docs/2.9/generated/torch.compiler.assume_constant_result.html)
+**原生文档**：[torch.compiler.assume\_constant\_result](https://pytorch.org/docs/2.9/generated/torch.compiler.assume_constant_result.html)
 
 **产品支持情况**：
 
@@ -113,11 +113,11 @@
 
 </div>
 
-### torch.compiler.list_backends
+### torch.compiler.list\_backends
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.compiler.list_backends](https://pytorch.org/docs/2.9/generated/torch.compiler.list_backends.html)
+**原生文档**：[torch.compiler.list\_backends](https://pytorch.org/docs/2.9/generated/torch.compiler.list_backends.html)
 
 **产品支持情况**：
 

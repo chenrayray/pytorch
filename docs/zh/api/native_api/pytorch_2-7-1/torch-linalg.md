@@ -48,11 +48,11 @@
 
 </div>
 
-### torch.linalg.vector_norm
+### torch.linalg.vector\_norm
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.linalg.vector_norm](https://pytorch.org/docs/2.7/generated/torch.linalg.vector_norm.html)
+**原生文档**：[torch.linalg.vector\_norm](https://pytorch.org/docs/2.7/generated/torch.linalg.vector_norm.html)
 
 **产品支持情况**：
 
@@ -140,11 +140,11 @@
 
 </div>
 
-### torch.linalg.solve_triangular
+### torch.linalg.solve\_triangular
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.linalg.solve_triangular](https://pytorch.org/docs/2.7/generated/torch.linalg.solve_triangular.html)
+**原生文档**：[torch.linalg.solve\_triangular](https://pytorch.org/docs/2.7/generated/torch.linalg.solve_triangular.html)
 
 **产品支持情况**：
 
@@ -191,11 +191,11 @@
 
 ## Experimental Functions
 
-### torch.linalg.ldl_factor
+### torch.linalg.ldl\_factor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.linalg.ldl_factor](https://pytorch.org/docs/2.7/generated/torch.linalg.ldl_factor.html)
+**原生文档**：[torch.linalg.ldl\_factor](https://pytorch.org/docs/2.7/generated/torch.linalg.ldl_factor.html)
 
 **产品支持情况**：
 

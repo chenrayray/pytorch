@@ -71,11 +71,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
-> <font size="3">load_state_dict()</font>
+> <font size="3">load\_state\_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.PostLocalSGDOptimizer.load_state_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.PostLocalSGDOptimizer.load_state_dict)
+**原生文档**：[torch.distributed.optim.PostLocalSGDOptimizer.load\_state\_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.PostLocalSGDOptimizer.load_state_dict)
 
 **产品支持情况**：
 
@@ -91,11 +91,11 @@
 
 </div>
 
-> <font size="3">state_dict()</font>
+> <font size="3">state\_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.PostLocalSGDOptimizer.state_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.PostLocalSGDOptimizer.state_dict)
+**原生文档**：[torch.distributed.optim.PostLocalSGDOptimizer.state\_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.PostLocalSGDOptimizer.state_dict)
 
 **产品支持情况**：
 
@@ -156,11 +156,11 @@
 - 支持的输入类型为`torch.nn.Optimizer`对象
 - 不支持NPU融合优化器对象
 
-> <font size="3">add_param_group()</font>
+> <font size="3">add\_param\_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.add_param_group](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.add_param_group)
+**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.add\_param\_group](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.add_param_group)
 
 **产品支持情况**：
 
@@ -176,11 +176,11 @@
 
 </div>
 
-> <font size="3">consolidate_state_dict()</font>
+> <font size="3">consolidate\_state\_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.consolidate_state_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.consolidate_state_dict)
+**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.consolidate\_state\_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.consolidate_state_dict)
 
 **产品支持情况**：
 
@@ -196,11 +196,11 @@
 
 </div>
 
-> <font size="3">join_device()</font>
+> <font size="3">join\_device()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join_device](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_device)
+**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join\_device](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_device)
 
 **产品支持情况**：
 
@@ -216,11 +216,11 @@
 
 </div>
 
-> <font size="3">join_hook()</font>
+> <font size="3">join\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join_hook](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_hook)
+**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join\_hook](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_hook)
 
 **产品支持情况**：
 
@@ -236,11 +236,11 @@
 
 </div>
 
-> <font size="3">join_process_group()</font>
+> <font size="3">join\_process\_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join_process_group](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_process_group)
+**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join\_process\_group](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_process_group)
 
 **产品支持情况**：
 
@@ -256,11 +256,11 @@
 
 </div>
 
-> <font size="3">load_state_dict()</font>
+> <font size="3">load\_state\_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.load_state_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.load_state_dict)
+**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.load\_state\_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.load_state_dict)
 
 **产品支持情况**：
 
@@ -276,11 +276,11 @@
 
 </div>
 
-> <font size="3">state_dict()</font>
+> <font size="3">state\_dict()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.state_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.state_dict)
+**原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.state\_dict](https://pytorch.org/docs/2.12/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.state_dict)
 
 **产品支持情况**：
 

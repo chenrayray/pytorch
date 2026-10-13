@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.accelerator.device_count
+### torch.accelerator.device\_count
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.device_count](https://pytorch.org/docs/2.9/generated/torch.accelerator.device_count.html)
+**原生文档**：[torch.accelerator.device\_count](https://pytorch.org/docs/2.9/generated/torch.accelerator.device_count.html)
 
 **产品支持情况**：
 
@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.accelerator.is_available
+### torch.accelerator.is\_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.is_available](https://pytorch.org/docs/2.9/generated/torch.accelerator.is_available.html)
+**原生文档**：[torch.accelerator.is\_available](https://pytorch.org/docs/2.9/generated/torch.accelerator.is_available.html)
 
 **产品支持情况**：
 
@@ -53,11 +53,11 @@
 
 </div>
 
-### torch.accelerator.current_accelerator
+### torch.accelerator.current\_accelerator
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.current_accelerator](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_accelerator.html)
+**原生文档**：[torch.accelerator.current\_accelerator](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_accelerator.html)
 
 **产品支持情况**：
 
@@ -73,11 +73,11 @@
 
 </div>
 
-### torch.accelerator.set_device_index
+### torch.accelerator.set\_device\_index
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.set_device_index](https://pytorch.org/docs/2.9/generated/torch.accelerator.set_device_index.html)
+**原生文档**：[torch.accelerator.set\_device\_index](https://pytorch.org/docs/2.9/generated/torch.accelerator.set_device_index.html)
 
 **产品支持情况**：
 
@@ -93,11 +93,11 @@
 
 </div>
 
-### torch.accelerator.set_device_idx
+### torch.accelerator.set\_device\_idx
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.set_device_idx](https://pytorch.org/docs/2.9/generated/torch.accelerator.set_device_idx.html)
+**原生文档**：[torch.accelerator.set\_device\_idx](https://pytorch.org/docs/2.9/generated/torch.accelerator.set_device_idx.html)
 
 **版本说明**：该接口已废弃，请使用`torch.accelerator.set_device_index`。
 
@@ -115,11 +115,11 @@
 
 </div>
 
-### torch.accelerator.current_device_index
+### torch.accelerator.current\_device\_index
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.current_device_index](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_device_index.html)
+**原生文档**：[torch.accelerator.current\_device\_index](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_device_index.html)
 
 **产品支持情况**：
 
@@ -135,11 +135,11 @@
 
 </div>
 
-### torch.accelerator.current_device_idx
+### torch.accelerator.current\_device\_idx
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.current_device_idx](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_device_idx.html)
+**原生文档**：[torch.accelerator.current\_device\_idx](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_device_idx.html)
 
 **版本说明**：该接口已废弃，请使用`torch.accelerator.current_device_index`。
 
@@ -157,11 +157,11 @@
 
 </div>
 
-### torch.accelerator.set_stream
+### torch.accelerator.set\_stream
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.set_stream](https://pytorch.org/docs/2.9/generated/torch.accelerator.set_stream.html)
+**原生文档**：[torch.accelerator.set\_stream](https://pytorch.org/docs/2.9/generated/torch.accelerator.set_stream.html)
 
 **产品支持情况**：
 
@@ -177,11 +177,11 @@
 
 </div>
 
-### torch.accelerator.current_stream
+### torch.accelerator.current\_stream
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.accelerator.current_stream](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_stream.html)
+**原生文档**：[torch.accelerator.current\_stream](https://pytorch.org/docs/2.9/generated/torch.accelerator.current_stream.html)
 
 **产品支持情况**：
 

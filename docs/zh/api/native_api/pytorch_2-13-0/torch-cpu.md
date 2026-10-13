@@ -20,11 +20,11 @@
 
 </div>
 
-### torch.cpu.current_stream
+### torch.cpu.current\_stream
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cpu.current_stream](https://pytorch.org/docs/2.13/generated/torch.cpu.current_stream.html)
+**原生文档**：[torch.cpu.current\_stream](https://pytorch.org/docs/2.13/generated/torch.cpu.current_stream.html)
 
 **产品支持情况**：
 
@@ -40,11 +40,11 @@
 
 </div>
 
-### torch.cpu.is_available
+### torch.cpu.is\_available
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cpu.is_available](https://pytorch.org/docs/2.13/generated/torch.cpu.is_available.html)
+**原生文档**：[torch.cpu.is\_available](https://pytorch.org/docs/2.13/generated/torch.cpu.is_available.html)
 
 **产品支持情况**：
 
@@ -100,11 +100,11 @@
 
 </div>
 
-### torch.cpu.device_count
+### torch.cpu.device\_count
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cpu.device_count](https://pytorch.org/docs/2.13/generated/torch.cpu.device_count.html)
+**原生文档**：[torch.cpu.device\_count](https://pytorch.org/docs/2.13/generated/torch.cpu.device_count.html)
 
 **产品支持情况**：
 

@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.utils.rename_privateuse1_backend
+### torch.utils.rename\_privateuse1\_backend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.rename_privateuse1_backend](https://pytorch.org/docs/2.10/generated/torch.utils.rename_privateuse1_backend.html)
+**原生文档**：[torch.utils.rename\_privateuse1\_backend](https://pytorch.org/docs/2.10/generated/torch.utils.rename_privateuse1_backend.html)
 
 **产品支持情况**：
 
@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.utils.generate_methods_for_privateuse1_backend
+### torch.utils.generate\_methods\_for\_privateuse1\_backend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.generate_methods_for_privateuse1_backend](https://pytorch.org/docs/2.10/generated/torch.utils.generate_methods_for_privateuse1_backend.html)
+**原生文档**：[torch.utils.generate\_methods\_for\_privateuse1\_backend](https://pytorch.org/docs/2.10/generated/torch.utils.generate_methods_for_privateuse1_backend.html)
 
 **产品支持情况**：
 
@@ -53,11 +53,11 @@
 
 </div>
 
-### torch.utils.get_cpp_backtrace
+### torch.utils.get\_cpp\_backtrace
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.get_cpp_backtrace](https://pytorch.org/docs/2.10/generated/torch.utils.get_cpp_backtrace.html)
+**原生文档**：[torch.utils.get\_cpp\_backtrace](https://pytorch.org/docs/2.10/generated/torch.utils.get_cpp_backtrace.html)
 
 **产品支持情况**：
 

@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.\_\_future\_\_.set_overwrite_module_params_on_conversion
+### torch.\_\_future\_\_.set\_overwrite\_module\_params\_on\_conversion
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.\_\_future\_\_.set_overwrite_module_params_on_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.set_overwrite_module_params_on_conversion)
+**原生文档**：[torch.\_\_future\_\_.set\_overwrite\_module\_params\_on\_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.set_overwrite_module_params_on_conversion)
 
 **产品支持情况**：
 
@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.\_\_future\_\_.get_overwrite_module_params_on_conversion
+### torch.\_\_future\_\_.get\_overwrite\_module\_params\_on\_conversion
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.\_\_future\_\_.get_overwrite_module_params_on_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.get_overwrite_module_params_on_conversion)
+**原生文档**：[torch.\_\_future\_\_.get\_overwrite\_module\_params\_on\_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.get_overwrite_module_params_on_conversion)
 
 **产品支持情况**：
 
@@ -53,11 +53,11 @@
 
 </div>
 
-### torch.\_\_future\_\_.set_swap_module_params_on_conversion
+### torch.\_\_future\_\_.set\_swap\_module\_params\_on\_conversion
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.\_\_future\_\_.set_swap_module_params_on_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.set_swap_module_params_on_conversion)
+**原生文档**：[torch.\_\_future\_\_.set\_swap\_module\_params\_on\_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.set_swap_module_params_on_conversion)
 
 **产品支持情况**：
 
@@ -73,11 +73,11 @@
 
 </div>
 
-### torch.\_\_future\_\_.get_swap_module_params_on_conversion
+### torch.\_\_future\_\_.get\_swap\_module\_params\_on\_conversion
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.\_\_future\_\_.get_swap_module_params_on_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.get_swap_module_params_on_conversion)
+**原生文档**：[torch.\_\_future\_\_.get\_swap\_module\_params\_on\_conversion](https://pytorch.org/docs/2.7/future_mod.html#torch.__future__.get_swap_module_params_on_conversion)
 
 **产品支持情况**：
 

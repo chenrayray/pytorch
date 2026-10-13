@@ -111,11 +111,11 @@
 
 </div>
 
-> <font size="3">is_last()</font>
+> <font size="3">is\_last()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.GradBucket.is_last](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.GradBucket.is_last)
+**原生文档**：[torch.distributed.GradBucket.is\_last](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.GradBucket.is_last)
 
 **产品支持情况**：
 
@@ -131,11 +131,11 @@
 
 </div>
 
-> <font size="3">set_buffer()</font>
+> <font size="3">set\_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.GradBucket.set_buffer](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.GradBucket.set_buffer)
+**原生文档**：[torch.distributed.GradBucket.set\_buffer](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.GradBucket.set_buffer)
 
 **产品支持情况**：
 
@@ -175,11 +175,11 @@
 
 ## Default Communication Hooks
 
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.allreduce_hook
+### torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.allreduce\_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.default_hooks.allreduce_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.allreduce_hook)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.allreduce\_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.allreduce_hook)
 
 **产品支持情况**：
 
@@ -197,11 +197,11 @@
 
 </div>
 
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_wrapper
+### torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.fp16\_compress\_wrapper
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_wrapper](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_wrapper)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.fp16\_compress\_wrapper](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_wrapper)
 
 **产品支持情况**：
 
@@ -219,11 +219,11 @@
 
 </div>
 
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_wrapper
+### torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.bf16\_compress\_wrapper
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_wrapper](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_wrapper)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.bf16\_compress\_wrapper](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_wrapper)
 
 **产品支持情况**：
 
@@ -239,11 +239,11 @@
 
 </div>
 
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_hook
+### torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.fp16\_compress\_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_hook)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.fp16\_compress\_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_hook)
 
 **产品支持情况**：
 
@@ -261,11 +261,11 @@
 
 </div>
 
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_hook
+### torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.bf16\_compress\_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_hook)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.default\_hooks.bf16\_compress\_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_hook)
 
 **产品支持情况**：
 
@@ -283,11 +283,11 @@
 
 ## PowerSGD Communication Hook
 
-### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.batched_powerSGD_hook
+### torch.distributed.algorithms.ddp\_comm\_hooks.powerSGD\_hook.batched\_powerSGD\_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.batched_powerSGD_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.batched_powerSGD_hook)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.powerSGD\_hook.batched\_powerSGD\_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.batched_powerSGD_hook)
 
 **产品支持情况**：
 
@@ -303,11 +303,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState
+### <code><i>class</i></code> torch.distributed.algorithms.ddp\_comm\_hooks.powerSGD\_hook.PowerSGDState
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.powerSGD\_hook.PowerSGDState](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState)
 
 **产品支持情况**：
 
@@ -321,11 +321,11 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id42 -->
 
-> <font size="3">__getstate__()</font>
+> <font size="3">\_\_getstate\_\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState.__getstate__](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState.__getstate__)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.powerSGD\_hook.PowerSGDState.\_\_getstate\_\_](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState.__getstate__)
 
 **产品支持情况**：
 
@@ -343,11 +343,11 @@
 
 </div>
 
-### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook
+### torch.distributed.algorithms.ddp\_comm\_hooks.powerSGD\_hook.powerSGD\_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.powerSGD\_hook.powerSGD\_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook)
 
 **产品支持情况**：
 
@@ -365,11 +365,11 @@
 
 ## Debugging Communication Hooks
 
-### torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook
+### torch.distributed.algorithms.ddp\_comm\_hooks.debugging\_hooks.noop\_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook)
+**原生文档**：[torch.distributed.algorithms.ddp\_comm\_hooks.debugging\_hooks.noop\_hook](https://pytorch.org/docs/2.14/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook)
 
 **产品支持情况**：
 

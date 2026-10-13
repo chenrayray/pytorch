@@ -13,11 +13,11 @@
 
 </div>
 
-### torch.random.fork_rng
+### torch.random.fork\_rng
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.random.fork_rng](https://pytorch.org/docs/2.9/random.html#torch.random.fork_rng)
+**原生文档**：[torch.random.fork\_rng](https://pytorch.org/docs/2.9/random.html#torch.random.fork_rng)
 
 **产品支持情况**：
 
@@ -33,11 +33,11 @@
 
 </div>
 
-### torch.random.get_rng_state
+### torch.random.get\_rng\_state
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.random.get_rng_state](https://pytorch.org/docs/2.9/random.html#torch.random.get_rng_state)
+**原生文档**：[torch.random.get\_rng\_state](https://pytorch.org/docs/2.9/random.html#torch.random.get_rng_state)
 
 **产品支持情况**：
 
@@ -53,11 +53,11 @@
 
 </div>
 
-### torch.random.initial_seed
+### torch.random.initial\_seed
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.random.initial_seed](https://pytorch.org/docs/2.9/random.html#torch.random.initial_seed)
+**原生文档**：[torch.random.initial\_seed](https://pytorch.org/docs/2.9/random.html#torch.random.initial_seed)
 
 **产品支持情况**：
 
@@ -73,11 +73,11 @@
 
 </div>
 
-### torch.random.manual_seed
+### torch.random.manual\_seed
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.random.manual_seed](https://pytorch.org/docs/2.9/random.html#torch.random.manual_seed)
+**原生文档**：[torch.random.manual\_seed](https://pytorch.org/docs/2.9/random.html#torch.random.manual_seed)
 
 **产品支持情况**：
 
@@ -113,11 +113,11 @@
 
 </div>
 
-### torch.random.set_rng_state
+### torch.random.set\_rng\_state
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.random.set_rng_state](https://pytorch.org/docs/2.9/random.html#torch.random.set_rng_state)
+**原生文档**：[torch.random.set\_rng\_state](https://pytorch.org/docs/2.9/random.html#torch.random.set_rng_state)
 
 **产品支持情况**：
 

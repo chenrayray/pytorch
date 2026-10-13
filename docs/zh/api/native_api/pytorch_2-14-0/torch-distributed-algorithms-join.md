@@ -31,11 +31,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id3 -->
 
-> <font size="3">notify_join_context()</font>
+> <font size="3">notify\_join\_context()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.Join.notify_join_context](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Join.notify_join_context)
+**原生文档**：[torch.distributed.algorithms.Join.notify\_join\_context](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Join.notify_join_context)
 
 **产品支持情况**：
 
@@ -71,11 +71,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id9 -->
 
-> <font size="3">join_device()</font>
+> <font size="3">join\_device()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.Joinable.join_device](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Joinable.join_device)
+**原生文档**：[torch.distributed.algorithms.Joinable.join\_device](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Joinable.join_device)
 
 **产品支持情况**：
 
@@ -91,11 +91,11 @@
 
 </div>
 
-> <font size="3">join_hook()</font>
+> <font size="3">join\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.Joinable.join_hook](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Joinable.join_hook)
+**原生文档**：[torch.distributed.algorithms.Joinable.join\_hook](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Joinable.join_hook)
 
 **产品支持情况**：
 
@@ -111,11 +111,11 @@
 
 </div>
 
-> <font size="3">join_process_group()</font>
+> <font size="3">join\_process\_group()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.Joinable.join_process_group](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Joinable.join_process_group)
+**原生文档**：[torch.distributed.algorithms.Joinable.join\_process\_group](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Joinable.join_process_group)
 
 **产品支持情况**：
 
@@ -151,11 +151,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id21 -->
 
-> <font size="3">main_hook()</font>
+> <font size="3">main\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.JoinHook.main_hook](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.JoinHook.main_hook)
+**原生文档**：[torch.distributed.algorithms.JoinHook.main\_hook](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.JoinHook.main_hook)
 
 **产品支持情况**：
 
@@ -171,11 +171,11 @@
 
 </div>
 
-> <font size="3">post_hook()</font>
+> <font size="3">post\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.algorithms.JoinHook.post_hook](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.JoinHook.post_hook)
+**原生文档**：[torch.distributed.algorithms.JoinHook.post\_hook](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.JoinHook.post_hook)
 
 **产品支持情况**：
 

@@ -26,11 +26,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">is_sparse_csr()</font>
+> <font size="3">is\_sparse\_csr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is_sparse_csr](https://pytorch.org/docs/2.14/generated/torch.Tensor.is_sparse_csr.html)
+**原生文档**：[Tensor.is\_sparse\_csr](https://pytorch.org/docs/2.14/generated/torch.Tensor.is_sparse_csr.html)
 
 **产品支持情况**：
 
@@ -46,11 +46,11 @@
 
 </div>
 
-> <font size="3">to_sparse_coo()</font>
+> <font size="3">to\_sparse\_coo()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.to_sparse_coo](https://pytorch.org/docs/2.14/generated/torch.Tensor.to_sparse_coo.html)
+**原生文档**：[Tensor.to\_sparse\_coo](https://pytorch.org/docs/2.14/generated/torch.Tensor.to_sparse_coo.html)
 
 **产品支持情况**：
 
@@ -86,11 +86,11 @@
 
 </div>
 
-> <font size="3">sparse_resize_()</font>
+> <font size="3">sparse\_resize\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sparse_resize_](https://pytorch.org/docs/2.14/generated/torch.Tensor.sparse_resize_.html)
+**原生文档**：[Tensor.sparse\_resize\_](https://pytorch.org/docs/2.14/generated/torch.Tensor.sparse_resize_.html)
 
 **产品支持情况**：
 
@@ -106,11 +106,11 @@
 
 </div>
 
-> <font size="3">sparse_resize_and_clear_()</font>
+> <font size="3">sparse\_resize\_and\_clear\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.sparse_resize_and_clear_](https://pytorch.org/docs/2.14/generated/torch.Tensor.sparse_resize_and_clear_.html)
+**原生文档**：[Tensor.sparse\_resize\_and\_clear\_](https://pytorch.org/docs/2.14/generated/torch.Tensor.sparse_resize_and_clear_.html)
 
 **产品支持情况**：
 
@@ -126,11 +126,11 @@
 
 </div>
 
-> <font size="3">is_coalesced()</font>
+> <font size="3">is\_coalesced()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.is_coalesced](https://pytorch.org/docs/2.14/generated/torch.Tensor.is_coalesced.html)
+**原生文档**：[Tensor.is\_coalesced](https://pytorch.org/docs/2.14/generated/torch.Tensor.is_coalesced.html)
 
 **产品支持情况**：
 
@@ -146,11 +146,11 @@
 
 </div>
 
-> <font size="3">crow_indices()</font>
+> <font size="3">crow\_indices()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.crow_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.crow_indices.html)
+**原生文档**：[Tensor.crow\_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.crow_indices.html)
 
 **产品支持情况**：
 
@@ -166,11 +166,11 @@
 
 </div>
 
-> <font size="3">col_indices()</font>
+> <font size="3">col\_indices()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.col_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.col_indices.html)
+**原生文档**：[Tensor.col\_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.col_indices.html)
 
 **产品支持情况**：
 
@@ -186,11 +186,11 @@
 
 </div>
 
-> <font size="3">row_indices()</font>
+> <font size="3">row\_indices()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.row_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.row_indices.html)
+**原生文档**：[Tensor.row\_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.row_indices.html)
 
 **产品支持情况**：
 
@@ -206,11 +206,11 @@
 
 </div>
 
-> <font size="3">ccol_indices()</font>
+> <font size="3">ccol\_indices()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Tensor.ccol_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.ccol_indices.html)
+**原生文档**：[Tensor.ccol\_indices](https://pytorch.org/docs/2.14/generated/torch.Tensor.ccol_indices.html)
 
 **产品支持情况**：
 
@@ -228,11 +228,11 @@
 
 </div>
 
-### <code><i>class</i></code> torch.sparse.check_sparse_tensor_invariants
+### <code><i>class</i></code> torch.sparse.check\_sparse\_tensor\_invariants
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html)
+**原生文档**：[torch.sparse.check\_sparse\_tensor\_invariants](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html)
 
 **产品支持情况**：
 
@@ -250,7 +250,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants.disable](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.disable)
+**原生文档**：[torch.sparse.check\_sparse\_tensor\_invariants.disable](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.disable)
 
 **产品支持情况**：
 
@@ -270,7 +270,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants.enable](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.enable)
+**原生文档**：[torch.sparse.check\_sparse\_tensor\_invariants.enable](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.enable)
 
 **产品支持情况**：
 
@@ -286,11 +286,11 @@
 
 </div>
 
-> <font size="3">is_enabled()</font>
+> <font size="3">is\_enabled()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants.is_enabled](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.is_enabled)
+**原生文档**：[torch.sparse.check\_sparse\_tensor\_invariants.is\_enabled](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.is_enabled)
 
 **产品支持情况**：
 
@@ -308,11 +308,11 @@
 
 </div>
 
-### torch.sparse_compressed_tensor
+### torch.sparse\_compressed\_tensor
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse_compressed_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_compressed_tensor.html)
+**原生文档**：[torch.sparse\_compressed\_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_compressed_tensor.html)
 
 **产品支持情况**：
 
@@ -328,11 +328,11 @@
 
 </div>
 
-### torch.sparse.as_sparse_gradcheck
+### torch.sparse.as\_sparse\_gradcheck
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.sparse.as_sparse_gradcheck](https://pytorch.org/docs/2.14/generated/torch.sparse.as_sparse_gradcheck.html)
+**原生文档**：[torch.sparse.as\_sparse\_gradcheck](https://pytorch.org/docs/2.14/generated/torch.sparse.as_sparse_gradcheck.html)
 
 **产品支持情况**：
 

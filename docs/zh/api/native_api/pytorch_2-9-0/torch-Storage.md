@@ -162,11 +162,11 @@
 
 </div>
 
-> <font size="3">complex_double()</font>
+> <font size="3">complex\_double()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.complex_double](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.complex_double)
+**原生文档**：[torch.UntypedStorage.complex\_double](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.complex_double)
 
 **产品支持情况**：
 
@@ -182,11 +182,11 @@
 
 </div>
 
-> <font size="3">complex_float()</font>
+> <font size="3">complex\_float()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.complex_float](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.complex_float)
+**原生文档**：[torch.UntypedStorage.complex\_float](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.complex_float)
 
 **产品支持情况**：
 
@@ -202,11 +202,11 @@
 
 </div>
 
-> <font size="3">copy_()</font>
+> <font size="3">copy\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.copy_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.copy_)
+**原生文档**：[torch.UntypedStorage.copy\_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.copy_)
 
 **产品支持情况**：
 
@@ -262,11 +262,11 @@
 
 </div>
 
-> <font size="3">data_ptr()</font>
+> <font size="3">data\_ptr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.data_ptr](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.data_ptr)
+**原生文档**：[torch.UntypedStorage.data\_ptr](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.data_ptr)
 
 **产品支持情况**：
 
@@ -322,11 +322,11 @@
 
 </div>
 
-> <font size="3">element_size()</font>
+> <font size="3">element\_size()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.element_size](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.element_size)
+**原生文档**：[torch.UntypedStorage.element\_size](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.element_size)
 
 **产品支持情况**：
 
@@ -362,11 +362,11 @@
 
 </div>
 
-> <font size="3">fill_()</font>
+> <font size="3">fill\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.fill_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.fill_)
+**原生文档**：[torch.UntypedStorage.fill\_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.fill_)
 
 **产品支持情况**：
 
@@ -402,11 +402,11 @@
 
 </div>
 
-> <font size="3">float8_e4m3fn()</font>
+> <font size="3">float8\_e4m3fn()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.float8_e4m3fn](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e4m3fn)
+**原生文档**：[torch.UntypedStorage.float8\_e4m3fn](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e4m3fn)
 
 **产品支持情况**：
 
@@ -422,11 +422,11 @@
 
 </div>
 
-> <font size="3">float8_e5m2()</font>
+> <font size="3">float8\_e5m2()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.float8_e5m2](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e5m2)
+**原生文档**：[torch.UntypedStorage.float8\_e5m2](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e5m2)
 
 **产品支持情况**：
 
@@ -442,11 +442,11 @@
 
 </div>
 
-> <font size="3">float8_e4m3fnuz()</font>
+> <font size="3">float8\_e4m3fnuz()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.float8_e4m3fnuz](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e4m3fnuz)
+**原生文档**：[torch.UntypedStorage.float8\_e4m3fnuz](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e4m3fnuz)
 
 **产品支持情况**：
 
@@ -462,11 +462,11 @@
 
 </div>
 
-> <font size="3">float8_e5m2fnuz()</font>
+> <font size="3">float8\_e5m2fnuz()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.float8_e5m2fnuz](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e5m2fnuz)
+**原生文档**：[torch.UntypedStorage.float8\_e5m2fnuz](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.float8_e5m2fnuz)
 
 **产品支持情况**：
 
@@ -482,11 +482,11 @@
 
 </div>
 
-> <font size="3">from_buffer()</font>
+> <font size="3">from\_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.from_buffer](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.from_buffer)
+**原生文档**：[torch.UntypedStorage.from\_buffer](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.from_buffer)
 
 **产品支持情况**：
 
@@ -502,11 +502,11 @@
 
 </div>
 
-> <font size="3">from_file()</font>
+> <font size="3">from\_file()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.from_file](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.from_file)
+**原生文档**：[torch.UntypedStorage.from\_file](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.from_file)
 
 **产品支持情况**：
 
@@ -522,11 +522,11 @@
 
 </div>
 
-> <font size="3">get_device()</font>
+> <font size="3">get\_device()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.get_device](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.get_device)
+**原生文档**：[torch.UntypedStorage.get\_device](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.get_device)
 
 **产品支持情况**：
 
@@ -602,11 +602,11 @@
 
 </div>
 
-> <font size="3">is_cuda()</font>
+> <font size="3">is\_cuda()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.is_cuda](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_cuda)
+**原生文档**：[torch.UntypedStorage.is\_cuda](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_cuda)
 
 **产品支持情况**：
 
@@ -622,11 +622,11 @@
 
 </div>
 
-> <font size="3">is_hpu()</font>
+> <font size="3">is\_hpu()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.is_hpu](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_hpu)
+**原生文档**：[torch.UntypedStorage.is\_hpu](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_hpu)
 
 **产品支持情况**：
 
@@ -642,11 +642,11 @@
 
 </div>
 
-> <font size="3">is_pinned()</font>
+> <font size="3">is\_pinned()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.is_pinned](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_pinned)
+**原生文档**：[torch.UntypedStorage.is\_pinned](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_pinned)
 
 **产品支持情况**：
 
@@ -662,11 +662,11 @@
 
 </div>
 
-> <font size="3">is_shared()</font>
+> <font size="3">is\_shared()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.is_shared](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_shared)
+**原生文档**：[torch.UntypedStorage.is\_shared](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_shared)
 
 **产品支持情况**：
 
@@ -682,11 +682,11 @@
 
 </div>
 
-> <font size="3">is_sparse()</font>
+> <font size="3">is\_sparse()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.is_sparse](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_sparse)
+**原生文档**：[torch.UntypedStorage.is\_sparse](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_sparse)
 
 **产品支持情况**：
 
@@ -702,11 +702,11 @@
 
 </div>
 
-> <font size="3">is_sparse_csr()</font>
+> <font size="3">is\_sparse\_csr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.is_sparse_csr](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_sparse_csr)
+**原生文档**：[torch.UntypedStorage.is\_sparse\_csr](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.is_sparse_csr)
 
 **产品支持情况**：
 
@@ -802,11 +802,11 @@
 
 </div>
 
-> <font size="3">pin_memory()</font>
+> <font size="3">pin\_memory()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.pin_memory](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.pin_memory)
+**原生文档**：[torch.UntypedStorage.pin\_memory](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.pin_memory)
 
 **产品支持情况**：
 
@@ -822,11 +822,11 @@
 
 </div>
 
-> <font size="3">resize_()</font>
+> <font size="3">resize\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.resize_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.resize_)
+**原生文档**：[torch.UntypedStorage.resize\_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.resize_)
 
 **产品支持情况**：
 
@@ -842,11 +842,11 @@
 
 </div>
 
-> <font size="3">share_memory_()</font>
+> <font size="3">share\_memory\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.UntypedStorage.share_memory_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.share_memory_)
+**原生文档**：[torch.UntypedStorage.share\_memory\_](https://pytorch.org/docs/2.9/storage.html#torch.UntypedStorage.share_memory_)
 
 **产品支持情况**：
 
@@ -1694,11 +1694,11 @@
 
 </div>
 
-> <font size="3">complex_double()</font>
+> <font size="3">complex\_double()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.complex_double](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.complex_double)
+**原生文档**：[torch.TypedStorage.complex\_double](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.complex_double)
 
 **产品支持情况**：
 
@@ -1714,11 +1714,11 @@
 
 </div>
 
-> <font size="3">complex_float()</font>
+> <font size="3">complex\_float()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.complex_float](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.complex_float)
+**原生文档**：[torch.TypedStorage.complex\_float](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.complex_float)
 
 **产品支持情况**：
 
@@ -1734,11 +1734,11 @@
 
 </div>
 
-> <font size="3">copy_()</font>
+> <font size="3">copy\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.copy_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.copy_)
+**原生文档**：[torch.TypedStorage.copy\_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.copy_)
 
 **产品支持情况**：
 
@@ -1794,11 +1794,11 @@
 
 </div>
 
-> <font size="3">data_ptr()</font>
+> <font size="3">data\_ptr()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.data_ptr](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.data_ptr)
+**原生文档**：[torch.TypedStorage.data\_ptr](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.data_ptr)
 
 **产品支持情况**：
 
@@ -1874,11 +1874,11 @@
 
 </div>
 
-> <font size="3">element_size()</font>
+> <font size="3">element\_size()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.element_size](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.element_size)
+**原生文档**：[torch.TypedStorage.element\_size](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.element_size)
 
 **产品支持情况**：
 
@@ -1914,11 +1914,11 @@
 
 </div>
 
-> <font size="3">fill_()</font>
+> <font size="3">fill\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.fill_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.fill_)
+**原生文档**：[torch.TypedStorage.fill\_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.fill_)
 
 **产品支持情况**：
 
@@ -1954,11 +1954,11 @@
 
 </div>
 
-> <font size="3">float8_e4m3fn()</font>
+> <font size="3">float8\_e4m3fn()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.float8_e4m3fn](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.float8_e4m3fn)
+**原生文档**：[torch.TypedStorage.float8\_e4m3fn](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.float8_e4m3fn)
 
 **产品支持情况**：
 
@@ -1974,11 +1974,11 @@
 
 </div>
 
-> <font size="3">float8_e4m3fnuz()</font>
+> <font size="3">float8\_e4m3fnuz()</font>
  
 <div style="margin-left: 2em">
  
-**原生文档**：[torch.TypedStorage.float8_e4m3fnuz](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.float8_e4m3fnuz)
+**原生文档**：[torch.TypedStorage.float8\_e4m3fnuz](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.float8_e4m3fnuz)
  
 **产品支持情况**：
 
@@ -1994,11 +1994,11 @@
  
 </div>
 
-> <font size="3">float8_e5m2()</font>
+> <font size="3">float8\_e5m2()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.float8_e5m2](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.float8_e5m2)
+**原生文档**：[torch.TypedStorage.float8\_e5m2](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.float8_e5m2)
 
 **产品支持情况**：
 
@@ -2014,11 +2014,11 @@
 
 </div>
 
-> <font size="3">from_buffer()</font>
+> <font size="3">from\_buffer()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.from_buffer](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.from_buffer)
+**原生文档**：[torch.TypedStorage.from\_buffer](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.from_buffer)
 
 **产品支持情况**：
 
@@ -2034,11 +2034,11 @@
 
 </div>
 
-> <font size="3">from_file()</font>
+> <font size="3">from\_file()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.from_file](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.from_file)
+**原生文档**：[torch.TypedStorage.from\_file](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.from_file)
 
 **产品支持情况**：
 
@@ -2054,11 +2054,11 @@
 
 </div>
 
-> <font size="3">get_device()</font>
+> <font size="3">get\_device()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.get_device](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.get_device)
+**原生文档**：[torch.TypedStorage.get\_device](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.get_device)
 
 **产品支持情况**：
 
@@ -2134,11 +2134,11 @@
 
 </div>
 
-> <font size="3">is_cuda()</font>
+> <font size="3">is\_cuda()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.is_cuda](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_cuda)
+**原生文档**：[torch.TypedStorage.is\_cuda](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_cuda)
 
 **产品支持情况**：
 
@@ -2154,11 +2154,11 @@
 
 </div>
 
-> <font size="3">is_hpu()</font>
+> <font size="3">is\_hpu()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.is_hpu](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_hpu)
+**原生文档**：[torch.TypedStorage.is\_hpu](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_hpu)
 
 **产品支持情况**：
 
@@ -2174,11 +2174,11 @@
 
 </div>
 
-> <font size="3">is_pinned()</font>
+> <font size="3">is\_pinned()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.is_pinned](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_pinned)
+**原生文档**：[torch.TypedStorage.is\_pinned](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_pinned)
 
 **产品支持情况**：
 
@@ -2194,11 +2194,11 @@
 
 </div>
 
-> <font size="3">is_shared()</font>
+> <font size="3">is\_shared()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.is_shared](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_shared)
+**原生文档**：[torch.TypedStorage.is\_shared](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_shared)
 
 **产品支持情况**：
 
@@ -2214,11 +2214,11 @@
 
 </div>
 
-> <font size="3">is_sparse()</font>
+> <font size="3">is\_sparse()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.is_sparse](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_sparse)
+**原生文档**：[torch.TypedStorage.is\_sparse](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.is_sparse)
 
 **产品支持情况**：
 
@@ -2274,11 +2274,11 @@
 
 </div>
 
-> <font size="3">pickle_storage_type()</font>
+> <font size="3">pickle\_storage\_type()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.pickle_storage_type](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.pickle_storage_type)
+**原生文档**：[torch.TypedStorage.pickle\_storage\_type](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.pickle_storage_type)
 
 **产品支持情况**：
 
@@ -2294,11 +2294,11 @@
 
 </div>
 
-> <font size="3">pin_memory()</font>
+> <font size="3">pin\_memory()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.pin_memory](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.pin_memory)
+**原生文档**：[torch.TypedStorage.pin\_memory](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.pin_memory)
 
 **产品支持情况**：
 
@@ -2314,11 +2314,11 @@
 
 </div>
 
-> <font size="3">resize_()</font>
+> <font size="3">resize\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.resize_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.resize_)
+**原生文档**：[torch.TypedStorage.resize\_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.resize_)
 
 **产品支持情况**：
 
@@ -2334,11 +2334,11 @@
 
 </div>
 
-> <font size="3">share_memory_()</font>
+> <font size="3">share\_memory\_()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.TypedStorage.share_memory_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.share_memory_)
+**原生文档**：[torch.TypedStorage.share\_memory\_](https://pytorch.org/docs/2.9/storage.html#torch.TypedStorage.share_memory_)
 
 **产品支持情况**：
 

@@ -10,7 +10,7 @@
 <div style="border:1px solid #d1d5da;margin:10px 0;padding:16px 20px;background-color:#f3f4f5;border-radius:.25rem">
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
-- [torch.utils.backend_registration](#torchutilsbackend_registration)
+- [torch.utils.backend\_registration](#torchutilsbackend_registration)
 
 </div>
 
@@ -20,11 +20,11 @@
 
 </div>
 
-### torch.utils.get_cpp_backtrace
+### torch.utils.get\_cpp\_backtrace
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.get_cpp_backtrace](https://pytorch.org/docs/2.14/generated/torch.utils.get_cpp_backtrace.html)
+**原生文档**：[torch.utils.get\_cpp\_backtrace](https://pytorch.org/docs/2.14/generated/torch.utils.get_cpp_backtrace.html)
 
 **产品支持情况**：
 
@@ -40,13 +40,13 @@
 
 </div>
 
-## torch.utils.backend_registration
+## torch.utils.backend\_registration
 
-### torch.utils.generate_methods_for_privateuse1_backend
+### torch.utils.generate\_methods\_for\_privateuse1\_backend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.backend_registration.generate_methods_for_privateuse1_backend](https://pytorch.org/docs/2.14/generated/torch.utils.backend_registration.generate_methods_for_privateuse1_backend.html)
+**原生文档**：[torch.utils.backend\_registration.generate\_methods\_for\_privateuse1\_backend](https://pytorch.org/docs/2.14/generated/torch.utils.backend_registration.generate_methods_for_privateuse1_backend.html)
 
 **产品支持情况**：
 
@@ -62,11 +62,11 @@
 
 </div>
 
-### torch.utils.rename_privateuse1_backend
+### torch.utils.rename\_privateuse1\_backend
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.utils.backend_registration.rename_privateuse1_backend](https://docs.pytorch.org/docs/2.14/generated/torch.utils.backend_registration.rename_privateuse1_backend.html)
+**原生文档**：[torch.utils.backend\_registration.rename\_privateuse1\_backend](https://docs.pytorch.org/docs/2.14/generated/torch.utils.backend_registration.rename_privateuse1_backend.html)
 
 **产品支持情况**：
 

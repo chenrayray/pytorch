@@ -15,15 +15,15 @@
 
 ## Submodules
 
-### torch.nn.attention.flex_attention
+### torch.nn.attention.flex\_attention
 
 #### BlockMask
 
-##### <code><i>class</i></code> torch.nn.attention.flex_attention.BlockMask
+##### <code><i>class</i></code> torch.nn.attention.flex\_attention.BlockMask
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.attention.flex_attention.BlockMask](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask)
+**原生文档**：[torch.nn.attention.flex\_attention.BlockMask](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask)
 
 **产品支持情况**：
 
@@ -39,11 +39,11 @@
 
 **限制与说明**： -
 
-> <font size="3">BLOCK_SIZE</font>
+> <font size="3">BLOCK\_SIZE</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.attention.flex_attention.BlockMask.BLOCK_SIZE](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask)
+**原生文档**：[torch.nn.attention.flex\_attention.BlockMask.BLOCK\_SIZE](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask)
 
 **产品支持情况**：
 
@@ -59,11 +59,11 @@
 
 </div>
 
-> <font size="3">kv_indices</font>
+> <font size="3">kv\_indices</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.attention.flex_attention.BlockMask.kv_indices](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask.kv_indices)
+**原生文档**：[torch.nn.attention.flex\_attention.BlockMask.kv\_indices](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask.kv_indices)
 
 **产品支持情况**：
 
@@ -85,7 +85,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.attention.flex_attention.BlockMask.shape](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask.shape)
+**原生文档**：[torch.nn.attention.flex\_attention.BlockMask.shape](https://docs.pytorch.org/docs/2.9/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask.shape)
 
 **产品支持情况**：
 

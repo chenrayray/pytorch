@@ -25,11 +25,11 @@
 
 ## RPC
 
-### torch.distributed.rpc.init_rpc
+### torch.distributed.rpc.init\_rpc
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.rpc.init_rpc](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.init_rpc)
+**原生文档**：[torch.distributed.rpc.init\_rpc](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.init_rpc)
 
 **产品支持情况**：
 
@@ -50,11 +50,11 @@
 
 </div>
 
-### torch.distributed.rpc.rpc_sync
+### torch.distributed.rpc.rpc\_sync
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.rpc.rpc_sync](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.rpc_sync)
+**原生文档**：[torch.distributed.rpc.rpc\_sync](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.rpc_sync)
 
 **产品支持情况**：
 
@@ -70,11 +70,11 @@
 
 </div>
 
-### torch.distributed.rpc.rpc_async
+### torch.distributed.rpc.rpc\_async
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.rpc.rpc_async](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.rpc_async)
+**原生文档**：[torch.distributed.rpc.rpc\_async](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.rpc_async)
 
 **产品支持情况**：
 
@@ -110,11 +110,11 @@
 
 </div>
 
-### torch.distributed.rpc.get_worker_info
+### torch.distributed.rpc.get\_worker\_info
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.rpc.get_worker_info](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.get_worker_info)
+**原生文档**：[torch.distributed.rpc.get\_worker\_info](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.get_worker_info)
 
 **产品支持情况**：
 
@@ -170,11 +170,11 @@
 
 </div>
 
-### torch.distributed.rpc.functions.async_execution
+### torch.distributed.rpc.functions.async\_execution
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.rpc.functions.async_execution](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.functions.async_execution)
+**原生文档**：[torch.distributed.rpc.functions.async\_execution](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.functions.async_execution)
 
 **产品支持情况**：
 
@@ -250,11 +250,11 @@
 
 **限制与说明**：建议使用已适配的`torch_npu.distributed.rpc.options.NPUTensorPipeRpcBackendOptions`
 
-> <font size="3">set_device_map()</font>
+> <font size="3">set\_device\_map()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.rpc.TensorPipeRpcBackendOptions.set_device_map](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.TensorPipeRpcBackendOptions.set_device_map)
+**原生文档**：[torch.distributed.rpc.TensorPipeRpcBackendOptions.set\_device\_map](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.TensorPipeRpcBackendOptions.set_device_map)
 
 **产品支持情况**：
 
@@ -272,11 +272,11 @@
 
 </div>
 
-> <font size="3">set_devices()</font>
+> <font size="3">set\_devices()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.rpc.TensorPipeRpcBackendOptions.set_devices](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.TensorPipeRpcBackendOptions.set_devices)
+**原生文档**：[torch.distributed.rpc.TensorPipeRpcBackendOptions.set\_devices](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.TensorPipeRpcBackendOptions.set_devices)
 
 **产品支持情况**：
 
@@ -320,11 +320,11 @@
 
 ## RemoteModule
 
-### <code><i>class</i></code> torch.distributed.nn.api.remote_module.RemoteModule
+### <code><i>class</i></code> torch.distributed.nn.api.remote\_module.RemoteModule
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.nn.api.remote_module.RemoteModule](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.nn.api.remote_module.RemoteModule)
+**原生文档**：[torch.distributed.nn.api.remote\_module.RemoteModule](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.nn.api.remote_module.RemoteModule)
 
 **产品支持情况**：
 
@@ -338,11 +338,11 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id45 -->
 
-> <font size="3">get_module_rref()</font>
+> <font size="3">get\_module\_rref()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.nn.api.remote_module.RemoteModule.get_module_rref](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.nn.api.remote_module.RemoteModule.get_module_rref)
+**原生文档**：[torch.distributed.nn.api.remote\_module.RemoteModule.get\_module\_rref](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.nn.api.remote_module.RemoteModule.get_module_rref)
 
 **产品支持情况**：
 
@@ -358,11 +358,11 @@
 
 </div>
 
-> <font size="3">remote_parameters()</font>
+> <font size="3">remote\_parameters()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.nn.api.remote_module.RemoteModule.remote_parameters](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.nn.api.remote_module.RemoteModule.remote_parameters)
+**原生文档**：[torch.distributed.nn.api.remote\_module.RemoteModule.remote\_parameters](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.nn.api.remote_module.RemoteModule.remote_parameters)
 
 **产品支持情况**：
 
@@ -422,11 +422,11 @@
 
 </div>
 
-### torch.distributed.autograd.get_gradients
+### torch.distributed.autograd.get\_gradients
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributed.autograd.get_gradients](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.autograd.get_gradients)
+**原生文档**：[torch.distributed.autograd.get\_gradients](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.autograd.get_gradients)
 
 **产品支持情况**：
 

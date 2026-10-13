@@ -74,11 +74,11 @@
 
 ## Forward-mode Automatic Differentiation
 
-### torch.autograd.forward_ad.dual_level
+### torch.autograd.forward\_ad.dual\_level
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.forward_ad.dual_level](https://pytorch.org/docs/2.10/generated/torch.autograd.forward_ad.dual_level.html)
+**原生文档**：[torch.autograd.forward\_ad.dual\_level](https://pytorch.org/docs/2.10/generated/torch.autograd.forward_ad.dual_level.html)
 
 **产品支持情况**：
 
@@ -94,11 +94,11 @@
 
 </div>
 
-### torch.autograd.forward_ad.make_dual
+### torch.autograd.forward\_ad.make\_dual
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.forward_ad.make_dual](https://pytorch.org/docs/2.10/generated/torch.autograd.forward_ad.make_dual.html)
+**原生文档**：[torch.autograd.forward\_ad.make\_dual](https://pytorch.org/docs/2.10/generated/torch.autograd.forward_ad.make_dual.html)
 
 **产品支持情况**：
 
@@ -116,11 +116,11 @@
 
 </div>
 
-### torch.autograd.forward_ad.unpack_dual
+### torch.autograd.forward\_ad.unpack\_dual
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.forward_ad.unpack_dual](https://pytorch.org/docs/2.10/generated/torch.autograd.forward_ad.unpack_dual.html)
+**原生文档**：[torch.autograd.forward\_ad.unpack\_dual](https://pytorch.org/docs/2.10/generated/torch.autograd.forward_ad.unpack_dual.html)
 
 **产品支持情况**：
 
@@ -144,11 +144,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">mark_dirty()</font>
+> <font size="3">mark\_dirty()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.mark_dirty](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_dirty.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.mark\_dirty](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_dirty.html)
 
 **产品支持情况**：
 
@@ -164,11 +164,11 @@
 
 </div>
 
-> <font size="3">mark_non_differentiable()</font>
+> <font size="3">mark\_non\_differentiable()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.mark_non_differentiable](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_non_differentiable.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.mark\_non\_differentiable](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_non_differentiable.html)
 
 **产品支持情况**：
 
@@ -184,11 +184,11 @@
 
 </div>
 
-> <font size="3">save_for_backward()</font>
+> <font size="3">save\_for\_backward()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.save_for_backward](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.save_for_backward.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.save\_for\_backward](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.save_for_backward.html)
 
 **产品支持情况**：
 
@@ -204,11 +204,11 @@
 
 </div>
 
-> <font size="3">set_materialize_grads()</font>
+> <font size="3">set\_materialize\_grads()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.set_materialize_grads](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.set_materialize_grads.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.set\_materialize\_grads](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.set_materialize_grads.html)
 
 **产品支持情况**：
 
@@ -270,11 +270,11 @@
 
 </div>
 
-> <font size="3">next_functions()</font>
+> <font size="3">next\_functions()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.Node.next_functions](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.next_functions.html)
+**原生文档**：[torch.autograd.graph.Node.next\_functions](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.next_functions.html)
 
 **产品支持情况**：
 
@@ -290,11 +290,11 @@
 
 </div>
 
-> <font size="3">register_hook()</font>
+> <font size="3">register\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.Node.register_hook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_hook.html)
+**原生文档**：[torch.autograd.graph.Node.register\_hook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_hook.html)
 
 **产品支持情况**：
 
@@ -310,11 +310,11 @@
 
 </div>
 
-> <font size="3">register_prehook()</font>
+> <font size="3">register\_prehook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.Node.register_prehook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_prehook.html)
+**原生文档**：[torch.autograd.graph.Node.register\_prehook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_prehook.html)
 
 **产品支持情况**：
 
@@ -332,11 +332,11 @@
 
 </div>
 
-### profile.export_chrome_trace
+### profile.export\_chrome\_trace
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.export_chrome_trace](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.export_chrome_trace.html)
+**原生文档**：[profile.export\_chrome\_trace](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.export_chrome_trace.html)
 
 **产品支持情况**：
 
@@ -352,11 +352,11 @@
 
 </div>
 
-### profile.key_averages
+### profile.key\_averages
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.key_averages](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.key_averages.html)
+**原生文档**：[profile.key\_averages](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.key_averages.html)
 
 **产品支持情况**：
 
@@ -372,11 +372,11 @@
 
 </div>
 
-### profile.self_cpu_time_total
+### profile.self\_cpu\_time\_total
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.self_cpu_time_total](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.self_cpu_time_total.html)
+**原生文档**：[profile.self\_cpu\_time\_total](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.self_cpu_time_total.html)
 
 **产品支持情况**：
 
@@ -392,11 +392,11 @@
 
 </div>
 
-### profile.total_average
+### profile.total\_average
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.total_average](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.total_average.html)
+**原生文档**：[profile.total\_average](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.total_average.html)
 
 **产品支持情况**：
 
@@ -652,11 +652,11 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">mark_dirty()</font>
+> <font size="3">mark\_dirty()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.mark_dirty](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_dirty.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.mark\_dirty](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_dirty.html)
 
 **产品支持情况**：
 
@@ -672,11 +672,11 @@
 
 </div>
 
-> <font size="3">mark_non_differentiable()</font>
+> <font size="3">mark\_non\_differentiable()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.mark_non_differentiable](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_non_differentiable.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.mark\_non\_differentiable](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.mark_non_differentiable.html)
 
 **产品支持情况**：
 
@@ -692,11 +692,11 @@
 
 </div>
 
-> <font size="3">save_for_backward()</font>
+> <font size="3">save\_for\_backward()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.save_for_backward](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.save_for_backward.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.save\_for\_backward](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.save_for_backward.html)
 
 **产品支持情况**：
 
@@ -712,11 +712,11 @@
 
 </div>
 
-> <font size="3">set_materialize_grads()</font>
+> <font size="3">set\_materialize\_grads()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.function.FunctionCtx.set_materialize_grads](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.set_materialize_grads.html)
+**原生文档**：[torch.autograd.function.FunctionCtx.set\_materialize\_grads](https://pytorch.org/docs/2.10/generated/torch.autograd.function.FunctionCtx.set_materialize_grads.html)
 
 **产品支持情况**：
 
@@ -814,11 +814,11 @@
 
 </div>
 
-> <font size="3">forward_extended()</font>
+> <font size="3">forward\_extended()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[NestedIOFunction.forward_extended](https://pytorch.org/docs/2.10/generated/torch.autograd.function.NestedIOFunction.html#torch.autograd.function.NestedIOFunction.forward_extended)
+**原生文档**：[NestedIOFunction.forward\_extended](https://pytorch.org/docs/2.10/generated/torch.autograd.function.NestedIOFunction.html#torch.autograd.function.NestedIOFunction.forward_extended)
 
 **产品支持情况**：
 
@@ -885,11 +885,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### profile.export_chrome_trace
+### profile.export\_chrome\_trace
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.export_chrome_trace](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.export_chrome_trace.html)
+**原生文档**：[profile.export\_chrome\_trace](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.export_chrome_trace.html)
 
 **产品支持情况**：
 
@@ -905,11 +905,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### profile.key_averages
+### profile.key\_averages
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.key_averages](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.key_averages.html)
+**原生文档**：[profile.key\_averages](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.key_averages.html)
 
 **产品支持情况**：
 
@@ -925,11 +925,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### profile.self_cpu_time_total
+### profile.self\_cpu\_time\_total
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.self_cpu_time_total](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.self_cpu_time_total.html)
+**原生文档**：[profile.self\_cpu\_time\_total](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.self_cpu_time_total.html)
 
 **产品支持情况**：
 
@@ -945,11 +945,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### profile.total_average
+### profile.total\_average
 
 <div style="margin-left: 2em">
 
-**原生文档**：[profile.total_average](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.total_average.html)
+**原生文档**：[profile.total\_average](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.profile.total_average.html)
 
 **产品支持情况**：
 
@@ -965,11 +965,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.profiler.emit_nvtx
+### torch.autograd.profiler.emit\_nvtx
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler.emit_nvtx](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.profiler.emit_nvtx)
+**原生文档**：[torch.autograd.profiler.emit\_nvtx](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.profiler.emit_nvtx)
 
 **产品支持情况**：
 
@@ -985,11 +985,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.profiler.emit_itt
+### torch.autograd.profiler.emit\_itt
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler.emit_itt](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.profiler.emit_itt)
+**原生文档**：[torch.autograd.profiler.emit\_itt](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.profiler.emit_itt)
 
 **产品支持情况**：
 
@@ -1005,11 +1005,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.profiler.load_nvprof
+### torch.autograd.profiler.load\_nvprof
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler.load_nvprof](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.load_nvprof.html)
+**原生文档**：[torch.autograd.profiler.load\_nvprof](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.load_nvprof.html)
 
 **产品支持情况**：
 
@@ -1025,11 +1025,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.profiler.parse_nvprof_trace
+### torch.autograd.profiler.parse\_nvprof\_trace
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler.parse_nvprof_trace](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.parse_nvprof_trace.html)
+**原生文档**：[torch.autograd.profiler.parse\_nvprof\_trace](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.parse_nvprof_trace.html)
 
 **产品支持情况**：
 
@@ -1063,11 +1063,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id147 -->
 
-> <font size="3">increment_step()</font>
+> <font size="3">increment\_step()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler.KinetoStepTracker.increment_step](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.KinetoStepTracker.html#torch.autograd.profiler.KinetoStepTracker.increment_step)
+**原生文档**：[torch.autograd.profiler.KinetoStepTracker.increment\_step](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.KinetoStepTracker.html#torch.autograd.profiler.KinetoStepTracker.increment_step)
 
 **产品支持情况**：
 
@@ -1083,11 +1083,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-> <font size="3">current_step()</font>
+> <font size="3">current\_step()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler.KinetoStepTracker.current_step](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.KinetoStepTracker.html#torch.autograd.profiler.KinetoStepTracker.current_step)
+**原生文档**：[torch.autograd.profiler.KinetoStepTracker.current\_step](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.KinetoStepTracker.html#torch.autograd.profiler.KinetoStepTracker.current_step)
 
 **产品支持情况**：
 
@@ -1105,11 +1105,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### <code><i>class</i></code> torch.autograd.profiler_util.Kernel
+### <code><i>class</i></code> torch.autograd.profiler\_util.Kernel
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.Kernel](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Kernel.html)
+**原生文档**：[torch.autograd.profiler\_util.Kernel](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Kernel.html)
 
 **产品支持情况**：
 
@@ -1127,7 +1127,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.Kernel.name](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Kernel.html#torch.autograd.profiler_util.Kernel.name)
+**原生文档**：[torch.autograd.profiler\_util.Kernel.name](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Kernel.html#torch.autograd.profiler_util.Kernel.name)
 
 **产品支持情况**：
 
@@ -1145,7 +1145,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### <code><i>class</i></code> torch.autograd.profiler_util.StringTable
+### <code><i>class</i></code> torch.autograd.profiler\_util.StringTable
 
 <div style="margin-left: 2em">
 
@@ -1153,7 +1153,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.StringTable.values](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.values)
+**原生文档**：[torch.autograd.profiler\_util.StringTable.values](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.values)
 
 **产品支持情况**：
 
@@ -1173,7 +1173,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.StringTable.fromkeys](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.fromkeys)
+**原生文档**：[torch.autograd.profiler\_util.StringTable.fromkeys](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.fromkeys)
 
 **产品支持情况**：
 
@@ -1193,7 +1193,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.StringTable.get](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.get)
+**原生文档**：[torch.autograd.profiler\_util.StringTable.get](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.get)
 
 **产品支持情况**：
 
@@ -1213,7 +1213,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.StringTable.keys](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.keys)
+**原生文档**：[torch.autograd.profiler\_util.StringTable.keys](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.keys)
 
 **产品支持情况**：
 
@@ -1233,7 +1233,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.StringTable.update](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.update)
+**原生文档**：[torch.autograd.profiler\_util.StringTable.update](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable.update)
 
 **产品支持情况**：
 
@@ -1251,11 +1251,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### <code><i>class</i></code> torch.autograd.profiler_util.Interval
+### <code><i>class</i></code> torch.autograd.profiler\_util.Interval
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.Interval](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Interval.html#torch.autograd.profiler_util.Interval)
+**原生文档**：[torch.autograd.profiler\_util.Interval](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Interval.html#torch.autograd.profiler_util.Interval)
 
 **产品支持情况**：
 
@@ -1269,11 +1269,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id201 -->
 
-> <font size="3">elapsed_us()</font>
+> <font size="3">elapsed\_us()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.profiler_util.Interval.elapsed_us](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Interval.html#torch.autograd.profiler_util.Interval.elapsed_us)
+**原生文档**：[torch.autograd.profiler\_util.Interval.elapsed\_us](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler_util.Interval.html#torch.autograd.profiler_util.Interval.elapsed_us)
 
 **产品支持情况**：
 
@@ -1293,11 +1293,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 ## Debugging and anomaly detection
 
-### torch.autograd.detect_anomaly
+### torch.autograd.detect\_anomaly
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.detect_anomaly](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.detect_anomaly)
+**原生文档**：[torch.autograd.detect\_anomaly](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.detect_anomaly)
 
 **产品支持情况**：
 
@@ -1313,11 +1313,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.set_detect_anomaly
+### torch.autograd.set\_detect\_anomaly
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.set_detect_anomaly](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.set_detect_anomaly)
+**原生文档**：[torch.autograd.set\_detect\_anomaly](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.set_detect_anomaly)
 
 **产品支持情况**：
 
@@ -1333,11 +1333,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.grad_mode.set_multithreading_enabled
+### torch.autograd.grad\_mode.set\_multithreading\_enabled
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.grad_mode.set_multithreading_enabled](https://pytorch.org/docs/2.10/generated/torch.autograd.grad_mode.set_multithreading_enabled.html)
+**原生文档**：[torch.autograd.grad\_mode.set\_multithreading\_enabled](https://pytorch.org/docs/2.10/generated/torch.autograd.grad_mode.set_multithreading_enabled.html)
 
 **产品支持情况**：
 
@@ -1399,11 +1399,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-> <font size="3">next_functions()</font>
+> <font size="3">next\_functions()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Node.next_functions](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.next_functions.html)
+**原生文档**：[Node.next\_functions](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.next_functions.html)
 
 **产品支持情况**：
 
@@ -1419,11 +1419,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-> <font size="3">register_hook()</font>
+> <font size="3">register\_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Node.register_hook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_hook.html)
+**原生文档**：[Node.register\_hook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_hook.html)
 
 **产品支持情况**：
 
@@ -1439,11 +1439,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-> <font size="3">register_prehook()</font>
+> <font size="3">register\_prehook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[Node.register_prehook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_prehook.html)
+**原生文档**：[Node.register\_prehook](https://pytorch.org/docs/2.10/generated/torch.autograd.graph.Node.register_prehook.html)
 
 **产品支持情况**：
 
@@ -1461,11 +1461,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.graph.saved_tensors_hooks
+### torch.autograd.graph.saved\_tensors\_hooks
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.saved_tensors_hooks](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.saved_tensors_hooks)
+**原生文档**：[torch.autograd.graph.saved\_tensors\_hooks](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.saved_tensors_hooks)
 
 **产品支持情况**：
 
@@ -1481,11 +1481,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.graph.save_on_cpu
+### torch.autograd.graph.save\_on\_cpu
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.save_on_cpu](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.save_on_cpu)
+**原生文档**：[torch.autograd.graph.save\_on\_cpu](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.save_on_cpu)
 
 **产品支持情况**：
 
@@ -1501,11 +1501,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.graph.disable_saved_tensors_hooks
+### torch.autograd.graph.disable\_saved\_tensors\_hooks
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.disable_saved_tensors_hooks](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.disable_saved_tensors_hooks)
+**原生文档**：[torch.autograd.graph.disable\_saved\_tensors\_hooks](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.disable_saved_tensors_hooks)
 
 **产品支持情况**：
 
@@ -1521,11 +1521,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.graph.register_multi_grad_hook
+### torch.autograd.graph.register\_multi\_grad\_hook
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.register_multi_grad_hook](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.register_multi_grad_hook)
+**原生文档**：[torch.autograd.graph.register\_multi\_grad\_hook](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.register_multi_grad_hook)
 
 **产品支持情况**：
 
@@ -1541,11 +1541,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.graph.allow_mutation_on_saved_tensors
+### torch.autograd.graph.allow\_mutation\_on\_saved\_tensors
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.autograd.graph.allow_mutation_on_saved_tensors](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.allow_mutation_on_saved_tensors)
+**原生文档**：[torch.autograd.graph.allow\_mutation\_on\_saved\_tensors](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.graph.allow_mutation_on_saved_tensors)
 
 **产品支持情况**：
 
