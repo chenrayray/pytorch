@@ -1142,7 +1142,6 @@
 **限制与说明**：
 
 - `input`仅支持bf16，fp16，fp32
-
 - `approximate`参数仅支持设置为`tanh`
 
 <!-- npu="950" id318 -->
@@ -1682,8 +1681,6 @@
 <!-- npu="950" id211 -->
 - <term>Ascend 950DT系列产品</term>：不支持complex64，complex128
 <!-- end id211 -->
-
-
 
 </div>
 

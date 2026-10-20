@@ -6708,8 +6708,6 @@
 **限制与说明**： <term>Ascend 950DT系列产品</term>：不支持fp64，complex64，complex128
 <!-- end id1388 -->
 
-
-
 </div>
 
 > <font size="3">nan_to_num_()</font>
@@ -7008,8 +7006,6 @@
 <!-- npu="950" id948 -->
 - <term>Ascend 950DT系列产品</term>：不支持fp64
 <!-- end id948 -->
-
-
 
 </div>
 
@@ -9321,8 +9317,6 @@
 <!-- npu="950" id1260 -->
 - <term>Ascend 950DT系列产品</term>：不支持fp64
 <!-- end id1260 -->
-
-
 
 </div>
 
