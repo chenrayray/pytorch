@@ -4092,12 +4092,8 @@
 - `index`维度需与`input`维度一致
 
 <!-- npu="950,A3,910b" id554 -->
-- 针对<term>Ascend 950DT系列产品</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
-<!-- end id554 -->
-
-<!-- npu="950" id1396 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1396 -->
+<!-- end id554 -->
 
 </div>
 
@@ -4602,12 +4598,8 @@
 - `self`仅支持int64
 
 <!-- npu="950,A3,910b" id624 -->
-- 针对<term>Ascend 950DT系列产品</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
-<!-- end id624 -->
-
-<!-- npu="950" id1397 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1397 -->
+<!-- end id624 -->
 
 </div>
 
@@ -4634,12 +4626,8 @@
 - `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 <!-- npu="950,A3,910b" id628 -->
-- 针对<term>Ascend 950DT系列产品</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
-<!-- end id628 -->
-
-<!-- npu="950" id1398 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1398 -->
+<!-- end id628 -->
 
 </div>
 
@@ -7876,12 +7864,8 @@
 - `self`仅支持fp16，fp32，fp64，int8，int16，int32，int64，bool
 
 <!-- npu="950,A3,910b" id1066 -->
-- 针对<term>Ascend 950DT系列产品</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
-<!-- end id1066 -->
-
-<!-- npu="950" id1406 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1406 -->
+<!-- end id1066 -->
 
 </div>
 
@@ -7909,12 +7893,8 @@
 - 可能回退至CPU执行
 
 <!-- npu="950,A3,910b" id1070 -->
-- 针对<term>Ascend 950DT系列产品</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
-<!-- end id1070 -->
-
-<!-- npu="950" id1407 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1407 -->
+<!-- end id1070 -->
 
 </div>
 
@@ -7941,12 +7921,8 @@
 - `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 <!-- npu="950,A3,910b" id1074 -->
-- 针对<term>Ascend 950DT系列产品</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
-<!-- end id1074 -->
-
-<!-- npu="950" id1408 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1408 -->
+<!-- end id1074 -->
 
 </div>
 
@@ -7973,12 +7949,8 @@
 - `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 <!-- npu="950,A3,910b" id1078 -->
-- 针对<term>Ascend 950DT系列产品</term>，由于硬件差异，在索引存在重复的情况下，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
-<!-- end id1078 -->
-
-<!-- npu="950" id1409 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1409 -->
+<!-- end id1078 -->
 
 </div>
 
