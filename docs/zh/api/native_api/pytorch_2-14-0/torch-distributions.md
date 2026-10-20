@@ -2331,6 +2331,12 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id333 -->
 
+**限制与说明**：
+
+<!-- npu="950" id1433 -->
+- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的随机数结果不同。
+<!-- end id1433 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
