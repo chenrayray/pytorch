@@ -466,3 +466,4 @@
 - [附录](appendixes/_menu_appendixes.md)
   - [添加二进制黑名单示例](appendixes/example_of_adding_a_binary_blocklist.md)
   - [inf/nan值处理差异说明](appendixes/inf_nan_difference_apis.md)
+  - [Ascend 950DT系列产品API差异说明](appendixes/a5_api_differences.md)

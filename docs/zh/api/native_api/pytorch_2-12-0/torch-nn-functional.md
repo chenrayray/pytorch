@@ -72,6 +72,10 @@
 
 **限制与说明**：`input`仅支持fp16，fp32
 
+<!-- npu="950" id311 -->
+- 在<term>Ascend 950DT系列产品</term>上，底层卷积计算的W维度不支持大于1000000的场景；<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>支持该场景。
+<!-- end id311 -->
+
 </div>
 
 ### torch.nn.functional.conv2d
@@ -93,6 +97,11 @@
 <!-- end id9 -->
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
+
+<!-- npu="950" id312 -->
+- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在差异。将`cube_math_type`设置为`4`可切换至高精度模式以对齐精度，但会影响性能。
+- 在<term>Ascend 950DT系列产品</term>上，底层卷积计算的W维度不支持大于1000000的场景；<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>支持该场景。
+<!-- end id312 -->
 
 </div>
 
@@ -357,6 +366,10 @@
   ```
 
 - `return_indices`为True时，返回的`argmax`的数据类型为int32
+
+<!-- npu="950" id313 -->
+- 在<term>Ascend 950DT系列产品</term>上，返回的`indices`与上游PyTorch社区对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+<!-- end id313 -->
 
 </div>
 
@@ -788,6 +801,10 @@
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int32，int64
 
+<!-- npu="950" id314 -->
+- 在<term>Ascend 950DT系列产品</term>上，不支持`double`数据类型。
+<!-- end id314 -->
+
 </div>
 
 ### torch.nn.functional.relu_
@@ -809,6 +826,10 @@
 <!-- end id99 -->
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，uint8，int8，int32，int64
+
+<!-- npu="950" id315 -->
+- 在<term>Ascend 950DT系列产品</term>上，不支持`double`数据类型。
+<!-- end id315 -->
 
 </div>
 
@@ -1129,7 +1150,18 @@
 **限制与说明**：
 
 - `input`仅支持bf16，fp16，fp32
+
+<!-- npu="910b" id316 -->
 - `approximate`参数仅支持设置为`tanh`
+<!-- end id316 -->
+
+<!-- npu="A3" id317 -->
+- `approximate`参数仅支持设置为`tanh`
+<!-- end id317 -->
+
+<!-- npu="950" id318 -->
+- 在<term>Ascend 950DT系列产品</term>上，默认激活函数的近似算法与上游PyTorch社区对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的默认算法不同，默认返回结果可能存在差异。
+<!-- end id318 -->
 
 </div>
 
@@ -1535,6 +1567,10 @@
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
 
+<!-- npu="950" id319 -->
+- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在差异。将`cube_math_type`设置为`4`可切换至高精度模式以对齐精度，但会影响性能。
+<!-- end id319 -->
+
 </div>
 
 ### torch.nn.functional.bilinear
@@ -1556,6 +1592,10 @@
 <!-- end id198 -->
 
 **限制与说明**：`input1`、`input2`、`weight`、`bias`仅支持bf16，fp16，fp32
+
+<!-- npu="950" id320 -->
+- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在差异。将`cube_math_type`设置为`4`可切换至高精度模式以对齐精度，但会影响性能。
+<!-- end id320 -->
 
 </div>
 
@@ -1652,6 +1692,10 @@
 <!-- npu="950" id211 -->
 - <term>Ascend 950DT系列产品</term>：不支持complex64，complex128
 <!-- end id211 -->
+
+<!-- npu="950" id321 -->
+- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
+<!-- end id321 -->
 
 </div>
 
@@ -2251,6 +2295,10 @@
 - `input`仅支持bf16，fp16，fp32，fp64
 - 支持nearest、linear、bilinear、bicubic、trilinear、area
 - 不支持`scale_factor`
+
+<!-- npu="950" id322 -->
+- 在<term>Ascend 950DT系列产品</term>上，不支持`double`数据类型。
+<!-- end id322 -->
 
 </div>
 
