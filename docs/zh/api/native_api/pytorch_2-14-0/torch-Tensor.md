@@ -22,6 +22,10 @@
 
 ## Tensor class reference
 
+<!-- npu="950" id1413 -->
+- 在<term>Ascend 950DT系列产品</term>上，`Tensor.__matmul__`使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+<!-- end id1413 -->
+
 ### <code><i>class</i></code> torch.Tensor
 
 <div style="margin-left: 2em">
@@ -846,7 +850,7 @@
 - `self`仅支持fp16，fp32
 
 <!-- npu="950" id1386 -->
-- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在差异。将`cube_math_type`设置为`4`可切换至高精度模式以对齐精度，但会影响性能。
+- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1386 -->
 
 </div>
@@ -1556,13 +1560,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id214 -->
 
-**限制与说明**：
-
-- `self`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
-
-<!-- npu="950" id1387 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
-<!-- end id1387 -->
+**限制与说明**： `self`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
 
@@ -1680,7 +1678,7 @@
 - 可能回退至CPU执行
 
 <!-- npu="950" id1388 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的随机数结果不同。
+- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1388 -->
 
 </div>
@@ -1931,7 +1929,7 @@
 - `self`仅支持fp16，fp32
 
 <!-- npu="950" id1389 -->
-- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在差异。将`cube_math_type`设置为`4`可切换至高精度模式以对齐精度，但会影响性能。
+- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1389 -->
 
 </div>
@@ -3127,13 +3125,11 @@
 <!-- end id424 -->
 
 <!-- npu="950" id1384 -->
-**限制与说明**：
-
-- <term>Ascend 950DT系列产品</term>：不支持fp64，complex64，complex128
+**限制与说明**： <term>Ascend 950DT系列产品</term>：不支持fp64，complex64，complex128
 <!-- end id1384 -->
 
 <!-- npu="950" id1390 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`double`、`complex`、`uint8`、`int`和`bool`数据类型。
+- 在<term>Ascend 950DT系列产品</term>上，不支持`uint8`、`int`、`bool`数据类型。
 <!-- end id1390 -->
 
 </div>
@@ -3671,7 +3667,7 @@
 - `self`仅支持bf16，fp16，fp32，fp64
 
 <!-- npu="950" id1391 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的随机数结果不同。
+- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1391 -->
 
 </div>
@@ -4046,13 +4042,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id547 -->
 
-**限制与说明**：
-
-- `self`仅支持fp16，fp32
-
-<!-- npu="950" id1392 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
-<!-- end id1392 -->
+**限制与说明**： `self`仅支持fp16，fp32
 
 </div>
 
@@ -4106,7 +4096,7 @@
 <!-- end id554 -->
 
 <!-- npu="950" id1393 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现可能存在精度差异，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1393 -->
 
 </div>
@@ -4616,7 +4606,7 @@
 <!-- end id624 -->
 
 <!-- npu="950" id1394 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现可能存在精度差异，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1394 -->
 
 </div>
@@ -4648,7 +4638,7 @@
 <!-- end id628 -->
 
 <!-- npu="950" id1395 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现可能存在精度差异，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1395 -->
 
 </div>
@@ -5653,13 +5643,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id766 -->
 
-**限制与说明**：
-
-- `self`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
-
-<!-- npu="950" id1396 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`和`double`数据类型。
-<!-- end id1396 -->
+**限制与说明**： `self`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
 
@@ -6089,7 +6073,7 @@
 - `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 <!-- npu="950" id1397 -->
-- 在<term>Ascend 950DT系列产品</term>上，当`mask`中`True`的数量大于`source`的元素数量时会报错，该行为与GPU实现一致。
+- 在<term>Ascend 950DT系列产品</term>上，`mask`中`True`的数量不能超过`source`的元素数量，否则会报错，与GPU实现一致。
 <!-- end id1397 -->
 
 </div>
@@ -6387,7 +6371,7 @@
 - `self`仅支持fp16，fp32
 
 <!-- npu="950" id1398 -->
-- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在差异。将`cube_math_type`设置为`4`可切换至高精度模式以对齐精度，但会影响性能。
+- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1398 -->
 
 </div>
@@ -6721,14 +6705,10 @@
 <!-- end id908 -->
 
 <!-- npu="950" id1385 -->
-**限制与说明**：
-
-- <term>Ascend 950DT系列产品</term>：不支持fp64，complex64，complex128
+**限制与说明**： <term>Ascend 950DT系列产品</term>：不支持fp64，complex64，complex128
 <!-- end id1385 -->
 
-<!-- npu="950" id1399 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`和`double`数据类型。
-<!-- end id1399 -->
+
 
 </div>
 
@@ -7029,9 +7009,7 @@
 - <term>Ascend 950DT系列产品</term>：不支持fp64
 <!-- end id948 -->
 
-<!-- npu="950" id1400 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`double`、`complex`、`uint8`、`int`和`bool`数据类型。
-<!-- end id1400 -->
+
 
 </div>
 
@@ -7059,7 +7037,7 @@
 - 可能回退至CPU执行
 
 <!-- npu="950" id1401 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的随机数结果不同。
+- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1401 -->
 
 </div>
@@ -7347,7 +7325,7 @@
 - `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 <!-- npu="950" id1402 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的随机数结果不同。
+- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1402 -->
 
 </div>
@@ -7912,7 +7890,7 @@
 <!-- end id1066 -->
 
 <!-- npu="950" id1403 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现可能存在精度差异，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1403 -->
 
 </div>
@@ -7945,7 +7923,7 @@
 <!-- end id1070 -->
 
 <!-- npu="950" id1404 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现可能存在精度差异，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1404 -->
 
 </div>
@@ -7977,7 +7955,7 @@
 <!-- end id1074 -->
 
 <!-- npu="950" id1405 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现可能存在精度差异，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1405 -->
 
 </div>
@@ -8009,7 +7987,7 @@
 <!-- end id1078 -->
 
 <!-- npu="950" id1406 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现可能存在精度差异，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1406 -->
 
 </div>
@@ -8197,13 +8175,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1104 -->
 
-**限制与说明**：
-
-- `self`仅支持bf16，fp16，fp32，int32，int64，bool
-
-<!-- npu="950" id1407 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`int8`、`int16`和`uint8`数据类型。
-<!-- end id1407 -->
+**限制与说明**： `self`仅支持bf16，fp16，fp32，int32，int64，bool
 
 </div>
 
@@ -9330,9 +9302,7 @@
 - <term>Ascend 950DT系列产品</term>：不支持fp64
 <!-- end id1257 -->
 
-<!-- npu="950" id1409 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`和`double`数据类型。
-<!-- end id1409 -->
+
 
 </div>
 
@@ -9742,13 +9712,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1314 -->
 
-**限制与说明**：
-
-- `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
-
-<!-- npu="950" id1410 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
-<!-- end id1410 -->
+**限制与说明**： `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
 
@@ -9792,13 +9756,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1320 -->
 
-**限制与说明**：
-
-- `self`仅支持fp16，fp32
-
-<!-- npu="950" id1411 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
-<!-- end id1411 -->
+**限制与说明**： `self`仅支持fp16，fp32
 
 </div>
 
@@ -9980,7 +9938,7 @@
 - 遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：如果需要输出全True，可以采用`Tensor.bernoulli_(p=1.0)`。如果需要输出均匀分布的bool类型，则采用`Tensor.bernoulli_(p=0.5)`
 
 <!-- npu="950" id1412 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的随机数结果不同。
+- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1412 -->
 
 </div>
