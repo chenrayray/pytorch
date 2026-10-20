@@ -372,7 +372,7 @@
 - `return_indices`为True时，返回的`argmax`的数据类型为int32
 
 <!-- npu="950" id313 -->
-- 在<term>Ascend 950DT系列产品</term>上，返回的`indices`与上游PyTorch社区对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，返回的`indices`与上游PyTorch对齐，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
 <!-- end id313 -->
 
 </div>
@@ -1147,16 +1147,10 @@
 
 - `input`仅支持bf16，fp16，fp32
 
-<!-- npu="910b" id316 -->
 - `approximate`参数仅支持设置为`tanh`
-<!-- end id316 -->
-
-<!-- npu="A3" id317 -->
-- `approximate`参数仅支持设置为`tanh`
-<!-- end id317 -->
 
 <!-- npu="950" id318 -->
-- 在<term>Ascend 950DT系列产品</term>上，默认近似算法与上游PyTorch社区一致，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同，返回结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，默认近似算法与上游PyTorch一致，与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同，返回结果可能不完全一致。
 <!-- end id318 -->
 
 </div>
