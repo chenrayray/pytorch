@@ -864,18 +864,6 @@
 
 **NPU 形式名称**：torch_npu.npu.Stream
 
-**产品支持情况**：
-
-<!-- npu="910b" id103 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id103 -->
-<!-- npu="A3" id104 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id104 -->
-<!-- npu="950" id105 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id105 -->
-
 > <font size="3">wait_stream()</font>
 
 <div style="margin-left: 2em">
@@ -905,18 +893,6 @@
 **原生文档**：[torch.cuda.Event](https://pytorch.org/docs/2.12/generated/torch.cuda.Event.html)
 
 **NPU 形式名称**：torch_npu.npu.Event
-
-**产品支持情况**：
-
-<!-- npu="910b" id109 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id109 -->
-<!-- npu="A3" id110 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id110 -->
-<!-- npu="950" id111 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id111 -->
 
 > <font size="3">elapsed_time()</font>
 
@@ -1075,18 +1051,6 @@
 **原生文档**：[torch.cuda.CUDAGraph](https://pytorch.org/docs/2.12/generated/torch.cuda.CUDAGraph.html)
 
 **NPU 形式名称**：torch.npu.NPUGraph
-
-**产品支持情况**：
-
-<!-- npu="910b" id133 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id133 -->
-<!-- npu="A3" id134 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id134 -->
-<!-- npu="950" id135 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id135 -->
 
 **限制与说明**： 当前仅支持推理场景，不支持训练场景
 

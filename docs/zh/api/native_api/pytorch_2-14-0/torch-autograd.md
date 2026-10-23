@@ -552,18 +552,6 @@
 
 **原生文档**：[torch.autograd.Function](https://pytorch.org/docs/2.14/autograd.html#torch.autograd.Function)
 
-**产品支持情况**：
-
-<!-- npu="910b" id73 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id73 -->
-<!-- npu="A3" id74 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id74 -->
-<!-- npu="950" id75 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id75 -->
-
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -781,18 +769,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[NestedIOFunction](https://pytorch.org/docs/2.14/generated/torch.autograd.function.NestedIOFunction.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id106 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id106 -->
-<!-- npu="A3" id107 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id107 -->
-<!-- npu="950" id108 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id108 -->
 
 > <font size="3">forward()</font>
 
@@ -1052,18 +1028,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.autograd.profiler.KinetoStepTracker](https://pytorch.org/docs/2.14/generated/torch.autograd.profiler.KinetoStepTracker.html#torch.autograd.profiler.KinetoStepTracker)
-
-**产品支持情况**：
-
-<!-- npu="910b" id145 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id145 -->
-<!-- npu="A3" id146 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id146 -->
-<!-- npu="950" id147 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id147 -->
 
 > <font size="3">increment_step()</font>
 

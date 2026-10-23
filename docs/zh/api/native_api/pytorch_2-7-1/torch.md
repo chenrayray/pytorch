@@ -2041,18 +2041,6 @@
 
 **原生文档**：[torch.Generator](https://pytorch.org/docs/2.7/generated/torch.Generator.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id274 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id274 -->
-<!-- npu="A3" id275 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id275 -->
-<!-- npu="950" id276 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id276 -->
-
 > <font size="3">device()</font>
 
 <div style="margin-left: 2em">
@@ -2221,7 +2209,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.torch.default_generator](https://pytorch.org/docs/2.7/torch.html#torch.torch.default_generator)
+**原生文档**：[torch.default_generator](https://pytorch.org/docs/2.7/torch.html#torch.default_generator)
 
 **产品支持情况**：
 
@@ -2862,18 +2850,6 @@
 
 **原生文档**：[torch.autograd.grad_mode.set_grad_enabled](https://pytorch.org/docs/2.7/generated/torch.autograd.grad_mode.set_grad_enabled.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id385 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id385 -->
-<!-- npu="A3" id386 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id386 -->
-<!-- npu="950" id387 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id387 -->
-
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -2922,18 +2898,6 @@
 
 **原生文档**：[torch.autograd.grad_mode.inference_mode](https://pytorch.org/docs/2.7/generated/torch.autograd.grad_mode.inference_mode.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id394 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id394 -->
-<!-- npu="A3" id395 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id395 -->
-<!-- npu="950" id396 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id396 -->
-
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -2977,10 +2941,6 @@
 </div>
 
 ## Math operations
-
-<!-- npu="950" id1141 -->
-- 在<term>Ascend 950DT系列产品</term>上，`torch._foreach_abs`不支持`complex`数据类型。
-<!-- end id1141 -->
 
 ### torch.abs
 
@@ -7577,6 +7537,18 @@
 
 </div>
 
+### torch._foreach_abs
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch._foreach_abs](https://pytorch.org/docs/2.7/generated/torch._foreach_abs.html)
+
+<!-- npu="950" id1141 -->
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，`torch._foreach_abs`不支持`complex`数据类型。
+<!-- end id1141 -->
+
+</div>
+
 ### torch._foreach_sqrt
 
 <div style="margin-left: 2em">
@@ -8028,18 +8000,6 @@
 
 **原生文档**：[torch.SymFloat](https://pytorch.org/docs/2.7/torch.html#torch.SymFloat)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1078 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1078 -->
-<!-- npu="A3" id1079 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1079 -->
-<!-- npu="950" id1080 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1080 -->
-
 **限制与说明**： -
 
 > <font size="3">is_integer()</font>
@@ -8221,18 +8181,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.Tag](https://pytorch.org/docs/2.7/torch.html#torch.Tag)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1105 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1105 -->
-<!-- npu="A3" id1106 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1106 -->
-<!-- npu="950" id1107 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1107 -->
 
 > <font size="3">name()</font>
 

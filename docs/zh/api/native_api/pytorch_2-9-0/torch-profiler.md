@@ -270,18 +270,6 @@
 
 **NPU 形式名称**：torch_npu.profiler.ProfilerActivity
 
-**产品支持情况**：
-
-<!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id34 -->
-<!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id36 -->
-
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">

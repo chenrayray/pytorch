@@ -19,18 +19,6 @@
 
 **原生文档**：[torch.distributed.algorithms.Join](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Join)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id3 -->
-
 > <font size="3">notify_join_context()</font>
 
 <div style="margin-left: 2em">
@@ -58,18 +46,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.algorithms.Joinable](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.Joinable)
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id9 -->
 
 > <font size="3">join_device()</font>
 
@@ -138,18 +114,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.algorithms.JoinHook](https://pytorch.org/docs/2.14/distributed.algorithms.join.html#torch.distributed.algorithms.JoinHook)
-
-**产品支持情况**：
-
-<!-- npu="910b" id19 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id19 -->
-<!-- npu="A3" id20 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id20 -->
-<!-- npu="950" id21 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id21 -->
 
 > <font size="3">main_hook()</font>
 

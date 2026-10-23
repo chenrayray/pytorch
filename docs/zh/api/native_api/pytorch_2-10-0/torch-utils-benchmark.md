@@ -19,18 +19,6 @@
 
 **原生文档**：[torch.utils.benchmark.Timer](https://pytorch.org/docs/2.10/benchmark_utils.html#torch.utils.benchmark.Timer)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
-
 > <font size="3">adaptive_autorange()</font>
 
 <div style="margin-left: 2em">
@@ -137,18 +125,6 @@
 
 **原生文档**：[torch.utils.benchmark.CallgrindStats](https://pytorch.org/docs/2.10/benchmark_utils.html#torch.utils.benchmark.CallgrindStats)
 
-**产品支持情况**：
-
-<!-- npu="910b" id19 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id19 -->
-<!-- npu="A3" id20 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id20 -->
-<!-- npu="950" id21 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id21 -->
-
 > <font size="3">as_standardized()</font>
 
 <div style="margin-left: 2em">
@@ -237,18 +213,6 @@
 
 **原生文档**：[torch.utils.benchmark.FunctionCounts](https://pytorch.org/docs/2.10/benchmark_utils.html#torch.utils.benchmark.FunctionCounts)
 
-**产品支持情况**：
-
-<!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id34 -->
-<!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id36 -->
-
 > <font size="3">denoise()</font>
 
 <div style="margin-left: 2em">
@@ -316,18 +280,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.utils.benchmark.Compare](https://pytorch.org/docs/2.10/benchmark_utils.html#torch.utils.benchmark.Compare)
-
-**产品支持情况**：
-
-<!-- npu="910b" id46 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id46 -->
-<!-- npu="A3" id47 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id47 -->
-<!-- npu="950" id48 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id48 -->
 
 > <font size="3">colorize()</font>
 

@@ -35,18 +35,6 @@
 
 **原生文档**：[torch.distributed.elastic.agent.server.ElasticAgent](https://pytorch.org/docs/2.14/elastic/agent.html#torch.distributed.elastic.agent.server.ElasticAgent)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
-
 > <font size="3">get_worker_group()</font>
 
 <div style="margin-left: 2em">
@@ -95,18 +83,6 @@
 
 **原生文档**：[torch.distributed.elastic.agent.server.WorkerSpec](https://pytorch.org/docs/2.14/elastic/agent.html#torch.distributed.elastic.agent.server.WorkerSpec)
 
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
-
 > <font size="3">get_entrypoint_name()</font>
 
 <div style="margin-left: 2em">
@@ -134,18 +110,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.agent.server.WorkerState](https://pytorch.org/docs/2.14/elastic/agent.html#torch.distributed.elastic.agent.server.WorkerState)
-
-**产品支持情况**：
-
-<!-- npu="910b" id16 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id16 -->
-<!-- npu="A3" id17 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id17 -->
-<!-- npu="950" id18 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id18 -->
 
 > <font size="3">is_running()</font>
 
@@ -234,18 +198,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.agent.server.SimpleElasticAgent](https://pytorch.org/docs/2.14/elastic/agent.html#torch.distributed.elastic.agent.server.SimpleElasticAgent)
-
-**产品支持情况**：
-
-<!-- npu="910b" id31 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id31 -->
-<!-- npu="A3" id32 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id33 -->
 
 > <font size="3">_assign_worker_ranks()</font>
 
@@ -475,18 +427,6 @@
 
 **原生文档**：[torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer](https://pytorch.org/docs/2.14/elastic/agent.html#torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer)
 
-**产品支持情况**：
-
-<!-- npu="910b" id67 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id67 -->
-<!-- npu="A3" id68 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id68 -->
-<!-- npu="950" id69 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id69 -->
-
 > <font size="3">start()</font>
 
 <div style="margin-left: 2em">
@@ -637,18 +577,6 @@
 
 **原生文档**：[torch.distributed.elastic.multiprocessing.api.DefaultLogsSpecs](https://pytorch.org/docs/2.14/elastic/multiprocessing.html#torch.distributed.elastic.multiprocessing.api.DefaultLogsSpecs)
 
-**产品支持情况**：
-
-<!-- npu="910b" id91 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id91 -->
-<!-- npu="A3" id92 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id92 -->
-<!-- npu="950" id93 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id93 -->
-
 > <font size="3">reify()</font>
 
 <div style="margin-left: 2em">
@@ -696,18 +624,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.multiprocessing.api.LogsSpecs](https://pytorch.org/docs/2.14/elastic/multiprocessing.html#torch.distributed.elastic.multiprocessing.api.LogsSpecs)
-
-**产品支持情况**：
-
-<!-- npu="910b" id100 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id100 -->
-<!-- npu="A3" id101 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id101 -->
-<!-- npu="950" id102 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id102 -->
 
 > <font size="3">reify()</font>
 
@@ -820,18 +736,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.rendezvous.RendezvousParameters](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousParameters)
-
-**产品支持情况**：
-
-<!-- npu="910b" id118 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id118 -->
-<!-- npu="A3" id119 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id119 -->
-<!-- npu="950" id120 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id120 -->
 
 > <font size="3">get()</font>
 
@@ -1061,18 +965,6 @@
 
 **原生文档**：[torch.distributed.elastic.rendezvous.etcd_store.EtcdStore](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_store.EtcdStore)
 
-**产品支持情况**：
-
-<!-- npu="910b" id154 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id154 -->
-<!-- npu="A3" id155 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id155 -->
-<!-- npu="950" id156 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id156 -->
-
 > <font size="3">add()</font>
 
 <div style="margin-left: 2em">
@@ -1200,18 +1092,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.rendezvous.RendezvousHandler](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.RendezvousHandler)
-
-**产品支持情况**：
-
-<!-- npu="910b" id175 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id175 -->
-<!-- npu="A3" id176 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id176 -->
-<!-- npu="950" id177 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id177 -->
 
 > <font size="3">get_backend()</font>
 
@@ -1481,18 +1361,6 @@
 
 **原生文档**：[torch.distributed.elastic.rendezvous.api.RendezvousStoreInfo](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.api.RendezvousStoreInfo)
 
-**产品支持情况**：
-
-<!-- npu="910b" id217 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id217 -->
-<!-- npu="A3" id218 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id218 -->
-<!-- npu="950" id219 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id219 -->
-
 > <font size="3">build()</font>
 
 <div style="margin-left: 2em">
@@ -1521,18 +1389,6 @@
 
 **原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler)
 
-**产品支持情况**：
-
-<!-- npu="910b" id223 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id223 -->
-<!-- npu="A3" id224 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id224 -->
-<!-- npu="950" id225 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id225 -->
-
 > <font size="3">from_backend()</font>
 
 <div style="margin-left: 2em">
@@ -1560,18 +1416,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend)
-
-**产品支持情况**：
-
-<!-- npu="910b" id229 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id229 -->
-<!-- npu="A3" id230 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id230 -->
-<!-- npu="950" id231 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id231 -->
 
 > <font size="3">get_state()</font>
 
@@ -1640,18 +1484,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout)
-
-**产品支持情况**：
-
-<!-- npu="910b" id241 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id241 -->
-<!-- npu="A3" id242 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id242 -->
-<!-- npu="950" id243 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id243 -->
 
 > <font size="3">close()</font>
 
@@ -1741,18 +1573,6 @@
 
 **原生文档**：[torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend)
 
-**产品支持情况**：
-
-<!-- npu="910b" id256 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id256 -->
-<!-- npu="A3" id257 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id257 -->
-<!-- npu="950" id258 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id258 -->
-
 > <font size="3">get_state()</font>
 
 <div style="margin-left: 2em">
@@ -1820,18 +1640,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend)
-
-**产品支持情况**：
-
-<!-- npu="910b" id268 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id268 -->
-<!-- npu="A3" id269 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id269 -->
-<!-- npu="950" id270 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id270 -->
 
 > <font size="3">get_state()</font>
 
@@ -2063,18 +1871,6 @@
 
 **原生文档**：[torch.distributed.elastic.timer.TimerServer](https://pytorch.org/docs/2.14/elastic/timer.html#torch.distributed.elastic.timer.TimerServer)
 
-**产品支持情况**：
-
-<!-- npu="910b" id304 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id304 -->
-<!-- npu="A3" id305 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id305 -->
-<!-- npu="950" id306 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id306 -->
-
 > <font size="3">clear_timers()</font>
 
 <div style="margin-left: 2em">
@@ -2142,18 +1938,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.elastic.timer.TimerClient](https://pytorch.org/docs/2.14/elastic/timer.html#torch.distributed.elastic.timer.TimerClient)
-
-**产品支持情况**：
-
-<!-- npu="910b" id316 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id316 -->
-<!-- npu="A3" id317 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id317 -->
-<!-- npu="950" id318 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id318 -->
 
 > <font size="3">acquire()</font>
 

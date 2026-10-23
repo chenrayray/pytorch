@@ -195,18 +195,6 @@
 
 **原生文档**：[torch.jit.ScriptModule](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id27 -->
-
 **限制与说明**：`input`仅支持fp32
 
 > <font size="3">add_module()</font>
@@ -1353,18 +1341,6 @@
 
 **原生文档**：[torch.jit.ScriptFunction](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptFunction.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id187 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id187 -->
-<!-- npu="A3" id188 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id188 -->
-<!-- npu="950" id189 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id189 -->
-
 **限制与说明**：`input`仅支持fp32
 
 > <font size="3">get_debug_state()</font>
@@ -1658,18 +1634,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.jit.Attribute](https://pytorch.org/docs/2.7/generated/torch.jit.Attribute.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id232 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id232 -->
-<!-- npu="A3" id233 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id233 -->
-<!-- npu="950" id234 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id234 -->
 
 **限制与说明**：`input`仅支持fp32
 
