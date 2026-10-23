@@ -4,6 +4,8 @@
 
 - **[torch](torch.md)**  
 
+- **[torch.signal.windows.windows](torch-signal-windows-windows.md)**
+
 - **[torch.nn](torch-nn.md)**  
 
 - **[torch.nn.functional](torch-nn-functional.md)**  
@@ -21,6 +23,14 @@
 - **[torch.accelerator](torch-accelerator.md)**  
 
 - **[torch.cuda](torch-cuda.md)**  
+
+- **[torch.mps](torch-mps.md)**
+
+- **[torch.xpu](torch-xpu.md)**
+
+- **[torch.mtia](torch-mtia.md)**
+
+- **[torch.mtia.memory](torch-mtia-memory.md)**
 
 - **[torch.backends](torch-backends.md)**  
 
@@ -88,6 +98,10 @@
 
 - **[torch.random](torch-random.md)**  
 
+- **[torch.masked](torch-masked.md)**
+
+- **[torch.Size](torch-Size.md)**
+
 - **[torch.sparse](torch-sparse.md)**  
 
 - **[torch.Storage](torch-Storage.md)**  
@@ -126,4 +140,8 @@
 
 - **[torch.utils.deterministic](torch-utils-deterministic.md)**  
 
+- **[torch._logging](torch-_logging.md)**
+
 - **[Serialization semantics](Serialization-semantics.md)**  
+
+- **[torch.multiprocessing](torch-multiprocessing.md)**

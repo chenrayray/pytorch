@@ -511,6 +511,26 @@
 
 </div>
 
+### torch.nn.functional.lp_pool3d
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.lp_pool3d](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.lp_pool3d.html#torch.nn.functional.lp_pool3d)
+
+**产品支持情况**：
+
+<!-- npu="910b" id351 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id351 -->
+<!-- npu="A3" id352 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id352 -->
+<!-- npu="950" id353 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id353 -->
+
+</div>
+
 ### torch.nn.functional.adaptive_max_pool1d
 
 <div style="margin-left: 2em">
@@ -1101,6 +1121,26 @@
 
 </div>
 
+### torch.nn.functional.rrelu_
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.rrelu_](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.rrelu_.html#torch.nn.functional.rrelu_)
+
+**产品支持情况**：
+
+<!-- npu="910b" id348 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id348 -->
+<!-- npu="A3" id349 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id349 -->
+<!-- npu="950" id350 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id350 -->
+
+</div>
+
 ### torch.nn.functional.glu
 
 <div style="margin-left: 2em">
@@ -1196,6 +1236,26 @@
 
 </div>
 
+### torch.nn.functional.tanhshrink
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.tanhshrink](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.tanhshrink.html#torch.nn.functional.tanhshrink)
+
+**产品支持情况**：
+
+<!-- npu="910b" id345 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id345 -->
+<!-- npu="A3" id346 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id346 -->
+<!-- npu="950" id347 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id347 -->
+
+</div>
+
 ### torch.nn.functional.softsign
 
 <div style="margin-left: 2em">
@@ -1237,6 +1297,26 @@
 <!-- end id153 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32
+
+</div>
+
+### torch.nn.functional.softmin
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.softmin](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.softmin.html#torch.nn.functional.softmin)
+
+**产品支持情况**：
+
+<!-- npu="910b" id342 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id342 -->
+<!-- npu="A3" id343 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id343 -->
+<!-- npu="950" id344 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id344 -->
 
 </div>
 
@@ -1488,6 +1568,26 @@
 
 </div>
 
+### torch.nn.functional.instance_norm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.instance_norm](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.instance_norm.html#torch.nn.functional.instance_norm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id333 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id333 -->
+<!-- npu="A3" id334 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id334 -->
+<!-- npu="950" id335 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id335 -->
+
+</div>
+
 ### torch.nn.functional.layer_norm
 
 <div style="margin-left: 2em">
@@ -1507,6 +1607,46 @@
 <!-- end id189 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32
+
+</div>
+
+### torch.nn.functional.local_response_norm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.local_response_norm](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.local_response_norm.html#torch.nn.functional.local_response_norm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id354 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id354 -->
+<!-- npu="A3" id355 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id355 -->
+<!-- npu="950" id356 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id356 -->
+
+</div>
+
+### torch.nn.functional.rms_norm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.rms_norm](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.rms_norm.html#torch.nn.functional.rms_norm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id339 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id339 -->
+<!-- npu="A3" id340 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id340 -->
+<!-- npu="950" id341 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id341 -->
 
 </div>
 
@@ -1712,6 +1852,26 @@
 
 ## Sparse functions
 
+### torch.nn.functional.dropout3d
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.dropout3d](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.dropout3d.html#torch.nn.functional.dropout3d)
+
+**产品支持情况**：
+
+<!-- npu="910b" id324 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id324 -->
+<!-- npu="A3" id325 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id325 -->
+<!-- npu="950" id326 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id326 -->
+
+</div>
+
 ### torch.nn.functional.embedding
 
 <div style="margin-left: 2em">
@@ -1780,6 +1940,26 @@
 </div>
 
 ## Distance functions
+
+### torch.nn.functional.pairwise_distance
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.pairwise_distance](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.pairwise_distance.html#torch.nn.functional.pairwise_distance)
+
+**产品支持情况**：
+
+<!-- npu="910b" id336 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id336 -->
+<!-- npu="A3" id337 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id337 -->
+<!-- npu="950" id338 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id338 -->
+
+</div>
 
 ### torch.nn.functional.cosine_similarity
 
@@ -1894,6 +2074,26 @@
 
 </div>
 
+### torch.nn.functional.cosine_embedding_loss
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.cosine_embedding_loss](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.cosine_embedding_loss.html#torch.nn.functional.cosine_embedding_loss)
+
+**产品支持情况**：
+
+<!-- npu="910b" id321 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id321 -->
+<!-- npu="A3" id322 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id322 -->
+<!-- npu="950" id323 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id323 -->
+
+</div>
+
 ### torch.nn.functional.cross_entropy
 
 <div style="margin-left: 2em">
@@ -1960,6 +2160,26 @@
 <!-- end id244 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
+
+</div>
+
+### torch.nn.functional.hinge_embedding_loss
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.hinge_embedding_loss](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.hinge_embedding_loss.html#torch.nn.functional.hinge_embedding_loss)
+
+**产品支持情况**：
+
+<!-- npu="910b" id327 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id327 -->
+<!-- npu="A3" id328 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id328 -->
+<!-- npu="950" id329 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id329 -->
 
 </div>
 
@@ -2102,6 +2322,26 @@
 
 </div>
 
+### torch.nn.functional.multi_margin_loss
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.multi_margin_loss](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.multi_margin_loss.html#torch.nn.functional.multi_margin_loss)
+
+**产品支持情况**：
+
+<!-- npu="910b" id357 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id357 -->
+<!-- npu="A3" id358 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id358 -->
+<!-- npu="950" id359 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id359 -->
+
+</div>
+
 ### torch.nn.functional.nll_loss
 
 <div style="margin-left: 2em">
@@ -2124,6 +2364,26 @@
 
 - `input`仅支持fp32
 - `target`中的每个元素值应大于等于0且小于`input`的类别数
+
+</div>
+
+### torch.nn.functional.huber_loss
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.huber_loss](https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.huber_loss.html#torch.nn.functional.huber_loss)
+
+**产品支持情况**：
+
+<!-- npu="910b" id330 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id330 -->
+<!-- npu="A3" id331 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id331 -->
+<!-- npu="950" id332 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id332 -->
 
 </div>
 

@@ -44,6 +44,46 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
+> <font size="3">preset_metadata_json()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.profiler._KinetoProfile.preset_metadata_json](https://docs.pytorch.org/docs/2.9/profiler.html#torch.profiler._KinetoProfile.preset_metadata_json)
+
+**产品支持情况**：
+
+<!-- npu="910b" id58 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id58 -->
+<!-- npu="A3" id59 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id59 -->
+<!-- npu="950" id60 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id60 -->
+
+</div>
+
+> <font size="3">toggle_collection_dynamic()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.profiler._KinetoProfile.toggle_collection_dynamic](https://docs.pytorch.org/docs/2.9/profiler.html#torch.profiler._KinetoProfile.toggle_collection_dynamic)
+
+**产品支持情况**：
+
+<!-- npu="910b" id61 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id61 -->
+<!-- npu="A3" id62 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id62 -->
+<!-- npu="950" id63 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id63 -->
+
+</div>
+
 </div>
 
 ### torch.profiler._KinetoProfile.add_metadata
@@ -215,6 +255,46 @@
 <!-- npu="950" id27 -->
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id27 -->
+
+> <font size="3">get_trace_id()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.profiler.profile.get_trace_id](https://docs.pytorch.org/docs/2.9/profiler.html#torch.profiler.profile.get_trace_id)
+
+**产品支持情况**：
+
+<!-- npu="910b" id64 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id64 -->
+<!-- npu="A3" id65 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id65 -->
+<!-- npu="950" id66 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id66 -->
+
+</div>
+
+> <font size="3">set_custom_trace_id_callback()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.profiler.profile.set_custom_trace_id_callback](https://docs.pytorch.org/docs/2.9/profiler.html#torch.profiler.profile.set_custom_trace_id_callback)
+
+**产品支持情况**：
+
+<!-- npu="910b" id67 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id67 -->
+<!-- npu="A3" id68 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id68 -->
+<!-- npu="950" id69 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id69 -->
+
+</div>
 
 </div>
 

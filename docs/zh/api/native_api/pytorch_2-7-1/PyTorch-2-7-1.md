@@ -131,3 +131,23 @@
 - **[torch.utils.deterministic](torch-utils-deterministic.md)**  
 
 - **[Serialization semantics](Serialization-semantics.md)**  
+
+- **[torch.masked](torch-masked.md)**
+
+- **[torch.mtia](torch-mtia.md)**
+
+- **[torch.multiprocessing](torch-multiprocessing.md)**
+
+- **[torch.signal](torch-signal.md)**
+
+- **[torch.Size](torch-Size.md)**
+
+- **[torch.xpu](torch-xpu.md)**
+
+- **[torch.mps](torch-mps.md)**
+
+- **[torch.mtia.memory](torch-mtia-memory.md)**
+
+- **[torch._logging](torch-_logging.md)**
+
+- **[torch.quantization.fuse_modules](torch-quantization-fuse_modules.md)**

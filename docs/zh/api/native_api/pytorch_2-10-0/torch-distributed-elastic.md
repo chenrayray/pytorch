@@ -731,6 +731,46 @@
 
 </div>
 
+### torch.distributed.elastic.multiprocessing.subprocess_handler.handlers.get_subprocess_handler
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.elastic.multiprocessing.subprocess_handler.handlers.get_subprocess_handler](https://docs.pytorch.org/docs/2.10/elastic/subprocess_handler.html#torch.distributed.elastic.multiprocessing.subprocess_handler.handlers.get_subprocess_handler)
+
+**产品支持情况**：
+
+<!-- npu="910b" id361 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id361 -->
+<!-- npu="A3" id362 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id362 -->
+<!-- npu="950" id363 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id363 -->
+
+</div>
+
+### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.subprocess_handler.subprocess_handler.SubprocessHandler
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.elastic.multiprocessing.subprocess_handler.subprocess_handler.SubprocessHandler](https://docs.pytorch.org/docs/2.10/elastic/subprocess_handler.html#torch.distributed.elastic.multiprocessing.subprocess_handler.subprocess_handler.SubprocessHandler)
+
+**产品支持情况**：
+
+<!-- npu="910b" id364 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id364 -->
+<!-- npu="A3" id365 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id365 -->
+<!-- npu="950" id366 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id366 -->
+
+</div>
+
 ## Error Propagation
 
 ### torch.distributed.elastic.multiprocessing.errors.record

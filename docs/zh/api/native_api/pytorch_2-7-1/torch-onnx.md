@@ -530,6 +530,26 @@
 
 </div>
 
+### <code><i>class</i></code> torch.onnx.ONNXRuntimeOptions
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.ONNXRuntimeOptions](https://docs.pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXRuntimeOptions)
+
+**产品支持情况**：
+
+<!-- npu="910b" id121 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id121 -->
+<!-- npu="A3" id122 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id122 -->
+<!-- npu="950" id123 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id123 -->
+
+</div>
+
 ## TorchScript-based ONNX Exporter
 
 ### torch.onnx.export
@@ -692,6 +712,26 @@
 
 </div>
 
+> <font size="3">from_onnx_type()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.JitScalarType.from_onnx_type](https://docs.pytorch.org/docs/2.7/generated/torch.onnx.JitScalarType.html#torch.onnx.JitScalarType.from_onnx_type)
+
+**产品支持情况**：
+
+<!-- npu="910b" id136 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id136 -->
+<!-- npu="A3" id137 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id137 -->
+<!-- npu="950" id138 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id138 -->
+
+</div>
+
 > <font size="3">from_value()</font>
 
 <div style="margin-left: 2em">
@@ -839,5 +879,85 @@
 <!-- npu="950" id105 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id105 -->
+
+</div>
+
+### <code><i>class</i></code> torch.onnx.verification.VerificationInfo
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.verification.VerificationInfo](https://docs.pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.VerificationInfo)
+
+**产品支持情况**：
+
+<!-- npu="910b" id124 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id124 -->
+<!-- npu="A3" id125 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id125 -->
+<!-- npu="950" id126 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id126 -->
+
+> <font size="3">from_tensors()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.verification.VerificationInfo.from_tensors](https://docs.pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.VerificationInfo.from_tensors)
+
+**产品支持情况**：
+
+<!-- npu="910b" id127 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id127 -->
+<!-- npu="A3" id128 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id128 -->
+<!-- npu="950" id129 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id129 -->
+
+</div>
+
+</div>
+
+### <code><i>class</i></code> torch.onnx.verification.OnnxBackend
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.verification.OnnxBackend](https://docs.pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.OnnxBackend)
+
+**产品支持情况**：
+
+<!-- npu="910b" id130 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id130 -->
+<!-- npu="A3" id131 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id131 -->
+<!-- npu="950" id132 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id132 -->
+
+</div>
+
+### <code><i>class</i></code> torch.onnx.verification.OnnxTestCaseRepro
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.verification.OnnxTestCaseRepro](https://docs.pytorch.org/docs/2.7/onnx_verification.html#torch.onnx.verification.OnnxTestCaseRepro)
+
+**产品支持情况**：
+
+<!-- npu="910b" id133 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id133 -->
+<!-- npu="A3" id134 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id134 -->
+<!-- npu="950" id135 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id135 -->
 
 </div>
