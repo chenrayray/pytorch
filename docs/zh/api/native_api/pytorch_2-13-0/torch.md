@@ -1057,12 +1057,8 @@
 - `tensors`仅支持bf16，fp16，fp32，int64，bool，complex64
 
 <!-- npu="950" id146 -->
-- <term>Ascend 950DT系列产品</term>：不支持complex64
-<!-- end id146 -->
-
-<!-- npu="950" id1111 -->
 - 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
-<!-- end id1111 -->
+<!-- end id146 -->
 
 </div>
 
