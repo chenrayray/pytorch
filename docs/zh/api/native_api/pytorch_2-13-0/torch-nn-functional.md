@@ -1666,6 +1666,18 @@
 
 **原生文档**：[torch.nn.functional.dropout1d](https://pytorch.org/docs/2.13/generated/torch.nn.functional.dropout1d.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id324 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id324 -->
+<!-- npu="A3" id325 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id325 -->
+<!-- npu="950" id326 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id326 -->
+
 <!-- npu="950" id323 -->
 **限制与说明**： 在<term>Ascend 950DT系列产品</term>上，`torch.nn.functional.dropout1d`不支持`complex`数据类型。
 <!-- end id323 -->
