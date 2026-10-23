@@ -7621,6 +7621,18 @@
 
 **原生文档**：[torch._foreach_abs](https://pytorch.org/docs/2.7/generated/torch._foreach_abs.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1154 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1154 -->
+<!-- npu="A3" id1155 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1155 -->
+<!-- npu="950" id1156 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1156 -->
+
 <!-- npu="950" id1147 -->
 **限制与说明**： 在<term>Ascend 950DT系列产品</term>上，`torch._foreach_abs`不支持`complex`数据类型。
 <!-- end id1147 -->
