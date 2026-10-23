@@ -281,18 +281,6 @@
 
 **原生文档**：[torch.distributed.Backend](https://pytorch.org/docs/2.14/distributed.html#torch.distributed.Backend)
 
-**产品支持情况**：
-
-<!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id34 -->
-<!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id36 -->
-
 > <font size="3">register_backend()</font>
 
 <div style="margin-left: 2em">
@@ -406,18 +394,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.device_mesh.DeviceMesh](https://pytorch.org/docs/2.14/distributed.html#torch.distributed.device_mesh.DeviceMesh)
-
-**产品支持情况**：
-
-<!-- npu="910b" id52 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id52 -->
-<!-- npu="A3" id53 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id53 -->
-<!-- npu="950" id54 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id54 -->
 
 > <font size="3">from_group()</font>
 
@@ -1075,18 +1051,6 @@
 
 **原生文档**：[torch.distributed.PrefixStore](https://pytorch.org/docs/2.14/distributed.html#torch.distributed.PrefixStore)
 
-**产品支持情况**：
-
-<!-- npu="910b" id142 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id142 -->
-<!-- npu="A3" id143 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id143 -->
-<!-- npu="950" id144 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id144 -->
-
 > <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
@@ -1134,18 +1098,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.Store](https://pytorch.org/docs/2.14/distributed.html#torch.distributed.Store)
-
-**产品支持情况**：
-
-<!-- npu="910b" id151 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id151 -->
-<!-- npu="A3" id152 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id152 -->
-<!-- npu="950" id153 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id153 -->
 
 > <font size="3">\_\_init\_\_()</font>
 
@@ -1455,18 +1407,6 @@
 
 **原生文档**：[torch.distributed.TCPStore](https://pytorch.org/docs/2.14/distributed.html#torch.distributed.TCPStore)
 
-**产品支持情况**：
-
-<!-- npu="910b" id199 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id199 -->
-<!-- npu="A3" id200 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id200 -->
-<!-- npu="950" id201 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id201 -->
-
 > <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
@@ -1555,18 +1495,6 @@
 
 **原生文档**：[torch.distributed.HashStore](https://pytorch.org/docs/2.14/distributed.html#torch.distributed.HashStore)
 
-**产品支持情况**：
-
-<!-- npu="910b" id214 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id214 -->
-<!-- npu="A3" id215 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id215 -->
-<!-- npu="950" id216 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id216 -->
-
 > <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
@@ -1594,18 +1522,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.FileStore](https://pytorch.org/docs/2.14/distributed.html#torch.distributed.FileStore)
-
-**产品支持情况**：
-
-<!-- npu="910b" id220 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id220 -->
-<!-- npu="A3" id221 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id221 -->
-<!-- npu="950" id222 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id222 -->
 
 > <font size="3">\_\_init\_\_()</font>
 

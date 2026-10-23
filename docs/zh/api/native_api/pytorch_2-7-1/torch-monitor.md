@@ -28,18 +28,6 @@
 
 **原生文档**：[torch.monitor.Aggregation](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.Aggregation)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
-
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">
@@ -67,18 +55,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.monitor.Stat](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.Stat)
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id9 -->
 
 > <font size="3">\_\_init\_\_()</font>
 
@@ -187,18 +163,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.monitor.Event](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.Event)
-
-**产品支持情况**：
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id27 -->
 
 > <font size="3">\_\_init\_\_()</font>
 
@@ -367,18 +331,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.monitor.TensorboardEventHandler](https://pytorch.org/docs/2.7/monitor.html#torch.monitor.TensorboardEventHandler)
-
-**产品支持情况**：
-
-<!-- npu="910b" id52 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id52 -->
-<!-- npu="A3" id53 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id53 -->
-<!-- npu="950" id54 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id54 -->
 
 > <font size="3">\_\_init\_\_()</font>
 

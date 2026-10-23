@@ -168,18 +168,6 @@
 
 **原生文档**：[torch.export.decomp_utils.CustomDecompTable](https://pytorch.org/docs/2.7/export.html#torch.export.decomp_utils.CustomDecompTable)
 
-**产品支持情况**：
-
-<!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id34 -->
-<!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id36 -->
-
 > <font size="3">copy()</font>
 
 <div style="margin-left: 2em">
@@ -468,18 +456,6 @@
 
 **原生文档**：[torch.export.ExportedProgram](https://pytorch.org/docs/2.7/export.html#torch.export.ExportedProgram)
 
-**产品支持情况**：
-
-<!-- npu="910b" id19 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id19 -->
-<!-- npu="A3" id20 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id20 -->
-<!-- npu="950" id21 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id21 -->
-
 > <font size="3">module()</font>
 
 <div style="margin-left: 2em">
@@ -548,18 +524,6 @@
 
 **原生文档**：[torch.export.unflatten.FlatArgsAdapter](https://pytorch.org/docs/2.7/export.html#torch.export.unflatten.FlatArgsAdapter)
 
-**产品支持情况**：
-
-<!-- npu="910b" id31 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id31 -->
-<!-- npu="A3" id32 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id33 -->
-
 > <font size="3">adapt()</font>
 
 <div style="margin-left: 2em">
@@ -590,15 +554,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id37 -->
+<!-- npu="910b" id79 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id37 -->
-<!-- npu="A3" id38 -->
+<!-- end id79 -->
+<!-- npu="A3" id80 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id38 -->
-<!-- npu="950" id39 -->
+<!-- end id80 -->
+<!-- npu="950" id81 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id39 -->
+<!-- end id81 -->
 
 </div>
 
@@ -610,15 +574,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id40 -->
+<!-- npu="910b" id82 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id40 -->
-<!-- npu="A3" id41 -->
+<!-- end id82 -->
+<!-- npu="A3" id83 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id41 -->
-<!-- npu="950" id42 -->
+<!-- end id83 -->
+<!-- npu="950" id84 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id42 -->
+<!-- end id84 -->
 
 </div>
 
@@ -630,14 +594,14 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id43 -->
+<!-- npu="910b" id85 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id43 -->
-<!-- npu="A3" id44 -->
+<!-- end id85 -->
+<!-- npu="A3" id86 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id44 -->
-<!-- npu="950" id45 -->
+<!-- end id86 -->
+<!-- npu="950" id87 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id45 -->
+<!-- end id87 -->
 
 </div>

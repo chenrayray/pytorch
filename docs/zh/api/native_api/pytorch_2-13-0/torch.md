@@ -1661,6 +1661,18 @@
 
 </div>
 
+### torch.scatter_add
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.scatter_add](https://pytorch.org/docs/2.13/generated/torch.scatter_add.html)
+
+<!-- npu="950" id1146 -->
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，`torch.scatter_add`的输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
+<!-- end id1146 -->
+
+</div>
+
 ### torch.scatter_reduce
 
 <div style="margin-left: 2em">
@@ -2028,18 +2040,6 @@
 
 **原生文档**：[torch.Generator](https://pytorch.org/docs/2.13/generated/torch.Generator.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id270 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id270 -->
-<!-- npu="A3" id271 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id271 -->
-<!-- npu="950" id272 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id272 -->
-
 > <font size="3">device()</font>
 
 <div style="margin-left: 2em">
@@ -2208,7 +2208,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.torch.default_generator](https://pytorch.org/docs/2.13/torch.html#torch.torch.default_generator)
+**原生文档**：[torch.default_generator](https://pytorch.org/docs/2.13/torch.html#torch.default_generator)
 
 **产品支持情况**：
 
@@ -2889,18 +2889,6 @@
 
 **原生文档**：[torch.autograd.grad_mode.set_grad_enabled](https://pytorch.org/docs/2.13/generated/torch.autograd.grad_mode.set_grad_enabled.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id381 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id381 -->
-<!-- npu="A3" id382 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id382 -->
-<!-- npu="950" id383 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id383 -->
-
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -2969,18 +2957,6 @@
 
 **原生文档**：[torch.autograd.grad_mode.inference_mode](https://pytorch.org/docs/2.13/generated/torch.autograd.grad_mode.inference_mode.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id393 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id393 -->
-<!-- npu="A3" id394 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id394 -->
-<!-- npu="950" id395 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id395 -->
-
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -3024,14 +3000,6 @@
 </div>
 
 ## Math operations
-
-<!-- npu="950" id1145 -->
-- 在<term>Ascend 950DT系列产品</term>上，`torch._foreach_abs`不支持`complex`数据类型。
-<!-- end id1145 -->
-
-<!-- npu="950" id1146 -->
-- 在<term>Ascend 950DT系列产品</term>上，`torch.scatter_add`的输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
-<!-- end id1146 -->
 
 ### torch.abs
 
@@ -7626,6 +7594,18 @@
 
 </div>
 
+### torch._foreach_abs
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch._foreach_abs](https://pytorch.org/docs/2.13/generated/torch._foreach_abs.html)
+
+<!-- npu="950" id1145 -->
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，`torch._foreach_abs`不支持`complex`数据类型。
+<!-- end id1145 -->
+
+</div>
+
 ### torch._foreach_sqrt
 
 <div style="margin-left: 2em">
@@ -8077,18 +8057,6 @@
 
 **原生文档**：[torch.SymFloat](https://pytorch.org/docs/2.13/torch.html#torch.SymFloat)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1077 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1077 -->
-<!-- npu="A3" id1078 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1078 -->
-<!-- npu="950" id1079 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1079 -->
-
 > <font size="3">as_integer_ratio()</font>
 
 <div style="margin-left: 2em">
@@ -8288,18 +8256,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.Tag](https://pytorch.org/docs/2.13/torch.html#torch.Tag)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1101 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1101 -->
-<!-- npu="A3" id1102 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1102 -->
-<!-- npu="950" id1103 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1103 -->
 
 > <font size="3">name()</font>
 

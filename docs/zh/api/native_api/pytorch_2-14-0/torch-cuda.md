@@ -886,18 +886,6 @@
 
 **NPU 形式名称**：torch_npu.npu.Stream
 
-**产品支持情况**：
-
-<!-- npu="910b" id106 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id106 -->
-<!-- npu="A3" id107 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id107 -->
-<!-- npu="950" id108 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id108 -->
-
 > <font size="3">wait_stream()</font>
 
 <div style="margin-left: 2em">
@@ -927,18 +915,6 @@
 **原生文档**：[torch.cuda.Event](https://pytorch.org/docs/2.14/generated/torch.cuda.Event.html)
 
 **NPU 形式名称**：torch_npu.npu.Event
-
-**产品支持情况**：
-
-<!-- npu="910b" id112 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id112 -->
-<!-- npu="A3" id113 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id113 -->
-<!-- npu="950" id114 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id114 -->
 
 > <font size="3">elapsed_time()</font>
 
@@ -1097,18 +1073,6 @@
 **原生文档**：[torch.cuda.CUDAGraph](https://pytorch.org/docs/2.14/generated/torch.cuda.CUDAGraph.html)
 
 **NPU 形式名称**：torch.npu.NPUGraph
-
-**产品支持情况**：
-
-<!-- npu="910b" id136 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id136 -->
-<!-- npu="A3" id137 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id137 -->
-<!-- npu="950" id138 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id138 -->
 
 **限制与说明**： 当前仅支持推理场景，不支持训练场景
 
@@ -1749,9 +1713,9 @@
 - `use_count()`返回内存池当前的引用计数，返回值类型为`int`。`MemPool`对象本身持有一个引用；进入`torch.npu.use_mem_pool`上下文后引用计数加1，退出上下文后引用计数减1。
 - `snapshot()`返回根据当前内存池ID过滤后的NPU内存分配器状态快照，返回值类型为`list`。与原生PyTorch接口不同，当前NPU接口不支持`include_traces`参数。
 - `torch.npu.use_mem_pool`仅将当前线程中的内存申请路由到指定内存池，在上下文中创建的新线程不会自动使用该内存池。回收内存池前，需要退出`torch.npu.use_mem_pool`上下文，并释放使用该内存池的Tensor。
-<!-- npu="950" id235 -->
+<!-- npu="950" id244 -->
 - Ascend 950DT系列产品支持使用默认NPU缓存分配器创建内存池，不支持通过`allocator`参数指定`NPUPluggableAllocator`。
-<!-- end id235 -->
+<!-- end id244 -->
 
 </div>
 

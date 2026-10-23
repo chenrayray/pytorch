@@ -577,18 +577,6 @@
 
 **原生文档**：[torch.autograd.Function](https://pytorch.org/docs/2.14/autograd.html#torch.autograd.Function)
 
-**产品支持情况**：
-
-<!-- npu="910b" id73 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id73 -->
-<!-- npu="A3" id74 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id74 -->
-<!-- npu="950" id75 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id75 -->
-
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -826,18 +814,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[NestedIOFunction](https://pytorch.org/docs/2.14/generated/torch.autograd.function.NestedIOFunction.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id106 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id106 -->
-<!-- npu="A3" id107 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id107 -->
-<!-- npu="950" id108 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id108 -->
 
 > <font size="3">forward()</font>
 
@@ -1118,18 +1094,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 **原生文档**：[torch.autograd.profiler.KinetoStepTracker](https://pytorch.org/docs/2.14/generated/torch.autograd.profiler.KinetoStepTracker.html#torch.autograd.profiler.KinetoStepTracker)
 
-**产品支持情况**：
-
-<!-- npu="910b" id145 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id145 -->
-<!-- npu="A3" id146 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id146 -->
-<!-- npu="950" id147 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id147 -->
-
 > <font size="3">increment_step()</font>
 
 <div style="margin-left: 2em">
@@ -1180,15 +1144,15 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 **产品支持情况**：
 
-<!-- npu="910b" id196 -->
+<!-- npu="910b" id220 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id196 -->
-<!-- npu="A3" id197 -->
+<!-- end id220 -->
+<!-- npu="A3" id221 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id197 -->
-<!-- npu="950" id198 -->
+<!-- end id221 -->
+<!-- npu="950" id222 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id198 -->
+<!-- end id222 -->
 
 > <font size="3">name</font>
 
@@ -1218,15 +1182,15 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 **产品支持情况**：
 
-<!-- npu="910b" id214 -->
+<!-- npu="910b" id223 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id214 -->
-<!-- npu="A3" id215 -->
+<!-- end id223 -->
+<!-- npu="A3" id224 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id215 -->
-<!-- npu="950" id216 -->
+<!-- end id224 -->
+<!-- npu="950" id225 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id216 -->
+<!-- end id225 -->
 
 </div>
 
@@ -1237,18 +1201,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.autograd.profiler_util.StringTable](https://pytorch.org/docs/2.14/generated/torch.autograd.profiler_util.StringTable.html#torch.autograd.profiler_util.StringTable)
-
-**产品支持情况**：
-
-<!-- npu="910b" id214 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id214 -->
-<!-- npu="A3" id215 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id215 -->
-<!-- npu="950" id216 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id216 -->
 
 > <font size="3">values()</font>
 
@@ -1358,18 +1310,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 **原生文档**：[torch.autograd.profiler_util.Interval](https://pytorch.org/docs/2.14/generated/torch.autograd.profiler_util.Interval.html#torch.autograd.profiler_util.Interval)
 
-**产品支持情况**：
-
-<!-- npu="910b" id199 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id199 -->
-<!-- npu="A3" id200 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id200 -->
-<!-- npu="950" id201 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id201 -->
-
 > <font size="3">elapsed_us()</font>
 
 <div style="margin-left: 2em">
@@ -1378,15 +1318,15 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 **产品支持情况**：
 
-<!-- npu="910b" id202 -->
+<!-- npu="910b" id226 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id202 -->
-<!-- npu="A3" id203 -->
+<!-- end id226 -->
+<!-- npu="A3" id227 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id203 -->
-<!-- npu="950" id204 -->
+<!-- end id227 -->
+<!-- npu="950" id228 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id204 -->
+<!-- end id228 -->
 
 </div>
 

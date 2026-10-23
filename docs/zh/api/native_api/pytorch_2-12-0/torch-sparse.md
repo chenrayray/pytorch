@@ -234,18 +234,6 @@
 
 **原生文档**：[torch.sparse.check_sparse_tensor_invariants](https://pytorch.org/docs/2.12/generated/torch.sparse.check_sparse_tensor_invariants.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id31 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id31 -->
-<!-- npu="A3" id32 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id33 -->
-
 > <font size="3">disable()</font>
 
 <div style="margin-left: 2em">
@@ -356,14 +344,14 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id46 -->
+<!-- npu="910b" id49 -->
 - <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id46 -->
-<!-- npu="A3" id47 -->
+<!-- end id49 -->
+<!-- npu="A3" id50 -->
 - <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id47 -->
-<!-- npu="950" id48 -->
+<!-- end id50 -->
+<!-- npu="950" id51 -->
 - <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id48 -->
+<!-- end id51 -->
 
 </div>

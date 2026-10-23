@@ -34,7 +34,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.nn.parallel.data_parallel](https://pytorch.org/docs/2.14/generated/torch.nn.functional.torch.nn.parallel.data_parallel.html#torch.nn.parallel.data_parallel)
+**原生文档**：[torch.nn.parallel.data_parallel](https://pytorch.org/docs/2.14/generated/torch.nn.parallel.data_parallel.html#torch.nn.parallel.data_parallel)
 
 **产品支持情况**：
 
@@ -1595,10 +1595,6 @@
 
 ## Dropout functions
 
-<!-- npu="950" id323 -->
-- 在<term>Ascend 950DT系列产品</term>上，`torch.nn.functional.dropout1d`不支持`complex`数据类型。
-<!-- end id323 -->
-
 ### torch.nn.functional.dropout
 
 <div style="margin-left: 2em">
@@ -1662,6 +1658,18 @@
 <!-- end id207 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
+
+</div>
+
+### torch.nn.functional.dropout1d
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.functional.dropout1d](https://pytorch.org/docs/2.14/generated/torch.nn.functional.dropout1d.html)
+
+<!-- npu="950" id323 -->
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，`torch.nn.functional.dropout1d`不支持`complex`数据类型。
+<!-- end id323 -->
 
 </div>
 

@@ -143,18 +143,6 @@
 
 **原生文档**：[torch.ao.quantization.qconfig_mapping.QConfigMapping](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.qconfig_mapping.QConfigMapping.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id16 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id16 -->
-<!-- npu="A3" id17 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id17 -->
-<!-- npu="950" id18 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id18 -->
-
 > <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
@@ -345,18 +333,6 @@
 
 **原生文档**：[torch.ao.quantization.backend_config.BackendConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendConfig.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id46 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id46 -->
-<!-- npu="A3" id47 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id47 -->
-<!-- npu="950" id48 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id48 -->
-
 > <font size="3">configs()</font>
 
 <div style="margin-left: 2em">
@@ -484,18 +460,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.quantization.backend_config.BackendPatternConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.BackendPatternConfig.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id67 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id67 -->
-<!-- npu="A3" id68 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id68 -->
-<!-- npu="950" id69 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id69 -->
 
 > <font size="3">add_dtype_config()</font>
 
@@ -725,18 +689,6 @@
 
 **原生文档**：[torch.ao.quantization.backend_config.DTypeConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.DTypeConfig.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id103 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id103 -->
-<!-- npu="A3" id104 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id104 -->
-<!-- npu="950" id105 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id105 -->
-
 > <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
@@ -804,18 +756,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.quantization.backend_config.ObservationType](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.backend_config.ObservationType.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id115 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id115 -->
-<!-- npu="A3" id116 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id116 -->
-<!-- npu="950" id117 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id117 -->
 
 > <font size="3">INPUT_OUTPUT_NOT_OBSERVED()</font>
 
@@ -887,18 +827,6 @@
 
 **原生文档**：[torch.ao.quantization.fx.custom_config.FuseCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.FuseCustomConfig.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id127 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id127 -->
-<!-- npu="A3" id128 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id128 -->
-<!-- npu="950" id129 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id129 -->
-
 > <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
@@ -966,18 +894,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.quantization.fx.custom_config.PrepareCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.PrepareCustomConfig.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id139 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id139 -->
-<!-- npu="A3" id140 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id140 -->
-<!-- npu="950" id141 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id141 -->
 
 > <font size="3">from_dict()</font>
 
@@ -1187,18 +1103,6 @@
 
 **原生文档**：[torch.ao.quantization.fx.custom_config.ConvertCustomConfig](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.fx.custom_config.ConvertCustomConfig.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id172 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id172 -->
-<!-- npu="A3" id173 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id173 -->
-<!-- npu="950" id174 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id174 -->
-
 > <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
@@ -1309,18 +1213,6 @@
 
 **原生文档**：[torch.ao.quantization.observer.ObserverBase](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.ObserverBase.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id190 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id190 -->
-<!-- npu="A3" id191 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id191 -->
-<!-- npu="950" id192 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id192 -->
-
 > <font size="3">with_args()</font>
 
 <div style="margin-left: 2em">
@@ -1368,18 +1260,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.quantization.observer.MinMaxObserver](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.MinMaxObserver.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id199 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id199 -->
-<!-- npu="A3" id200 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id200 -->
-<!-- npu="950" id201 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id201 -->
 
 > <font size="3">calculate_qparams()</font>
 
@@ -1468,18 +1348,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.quantization.observer.PerChannelMinMaxObserver](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.observer.PerChannelMinMaxObserver.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id214 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id214 -->
-<!-- npu="A3" id215 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id215 -->
-<!-- npu="950" id216 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id216 -->
 
 > <font size="3">reset_min_max_vals()</font>
 
@@ -2583,18 +2451,6 @@
 
 **原生文档**：[torch.ao.ns._numeric_suite.Logger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Logger)
 
-**产品支持情况**：
-
-<!-- npu="910b" id376 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id376 -->
-<!-- npu="A3" id377 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id377 -->
-<!-- npu="950" id378 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id378 -->
-
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -2622,18 +2478,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.ns._numeric_suite.ShadowLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.ShadowLogger)
-
-**产品支持情况**：
-
-<!-- npu="910b" id382 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id382 -->
-<!-- npu="A3" id383 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id383 -->
-<!-- npu="950" id384 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id384 -->
 
 > <font size="3">forward()</font>
 
@@ -2663,18 +2507,6 @@
 
 **原生文档**：[torch.ao.ns._numeric_suite.OutputLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.OutputLogger)
 
-**产品支持情况**：
-
-<!-- npu="910b" id388 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id388 -->
-<!-- npu="A3" id389 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id389 -->
-<!-- npu="950" id390 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id390 -->
-
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -2702,18 +2534,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.ns._numeric_suite.Shadow](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow)
-
-**产品支持情况**：
-
-<!-- npu="910b" id394 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id394 -->
-<!-- npu="A3" id395 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id395 -->
-<!-- npu="950" id396 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id396 -->
 
 > <font size="3">forward()</font>
 
@@ -2975,18 +2795,6 @@
 
 **原生文档**：[torch.ao.ns._numeric_suite_fx.OutputLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputLogger)
 
-**产品支持情况**：
-
-<!-- npu="910b" id433 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id433 -->
-<!-- npu="A3" id434 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id434 -->
-<!-- npu="950" id435 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id435 -->
-
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -3015,18 +2823,6 @@
 
 **原生文档**：[torch.ao.ns._numeric_suite_fx.OutputComparisonLogger](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.OutputComparisonLogger)
 
-**产品支持情况**：
-
-<!-- npu="910b" id439 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id439 -->
-<!-- npu="A3" id440 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id440 -->
-<!-- npu="950" id441 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id441 -->
-
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -3054,18 +2850,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.ns._numeric_suite_fx.NSTracer](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite_fx.html#torch.ao.ns._numeric_suite_fx.NSTracer)
-
-**产品支持情况**：
-
-<!-- npu="910b" id445 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id445 -->
-<!-- npu="A3" id446 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id446 -->
-<!-- npu="950" id447 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id447 -->
 
 > <font size="3">is_leaf_module()</font>
 

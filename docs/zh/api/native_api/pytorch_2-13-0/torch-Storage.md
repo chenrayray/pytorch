@@ -29,18 +29,6 @@
 
 **原生文档**：[torch.UntypedStorage](https://pytorch.org/docs/2.13/storage.html#torch.UntypedStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
-
 > <font size="3">bfloat16()</font>
 
 <div style="margin-left: 2em">
@@ -991,18 +979,6 @@
 
 **原生文档**：[torch.DoubleStorage](https://pytorch.org/docs/2.13/storage.html#torch.DoubleStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id142 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id142 -->
-<!-- npu="A3" id143 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id143 -->
-<!-- npu="950" id144 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id144 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1030,18 +1006,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.HalfStorage](https://pytorch.org/docs/2.13/storage.html#torch.HalfStorage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id148 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id148 -->
-<!-- npu="A3" id149 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id149 -->
-<!-- npu="950" id150 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id150 -->
 
 > <font size="3">dtype()</font>
 
@@ -1071,18 +1035,6 @@
 
 **原生文档**：[torch.LongStorage](https://pytorch.org/docs/2.13/storage.html#torch.LongStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id154 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id154 -->
-<!-- npu="A3" id155 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id155 -->
-<!-- npu="950" id156 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id156 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1110,18 +1062,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ShortStorage](https://pytorch.org/docs/2.13/storage.html#torch.ShortStorage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id160 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id160 -->
-<!-- npu="A3" id161 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id161 -->
-<!-- npu="950" id162 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id162 -->
 
 > <font size="3">dtype()</font>
 
@@ -1151,18 +1091,6 @@
 
 **原生文档**：[torch.CharStorage](https://pytorch.org/docs/2.13/storage.html#torch.CharStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id166 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id166 -->
-<!-- npu="A3" id167 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id167 -->
-<!-- npu="950" id168 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id168 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1190,18 +1118,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ByteStorage](https://pytorch.org/docs/2.13/storage.html#torch.ByteStorage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id172 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id172 -->
-<!-- npu="A3" id173 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id173 -->
-<!-- npu="950" id174 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id174 -->
 
 > <font size="3">dtype()</font>
 
@@ -1231,18 +1147,6 @@
 
 **原生文档**：[torch.BoolStorage](https://pytorch.org/docs/2.13/storage.html#torch.BoolStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id178 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id178 -->
-<!-- npu="A3" id179 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id179 -->
-<!-- npu="950" id180 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id180 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1270,18 +1174,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.BFloat16Storage](https://pytorch.org/docs/2.13/storage.html#torch.BFloat16Storage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id184 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id184 -->
-<!-- npu="A3" id185 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id185 -->
-<!-- npu="950" id186 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id186 -->
 
 > <font size="3">dtype()</font>
 
@@ -1311,18 +1203,6 @@
 
 **原生文档**：[torch.ComplexDoubleStorage](https://pytorch.org/docs/2.13/storage.html#torch.ComplexDoubleStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id190 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id190 -->
-<!-- npu="A3" id191 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id191 -->
-<!-- npu="950" id192 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id192 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1351,18 +1231,6 @@
 
 **原生文档**：[torch.ComplexFloatStorage](https://pytorch.org/docs/2.13/storage.html#torch.ComplexFloatStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id196 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id196 -->
-<!-- npu="A3" id197 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id197 -->
-<!-- npu="950" id198 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id198 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1390,18 +1258,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.QUInt8Storage](https://pytorch.org/docs/2.13/storage.html#torch.QUInt8Storage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id202 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id202 -->
-<!-- npu="A3" id203 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id203 -->
-<!-- npu="950" id204 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id204 -->
 
 > <font size="3">dtype()</font>
 
@@ -1433,18 +1289,6 @@
 
 **原生文档**：[torch.QInt8Storage](https://pytorch.org/docs/2.13/storage.html#torch.QInt8Storage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id208 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id208 -->
-<!-- npu="A3" id209 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id209 -->
-<!-- npu="950" id210 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id210 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1474,18 +1318,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.QInt32Storage](https://pytorch.org/docs/2.13/storage.html#torch.QInt32Storage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id214 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id214 -->
-<!-- npu="A3" id215 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id215 -->
-<!-- npu="950" id216 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id216 -->
 
 > <font size="3">dtype()</font>
 
@@ -1517,18 +1349,6 @@
 
 **原生文档**：[torch.QUInt4x2Storage](https://pytorch.org/docs/2.13/storage.html#torch.QUInt4x2Storage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id220 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id220 -->
-<!-- npu="A3" id221 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id221 -->
-<!-- npu="950" id222 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id222 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1559,18 +1379,6 @@
 
 **原生文档**：[torch.QUInt2x4Storage](https://pytorch.org/docs/2.13/storage.html#torch.QUInt2x4Storage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id226 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id226 -->
-<!-- npu="A3" id227 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id227 -->
-<!-- npu="950" id228 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id228 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -1600,18 +1408,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.TypedStorage](https://pytorch.org/docs/2.13/storage.html#torch.TypedStorage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id232 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id232 -->
-<!-- npu="A3" id233 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id233 -->
-<!-- npu="950" id234 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id234 -->
 
 > <font size="3">bfloat16()</font>
 
@@ -2001,15 +1797,15 @@
  
 **产品支持情况**：
 
-<!-- npu="910b" id373 -->
+<!-- npu="910b" id376 -->
 - <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id373 -->
-<!-- npu="A3" id374 -->
+<!-- end id376 -->
+<!-- npu="A3" id377 -->
 - <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id374 -->
-<!-- npu="950" id375 -->
+<!-- end id377 -->
+<!-- npu="950" id378 -->
 - <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id375 -->
+<!-- end id378 -->
  
 </div>
  
@@ -2481,18 +2277,6 @@
 
 **原生文档**：[torch.FloatStorage](https://pytorch.org/docs/2.13/storage.html#torch.FloatStorage)
 
-**产品支持情况**：
-
-<!-- npu="910b" id361 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id361 -->
-<!-- npu="A3" id362 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id362 -->
-<!-- npu="950" id363 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id363 -->
-
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -2520,18 +2304,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.IntStorage](https://pytorch.org/docs/2.13/storage.html#torch.IntStorage)
-
-**产品支持情况**：
-
-<!-- npu="910b" id367 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id367 -->
-<!-- npu="A3" id368 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id368 -->
-<!-- npu="950" id369 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id369 -->
 
 > <font size="3">dtype()</font>
 

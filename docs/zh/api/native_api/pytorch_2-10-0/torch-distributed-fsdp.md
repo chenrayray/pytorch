@@ -19,18 +19,6 @@
 
 **原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel](https://pytorch.org/docs/2.10/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
-
 **限制与说明**：
 
 - `input`仅支持bf16，fp16，fp32

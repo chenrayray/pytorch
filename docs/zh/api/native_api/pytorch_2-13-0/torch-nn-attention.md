@@ -76,15 +76,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id10 -->
+<!-- npu="910b" id1017 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
+<!-- end id1017 -->
+<!-- npu="A3" id1018 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
+<!-- end id1018 -->
+<!-- npu="950" id1019 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
+<!-- end id1019 -->
 
 </div>
 
@@ -115,18 +115,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.nn.attention.flex_attention.BlockMask](https://docs.pytorch.org/docs/2.13/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
 
 **限制与说明**： -
 
@@ -200,15 +188,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id10 -->
+<!-- npu="910b" id1020 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
+<!-- end id1020 -->
+<!-- npu="A3" id1021 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
+<!-- end id1021 -->
+<!-- npu="950" id1022 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
+<!-- end id1022 -->
 
 </div>
 
@@ -220,15 +208,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id13 -->
+<!-- npu="910b" id1023 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id13 -->
-<!-- npu="A3" id14 -->
+<!-- end id1023 -->
+<!-- npu="A3" id1024 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id14 -->
-<!-- npu="950" id15 -->
+<!-- end id1024 -->
+<!-- npu="950" id1025 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id15 -->
+<!-- end id1025 -->
 
 </div>
 
@@ -264,14 +252,14 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id13 -->
+<!-- npu="910b" id1026 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id13 -->
-<!-- npu="A3" id14 -->
+<!-- end id1026 -->
+<!-- npu="A3" id1027 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id14 -->
-<!-- npu="950" id15 -->
+<!-- end id1027 -->
+<!-- npu="950" id1028 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id15 -->
+<!-- end id1028 -->
 
 </div>
