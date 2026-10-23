@@ -194,46 +194,6 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id24 -->
 
-> <font size="3">get_trace_id()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.profile.get_trace_id](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.get_trace_id)
-
-**产品支持情况**：
-
-<!-- npu="910b" id55 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id55 -->
-<!-- npu="A3" id56 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id56 -->
-<!-- npu="950" id57 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id57 -->
-
-</div>
-
-> <font size="3">set_custom_trace_id_callback()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.profile.set_custom_trace_id_callback](https://docs.pytorch.org/docs/2.13/profiler.html#torch.profiler.profile.set_custom_trace_id_callback)
-
-**产品支持情况**：
-
-<!-- npu="910b" id58 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id58 -->
-<!-- npu="A3" id59 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id59 -->
-<!-- npu="950" id60 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id60 -->
-
-</div>
-
 </div>
 
 ### torch.profiler.profile.step

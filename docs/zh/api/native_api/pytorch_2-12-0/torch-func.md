@@ -12,7 +12,6 @@
 
 - [Function Transforms](#function-transforms)
 - [Utilities for working with torch.nn.Modules](#utilities-for-working-with-torchnnmodules)
-- [Debug utilities](#debug-utilities)
 
 </div>
 
@@ -283,27 +282,5 @@
 <!-- npu="950" id39 -->
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id39 -->
-
-</div>
-
-## Debug utilities
-
-### torch.func.debug_unwrap
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.debug_unwrap](https://docs.pytorch.org/docs/2.12/generated/torch.func.debug_unwrap.html#torch.func.debug_unwrap)
-
-**产品支持情况**：
-
-<!-- npu="910b" id40 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id40 -->
-<!-- npu="A3" id41 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id41 -->
-<!-- npu="950" id42 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id42 -->
 
 </div>

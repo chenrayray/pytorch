@@ -44,26 +44,6 @@
 
 </div>
 
-### <code><i>class</i></code> torch.memory_format
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.memory_format](https://docs.pytorch.org/docs/2.11/tensor_attributes.html#torch.memory_format)
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id12 -->
-
-</div>
-
 ## torch.device
 
 ### torch.device
