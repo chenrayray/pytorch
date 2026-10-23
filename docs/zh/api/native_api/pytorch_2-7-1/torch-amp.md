@@ -133,6 +133,86 @@
 
 </div>
 
+### torch.amp.custom_fwd
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.amp.custom_fwd](https://docs.pytorch.org/docs/2.7/amp.html#torch.amp.custom_fwd)
+
+**产品支持情况**：
+
+<!-- npu="910b" id19 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id19 -->
+<!-- npu="A3" id20 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id20 -->
+<!-- npu="950" id21 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id21 -->
+
+</div>
+
+### torch.amp.autocast_mode.is_autocast_available
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.amp.autocast_mode.is_autocast_available](https://docs.pytorch.org/docs/2.7/amp.html#torch.amp.autocast_mode.is_autocast_available)
+
+**产品支持情况**：
+
+<!-- npu="910b" id22 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id22 -->
+<!-- npu="A3" id23 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id23 -->
+<!-- npu="950" id24 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id24 -->
+
+</div>
+
+### torch.amp.custom_bwd
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.amp.custom_bwd](https://docs.pytorch.org/docs/2.7/amp.html#torch.amp.custom_bwd)
+
+**产品支持情况**：
+
+<!-- npu="910b" id25 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id25 -->
+<!-- npu="A3" id26 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id26 -->
+<!-- npu="950" id27 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id27 -->
+
+</div>
+
+### <code><i>class</i></code> torch.cpu.amp.GradScaler
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cpu.amp.GradScaler](https://docs.pytorch.org/docs/2.7/amp.html#torch.cpu.amp.GradScaler)
+
+**产品支持情况**：
+
+<!-- npu="910b" id28 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id28 -->
+<!-- npu="A3" id29 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id29 -->
+<!-- npu="950" id30 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id30 -->
+
+</div>
+
 ## Gradient Scaling
 
 ### <code><i>class</i></code> torch.cuda.amp.GradScaler

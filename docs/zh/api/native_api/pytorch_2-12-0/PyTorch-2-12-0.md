@@ -22,6 +22,14 @@
 
 - **[torch.cuda](torch-cuda.md)**  
 
+- **[torch.mps](torch-mps.md)**
+
+- **[torch.xpu](torch-xpu.md)**
+
+- **[torch.mtia](torch-mtia.md)**
+
+- **[torch.mtia.memory](torch-mtia-memory.md)**
+
 - **[torch.backends](torch-backends.md)**  
 
 - **[torch.distributed](torch-distributed.md)**  
@@ -58,6 +66,8 @@
 
 - **[torch.monitor](torch-monitor.md)**  
 
+- **[torch.signal](torch-signal.md)**
+
 - **[torch.special](torch-special.md)**  
 
 - **[torch.overrides](torch-overrides.md)**  
@@ -85,6 +95,10 @@
 - **[Distributed RPC Framework](Distributed-RPC-Framework.md)**  
 
 - **[torch.random](torch-random.md)**  
+
+- **[torch.masked](torch-masked.md)**
+
+- **[torch.Size](torch-Size.md)**
 
 - **[torch.sparse](torch-sparse.md)**  
 
@@ -125,3 +139,7 @@
 - **[torch.nested](torch-nested.md)**  
 
 - **[torch.utils.deterministic](torch-utils-deterministic.md)**  
+
+- **[torch._logging](torch-_logging.md)**
+
+- **[torch.multiprocessing](torch-multiprocessing.md)**

@@ -242,6 +242,106 @@
 
 </div>
 
+> <font size="3">create_unbacked_symfloat()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unbacked_symfloat](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unbacked_symfloat)
+
+**产品支持情况**：
+
+<!-- npu="910b" id253 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id253 -->
+<!-- npu="A3" id254 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id254 -->
+<!-- npu="950" id255 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id255 -->
+
+</div>
+
+> <font size="3">create_unbacked_symint()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unbacked_symint](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unbacked_symint)
+
+**产品支持情况**：
+
+<!-- npu="910b" id256 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id256 -->
+<!-- npu="A3" id257 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id257 -->
+<!-- npu="950" id258 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id258 -->
+
+</div>
+
+> <font size="3">create_unspecified_symbol()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unspecified_symbol](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unspecified_symbol)
+
+**产品支持情况**：
+
+<!-- npu="910b" id259 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id259 -->
+<!-- npu="A3" id260 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id260 -->
+<!-- npu="950" id261 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id261 -->
+
+</div>
+
+> <font size="3">create_unspecified_symint_and_symbol()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unspecified_symint_and_symbol](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unspecified_symint_and_symbol)
+
+**产品支持情况**：
+
+<!-- npu="910b" id262 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id262 -->
+<!-- npu="A3" id263 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id263 -->
+<!-- npu="950" id264 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id264 -->
+
+</div>
+
+> <font size="3">defer_runtime_assert()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.defer_runtime_assert](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.defer_runtime_assert)
+
+**产品支持情况**：
+
+<!-- npu="910b" id265 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id265 -->
+<!-- npu="A3" id266 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id266 -->
+<!-- npu="950" id267 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id267 -->
+
+</div>
+
 > <font size="3">deserialize_symexpr()</font>
 
 <div style="margin-left: 2em">
@@ -379,6 +479,106 @@
 <!-- npu="950" id54 -->
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id54 -->
+
+</div>
+
+> <font size="3">get_nontrivial_guards()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.get_nontrivial_guards](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.get_nontrivial_guards)
+
+**产品支持情况**：
+
+<!-- npu="910b" id268 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id268 -->
+<!-- npu="A3" id269 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id269 -->
+<!-- npu="950" id270 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id270 -->
+
+</div>
+
+> <font size="3">get_pruned_guards()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.get_pruned_guards](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.get_pruned_guards)
+
+**产品支持情况**：
+
+<!-- npu="910b" id271 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id271 -->
+<!-- npu="A3" id272 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id272 -->
+<!-- npu="950" id273 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id273 -->
+
+</div>
+
+> <font size="3">ignore_fresh_unbacked_symbols()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.ignore_fresh_unbacked_symbols](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.ignore_fresh_unbacked_symbols)
+
+**产品支持情况**：
+
+<!-- npu="910b" id274 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id274 -->
+<!-- npu="A3" id275 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id275 -->
+<!-- npu="950" id276 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id276 -->
+
+</div>
+
+> <font size="3">is_unbacked_symint()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.is_unbacked_symint](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.is_unbacked_symint)
+
+**产品支持情况**：
+
+<!-- npu="910b" id277 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id277 -->
+<!-- npu="A3" id278 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id278 -->
+<!-- npu="950" id279 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id279 -->
+
+</div>
+
+> <font size="3">produce_guards()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.produce_guards](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.produce_guards)
+
+**产品支持情况**：
+
+<!-- npu="910b" id280 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id280 -->
+<!-- npu="A3" id281 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id281 -->
+<!-- npu="950" id282 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id282 -->
 
 </div>
 
@@ -564,6 +764,26 @@
 
 </div>
 
+> <font size="3">add_var_to_val()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.add_var_to_val](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.add_var_to_val)
+
+**产品支持情况**：
+
+<!-- npu="910b" id250 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id250 -->
+<!-- npu="A3" id251 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id251 -->
+<!-- npu="950" id252 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id252 -->
+
+</div>
+
 > <font size="3">bind_symbols()</font>
 
 <div style="margin-left: 2em">
@@ -646,6 +866,26 @@
 
 </div>
 
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.SymbolicContext
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.SymbolicContext](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.SymbolicContext.html#torch.fx.experimental.symbolic_shapes.SymbolicContext)
+
+**产品支持情况**：
+
+<!-- npu="910b" id223 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id223 -->
+<!-- npu="A3" id224 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id224 -->
+<!-- npu="950" id225 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id225 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StatelessSymbolicContext
 
 <div style="margin-left: 2em">
@@ -706,6 +946,46 @@
 
 </div>
 
+### torch.fx.experimental.symbolic_shapes.rebind_unbacked
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.rebind_unbacked](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.rebind_unbacked.html#torch.fx.experimental.symbolic_shapes.rebind_unbacked)
+
+**产品支持情况**：
+
+<!-- npu="910b" id244 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id244 -->
+<!-- npu="A3" id245 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id245 -->
+<!-- npu="950" id246 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id246 -->
+
+</div>
+
+### torch.fx.experimental.symbolic_shapes.resolve_unbacked_bindings
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.resolve_unbacked_bindings](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.resolve_unbacked_bindings.html#torch.fx.experimental.symbolic_shapes.resolve_unbacked_bindings)
+
+**产品支持情况**：
+
+<!-- npu="910b" id247 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id247 -->
+<!-- npu="A3" id248 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id248 -->
+<!-- npu="950" id249 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id249 -->
+
+</div>
+
 ### torch.fx.experimental.symbolic_shapes.is_accessor_node
 
 <div style="margin-left: 2em">
@@ -763,6 +1043,66 @@
 <!-- npu="950" id111 -->
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id111 -->
+
+</div>
+
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.InnerTensorKey
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.InnerTensorKey](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.InnerTensorKey.html#torch.fx.experimental.symbolic_shapes.InnerTensorKey)
+
+**产品支持情况**：
+
+<!-- npu="910b" id226 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id226 -->
+<!-- npu="A3" id227 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id227 -->
+<!-- npu="950" id228 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id228 -->
+
+> <font size="3">get()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.InnerTensorKey.get](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.InnerTensorKey.html#torch.fx.experimental.symbolic_shapes.InnerTensorKey.get)
+
+**产品支持情况**：
+
+<!-- npu="910b" id229 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id229 -->
+<!-- npu="A3" id230 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id230 -->
+<!-- npu="950" id231 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id231 -->
+
+</div>
+
+</div>
+
+### torch.fx.experimental.symbolic_shapes.hint_int
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.hint_int](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.hint_int.html#torch.fx.experimental.symbolic_shapes.hint_int)
+
+**产品支持情况**：
+
+<!-- npu="910b" id232 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id232 -->
+<!-- npu="A3" id233 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id233 -->
+<!-- npu="950" id234 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id234 -->
 
 </div>
 
@@ -926,6 +1266,26 @@
 
 </div>
 
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.RelaxedUnspecConstraint
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.RelaxedUnspecConstraint](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.RelaxedUnspecConstraint.html#torch.fx.experimental.symbolic_shapes.RelaxedUnspecConstraint)
+
+**产品支持情况**：
+
+<!-- npu="910b" id220 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id220 -->
+<!-- npu="A3" id221 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id221 -->
+<!-- npu="950" id222 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id222 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.EqualityConstraint
 
 <div style="margin-left: 2em">
@@ -943,6 +1303,66 @@
 <!-- npu="950" id138 -->
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id138 -->
+
+</div>
+
+### torch.fx.experimental.symbolic_shapes.has_free_unbacked_symbols
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.has_free_unbacked_symbols](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.has_free_unbacked_symbols.html#torch.fx.experimental.symbolic_shapes.has_free_unbacked_symbols)
+
+**产品支持情况**：
+
+<!-- npu="910b" id235 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id235 -->
+<!-- npu="A3" id236 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id236 -->
+<!-- npu="950" id237 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id237 -->
+
+</div>
+
+### torch.fx.experimental.symbolic_shapes.definitely_true
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.definitely_true](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.definitely_true.html#torch.fx.experimental.symbolic_shapes.definitely_true)
+
+**产品支持情况**：
+
+<!-- npu="910b" id238 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id238 -->
+<!-- npu="A3" id239 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id239 -->
+<!-- npu="950" id240 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id240 -->
+
+</div>
+
+### torch.fx.experimental.symbolic_shapes.definitely_false
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.definitely_false](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.definitely_false.html#torch.fx.experimental.symbolic_shapes.definitely_false)
+
+**产品支持情况**：
+
+<!-- npu="910b" id241 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id241 -->
+<!-- npu="A3" id242 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id242 -->
+<!-- npu="950" id243 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id243 -->
 
 </div>
 
@@ -1150,6 +1570,86 @@
 
 </div>
 
+> <font size="3">output()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.output](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.output)
+
+**产品支持情况**：
+
+<!-- npu="910b" id289 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id289 -->
+<!-- npu="A3" id290 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id290 -->
+<!-- npu="950" id291 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id291 -->
+
+</div>
+
+> <font size="3">placeholder()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.placeholder](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.placeholder)
+
+**产品支持情况**：
+
+<!-- npu="910b" id292 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id292 -->
+<!-- npu="A3" id293 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id293 -->
+<!-- npu="950" id294 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id294 -->
+
+</div>
+
+> <font size="3">run()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.run](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.run)
+
+**产品支持情况**：
+
+<!-- npu="910b" id295 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id295 -->
+<!-- npu="A3" id296 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id296 -->
+<!-- npu="950" id297 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id297 -->
+
+</div>
+
+> <font size="3">run_node()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.run_node](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.run_node)
+
+**产品支持情况**：
+
+<!-- npu="910b" id298 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id298 -->
+<!-- npu="A3" id299 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id299 -->
+<!-- npu="950" id300 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id300 -->
+
+</div>
+
 </div>
 
 ### torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings
@@ -1259,6 +1759,46 @@
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimConstraints
 
 <div style="margin-left: 2em">
+
+> <font size="3">add()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.DimConstraints.add](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.DimConstraints.html#torch.fx.experimental.symbolic_shapes.DimConstraints.add)
+
+**产品支持情况**：
+
+<!-- npu="910b" id283 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id283 -->
+<!-- npu="A3" id284 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id284 -->
+<!-- npu="950" id285 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id285 -->
+
+</div>
+
+> <font size="3">add_equality()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.experimental.symbolic_shapes.DimConstraints.add_equality](https://docs.pytorch.org/docs/2.7/generated/torch.fx.experimental.symbolic_shapes.DimConstraints.html#torch.fx.experimental.symbolic_shapes.DimConstraints.add_equality)
+
+**产品支持情况**：
+
+<!-- npu="910b" id286 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id286 -->
+<!-- npu="A3" id287 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id287 -->
+<!-- npu="950" id288 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id288 -->
+
+</div>
 
 > <font size="3">forced_specializations()</font>
 

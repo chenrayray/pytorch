@@ -892,6 +892,26 @@
 
 </div>
 
+> <font size="3">get_fresh_qualname()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.Tracer.get_fresh_qualname](https://docs.pytorch.org/docs/2.7/fx.html#torch.fx.Tracer.get_fresh_qualname)
+
+**产品支持情况**：
+
+<!-- npu="910b" id268 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id268 -->
+<!-- npu="A3" id269 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id269 -->
+<!-- npu="950" id270 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id270 -->
+
+</div>
+
 > <font size="3">getattr()</font>
 
 <div style="margin-left: 2em">

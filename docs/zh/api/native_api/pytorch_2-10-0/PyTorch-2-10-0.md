@@ -125,3 +125,23 @@
 - **[torch.nested](torch-nested.md)**
 
 - **[torch.utils.deterministic](torch-utils-deterministic.md)**
+
+- **[torch.masked](torch-masked.md)**
+
+- **[torch.mtia](torch-mtia.md)**
+
+- **[torch.multiprocessing](torch-multiprocessing.md)**
+
+- **[torch.signal](torch-signal.md)**
+
+- **[torch.Size](torch-Size.md)**
+
+- **[torch.xpu](torch-xpu.md)**
+
+- **[torch.__future__](torch-__future__.md)**
+
+- **[torch.mps](torch-mps.md)**
+
+- **[torch.mtia.memory](torch-mtia-memory.md)**
+
+- **[torch._logging](torch-_logging.md)**

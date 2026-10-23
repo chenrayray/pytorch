@@ -22,6 +22,66 @@
 
 ## Supported operations
 
+### torch.sparse.mm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.mm](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.mm.html#torch.sparse.mm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id58 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id58 -->
+<!-- npu="A3" id59 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id59 -->
+<!-- npu="950" id60 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id60 -->
+
+</div>
+
+### torch.sparse.addmm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.addmm](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.addmm.html#torch.sparse.addmm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id52 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id52 -->
+<!-- npu="A3" id53 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id53 -->
+<!-- npu="950" id54 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id54 -->
+
+</div>
+
+### torch.sparse.spsolve
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.spsolve](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.spsolve.html#torch.sparse.spsolve)
+
+**产品支持情况**：
+
+<!-- npu="910b" id64 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id64 -->
+<!-- npu="A3" id65 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id65 -->
+<!-- npu="950" id66 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id66 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.Tensor
 
 <div style="margin-left: 2em">
@@ -225,6 +285,106 @@
 <!-- end id30 -->
 
 </div>
+
+</div>
+
+### torch.sparse.sum
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.sum](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.sum.html#torch.sparse.sum)
+
+**产品支持情况**：
+
+<!-- npu="910b" id49 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id49 -->
+<!-- npu="A3" id50 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id50 -->
+<!-- npu="950" id51 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id51 -->
+
+</div>
+
+### torch.sparse.sampled_addmm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.sampled_addmm](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.sampled_addmm.html#torch.sparse.sampled_addmm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id55 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id55 -->
+<!-- npu="A3" id56 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id56 -->
+<!-- npu="950" id57 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id57 -->
+
+</div>
+
+### torch.sparse.softmax
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.softmax](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.softmax.html#torch.sparse.softmax)
+
+**产品支持情况**：
+
+<!-- npu="910b" id61 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id61 -->
+<!-- npu="A3" id62 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id62 -->
+<!-- npu="950" id63 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id63 -->
+
+</div>
+
+### torch.sparse.log_softmax
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.log_softmax](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.log_softmax.html#torch.sparse.log_softmax)
+
+**产品支持情况**：
+
+<!-- npu="910b" id67 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id67 -->
+<!-- npu="A3" id68 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id68 -->
+<!-- npu="950" id69 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id69 -->
+
+</div>
+
+### torch.sparse.spdiags
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.spdiags](https://docs.pytorch.org/docs/2.11/generated/torch.sparse.spdiags.html#torch.sparse.spdiags)
+
+**产品支持情况**：
+
+<!-- npu="910b" id70 -->
+- <term>Atlas A2训练系列产品</term>：未验证
+<!-- end id70 -->
+<!-- npu="A3" id71 -->
+- <term>Atlas A3训练系列产品</term>：未验证
+<!-- end id71 -->
+<!-- npu="950" id72 -->
+- <term>Ascend 950DT系列产品</term>：未验证
+<!-- end id72 -->
 
 </div>
 
