@@ -2080,8 +2080,8 @@
 
 - `input`仅支持fp16，fp32
 
-<!-- npu="910b,910" id287 -->
-- <term>Atlas训练系列产品</term>/<term>Atlas A2训练系列产品</term>，需手动设置`torch.npu.config.allow_internal_format`为False，才可支持3维输入
+<!-- npu="910b" id287 -->
+- <term>Atlas A2训练系列产品</term>，需手动设置`torch.npu.config.allow_internal_format`为False，才可支持3维输入
 <!-- end id287 -->
 
 </div>

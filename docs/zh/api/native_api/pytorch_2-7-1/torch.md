@@ -3197,9 +3197,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id432 -->
 
-**限制与说明**：
-
-- `input`仅支持fp16，fp32
+**限制与说明**： `input`仅支持fp16，fp32
 
 </div>
 
@@ -8059,8 +8057,6 @@
 <!-- npu="950" id1080 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1080 -->
-
-**限制与说明**： -
 
 > <font size="3">is_integer()</font>
 
