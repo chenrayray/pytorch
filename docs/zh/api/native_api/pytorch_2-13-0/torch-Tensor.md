@@ -3115,7 +3115,7 @@
 <!-- end id424 -->
 
 <!-- npu="950" id1384 -->
-**限制与说明**：在<term>Ascend 950DT系列产品</term>上，不支持`fp64`、`complex64`、`complex128`、`uint8`、`int`、`bool`数据类型。
+**限制与说明**：在<term>Ascend 950DT系列产品</term>上，不支持`bool`、`uint8`、`int`、`fp64`、`complex64`、`complex128`数据类型。
 <!-- end id1384 -->
 
 </div>
