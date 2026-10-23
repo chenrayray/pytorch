@@ -679,26 +679,6 @@
 
 </div>
 
-> <font size="3">mtia()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.jit.ScriptModule.mtia](https://docs.pytorch.org/docs/2.9/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.mtia)
-
-**产品支持情况**：
-
-<!-- npu="910b" id247 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id247 -->
-<!-- npu="A3" id248 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id248 -->
-<!-- npu="950" id249 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id249 -->
-
-</div>
-
 > <font size="3">named_buffers()</font>
 
 <div style="margin-left: 2em">
@@ -1612,26 +1592,6 @@
 <!-- npu="950" id222 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id222 -->
-
-</div>
-
-### torch.jit.interface
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.jit.interface](https://docs.pytorch.org/docs/2.9/generated/torch.jit.interface.html#torch.jit.interface)
-
-**产品支持情况**：
-
-<!-- npu="910b" id244 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id244 -->
-<!-- npu="A3" id245 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id245 -->
-<!-- npu="950" id246 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id246 -->
 
 </div>
 

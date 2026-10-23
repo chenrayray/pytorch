@@ -20,26 +20,6 @@
 
 </div>
 
-### torch.cpu.current_device
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cpu.current_device](https://docs.pytorch.org/docs/2.7/generated/torch.cpu.current_device.html#torch.cpu.current_device)
-
-**产品支持情况**：
-
-<!-- npu="910b" id22 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id22 -->
-<!-- npu="A3" id23 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id23 -->
-<!-- npu="950" id24 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id24 -->
-
-</div>
-
 ### torch.cpu.current_stream
 
 <div style="margin-left: 2em">
@@ -117,26 +97,6 @@
 <!-- npu="950" id12 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id12 -->
-
-</div>
-
-### torch.cpu.set_device
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cpu.set_device](https://docs.pytorch.org/docs/2.7/generated/torch.cpu.set_device.html#torch.cpu.set_device)
-
-**产品支持情况**：
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id27 -->
 
 </div>
 

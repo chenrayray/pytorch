@@ -12,7 +12,6 @@
 
 - [API Reference](#api-reference)
 - [torch.fx.node](#torchfxnode)
-- [torch.fx.traceback](#torchfxtraceback)
 - [torch.fx.passes.regional_inductor](#torchfxpassesregional_inductor)
 
 </div>
@@ -892,26 +891,6 @@
 <!-- end id126 -->
 
 **限制与说明**： `input`仅支持fp32
-
-</div>
-
-> <font size="3">get_fresh_qualname()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.fx.Tracer.get_fresh_qualname](https://docs.pytorch.org/docs/2.12/fx.html#torch.fx.Tracer.get_fresh_qualname)
-
-**产品支持情况**：
-
-<!-- npu="910b" id283 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id283 -->
-<!-- npu="A3" id284 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id284 -->
-<!-- npu="950" id285 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id285 -->
 
 </div>
 
@@ -1931,26 +1910,6 @@
 
 </div>
 
-### torch.fx.node.has_side_effect
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.fx.node.has_side_effect](https://docs.pytorch.org/docs/2.12/generated/torch.fx.node.has_side_effect.html#torch.fx.node.has_side_effect)
-
-**产品支持情况**：
-
-<!-- npu="910b" id277 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id277 -->
-<!-- npu="A3" id278 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id278 -->
-<!-- npu="950" id279 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id279 -->
-
-</div>
-
 ### torch.fx.node.map_aggregate
 
 <div style="margin-left: 2em">
@@ -1968,28 +1927,6 @@
 <!-- npu="950" id273 -->
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id273 -->
-
-</div>
-
-## torch.fx.traceback
-
-### torch.fx.traceback.annotate_fn
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.fx.traceback.annotate_fn](https://docs.pytorch.org/docs/2.12/generated/torch.fx.traceback.annotate_fn.html#torch.fx.traceback.annotate_fn)
-
-**产品支持情况**：
-
-<!-- npu="910b" id280 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id280 -->
-<!-- npu="A3" id281 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id281 -->
-<!-- npu="950" id282 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id282 -->
 
 </div>
 

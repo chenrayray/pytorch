@@ -42,46 +42,6 @@
 
 ## torch.utils.backend_registration
 
-### torch.utils.set_module
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.set_module](https://docs.pytorch.org/docs/2.14/generated/torch.utils.set_module.html#torch.utils.set_module)
-
-**产品支持情况**：
-
-<!-- npu="910b" id13 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id13 -->
-<!-- npu="A3" id14 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id14 -->
-<!-- npu="950" id15 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id15 -->
-
-</div>
-
-### torch.utils.swap_tensors
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.swap_tensors](https://docs.pytorch.org/docs/2.14/generated/torch.utils.swap_tensors.html#torch.utils.swap_tensors)
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
-
-</div>
-
 ### torch.utils.generate_methods_for_privateuse1_backend
 
 <div style="margin-left: 2em">
@@ -119,45 +79,5 @@
 <!-- npu="950" id9 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
-
-</div>
-
-### <code><i>class</i></code> torch.utils.flop_counter.FlopCounterMode
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.flop_counter.FlopCounterMode](https://docs.pytorch.org/docs/2.14/generated/torch.utils.flop_counter.FlopCounterMode.html#torch.utils.flop_counter.FlopCounterMode)
-
-**产品支持情况**：
-
-<!-- npu="910b" id16 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id16 -->
-<!-- npu="A3" id17 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id17 -->
-<!-- npu="950" id18 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id18 -->
-
-</div>
-
-### torch.utils.hipify.hipify_python.hipify
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.hipify.hipify_python.hipify](https://docs.pytorch.org/docs/2.14/generated/torch.utils.hipify.hipify_python.hipify.html#torch.utils.hipify.hipify_python.hipify)
-
-**产品支持情况**：
-
-<!-- npu="910b" id19 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id19 -->
-<!-- npu="A3" id20 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id20 -->
-<!-- npu="950" id21 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id21 -->
 
 </div>

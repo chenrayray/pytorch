@@ -921,26 +921,6 @@
 
 </div>
 
-> <font size="3">to()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.to](https://docs.pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.to)
-
-**产品支持情况**：
-
-<!-- npu="910b" id379 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id379 -->
-<!-- npu="A3" id380 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id380 -->
-<!-- npu="950" id381 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id381 -->
-
-</div>
-
 > <font size="3">tolist()</font>
 
 <div style="margin-left: 2em">
@@ -2053,26 +2033,6 @@
 
 </div>
 
-> <font size="3">float8_e5m2fnuz()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.float8_e5m2fnuz](https://docs.pytorch.org/docs/2.11/storage.html#torch.TypedStorage.float8_e5m2fnuz)
-
-**产品支持情况**：
-
-<!-- npu="910b" id382 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id382 -->
-<!-- npu="A3" id383 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id383 -->
-<!-- npu="950" id384 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id384 -->
-
-</div>
-
 > <font size="3">from_buffer()</font>
 
 <div style="margin-left: 2em">
@@ -2373,26 +2333,6 @@
 
 </div>
 
-> <font size="3">resizable()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.resizable](https://docs.pytorch.org/docs/2.11/storage.html#torch.TypedStorage.resizable)
-
-**产品支持情况**：
-
-<!-- npu="910b" id385 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id385 -->
-<!-- npu="A3" id386 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id386 -->
-<!-- npu="950" id387 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id387 -->
-
-</div>
-
 > <font size="3">resize_()</font>
 
 <div style="margin-left: 2em">
@@ -2470,26 +2410,6 @@
 <!-- npu="950" id351 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id351 -->
-
-</div>
-
-> <font size="3">to()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.to](https://docs.pytorch.org/docs/2.11/storage.html#torch.TypedStorage.to)
-
-**产品支持情况**：
-
-<!-- npu="910b" id388 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id388 -->
-<!-- npu="A3" id389 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id389 -->
-<!-- npu="950" id390 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id390 -->
 
 </div>
 

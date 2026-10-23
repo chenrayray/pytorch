@@ -93,26 +93,6 @@
 
 </div>
 
-### torch.compiler.substitute_in_graph
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.compiler.substitute_in_graph](https://docs.pytorch.org/docs/2.9/generated/torch.compiler.substitute_in_graph.html#torch.compiler.substitute_in_graph)
-
-**产品支持情况**：
-
-<!-- npu="910b" id31 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id31 -->
-<!-- npu="A3" id32 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id33 -->
-
-</div>
-
 ### torch.compiler.assume_constant_result
 
 <div style="margin-left: 2em">
@@ -170,85 +150,5 @@
 <!-- npu="950" id21 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
-
-</div>
-
-### torch.compiler.cudagraph_mark_step_begin
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.compiler.cudagraph_mark_step_begin](https://docs.pytorch.org/docs/2.9/generated/torch.compiler.cudagraph_mark_step_begin.html#torch.compiler.cudagraph_mark_step_begin)
-
-**产品支持情况**：
-
-<!-- npu="910b" id22 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id22 -->
-<!-- npu="A3" id23 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id23 -->
-<!-- npu="950" id24 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id24 -->
-
-</div>
-
-### torch.compiler.is_compiling
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.compiler.is_compiling](https://docs.pytorch.org/docs/2.9/generated/torch.compiler.is_compiling.html#torch.compiler.is_compiling)
-
-**产品支持情况**：
-
-<!-- npu="910b" id28 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id28 -->
-<!-- npu="A3" id29 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id30 -->
-
-</div>
-
-### torch.compiler.is_dynamo_compiling
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.compiler.is_dynamo_compiling](https://docs.pytorch.org/docs/2.9/generated/torch.compiler.is_dynamo_compiling.html#torch.compiler.is_dynamo_compiling)
-
-**产品支持情况**：
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id27 -->
-
-</div>
-
-### torch.compiler.is_exporting
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.compiler.is_exporting](https://docs.pytorch.org/docs/2.9/generated/torch.compiler.is_exporting.html#torch.compiler.is_exporting)
-
-**产品支持情况**：
-
-<!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id34 -->
-<!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id36 -->
 
 </div>

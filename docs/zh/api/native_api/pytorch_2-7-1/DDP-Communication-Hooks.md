@@ -341,26 +341,6 @@
 
 </div>
 
-> <font size="3">__setstate__()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState.__setstate__](https://docs.pytorch.org/docs/2.7/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState.__setstate__)
-
-**产品支持情况**：
-
-<!-- npu="910b" id52 -->
-- <term>Atlas A2训练系列产品</term>：未验证
-<!-- end id52 -->
-<!-- npu="A3" id53 -->
-- <term>Atlas A3训练系列产品</term>：未验证
-<!-- end id53 -->
-<!-- npu="950" id54 -->
-- <term>Ascend 950DT系列产品</term>：未验证
-<!-- end id54 -->
-
-</div>
-
 </div>
 
 ### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook
