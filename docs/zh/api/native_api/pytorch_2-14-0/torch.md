@@ -2204,10 +2204,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id299 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1109 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1109 -->
 
 </div>
@@ -2259,10 +2257,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id305 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1111 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1111 -->
 
 </div>
@@ -2313,10 +2309,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id311 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1113 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1113 -->
 
 </div>
@@ -2367,10 +2361,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id317 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1115 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1115 -->
 
 </div>
@@ -8035,15 +8027,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id1101 -->
+<!-- npu="910b" id1135 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1101 -->
-<!-- npu="A3" id1102 -->
+<!-- end id1135 -->
+<!-- npu="A3" id1136 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1102 -->
-<!-- npu="950" id1103 -->
+<!-- end id1136 -->
+<!-- npu="950" id1137 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1103 -->
+<!-- end id1137 -->
 
 </div>
 
@@ -8183,15 +8175,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id1101 -->
+<!-- npu="910b" id1138 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1101 -->
-<!-- npu="A3" id1102 -->
+<!-- end id1138 -->
+<!-- npu="A3" id1139 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1102 -->
-<!-- npu="950" id1103 -->
+<!-- end id1139 -->
+<!-- npu="950" id1140 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1103 -->
+<!-- end id1140 -->
 
 </div>
 
