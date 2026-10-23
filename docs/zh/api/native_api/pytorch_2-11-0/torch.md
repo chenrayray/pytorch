@@ -2220,10 +2220,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id302 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1109 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1109 -->
 
 </div>
@@ -2275,10 +2273,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id308 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1111 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1111 -->
 
 </div>
@@ -2329,10 +2325,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id314 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1113 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1113 -->
 
 </div>
@@ -2383,10 +2377,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id320 -->
 
-**限制与说明**：
-
 <!-- npu="950" id1115 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1115 -->
 
 </div>
