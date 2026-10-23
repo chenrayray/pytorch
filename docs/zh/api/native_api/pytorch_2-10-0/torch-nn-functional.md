@@ -703,9 +703,7 @@
 
 **限制与说明**：
 
-- `query`、`key`、`value`仅支持bf16、fp16和fp32。所有参数输入均符合以下约束
-- **约束**：
-- 所有参数输入符合规格：
+- `query`、`key`、`value`仅支持bf16、fp16和fp32，且所有输入参数须满足以下规格约束：
   - 输入`query`、`key`、`value`的N：batch size，当前只支持[N，head_num, S(L), E(Ev)]的排布方式，取值范围1~2K
   - 输入`query`的head num和`key`/`value`的head num必须成比例关系，即Nq/Nkv必须是非0整数，取值范围1~256
   - 输入`query`的L：Target sequence length，取值范围1~512K
@@ -2319,8 +2317,6 @@
 
 **原生文档**：[torch.nn.functional.upsample](https://pytorch.org/docs/2.10/generated/torch.nn.functional.upsample.html)
 
-**版本说明**：该接口已废弃，请使用`torch.nn.functional.interpolate`。
-
 **产品支持情况**：
 
 <!-- npu="910b" id290 -->
@@ -2350,8 +2346,6 @@
 
 **原生文档**：[torch.nn.functional.upsample_nearest](https://pytorch.org/docs/2.10/generated/torch.nn.functional.upsample_nearest.html)
 
-**版本说明**：该接口已废弃，请使用`torch.nn.functional.interpolate(..., mode="nearest")`。
-
 **产品支持情况**：
 
 <!-- npu="910b" id293 -->
@@ -2376,8 +2370,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.nn.functional.upsample_bilinear](https://pytorch.org/docs/2.10/generated/torch.nn.functional.upsample_bilinear.html)
-
-**版本说明**：该接口已废弃，请使用`torch.nn.functional.interpolate(..., mode="bilinear", align_corners=True)`。
 
 **产品支持情况**：
 

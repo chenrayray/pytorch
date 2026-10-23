@@ -220,8 +220,6 @@
 
 **原生文档**：[torch.set_default_tensor_type](https://pytorch.org/docs/2.14/generated/torch.set_default_tensor_type.html)
 
-**版本说明**：该接口已废弃，请分别使用`torch.set_default_dtype`和`torch.set_default_device`。
-
 **产品支持情况**：
 
 <!-- npu="910b" id28 -->
@@ -667,8 +665,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.range](https://pytorch.org/docs/2.14/generated/torch.range.html)
-
-**版本说明**：该接口已废弃，请使用`torch.arange`，并注意后者不包含区间右端点。
 
 **产品支持情况**：
 
@@ -3210,9 +3206,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id428 -->
 
-**限制与说明**：
-
-- `input`仅支持fp16，fp32
+**限制与说明**： `input`仅支持fp16，fp32
 
 </div>
 
@@ -5254,8 +5248,6 @@
 
 **原生文档**：[torch.norm](https://pytorch.org/docs/2.14/generated/torch.norm.html)
 
-**版本说明**：该接口已废弃；向量范数请使用`torch.linalg.vector_norm`，矩阵范数请使用`torch.linalg.matrix_norm`，并注意参数差异。
-
 **产品支持情况**：
 
 <!-- npu="910b" id702 -->
@@ -6144,8 +6136,6 @@
 
 **原生文档**：[torch.stft](https://pytorch.org/docs/2.14/generated/torch.stft.html)
 
-**版本说明**：对实数输入需显式传入`return_complex`；`return_complex=False`已废弃，请使用`return_complex=True`，需要实数表示时使用`torch.view_as_real`。
-
 **产品支持情况**：
 
 <!-- npu="910b" id821 -->
@@ -6467,8 +6457,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.cross](https://pytorch.org/docs/2.14/generated/torch.cross.html)
-
-**版本说明**：省略`dim`时选择第一个大小为3的维度这一行为已废弃，请显式指定`dim`。
 
 **产品支持情况**：
 
@@ -8056,8 +8044,6 @@
 <!-- npu="950" id1073 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1073 -->
-
-**限制与说明**： -
 
 > <font size="3">as_integer_ratio()</font>
 

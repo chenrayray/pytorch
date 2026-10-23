@@ -128,8 +128,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-**限制与说明**： -
-
 > <font size="3">BLOCK_SIZE</font>
 
 <div style="margin-left: 2em">
@@ -167,8 +165,6 @@
 <!-- npu="950" id9 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
-
-**限制与说明**： -
 
 </div>
 

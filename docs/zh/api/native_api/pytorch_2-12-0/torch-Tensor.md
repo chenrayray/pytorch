@@ -761,9 +761,6 @@
 <!-- npu="A3,910b" id105 -->
 - <term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>：`self`仅支持bf16，fp16，fp32，fp64
 <!-- end id105 -->
-<!-- npu="910" id106 -->
-- <term>Atlas训练系列产品</term>：`self`仅支持fp16，fp32，fp64
-<!-- end id106 -->
 - int64类型不支持三个`tensor`同时广播
 
 </div>
@@ -816,9 +813,6 @@
 <!-- npu="A3,910b" id113 -->
 - <term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>：`self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64
 <!-- end id113 -->
-<!-- npu="910" id114 -->
-- <term>Atlas训练系列产品</term>：`self`仅支持fp16，fp32，fp64，uint8，int8，int32，int64
-<!-- end id114 -->
 - int64类型不支持三个`tensor`同时广播
 
 </div>
@@ -3121,12 +3115,8 @@
 <!-- end id424 -->
 
 <!-- npu="950" id1384 -->
-**限制与说明**： <term>Ascend 950DT系列产品</term>：不支持fp64，complex64，complex128
+**限制与说明**：在<term>Ascend 950DT系列产品</term>上，不支持`fp64`、`complex64`、`complex128`、`uint8`、`int`、`bool`数据类型。
 <!-- end id1384 -->
-
-<!-- npu="950" id1390 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`uint8`、`int`、`bool`数据类型。
-<!-- end id1390 -->
 
 </div>
 
@@ -9115,10 +9105,6 @@
 
 - `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 - 当前NPU设备仅支持设置`memory_format`为torch.contiguous_format或torch.preserve_format
-
-<!-- npu="310p" id1238 -->
-- <term>Atlas推理系列产品</term>不支持跨NPU拷贝
-<!-- end id1238 -->
 
 <!-- npu="950" id1408 -->
 - 在<term>Ascend 950DT系列产品</term>上，不支持转换为`double`数据类型。
