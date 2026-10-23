@@ -236,6 +236,18 @@
 
 **原生文档**：[torch.distributed.rpc.TensorPipeRpcBackendOptions](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.rpc.TensorPipeRpcBackendOptions)
 
+**产品支持情况**：
+
+<!-- npu="910b" id31 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id31 -->
+<!-- npu="A3" id32 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id32 -->
+<!-- npu="950" id33 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id33 -->
+
 **限制与说明**：建议使用已适配的`torch_npu.distributed.rpc.options.NPUTensorPipeRpcBackendOptions`
 
 > <font size="3">set_device_map()</font>
@@ -313,6 +325,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.nn.api.remote_module.RemoteModule](https://pytorch.org/docs/2.14/rpc.html#torch.distributed.nn.api.remote_module.RemoteModule)
+
+**产品支持情况**：
+
+<!-- npu="910b" id43 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id43 -->
+<!-- npu="A3" id44 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id44 -->
+<!-- npu="950" id45 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id45 -->
 
 > <font size="3">get_module_rref()</font>
 

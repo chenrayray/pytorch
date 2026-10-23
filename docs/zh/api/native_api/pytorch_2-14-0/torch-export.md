@@ -99,6 +99,18 @@
 
 **原生文档**：[torch.export.decomp_utils.CustomDecompTable](https://pytorch.org/docs/2.14/user_guide/torch_compiler/export/api_reference.html#torch.export.decomp_utils.CustomDecompTable)
 
+**产品支持情况**：
+
+<!-- npu="910b" id79 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id79 -->
+<!-- npu="A3" id80 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id80 -->
+<!-- npu="950" id81 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id81 -->
+
 > <font size="3">copy()</font>
 
 <div style="margin-left: 2em">
@@ -387,6 +399,18 @@
 
 **原生文档**：[torch.export.ExportedProgram](https://pytorch.org/docs/2.14/user_guide/torch_compiler/export/api_reference.html#torch.export.ExportedProgram)
 
+**产品支持情况**：
+
+<!-- npu="910b" id10 -->
+- <term>Atlas A2训练系列产品</term>：不支持
+<!-- end id10 -->
+<!-- npu="A3" id11 -->
+- <term>Atlas A3训练系列产品</term>：不支持
+<!-- end id11 -->
+<!-- npu="950" id12 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id12 -->
+
 > <font size="3">module()</font>
 
 <div style="margin-left: 2em">
@@ -454,6 +478,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.export.unflatten.FlatArgsAdapter](https://pytorch.org/docs/2.14/user_guide/torch_compiler/export/api_reference.html#torch.export.unflatten.FlatArgsAdapter)
+
+**产品支持情况**：
+
+<!-- npu="910b" id82 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id82 -->
+<!-- npu="A3" id83 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id83 -->
+<!-- npu="950" id84 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id84 -->
 
 > <font size="3">adapt()</font>
 

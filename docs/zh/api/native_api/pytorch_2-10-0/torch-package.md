@@ -68,6 +68,18 @@
 
 **原生文档**：[torch.package.PackageExporter](https://pytorch.org/docs/2.10/package.html#torch.package.PackageExporter)
 
+**产品支持情况**：
+
+<!-- npu="910b" id7 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id7 -->
+<!-- npu="A3" id8 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id8 -->
+<!-- npu="950" id9 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id9 -->
+
 > <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
@@ -556,6 +568,18 @@
 
 **原生文档**：[torch.package.PackageImporter](https://pytorch.org/docs/2.10/package.html#torch.package.PackageImporter)
 
+**产品支持情况**：
+
+<!-- npu="910b" id82 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id82 -->
+<!-- npu="A3" id83 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id83 -->
+<!-- npu="950" id84 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id84 -->
+
 > <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
@@ -723,6 +747,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.package.Directory](https://pytorch.org/docs/2.10/package.html#torch.package.Directory)
+
+**产品支持情况**：
+
+<!-- npu="910b" id109 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id109 -->
+<!-- npu="A3" id110 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id110 -->
+<!-- npu="950" id111 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id111 -->
 
 > <font size="3">has_file()</font>
 

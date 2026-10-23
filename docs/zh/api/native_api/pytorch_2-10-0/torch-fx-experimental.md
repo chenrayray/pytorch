@@ -30,6 +30,18 @@
 
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv](https://pytorch.org/docs/2.10/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1 -->
+<!-- npu="A3" id2 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2 -->
+<!-- npu="950" id3 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id3 -->
+
 > <font size="3">format_guards()</font>
 
 <div style="margin-left: 2em">
@@ -780,6 +792,18 @@
 
 **原生文档**：[torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint](https://pytorch.org/docs/2.10/generated/torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id115 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id115 -->
+<!-- npu="A3" id116 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id116 -->
+<!-- npu="950" id117 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id117 -->
+
 > <font size="3">render()</font>
 
 <div style="margin-left: 2em">
@@ -867,6 +891,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DivideByKey](https://pytorch.org/docs/2.10/generated/torch.fx.experimental.symbolic_shapes.DivideByKey.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id130 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id130 -->
+<!-- npu="A3" id131 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id131 -->
+<!-- npu="950" id132 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id132 -->
 
 > <font size="3">get()</font>
 
@@ -1186,6 +1222,18 @@
 
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ConvertIntKey](https://pytorch.org/docs/2.10/generated/torch.fx.experimental.symbolic_shapes.ConvertIntKey.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id178 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id178 -->
+<!-- npu="A3" id179 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id179 -->
+<!-- npu="950" id180 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id180 -->
+
 > <font size="3">get()</font>
 
 <div style="margin-left: 2em">
@@ -1319,6 +1367,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.fx.experimental.symbolic_shapes.CallMethodKey](https://pytorch.org/docs/2.10/generated/torch.fx.experimental.symbolic_shapes.CallMethodKey.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id199 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id199 -->
+<!-- npu="A3" id200 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id200 -->
+<!-- npu="950" id201 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id201 -->
 
 > <font size="3">get()</font>
 
