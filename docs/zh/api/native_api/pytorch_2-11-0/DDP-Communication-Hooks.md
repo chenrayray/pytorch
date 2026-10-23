@@ -31,6 +31,18 @@
 
 **原生文档**：[torch.distributed.GradBucket](https://pytorch.org/docs/2.11/ddp_comm_hooks.html#torch.distributed.GradBucket)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1 -->
+<!-- npu="A3" id2 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2 -->
+<!-- npu="950" id3 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id3 -->
+
 **限制与说明**：`input`仅支持fp32
 
 > <font size="3">index()</font>
@@ -276,6 +288,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState](https://pytorch.org/docs/2.11/ddp_comm_hooks.html#torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState)
+
+**产品支持情况**：
+
+<!-- npu="910b" id37 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id37 -->
+<!-- npu="A3" id38 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id38 -->
+<!-- npu="950" id39 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id39 -->
 
 > <font size="3">\_\_getstate\_\_()</font>
 

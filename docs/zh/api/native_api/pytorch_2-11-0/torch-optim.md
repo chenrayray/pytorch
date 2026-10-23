@@ -30,6 +30,18 @@
 
 **原生文档**：[torch.optim.Optimizer](https://pytorch.org/docs/2.11/optim.html#torch.optim.Optimizer)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1 -->
+<!-- npu="A3" id2 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2 -->
+<!-- npu="950" id3 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id3 -->
+
 > <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
@@ -139,6 +151,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.Adadelta](https://pytorch.org/docs/2.11/generated/torch.optim.Adadelta.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id19 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id19 -->
+<!-- npu="A3" id20 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id20 -->
+<!-- npu="950" id21 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id21 -->
 
 **限制与说明**：
 
@@ -378,6 +402,18 @@
 
 **原生文档**：[torch.optim.Adagrad](https://pytorch.org/docs/2.11/generated/torch.optim.Adagrad.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id55 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id55 -->
+<!-- npu="A3" id56 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id56 -->
+<!-- npu="950" id57 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id57 -->
+
 **限制与说明**：
 
 - `params`仅支持bf16，fp16，fp32
@@ -615,6 +651,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.Adam](https://pytorch.org/docs/2.11/generated/torch.optim.Adam.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id91 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id91 -->
+<!-- npu="A3" id92 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id92 -->
+<!-- npu="950" id93 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id93 -->
 
 **限制与说明**：
 
@@ -858,6 +906,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.AdamW](https://pytorch.org/docs/2.11/generated/torch.optim.AdamW.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id127 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id127 -->
+<!-- npu="A3" id128 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id128 -->
+<!-- npu="950" id129 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id129 -->
 
 **限制与说明**：
 
@@ -1309,6 +1369,18 @@
 
 **原生文档**：[torch.optim.Adamax](https://pytorch.org/docs/2.11/generated/torch.optim.Adamax.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id193 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id193 -->
+<!-- npu="A3" id194 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id194 -->
+<!-- npu="950" id195 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id195 -->
+
 **限制与说明**：
 
 - `params`仅支持bf16，fp16，fp32
@@ -1557,6 +1629,18 @@
 
 **原生文档**：[torch.optim.ASGD](https://pytorch.org/docs/2.11/generated/torch.optim.ASGD.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id229 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id229 -->
+<!-- npu="A3" id230 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id230 -->
+<!-- npu="950" id231 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id231 -->
+
 **限制与说明**：`params`仅支持fp16，fp32
 
 > <font size="3">add_param_group()</font>
@@ -1797,6 +1881,18 @@
 
 **原生文档**：[torch.optim.LBFGS](https://pytorch.org/docs/2.11/generated/torch.optim.LBFGS.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id265 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id265 -->
+<!-- npu="A3" id266 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id266 -->
+<!-- npu="950" id267 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id267 -->
+
 > <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
@@ -2024,6 +2120,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.NAdam](https://pytorch.org/docs/2.11/generated/torch.optim.NAdam.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id301 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id301 -->
+<!-- npu="A3" id302 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id302 -->
+<!-- npu="950" id303 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id303 -->
 
 **限制与说明**：
 
@@ -2273,6 +2381,18 @@
 
 **原生文档**：[torch.optim.RAdam](https://pytorch.org/docs/2.11/generated/torch.optim.RAdam.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id337 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id337 -->
+<!-- npu="A3" id338 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id338 -->
+<!-- npu="950" id339 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id339 -->
+
 **限制与说明**：
 
 - `params`仅支持bf16，fp16，fp32
@@ -2521,6 +2641,18 @@
 
 **原生文档**：[torch.optim.RMSprop](https://pytorch.org/docs/2.11/generated/torch.optim.RMSprop.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id373 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id373 -->
+<!-- npu="A3" id374 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id374 -->
+<!-- npu="950" id375 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id375 -->
+
 **限制与说明**：
 
 - `params`仅支持bf16，fp16，fp32
@@ -2759,6 +2891,18 @@
 
 **原生文档**：[torch.optim.Rprop](https://pytorch.org/docs/2.11/generated/torch.optim.Rprop.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id409 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id409 -->
+<!-- npu="A3" id410 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id410 -->
+<!-- npu="950" id411 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id411 -->
+
 > <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
@@ -2996,6 +3140,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.SGD](https://pytorch.org/docs/2.11/generated/torch.optim.SGD.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id445 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id445 -->
+<!-- npu="A3" id446 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id446 -->
+<!-- npu="950" id447 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id447 -->
 
 **限制与说明**：
 
@@ -3249,6 +3405,18 @@
 
 **原生文档**：[torch.optim.lr_scheduler.LambdaLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.LambdaLR.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id481 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id481 -->
+<!-- npu="A3" id482 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id482 -->
+<!-- npu="950" id483 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id483 -->
+
 > <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
@@ -3316,6 +3484,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.lr_scheduler.MultiplicativeLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.MultiplicativeLR.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id493 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id493 -->
+<!-- npu="A3" id494 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id494 -->
+<!-- npu="950" id495 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id495 -->
 
 > <font size="3">get_last_lr()</font>
 
@@ -3391,6 +3571,18 @@
 
 **原生文档**：[torch.optim.lr_scheduler.StepLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.StepLR.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id505 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id505 -->
+<!-- npu="A3" id506 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id506 -->
+<!-- npu="950" id507 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id507 -->
+
 > <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
@@ -3464,6 +3656,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.lr_scheduler.MultiStepLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.MultiStepLR.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id517 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id517 -->
+<!-- npu="A3" id518 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id518 -->
+<!-- npu="950" id519 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id519 -->
 
 > <font size="3">get_last_lr()</font>
 
@@ -3539,6 +3743,18 @@
 
 **原生文档**：[torch.optim.lr_scheduler.ConstantLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.ConstantLR.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id529 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id529 -->
+<!-- npu="A3" id530 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id530 -->
+<!-- npu="950" id531 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id531 -->
+
 > <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
@@ -3613,6 +3829,18 @@
 
 **原生文档**：[torch.optim.lr_scheduler.LinearLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.LinearLR.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id541 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id541 -->
+<!-- npu="A3" id542 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id542 -->
+<!-- npu="950" id543 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id543 -->
+
 > <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
@@ -3680,6 +3908,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.lr_scheduler.ExponentialLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.ExponentialLR.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id553 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id553 -->
+<!-- npu="A3" id554 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id554 -->
+<!-- npu="950" id555 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id555 -->
 
 > <font size="3">get_last_lr()</font>
 
@@ -3749,6 +3989,18 @@
 
 **原生文档**：[torch.optim.lr_scheduler.PolynomialLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.PolynomialLR.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id565 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id565 -->
+<!-- npu="A3" id566 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id566 -->
+<!-- npu="950" id567 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id567 -->
+
 > <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
@@ -3816,6 +4068,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.lr_scheduler.CosineAnnealingLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id577 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id577 -->
+<!-- npu="A3" id578 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id578 -->
+<!-- npu="950" id579 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id579 -->
 
 > <font size="3">get_last_lr()</font>
 
@@ -3885,6 +4149,18 @@
 
 **原生文档**：[torch.optim.lr_scheduler.ChainedScheduler](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.ChainedScheduler.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id589 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id589 -->
+<!-- npu="A3" id590 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id590 -->
+<!-- npu="950" id591 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id591 -->
+
 > <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
@@ -3952,6 +4228,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.lr_scheduler.SequentialLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.SequentialLR.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id601 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id601 -->
+<!-- npu="A3" id602 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id602 -->
+<!-- npu="950" id603 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id603 -->
 
 > <font size="3">get_last_lr()</font>
 
@@ -4041,6 +4329,18 @@
 
 **原生文档**：[torch.optim.lr_scheduler.CyclicLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.CyclicLR.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id616 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id616 -->
+<!-- npu="A3" id617 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id617 -->
+<!-- npu="950" id618 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id618 -->
+
 > <font size="3">get_last_lr()</font>
 
 <div style="margin-left: 2em">
@@ -4088,6 +4388,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.lr_scheduler.OneCycleLR](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.OneCycleLR.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id625 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id625 -->
+<!-- npu="A3" id626 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id626 -->
+<!-- npu="950" id627 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id627 -->
 
 > <font size="3">get_last_lr()</font>
 
@@ -4156,6 +4468,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.optim.lr_scheduler.CosineAnnealingWarmRestarts](https://pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.CosineAnnealingWarmRestarts.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id637 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id637 -->
+<!-- npu="A3" id638 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id638 -->
+<!-- npu="950" id639 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id639 -->
 
 > <font size="3">get_last_lr()</font>
 

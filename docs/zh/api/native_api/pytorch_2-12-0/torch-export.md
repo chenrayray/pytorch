@@ -79,6 +79,18 @@
 
 **原生文档**：[torch.export.ExportedProgram](https://pytorch.org/docs/2.12/user_guide/torch_compiler/export/api_reference.html#torch.export.ExportedProgram)
 
+**产品支持情况**：
+
+<!-- npu="910b" id10 -->
+- <term>Atlas A2训练系列产品</term>：不支持
+<!-- end id10 -->
+<!-- npu="A3" id11 -->
+- <term>Atlas A3训练系列产品</term>：不支持
+<!-- end id11 -->
+<!-- npu="950" id12 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id12 -->
+
 > <font size="3">module()</font>
 
 <div style="margin-left: 2em">

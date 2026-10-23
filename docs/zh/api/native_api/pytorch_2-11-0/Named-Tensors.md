@@ -28,6 +28,18 @@
 
 **原生文档**：[torch.Tensor](https://docs.pytorch.org/docs/2.11/named_tensor.html#named-tensors)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1 -->
+<!-- npu="A3" id2 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2 -->
+<!-- npu="950" id3 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id3 -->
+
 **限制与说明**： `self`仅支持fp32
 
 > <font size="3">names</font>

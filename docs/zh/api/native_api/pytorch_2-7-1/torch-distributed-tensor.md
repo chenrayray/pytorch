@@ -30,6 +30,18 @@
 
 **原生文档**：[torch.distributed.tensor.DTensor](https://pytorch.org/docs/2.7/distributed.tensor.html#torch.distributed.tensor.DTensor)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1 -->
+<!-- npu="A3" id2 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2 -->
+<!-- npu="950" id3 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id3 -->
+
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 > <font size="3">from_local()</font>
@@ -105,6 +117,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.tensor.placement_types.Placement](https://pytorch.org/docs/2.7/distributed.tensor.html#torch.distributed.tensor.placement_types.Placement)
+
+**产品支持情况**：
+
+<!-- npu="910b" id13 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id13 -->
+<!-- npu="A3" id14 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id14 -->
+<!-- npu="950" id15 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id15 -->
 
 > <font size="3">is_replicate()</font>
 

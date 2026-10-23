@@ -2018,6 +2018,18 @@
 
 **原生文档**：[torch.Generator](https://pytorch.org/docs/2.12/generated/torch.Generator.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id270 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id270 -->
+<!-- npu="A3" id271 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id271 -->
+<!-- npu="950" id272 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id272 -->
+
 > <font size="3">device()</font>
 
 <div style="margin-left: 2em">
@@ -2845,6 +2857,18 @@
 
 **原生文档**：[torch.autograd.grad_mode.set_grad_enabled](https://pytorch.org/docs/2.12/generated/torch.autograd.grad_mode.set_grad_enabled.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id381 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id381 -->
+<!-- npu="A3" id382 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id382 -->
+<!-- npu="950" id383 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id383 -->
+
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -2892,6 +2916,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.autograd.grad_mode.inference_mode](https://pytorch.org/docs/2.12/generated/torch.autograd.grad_mode.inference_mode.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id390 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id390 -->
+<!-- npu="A3" id391 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id391 -->
+<!-- npu="950" id392 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id392 -->
 
 > <font size="3">clone()</font>
 
@@ -8166,6 +8202,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.Tag](https://pytorch.org/docs/2.12/torch.html#torch.Tag)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1098 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1098 -->
+<!-- npu="A3" id1099 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1099 -->
+<!-- npu="950" id1100 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1100 -->
 
 > <font size="3">name()</font>
 

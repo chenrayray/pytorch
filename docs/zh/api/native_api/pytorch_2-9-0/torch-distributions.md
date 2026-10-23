@@ -287,6 +287,18 @@
 
 **原生文档**：[torch.distributions.bernoulli.Bernoulli](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.bernoulli.Bernoulli)
 
+**产品支持情况**：
+
+<!-- npu="910b" id31 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id31 -->
+<!-- npu="A3" id32 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id32 -->
+<!-- npu="950" id33 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id33 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -557,6 +569,18 @@
 
 **原生文档**：[torch.distributions.beta.Beta](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.beta.Beta)
 
+**产品支持情况**：
+
+<!-- npu="910b" id73 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id73 -->
+<!-- npu="A3" id74 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id74 -->
+<!-- npu="950" id75 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id75 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -806,6 +830,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.binomial.Binomial](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.binomial.Binomial)
+
+**产品支持情况**：
+
+<!-- npu="910b" id112 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id112 -->
+<!-- npu="A3" id113 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id113 -->
+<!-- npu="950" id114 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id114 -->
 
 **限制与说明**： 可能回退至CPU执行
 
@@ -1081,6 +1117,18 @@
 
 **原生文档**：[torch.distributions.categorical.Categorical](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.categorical.Categorical)
 
+**产品支持情况**：
+
+<!-- npu="910b" id154 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id154 -->
+<!-- npu="A3" id155 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id155 -->
+<!-- npu="950" id156 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id156 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -1351,6 +1399,18 @@
 
 **原生文档**：[torch.distributions.cauchy.Cauchy](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.cauchy.Cauchy)
 
+**产品支持情况**：
+
+<!-- npu="910b" id196 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id196 -->
+<!-- npu="A3" id197 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id197 -->
+<!-- npu="950" id198 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id198 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -1605,6 +1665,18 @@
 
 **原生文档**：[torch.distributions.chi2.Chi2](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.chi2.Chi2)
 
+**产品支持情况**：
+
+<!-- npu="910b" id235 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id235 -->
+<!-- npu="A3" id236 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id236 -->
+<!-- npu="950" id237 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id237 -->
+
 **限制与说明**： 可能回退至CPU执行
 
 > <font size="3">arg_constraints()</font>
@@ -1676,6 +1748,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.continuous_bernoulli.ContinuousBernoulli](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.continuous_bernoulli.ContinuousBernoulli)
+
+**产品支持情况**：
+
+<!-- npu="910b" id247 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id247 -->
+<!-- npu="A3" id248 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id248 -->
+<!-- npu="950" id249 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id249 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -2007,6 +2091,18 @@
 
 **原生文档**：[torch.distributions.dirichlet.Dirichlet](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.dirichlet.Dirichlet)
 
+**产品支持情况**：
+
+<!-- npu="910b" id298 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id298 -->
+<!-- npu="A3" id299 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id299 -->
+<!-- npu="950" id300 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id300 -->
+
 **限制与说明**： 可能回退至CPU执行
 
 > <font size="3">arg_constraints()</font>
@@ -2222,6 +2318,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.exponential.Exponential](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.exponential.Exponential)
+
+**产品支持情况**：
+
+<!-- npu="910b" id331 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id331 -->
+<!-- npu="A3" id332 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id332 -->
+<!-- npu="950" id333 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id333 -->
 
 <!-- npu="950" id1433 -->
 **限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>不同。
@@ -2497,6 +2605,18 @@
 
 **原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor)
 
+**产品支持情况**：
+
+<!-- npu="910b" id373 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id373 -->
+<!-- npu="A3" id374 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id374 -->
+<!-- npu="950" id375 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id375 -->
+
 **限制与说明**： 可能回退至CPU执行
 
 > <font size="3">arg_constraints()</font>
@@ -2688,6 +2808,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.gamma.Gamma](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.gamma.Gamma)
+
+**产品支持情况**：
+
+<!-- npu="910b" id403 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id403 -->
+<!-- npu="A3" id404 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id404 -->
+<!-- npu="950" id405 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id405 -->
 
 **限制与说明**： 可能回退至CPU执行
 
@@ -2925,6 +3057,18 @@
 
 **原生文档**：[torch.distributions.geometric.Geometric](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.geometric.Geometric)
 
+**产品支持情况**：
+
+<!-- npu="910b" id439 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id439 -->
+<!-- npu="A3" id440 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id440 -->
+<!-- npu="950" id441 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id441 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -3155,6 +3299,18 @@
 
 **原生文档**：[torch.distributions.gumbel.Gumbel](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.gumbel.Gumbel)
 
+**产品支持情况**：
+
+<!-- npu="910b" id475 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id475 -->
+<!-- npu="A3" id476 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id476 -->
+<!-- npu="950" id477 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id477 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -3344,6 +3500,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.half_cauchy.HalfCauchy](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.half_cauchy.HalfCauchy)
+
+**产品支持情况**：
+
+<!-- npu="910b" id505 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id505 -->
+<!-- npu="A3" id506 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id506 -->
+<!-- npu="950" id507 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id507 -->
 
 **限制与说明**： 可能回退至CPU执行
 
@@ -3597,6 +3765,18 @@
 
 **原生文档**：[torch.distributions.half_normal.HalfNormal](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.half_normal.HalfNormal)
 
+**产品支持情况**：
+
+<!-- npu="910b" id544 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id544 -->
+<!-- npu="A3" id545 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id545 -->
+<!-- npu="950" id546 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id546 -->
+
 **限制与说明**： 可能回退至CPU执行
 
 > <font size="3">arg_constraints()</font>
@@ -3849,6 +4029,18 @@
 
 **原生文档**：[torch.distributions.independent.Independent](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.independent.Independent)
 
+**产品支持情况**：
+
+<!-- npu="910b" id583 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id583 -->
+<!-- npu="A3" id584 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id584 -->
+<!-- npu="950" id585 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id585 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -4099,6 +4291,18 @@
 
 **原生文档**：[torch.distributions.kumaraswamy.Kumaraswamy](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.kumaraswamy.Kumaraswamy)
 
+**产品支持情况**：
+
+<!-- npu="910b" id622 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id622 -->
+<!-- npu="A3" id623 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id623 -->
+<!-- npu="950" id624 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id624 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -4271,6 +4475,18 @@
 
 **原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky)
 
+**产品支持情况**：
+
+<!-- npu="910b" id649 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id649 -->
+<!-- npu="A3" id650 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id650 -->
+<!-- npu="950" id651 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id651 -->
+
 **限制与说明**： 可能回退至CPU执行
 
 > <font size="3">arg_constraints()</font>
@@ -4382,6 +4598,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.laplace.Laplace](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.laplace.Laplace)
+
+**产品支持情况**：
+
+<!-- npu="910b" id667 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id667 -->
+<!-- npu="A3" id668 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id668 -->
+<!-- npu="950" id669 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id669 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -4655,6 +4883,18 @@
 
 **原生文档**：[torch.distributions.log_normal.LogNormal](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.log_normal.LogNormal)
 
+**产品支持情况**：
+
+<!-- npu="910b" id709 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id709 -->
+<!-- npu="A3" id710 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id710 -->
+<!-- npu="950" id711 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id711 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -4866,6 +5106,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal)
+
+**产品支持情况**：
+
+<!-- npu="910b" id742 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id742 -->
+<!-- npu="A3" id743 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id743 -->
+<!-- npu="950" id744 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id744 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -5137,6 +5389,18 @@
 
 **原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily)
 
+**产品支持情况**：
+
+<!-- npu="910b" id784 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id784 -->
+<!-- npu="A3" id785 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id785 -->
+<!-- npu="950" id786 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id786 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -5366,6 +5630,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.multinomial.Multinomial](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.multinomial.Multinomial)
+
+**产品支持情况**：
+
+<!-- npu="910b" id820 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id820 -->
+<!-- npu="A3" id821 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id821 -->
+<!-- npu="950" id822 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id822 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -5616,6 +5892,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal)
+
+**产品支持情况**：
+
+<!-- npu="910b" id859 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id859 -->
+<!-- npu="A3" id860 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id860 -->
+<!-- npu="950" id861 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id861 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -5892,6 +6180,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.negative_binomial.NegativeBinomial](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.negative_binomial.NegativeBinomial)
+
+**产品支持情况**：
+
+<!-- npu="910b" id901 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id901 -->
+<!-- npu="A3" id902 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id902 -->
+<!-- npu="950" id903 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id903 -->
 
 **限制与说明**： 可能回退至CPU执行
 
@@ -6419,6 +6719,18 @@
 
 **原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical)
 
+**产品支持情况**：
+
+<!-- npu="910b" id979 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id979 -->
+<!-- npu="A3" id980 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id980 -->
+<!-- npu="950" id981 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id981 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -6689,6 +7001,18 @@
 
 **原生文档**：[torch.distributions.pareto.Pareto](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.pareto.Pareto)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1021 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1021 -->
+<!-- npu="A3" id1022 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1022 -->
+<!-- npu="950" id1023 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1023 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -6838,6 +7162,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.poisson.Poisson](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.poisson.Poisson)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1045 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1045 -->
+<!-- npu="A3" id1046 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1046 -->
+<!-- npu="950" id1047 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1047 -->
 
 **限制与说明**： 可能回退至CPU执行
 
@@ -7011,6 +7347,18 @@
 
 **原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1072 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1072 -->
+<!-- npu="A3" id1073 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1073 -->
+<!-- npu="950" id1074 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1074 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -7160,6 +7508,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.relaxed_bernoulli.LogitRelaxedBernoulli)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1096 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1096 -->
+<!-- npu="A3" id1097 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1097 -->
+<!-- npu="950" id1098 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1098 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -7331,6 +7691,18 @@
 
 **原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1123 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1123 -->
+<!-- npu="A3" id1124 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1124 -->
+<!-- npu="950" id1125 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1125 -->
+
 **限制与说明**： 可能回退至CPU执行
 
 > <font size="3">arg_constraints()</font>
@@ -7482,6 +7854,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.studentT.StudentT](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.studentT.StudentT)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1147 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1147 -->
+<!-- npu="A3" id1148 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1148 -->
+<!-- npu="950" id1149 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1149 -->
 
 **限制与说明**： 可能回退至CPU执行
 
@@ -7694,6 +8078,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1180 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1180 -->
+<!-- npu="A3" id1181 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1181 -->
+<!-- npu="950" id1182 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1182 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -8157,6 +8553,18 @@
 
 **原生文档**：[torch.distributions.von_mises.VonMises](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.von_mises.VonMises)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1249 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1249 -->
+<!-- npu="A3" id1250 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1250 -->
+<!-- npu="950" id1251 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1251 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -8347,6 +8755,18 @@
 
 **原生文档**：[torch.distributions.weibull.Weibull](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.weibull.Weibull)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1279 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1279 -->
+<!-- npu="A3" id1280 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1280 -->
+<!-- npu="950" id1281 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1281 -->
+
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -8496,6 +8916,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.wishart.Wishart](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.wishart.Wishart)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1303 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1303 -->
+<!-- npu="A3" id1304 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1304 -->
+<!-- npu="950" id1305 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id1305 -->
 
 > <font size="3">arg_constraints()</font>
 
@@ -9322,6 +9754,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributions.constraint_registry.ConstraintRegistry](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.constraint_registry.ConstraintRegistry)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1426 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1426 -->
+<!-- npu="A3" id1427 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1427 -->
+<!-- npu="950" id1428 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1428 -->
 
 > <font size="3">register()</font>
 

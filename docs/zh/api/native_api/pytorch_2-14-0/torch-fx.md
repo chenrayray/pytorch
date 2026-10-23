@@ -52,6 +52,18 @@
 
 **原生文档**：[torch.fx.GraphModule](https://pytorch.org/docs/2.14/fx.html#torch.fx.GraphModule)
 
+**产品支持情况**：
+
+<!-- npu="910b" id4 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id4 -->
+<!-- npu="A3" id5 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id5 -->
+<!-- npu="950" id6 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id6 -->
+
 **限制与说明**： `input`仅支持fp32
 
 > <font size="3">\_\_init\_\_()</font>
@@ -251,6 +263,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.fx.Graph](https://pytorch.org/docs/2.14/fx.html#torch.fx.Graph)
+
+**产品支持情况**：
+
+<!-- npu="910b" id34 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id34 -->
+<!-- npu="A3" id35 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id35 -->
+<!-- npu="950" id36 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id36 -->
 
 > <font size="3">\_\_init\_\_()</font>
 
@@ -752,6 +776,18 @@
 
 **原生文档**：[torch.fx.Tracer](https://pytorch.org/docs/2.14/fx.html#torch.fx.Tracer)
 
+**产品支持情况**：
+
+<!-- npu="910b" id109 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id109 -->
+<!-- npu="A3" id110 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id110 -->
+<!-- npu="950" id111 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id111 -->
+
 > <font size="3">call_module()</font>
 
 <div style="margin-left: 2em">
@@ -1055,6 +1091,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.fx.Node](https://pytorch.org/docs/2.14/fx.html#torch.fx.Node)
+
+**产品支持情况**：
+
+<!-- npu="910b" id154 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id154 -->
+<!-- npu="A3" id155 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id155 -->
+<!-- npu="950" id156 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id156 -->
 
 **限制与说明**： `input`仅支持fp32
 
@@ -1418,6 +1466,18 @@
 
 **原生文档**：[torch.fx.Interpreter](https://pytorch.org/docs/2.14/fx.html#torch.fx.Interpreter)
 
+**产品支持情况**：
+
+<!-- npu="910b" id208 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id208 -->
+<!-- npu="A3" id209 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id209 -->
+<!-- npu="950" id210 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id210 -->
+
 > <font size="3">call_function()</font>
 
 <div style="margin-left: 2em">
@@ -1685,6 +1745,18 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.fx.Transformer](https://pytorch.org/docs/2.14/fx.html#torch.fx.Transformer)
+
+**产品支持情况**：
+
+<!-- npu="910b" id247 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id247 -->
+<!-- npu="A3" id248 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id248 -->
+<!-- npu="950" id249 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id249 -->
 
 > <font size="3">call_function()</font>
 
