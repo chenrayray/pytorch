@@ -1667,6 +1667,18 @@
 
 **原生文档**：[torch.scatter_add](https://pytorch.org/docs/2.12/generated/torch.scatter_add.html)
 
+**产品支持情况**：
+
+<!-- npu="910b" id1153 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1153 -->
+<!-- npu="A3" id1154 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1154 -->
+<!-- npu="950" id1155 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1155 -->
+
 <!-- npu="950" id1143 -->
 **限制与说明**： 在<term>Ascend 950DT系列产品</term>上，`torch.scatter_add`的输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1143 -->
