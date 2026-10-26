@@ -360,9 +360,6 @@
 <!-- npu="A3" id44 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
-<!-- npu="950" id45 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id45 -->
 
 </div>
 
@@ -628,9 +625,6 @@
 <!-- npu="A3" id71 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id71 -->
-<!-- npu="950" id72 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id72 -->
 
 </div>
 
@@ -820,18 +814,6 @@
 
 **原生文档**：[torch.cuda.comm.scatter](https://pytorch.org/docs/2.12/generated/torch.cuda.comm.scatter.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id97 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id97 -->
-<!-- npu="A3" id98 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id98 -->
-<!-- npu="950" id99 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id99 -->
-
 </div>
 
 ### torch.cuda.comm.gather
@@ -839,18 +821,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.cuda.comm.gather](https://pytorch.org/docs/2.12/generated/torch.cuda.comm.gather.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id100 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id100 -->
-<!-- npu="A3" id101 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id101 -->
-<!-- npu="950" id102 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id102 -->
 
 </div>
 
@@ -890,9 +860,6 @@
 <!-- npu="A3" id107 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id107 -->
-<!-- npu="950" id108 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id108 -->
 
 </div>
 
@@ -1513,9 +1480,6 @@
 <!-- npu="A3" id191 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id191 -->
-<!-- npu="950" id192 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id192 -->
 
 </div>
 
@@ -1689,9 +1653,6 @@
 <!-- npu="A3" id215 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id215 -->
-<!-- npu="950" id216 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id216 -->
 
 **限制与说明**：该接口涉及高危操作，使用请参考《自定义API》中的“[torch_npu.npu.NPUPluggableAllocator](https://gitcode.com/Ascend/op-plugin/blob/26.2.0/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-NPUPluggableAllocator.md)”章节。
 
@@ -1713,9 +1674,6 @@
 <!-- npu="A3" id218 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id218 -->
-<!-- npu="950" id219 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id219 -->
 
 **限制与说明**：该接口涉及高危操作，使用请参考《自定义API》中的“[torch_npu.npu.change_current_allocator](https://gitcode.com/Ascend/op-plugin/blob/26.2.0/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-change_current_allocator.md)”章节。
 
@@ -1771,9 +1729,6 @@
 <!-- npu="A3" id224 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id224 -->
-<!-- npu="950" id225 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id225 -->
 
 </div>
 
@@ -1815,9 +1770,6 @@
 <!-- npu="A3" id230 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id230 -->
-<!-- npu="950" id231 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id231 -->
 
 </div>
 

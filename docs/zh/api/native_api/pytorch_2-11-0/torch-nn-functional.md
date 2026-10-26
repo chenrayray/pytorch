@@ -2441,9 +2441,6 @@
 <!-- npu="A3" id306 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id306 -->
-<!-- npu="950" id307 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id307 -->
 
 **限制与说明**：`input`仅支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（`scale_a`和`scale_b`详见约束说明）
 
@@ -2463,9 +2460,6 @@
 <!-- npu="A3" id309 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id309 -->
-<!-- npu="950" id310 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id310 -->
 
 **限制与说明**： `input`仅支持fp8模式下ScalingType为rowwise，mxfp8模式的排布，mxfp8遵循[aclnnGroupedMatmulV5](https://gitcode.com/cann/ops-transformer/blob/master/gmm/grouped_matmul/docs/aclnnGroupedMatmulV5.md)要求（`scale_a`和`scale_b`详见约束说明）
 

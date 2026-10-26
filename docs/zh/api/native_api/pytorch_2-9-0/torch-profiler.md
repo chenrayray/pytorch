@@ -96,18 +96,6 @@
 
 **原生文档**：[torch.profiler._KinetoProfile.events](https://pytorch.org/docs/2.9/profiler.html#torch.profiler._KinetoProfile.events)
 
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id12 -->
-
 </div>
 
 ### torch.profiler._KinetoProfile.export_chrome_trace
@@ -148,9 +136,6 @@
 <!-- npu="A3" id17 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
-<!-- npu="950" id18 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id18 -->
 
 </div>
 
@@ -182,18 +167,6 @@
 
 **原生文档**：[torch.profiler._KinetoProfile.key_averages](https://pytorch.org/docs/2.9/profiler.html#torch.profiler._KinetoProfile.key_averages)
 
-**产品支持情况**：
-
-<!-- npu="910b" id22 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id22 -->
-<!-- npu="A3" id23 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id23 -->
-<!-- npu="950" id24 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id24 -->
-
 </div>
 
 ### torch.profiler.profile
@@ -212,9 +185,6 @@
 <!-- npu="A3" id26 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id27 -->
 
 </div>
 
@@ -234,9 +204,6 @@
 <!-- npu="A3" id29 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id30 -->
 
 </div>
 
@@ -256,9 +223,6 @@
 <!-- npu="A3" id32 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id33 -->
 
 </div>
 
@@ -278,27 +242,12 @@
 <!-- npu="A3" id35 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id36 -->
 
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.profiler.ProfilerActivity.name](https://pytorch.org/docs/2.9/profiler.html#torch.profiler.ProfilerActivity.name)
-
-**产品支持情况**：
-
-<!-- npu="910b" id37 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id37 -->
-<!-- npu="A3" id38 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id38 -->
-<!-- npu="950" id39 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id39 -->
 
 </div>
 
@@ -320,9 +269,6 @@
 <!-- npu="A3" id41 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id41 -->
-<!-- npu="950" id42 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id42 -->
 
 </div>
 
@@ -342,9 +288,6 @@
 <!-- npu="A3" id44 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
-<!-- npu="950" id45 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id45 -->
 
 </div>
 
@@ -356,18 +299,6 @@
 
 **原生文档**：[torch.profiler.itt.is_available](https://pytorch.org/docs/2.9/profiler.html#torch.profiler.itt.is_available)
 
-**产品支持情况**：
-
-<!-- npu="910b" id46 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id46 -->
-<!-- npu="A3" id47 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id47 -->
-<!-- npu="950" id48 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id48 -->
-
 </div>
 
 ### torch.profiler.itt.mark
@@ -375,18 +306,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.profiler.itt.mark](https://pytorch.org/docs/2.9/profiler.html#torch.profiler.itt.mark)
-
-**产品支持情况**：
-
-<!-- npu="910b" id49 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id49 -->
-<!-- npu="A3" id50 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id50 -->
-<!-- npu="950" id51 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id51 -->
 
 </div>
 
@@ -396,18 +315,6 @@
 
 **原生文档**：[torch.profiler.itt.range_push](https://pytorch.org/docs/2.9/profiler.html#torch.profiler.itt.range_push)
 
-**产品支持情况**：
-
-<!-- npu="910b" id52 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id52 -->
-<!-- npu="A3" id53 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id53 -->
-<!-- npu="950" id54 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id54 -->
-
 </div>
 
 ### torch.profiler.itt.range_pop
@@ -415,17 +322,5 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.profiler.itt.range_pop](https://pytorch.org/docs/2.9/profiler.html#torch.profiler.itt.range_pop)
-
-**产品支持情况**：
-
-<!-- npu="910b" id55 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id55 -->
-<!-- npu="A3" id56 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id56 -->
-<!-- npu="950" id57 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id57 -->
 
 </div>

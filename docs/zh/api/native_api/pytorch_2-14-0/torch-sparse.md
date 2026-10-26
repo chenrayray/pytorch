@@ -40,9 +40,6 @@
 <!-- npu="A3" id2 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id3 -->
 
 </div>
 
@@ -60,9 +57,6 @@
 <!-- npu="A3" id5 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
-<!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id6 -->
 
 </div>
 
@@ -160,9 +154,6 @@
 <!-- npu="A3" id20 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
-<!-- npu="950" id21 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id21 -->
 
 </div>
 
@@ -180,9 +171,6 @@
 <!-- npu="A3" id23 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
-<!-- npu="950" id24 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id24 -->
 
 </div>
 
@@ -200,9 +188,6 @@
 <!-- npu="A3" id26 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id27 -->
 
 </div>
 
@@ -220,9 +205,6 @@
 <!-- npu="A3" id29 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id30 -->
 
 </div>
 
@@ -234,35 +216,11 @@
 
 **原生文档**：[torch.sparse.check_sparse_tensor_invariants](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id31 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id31 -->
-<!-- npu="A3" id32 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id33 -->
-
 > <font size="3">disable()</font>
 
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.sparse.check_sparse_tensor_invariants.disable](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.disable)
-
-**产品支持情况**：
-
-<!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id34 -->
-<!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id36 -->
 
 </div>
 
@@ -272,18 +230,6 @@
 
 **原生文档**：[torch.sparse.check_sparse_tensor_invariants.enable](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.enable)
 
-**产品支持情况**：
-
-<!-- npu="910b" id37 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id37 -->
-<!-- npu="A3" id38 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id38 -->
-<!-- npu="950" id39 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id39 -->
-
 </div>
 
 > <font size="3">is_enabled()</font>
@@ -291,18 +237,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.sparse.check_sparse_tensor_invariants.is_enabled](https://pytorch.org/docs/2.14/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.is_enabled)
-
-**产品支持情况**：
-
-<!-- npu="910b" id40 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id40 -->
-<!-- npu="A3" id41 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id41 -->
-<!-- npu="950" id42 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id42 -->
 
 </div>
 
@@ -322,9 +256,6 @@
 <!-- npu="A3" id44 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
-<!-- npu="950" id45 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id45 -->
 
 </div>
 
@@ -333,17 +264,5 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.sparse.as_sparse_gradcheck](https://pytorch.org/docs/2.14/generated/torch.sparse.as_sparse_gradcheck.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id46 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id46 -->
-<!-- npu="A3" id47 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id47 -->
-<!-- npu="950" id48 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id48 -->
 
 </div>

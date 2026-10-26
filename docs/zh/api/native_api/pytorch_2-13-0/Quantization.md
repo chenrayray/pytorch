@@ -87,9 +87,6 @@
 <!-- npu="A3" id8 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id9 -->
 
 </div>
 
@@ -2428,18 +2425,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.ao.nn.quantized.dynamic.Linear](https://pytorch.org/docs/2.13/generated/torch.ao.nn.quantized.dynamic.Linear.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id355 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id355 -->
-<!-- npu="A3" id356 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id356 -->
-<!-- npu="950" id357 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id357 -->
 
 </div>
 

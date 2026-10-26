@@ -26,18 +26,6 @@
 
 **原生文档**：[torch.utils.get_cpp_backtrace](https://pytorch.org/docs/2.14/generated/torch.utils.get_cpp_backtrace.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id3 -->
-
 </div>
 
 ## torch.utils.backend_registration
@@ -47,18 +35,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.utils.backend_registration.generate_methods_for_privateuse1_backend](https://pytorch.org/docs/2.14/generated/torch.utils.backend_registration.generate_methods_for_privateuse1_backend.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id4 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id4 -->
-<!-- npu="A3" id5 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id5 -->
-<!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id6 -->
 
 </div>
 

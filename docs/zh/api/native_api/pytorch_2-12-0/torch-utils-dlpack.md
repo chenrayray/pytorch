@@ -19,18 +19,6 @@
 
 **原生文档**：[torch.utils.dlpack.from_dlpack](https://pytorch.org/docs/2.12/dlpack.html#torch.utils.dlpack.from_dlpack)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id3 -->
-
 </div>
 
 ### torch.utils.dlpack.to_dlpack
@@ -38,17 +26,5 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.utils.dlpack.to_dlpack](https://pytorch.org/docs/2.12/dlpack.html#torch.utils.dlpack.to_dlpack)
-
-**产品支持情况**：
-
-<!-- npu="910b" id4 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id4 -->
-<!-- npu="A3" id5 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id5 -->
-<!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id6 -->
 
 </div>
