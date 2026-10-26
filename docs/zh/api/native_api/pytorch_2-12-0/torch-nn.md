@@ -541,26 +541,6 @@
 
 </div>
 
-> <font size="3">ipu()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.Module.ipu](https://pytorch.org/docs/2.12/generated/torch.nn.Module.html#torch.nn.Module.ipu)
-
-**产品支持情况**：
-
-<!-- npu="910b" id73 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id73 -->
-<!-- npu="A3" id74 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id74 -->
-<!-- npu="950" id75 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id75 -->
-
-</div>
-
 > <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -985,26 +965,6 @@
 
 </div>
 
-> <font size="3">share_memory()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.Module.share_memory](https://pytorch.org/docs/2.12/generated/torch.nn.Module.html#torch.nn.Module.share_memory)
-
-**产品支持情况**：
-
-<!-- npu="910b" id136 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id136 -->
-<!-- npu="A3" id137 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id137 -->
-<!-- npu="950" id138 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id138 -->
-
-</div>
-
 > <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -1134,26 +1094,6 @@
 <!-- end id156 -->
 
 **限制与说明**： NPU形式名称为`torch.nn.Module.npu`
-
-</div>
-
-> <font size="3">npu()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.Module.npu](https://pytorch.org/docs/2.12/generated/torch.nn.Module.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id157 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id157 -->
-<!-- npu="A3" id158 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id158 -->
-<!-- npu="950" id159 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id159 -->
 
 </div>
 
@@ -4380,26 +4320,6 @@
 <!-- npu="950" id590 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id590 -->
-
-> <font size="3">forward()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.TransformerDecoder.forward](https://pytorch.org/docs/2.12/generated/torch.nn.TransformerDecoder.html#torch.nn.TransformerDecoder.forward)
-
-**产品支持情况**：
-
-<!-- npu="910b" id591 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id591 -->
-<!-- npu="A3" id592 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id592 -->
-<!-- npu="950" id593 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id593 -->
-
-</div>
 
 </div>
 
