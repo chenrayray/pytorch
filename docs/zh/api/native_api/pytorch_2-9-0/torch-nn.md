@@ -1011,8 +1011,6 @@
 
 **原生文档**：[torch.nn.Module.state_dict](https://pytorch.org/docs/2.9/generated/torch.nn.Module.html#torch.nn.Module.state_dict)
 
-**版本说明**：`destination`、`prefix`和`keep_vars`的位置参数传法已废弃，请使用关键字参数。
-
 **产品支持情况**：
 
 <!-- npu="910b" id139 -->
@@ -2082,8 +2080,8 @@
 
 - `input`仅支持fp16，fp32
 
-<!-- npu="910b,910" id287 -->
-- <term>Atlas训练系列产品</term>/<term>Atlas A2训练系列产品</term>，需手动设置`torch.npu.config.allow_internal_format`为False，才可支持3维输入
+<!-- npu="910b" id287 -->
+- <term>Atlas A2训练系列产品</term>，需手动设置`torch.npu.config.allow_internal_format`为False，才可支持3维输入
 <!-- end id287 -->
 
 </div>
@@ -5324,8 +5322,6 @@
 
 **原生文档**：[torch.nn.UpsamplingNearest2d](https://pytorch.org/docs/2.9/generated/torch.nn.UpsamplingNearest2d.html)
 
-**版本说明**：该类已废弃，请使用`torch.nn.functional.interpolate`。
-
 **产品支持情况**：
 
 <!-- npu="910b" id711 -->
@@ -5521,8 +5517,6 @@
 
 **原生文档**：[torch.nn.utils.clip_grad_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm.html)
 
-**版本说明**：该接口已废弃，请使用`torch.nn.utils.clip_grad_norm_`。
-
 **产品支持情况**：
 
 <!-- npu="910b" id738 -->
@@ -5586,8 +5580,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.nn.utils.weight_norm](https://pytorch.org/docs/2.9/generated/torch.nn.utils.weight_norm.html)
-
-**版本说明**：该接口已废弃，请使用`torch.nn.utils.parametrizations.weight_norm`；参数访问和移除方式请参考原生文档的迁移说明。
 
 **产品支持情况**：
 
@@ -5940,15 +5932,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.nn.utils.prune.Identity](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.Identity.html#torch.nn.utils.prune.Identity)
-
-**产品支持情况**：
-
-<!-- npu="910b" id798 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id798 -->
-<!-- npu="A3" id799 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id799 -->
 
 **限制与说明**： `input`仅支持fp32
 
@@ -6970,8 +6953,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.nn.utils.stateless.functional_call](https://pytorch.org/docs/2.9/generated/torch.nn.utils.stateless.functional_call.html)
-
-**版本说明**：该接口已废弃，请使用`torch.func.functional_call`。
 
 **产品支持情况**：
 
