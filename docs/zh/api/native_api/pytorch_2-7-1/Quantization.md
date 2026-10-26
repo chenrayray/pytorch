@@ -69,9 +69,6 @@
 <!-- npu="A3" id5 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
-<!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id6 -->
 
 </div>
 
@@ -2411,18 +2408,6 @@
 
 **原生文档**：[torch.ao.nn.quantized.dynamic.Linear](https://pytorch.org/docs/2.7/generated/torch.ao.nn.quantized.dynamic.Linear.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id352 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id352 -->
-<!-- npu="A3" id353 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id353 -->
-<!-- npu="950" id354 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id354 -->
-
 </div>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.LSTM
@@ -2793,9 +2778,6 @@
 <!-- npu="A3" id407 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id407 -->
-<!-- npu="950" id408 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id408 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
@@ -2815,9 +2797,6 @@
 <!-- npu="A3" id410 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id410 -->
-<!-- npu="950" id411 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id411 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 

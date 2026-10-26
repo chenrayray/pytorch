@@ -230,9 +230,6 @@
 <!-- npu="A3" id29 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id30 -->
 
 **限制与说明**： 不支持传入`torch.npu.DtypeTensor`类型
 
@@ -312,9 +309,6 @@
 <!-- npu="A3" id41 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id41 -->
-<!-- npu="950" id42 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id42 -->
 
 </div>
 
@@ -517,18 +511,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.from_dlpack](https://pytorch.org/docs/2.14/generated/torch.from_dlpack.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id70 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id70 -->
-<!-- npu="A3" id71 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id71 -->
-<!-- npu="950" id72 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id72 -->
 
 </div>
 
@@ -2745,9 +2727,6 @@
 <!-- npu="A3" id364 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id364 -->
-<!-- npu="950" id365 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id365 -->
 
 </div>
 
@@ -2785,9 +2764,6 @@
 <!-- npu="A3" id370 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id370 -->
-<!-- npu="950" id371 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id371 -->
 
 </div>
 
@@ -2847,9 +2823,6 @@
 <!-- npu="A3" id379 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id379 -->
-<!-- npu="950" id380 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id380 -->
 
 > <font size="3">clone()</font>
 
@@ -2865,9 +2838,6 @@
 <!-- npu="A3" id382 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id382 -->
-<!-- npu="950" id383 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id383 -->
 
 </div>
 
@@ -2887,9 +2857,6 @@
 <!-- npu="A3" id385 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id385 -->
-<!-- npu="950" id386 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id386 -->
 
 </div>
 
@@ -2927,9 +2894,6 @@
 <!-- npu="A3" id391 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id391 -->
-<!-- npu="950" id392 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id392 -->
 
 > <font size="3">clone()</font>
 
@@ -2945,9 +2909,6 @@
 <!-- npu="A3" id394 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id394 -->
-<!-- npu="950" id395 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id395 -->
 
 </div>
 
@@ -7785,18 +7746,6 @@
 
 **原生文档**：[torch.is_deterministic_algorithms_warn_only_enabled](https://pytorch.org/docs/2.14/generated/torch.is_deterministic_algorithms_warn_only_enabled.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1038 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id1038 -->
-<!-- npu="A3" id1039 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id1039 -->
-<!-- npu="950" id1040 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1040 -->
-
 </div>
 
 ### torch.set_deterministic_debug_mode
@@ -7853,9 +7802,6 @@
 <!-- npu="A3" id1048 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1048 -->
-<!-- npu="950" id1049 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1049 -->
 
 **限制与说明**： 此API在NPU上可调用，但实际功能无效。
 
@@ -7875,9 +7821,6 @@
 <!-- npu="A3" id1051 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1051 -->
-<!-- npu="950" id1052 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1052 -->
 
 </div>
 
@@ -8105,9 +8048,6 @@
 <!-- npu="A3" id1081 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1081 -->
-<!-- npu="950" id1082 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1082 -->
 
 </div>
 

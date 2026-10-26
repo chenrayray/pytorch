@@ -4248,9 +4248,6 @@
 <!-- npu="A3" id571 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id571 -->
-<!-- npu="950" id572 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id572 -->
 
 **限制与说明**： 接口暂不支持`jit_compile=False`，如需在该模式下使用，请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../appendixes/example_of_adding_a_binary_blocklist.md)
 
@@ -5972,9 +5969,6 @@
 <!-- npu="A3" id802 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id802 -->
-<!-- npu="950" id803 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id803 -->
 
 **限制与说明**： `input`仅支持fp32
 
@@ -6846,9 +6840,6 @@
 <!-- npu="A3" id925 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id925 -->
-<!-- npu="950" id926 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id926 -->
 
 </div>
 

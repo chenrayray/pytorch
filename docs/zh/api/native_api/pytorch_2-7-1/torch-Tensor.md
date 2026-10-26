@@ -40,9 +40,6 @@
 <!-- npu="A3" id2 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id3 -->
 
 > <font size="3">T</font>
 
@@ -58,9 +55,6 @@
 <!-- npu="A3" id5 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
-<!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id6 -->
 
 **限制与说明**：`self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
@@ -268,9 +262,6 @@
 <!-- npu="A3" id35 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id36 -->
 
 </div>
 
@@ -882,18 +873,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[Tensor.sspaddmm](https://pytorch.org/docs/2.7/generated/torch.Tensor.sspaddmm.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id121 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id121 -->
-<!-- npu="A3" id122 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id122 -->
-<!-- npu="950" id123 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id123 -->
 
 </div>
 
@@ -2725,18 +2704,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[Tensor.chalf](https://pytorch.org/docs/2.7/generated/torch.Tensor.chalf.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id368 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id368 -->
-<!-- npu="A3" id369 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id369 -->
-<!-- npu="950" id370 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id370 -->
 
 </div>
 
@@ -4709,9 +4676,6 @@
 <!-- npu="A3" id639 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id639 -->
-<!-- npu="950" id640 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id640 -->
 
 </div>
 
@@ -6364,18 +6328,6 @@
 
 **原生文档**：[Tensor.smm](https://pytorch.org/docs/2.7/generated/torch.Tensor.smm.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id863 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id863 -->
-<!-- npu="A3" id864 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id864 -->
-<!-- npu="950" id865 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id865 -->
-
 </div>
 
 > <font size="3">mode()</font>
@@ -7388,9 +7340,6 @@
 <!-- npu="A3" id1001 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1001 -->
-<!-- npu="950" id1002 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1002 -->
 
 **限制与说明**： `self`仅支持fp32
 
@@ -8567,18 +8516,6 @@
 
 **原生文档**：[Tensor.sparse_mask](https://pytorch.org/docs/2.7/generated/torch.Tensor.sparse_mask.html)
 
-**产品支持情况**：
-
-<!-- npu="910b" id1163 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id1163 -->
-<!-- npu="A3" id1164 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id1164 -->
-<!-- npu="950" id1165 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1165 -->
-
 </div>
 
 > <font size="3">sparse_dim()</font>
@@ -9037,9 +8974,6 @@
 <!-- npu="A3" id1227 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1227 -->
-<!-- npu="950" id1228 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1228 -->
 
 **限制与说明**： `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，complex64，complex128
 
@@ -9469,18 +9403,6 @@
 <div style="margin-left: 2em">
 
 **原生文档**：[Tensor.to_sparse](https://pytorch.org/docs/2.7/generated/torch.Tensor.to_sparse.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1285 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id1285 -->
-<!-- npu="A3" id1286 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id1286 -->
-<!-- npu="950" id1287 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1287 -->
 
 </div>
 
@@ -10028,9 +9950,6 @@
 <!-- npu="A3" id1361 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1361 -->
-<!-- npu="950" id1362 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id1362 -->
 
 **限制与说明**： 依赖稀疏`tensor`
 

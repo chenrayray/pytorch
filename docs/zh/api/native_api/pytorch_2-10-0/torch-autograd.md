@@ -269,9 +269,6 @@
 <!-- npu="A3" id29 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id30 -->
 
 </div>
 
@@ -289,9 +286,6 @@
 <!-- npu="A3" id32 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id33 -->
 
 </div>
 
@@ -309,9 +303,6 @@
 <!-- npu="A3" id35 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id36 -->
 
 </div>
 
@@ -517,9 +508,6 @@
 <!-- npu="A3" id65 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id65 -->
-<!-- npu="950" id66 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id66 -->
 
 **限制与说明**： `inputs`仅支持fp32
 
@@ -539,9 +527,6 @@
 <!-- npu="A3" id68 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id68 -->
-<!-- npu="950" id69 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id69 -->
 
 **限制与说明**： `inputs`仅支持fp32
 
@@ -643,9 +628,6 @@
 <!-- npu="A3" id83 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id83 -->
-<!-- npu="950" id84 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id84 -->
 
 </div>
 
@@ -815,9 +797,6 @@
 <!-- npu="A3" id104 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id104 -->
-<!-- npu="950" id105 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id105 -->
 
 </div>
 
@@ -1036,18 +1015,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 **原生文档**：[torch.autograd.profiler.emit_nvtx](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.profiler.emit_nvtx)
 
-**产品支持情况**：
-
-<!-- npu="910b" id133 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id133 -->
-<!-- npu="A3" id134 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id134 -->
-<!-- npu="950" id135 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id135 -->
-
 </div>
 
 ### torch.autograd.profiler.emit_itt
@@ -1056,18 +1023,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 **原生文档**：[torch.autograd.profiler.emit_itt](https://pytorch.org/docs/2.10/autograd.html#torch.autograd.profiler.emit_itt)
 
-**产品支持情况**：
-
-<!-- npu="910b" id136 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id136 -->
-<!-- npu="A3" id137 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id137 -->
-<!-- npu="950" id138 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id138 -->
-
 </div>
 
 ### torch.autograd.profiler.load_nvprof
@@ -1075,18 +1030,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.autograd.profiler.load_nvprof](https://pytorch.org/docs/2.10/generated/torch.autograd.profiler.load_nvprof.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id139 -->
-- <term>Atlas A2训练系列产品</term>：不支持
-<!-- end id139 -->
-<!-- npu="A3" id140 -->
-- <term>Atlas A3训练系列产品</term>：不支持
-<!-- end id140 -->
-<!-- npu="950" id141 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id141 -->
 
 </div>
 
@@ -1446,9 +1389,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- npu="A3" id164 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id164 -->
-<!-- npu="950" id165 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id165 -->
 
 </div>
 
@@ -1472,9 +1412,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- npu="A3" id167 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id167 -->
-<!-- npu="950" id168 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id168 -->
 
 </div>
 
@@ -1492,9 +1429,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- npu="A3" id170 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id170 -->
-<!-- npu="950" id171 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id171 -->
 
 </div>
 
@@ -1512,9 +1446,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- npu="A3" id173 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id173 -->
-<!-- npu="950" id174 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id174 -->
 
 </div>
 
