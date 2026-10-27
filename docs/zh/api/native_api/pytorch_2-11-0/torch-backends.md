@@ -29,6 +29,7 @@
 
 ## torch.backends.cpu
 
+<!-- npu="910b,A3" id98 -->
 ### torch.backends.cpu.get_cpu_capability
 
 <div style="margin-left: 2em">
@@ -36,6 +37,7 @@
 **原生文档**：[torch.backends.cpu.get_cpu_capability](https://pytorch.org/docs/2.11/backends.html#torch.backends.cpu.get_cpu_capability)
 
 **产品支持情况**：
+<!-- end id98 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -44,7 +46,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
+<!-- npu="910b,A3" id99 -->
 </div>
+<!-- end id99 -->
 
 ## torch.backends.cuda
 
@@ -112,6 +116,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id100 -->
 ### torch.backends.cuda.cufft_plan_cache.size
 
 <div style="margin-left: 2em">
@@ -121,6 +126,7 @@
 **NPU 形式名称**：torch.npu.backends.fft_plan_cache.size
 
 **产品支持情况**：
+<!-- end id100 -->
 
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -129,8 +135,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
+<!-- npu="910b,A3" id101 -->
 </div>
+<!-- end id101 -->
 
+<!-- npu="910b,A3" id102 -->
 ### torch.backends.cuda.cufft_plan_cache.max_size
 
 <div style="margin-left: 2em">
@@ -140,6 +149,7 @@
 **NPU 形式名称**：torch.npu.backends.fft_plan_cache.max_size
 
 **产品支持情况**：
+<!-- end id102 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -148,10 +158,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
+<!-- npu="910b,A3" id103 -->
 **限制与说明**： 输入范围为1-99
 
 </div>
+<!-- end id103 -->
 
+<!-- npu="910b,A3" id104 -->
 ### torch.backends.cuda.cufft_plan_cache.clear
 
 <div style="margin-left: 2em">
@@ -161,6 +174,7 @@
 **NPU 形式名称**：torch.npu.backends.fft_plan_cache.clear
 
 **产品支持情况**：
+<!-- end id104 -->
 
 <!-- npu="910b" id19 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -169,7 +183,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
 
+<!-- npu="910b,A3" id105 -->
 </div>
+<!-- end id105 -->
 
 ### torch.backends.cuda.preferred_linalg_library
 
@@ -493,6 +509,7 @@
 
 ## torch.backends.mkl
 
+<!-- npu="910b,A3" id106 -->
 ### torch.backends.mkl.is_available
 
 <div style="margin-left: 2em">
@@ -500,6 +517,7 @@
 **原生文档**：[torch.backends.mkl.is_available](https://pytorch.org/docs/2.11/backends.html#torch.backends.mkl.is_available)
 
 **产品支持情况**：
+<!-- end id106 -->
 
 <!-- npu="910b" id70 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -508,7 +526,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id71 -->
 
+<!-- npu="910b,A3" id107 -->
 </div>
+<!-- end id107 -->
 
 ### torch.backends.mkl.verbose
 

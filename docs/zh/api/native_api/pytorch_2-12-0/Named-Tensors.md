@@ -22,13 +22,17 @@
 
 ## Named tensor API reference
 
+<!-- npu="910b,A3" id25 -->
 ### <code><i>class</i></code> torch.Tensor
+<!-- end id25 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id26 -->
 **原生文档**：[torch.Tensor](https://docs.pytorch.org/docs/2.12/named_tensor.html#named-tensors)
 
 **产品支持情况**：
+<!-- end id26 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -37,8 +41,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
+<!-- npu="910b,A3" id27 -->
 **限制与说明**：`self`仅支持fp32
+<!-- end id27 -->
 
+<!-- npu="910b,A3" id28 -->
 > <font size="3">names</font>
 
 <div style="margin-left: 2em">
@@ -46,6 +53,7 @@
 **原生文档**：[torch.Tensor.names](https://pytorch.org/docs/2.12/named_tensor.html#torch.Tensor.names)
 
 **产品支持情况**：
+<!-- end id28 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -54,10 +62,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
+<!-- npu="910b,A3" id29 -->
 **限制与说明**：`self`仅支持fp32
 
 </div>
+<!-- end id29 -->
 
+<!-- npu="910b,A3" id30 -->
 > <font size="3">rename()</font>
 
 <div style="margin-left: 2em">
@@ -65,6 +76,7 @@
 **原生文档**：[torch.Tensor.rename](https://pytorch.org/docs/2.12/named_tensor.html#torch.Tensor.rename)
 
 **产品支持情况**：
+<!-- end id30 -->
 
 <!-- npu="910b" id7 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -73,10 +85,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
+<!-- npu="910b,A3" id31 -->
 **限制与说明**：`self`仅支持fp32
 
 </div>
+<!-- end id31 -->
 
+<!-- npu="910b,A3" id32 -->
 > <font size="3">rename_()</font>
 
 <div style="margin-left: 2em">
@@ -84,6 +99,7 @@
 **原生文档**：[torch.Tensor.rename_](https://pytorch.org/docs/2.12/named_tensor.html#torch.Tensor.rename_)
 
 **产品支持情况**：
+<!-- end id32 -->
 
 <!-- npu="910b" id10 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -92,10 +108,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
+<!-- npu="910b,A3" id33 -->
 **限制与说明**：`self`仅支持fp32
 
 </div>
+<!-- end id33 -->
 
+<!-- npu="910b,A3" id34 -->
 > <font size="3">align_to()</font>
 
 <div style="margin-left: 2em">
@@ -103,6 +122,7 @@
 **原生文档**：[torch.Tensor.align_to](https://pytorch.org/docs/2.12/named_tensor.html#torch.Tensor.align_to)
 
 **产品支持情况**：
+<!-- end id34 -->
 
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -111,10 +131,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
+<!-- npu="910b,A3" id35 -->
 **限制与说明**：`self`仅支持fp32
 
 </div>
+<!-- end id35 -->
 
+<!-- npu="910b,A3" id36 -->
 > <font size="3">refine_names()</font>
 
 <div style="margin-left: 2em">
@@ -122,6 +145,7 @@
 **原生文档**：[torch.Tensor.refine_names](https://pytorch.org/docs/2.12/named_tensor.html#torch.Tensor.refine_names)
 
 **产品支持情况**：
+<!-- end id36 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -130,10 +154,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
+<!-- npu="910b,A3" id37 -->
 **限制与说明**：`self`仅支持fp32
 
 </div>
+<!-- end id37 -->
 
+<!-- npu="910b,A3" id38 -->
 > <font size="3">align_as()</font>
 
 <div style="margin-left: 2em">
@@ -141,6 +168,7 @@
 **原生文档**：[torch.Tensor.align_as](https://pytorch.org/docs/2.12/named_tensor.html#torch.Tensor.align_as)
 
 **产品支持情况**：
+<!-- end id38 -->
 
 <!-- npu="910b" id19 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -149,9 +177,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
 
+<!-- npu="910b,A3" id39 -->
 **限制与说明**：`self`仅支持fp32
 
 </div>
+<!-- end id39 -->
 
 > <font size="3">flatten()</font>
 

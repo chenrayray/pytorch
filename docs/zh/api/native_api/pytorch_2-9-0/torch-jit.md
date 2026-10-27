@@ -109,6 +109,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id244 -->
 ### torch.jit.fork
 
 <div style="margin-left: 2em">
@@ -116,6 +117,7 @@
 **原生文档**：[torch.jit.fork](https://pytorch.org/docs/2.9/generated/torch.jit.fork.html)
 
 **产品支持情况**：
+<!-- end id244 -->
 
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -124,8 +126,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
+<!-- npu="910b,A3" id245 -->
 </div>
+<!-- end id245 -->
 
+<!-- npu="910b,A3" id246 -->
 ### torch.jit.wait
 
 <div style="margin-left: 2em">
@@ -133,6 +138,7 @@
 **原生文档**：[torch.jit.wait](https://pytorch.org/docs/2.9/generated/torch.jit.wait.html)
 
 **产品支持情况**：
+<!-- end id246 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -141,7 +147,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
+<!-- npu="910b,A3" id247 -->
 </div>
+<!-- end id247 -->
 
 ### <code><i>class</i></code> torch.jit.ScriptModule
 
@@ -1327,6 +1335,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id248 -->
 ### torch.jit.set_fusion_strategy
 
 <div style="margin-left: 2em">
@@ -1334,6 +1343,7 @@
 **原生文档**：[torch.jit.set_fusion_strategy](https://pytorch.org/docs/2.9/generated/torch.jit.set_fusion_strategy.html)
 
 **产品支持情况**：
+<!-- end id248 -->
 
 <!-- npu="910b" id205 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1342,8 +1352,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id206 -->
 
+<!-- npu="910b,A3" id249 -->
 </div>
+<!-- end id249 -->
 
+<!-- npu="910b,A3" id250 -->
 ### torch.jit.strict_fusion
 
 <div style="margin-left: 2em">
@@ -1351,6 +1364,7 @@
 **原生文档**：[torch.jit.strict_fusion](https://pytorch.org/docs/2.9/generated/torch.jit.strict_fusion.html)
 
 **产品支持情况**：
+<!-- end id250 -->
 
 <!-- npu="910b" id208 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1359,7 +1373,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id209 -->
 
+<!-- npu="910b,A3" id251 -->
 </div>
+<!-- end id251 -->
 
 ### torch.jit.save
 

@@ -22,13 +22,17 @@
 
 ## Tensor class reference
 
+<!-- npu="910b,A3" id1416 -->
 ### <code><i>class</i></code> torch.Tensor
+<!-- end id1416 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id1417 -->
 **原生文档**：[torch.Tensor](https://pytorch.org/docs/2.9/tensors.html)
 
 **产品支持情况**：
+<!-- end id1417 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -37,6 +41,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
+<!-- npu="910b,A3" id1418 -->
 > <font size="3">T</font>
 
 <div style="margin-left: 2em">
@@ -44,6 +49,7 @@
 **原生文档**：[Tensor.T](https://pytorch.org/docs/2.9/tensors.html#torch.Tensor.T)
 
 **产品支持情况**：
+<!-- end id1418 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -52,9 +58,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
+<!-- npu="910b,A3" id1419 -->
 **限制与说明**：`self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+<!-- end id1419 -->
 
 > <font size="3">H</font>
 
@@ -244,6 +252,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1420 -->
 > <font size="3">is_quantized()</font>
 
 <div style="margin-left: 2em">
@@ -251,6 +260,7 @@
 **原生文档**：[Tensor.is_quantized](https://pytorch.org/docs/2.9/generated/torch.Tensor.is_quantized.html)
 
 **产品支持情况**：
+<!-- end id1420 -->
 
 <!-- npu="910b" id34 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -259,7 +269,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
 
+<!-- npu="910b,A3" id1421 -->
 </div>
+<!-- end id1421 -->
 
 > <font size="3">is_meta()</font>
 
@@ -4648,6 +4660,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1422 -->
 > <font size="3">indices()</font>
 
 <div style="margin-left: 2em">
@@ -4655,6 +4668,7 @@
 **原生文档**：[Tensor.indices](https://pytorch.org/docs/2.9/generated/torch.Tensor.indices.html)
 
 **产品支持情况**：
+<!-- end id1422 -->
 
 <!-- npu="910b" id638 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4663,7 +4677,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id639 -->
 
+<!-- npu="910b,A3" id1423 -->
 </div>
+<!-- end id1423 -->
 
 > <font size="3">inner()</font>
 
@@ -5077,6 +5093,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1424 -->
 > <font size="3">is_sparse()</font>
 
 <div style="margin-left: 2em">
@@ -5084,6 +5101,7 @@
 **原生文档**：[Tensor.is_sparse](https://pytorch.org/docs/2.9/generated/torch.Tensor.is_sparse.html)
 
 **产品支持情况**：
+<!-- end id1424 -->
 
 <!-- npu="910b" id698 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5092,9 +5110,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id699 -->
 
+<!-- npu="910b,A3" id1425 -->
 **限制与说明**： `self`仅支持fp32
 
 </div>
+<!-- end id1425 -->
 
 > <font size="3">isreal()</font>
 
@@ -7313,6 +7333,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1426 -->
 > <font size="3">record_stream()</font>
 
 <div style="margin-left: 2em">
@@ -7320,6 +7341,7 @@
 **原生文档**：[Tensor.record_stream](https://pytorch.org/docs/2.9/generated/torch.Tensor.record_stream.html)
 
 **产品支持情况**：
+<!-- end id1426 -->
 
 <!-- npu="910b" id1000 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7328,9 +7350,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1001 -->
 
+<!-- npu="910b,A3" id1427 -->
 **限制与说明**： `self`仅支持fp32
 
 </div>
+<!-- end id1427 -->
 
 > <font size="3">register_hook()</font>
 
@@ -8947,6 +8971,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1428 -->
 > <font size="3">t()</font>
 
 <div style="margin-left: 2em">
@@ -8954,6 +8979,7 @@
 **原生文档**：[Tensor.t](https://pytorch.org/docs/2.9/generated/torch.Tensor.t.html)
 
 **产品支持情况**：
+<!-- end id1428 -->
 
 <!-- npu="910b" id1226 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8962,9 +8988,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1227 -->
 
+<!-- npu="910b,A3" id1429 -->
 **限制与说明**： `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，complex64，complex128
 
 </div>
+<!-- end id1429 -->
 
 > <font size="3">t_()</font>
 
@@ -9919,6 +9947,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1430 -->
 > <font size="3">values()</font>
 
 <div style="margin-left: 2em">
@@ -9926,6 +9955,7 @@
 **原生文档**：[Tensor.values](https://pytorch.org/docs/2.9/generated/torch.Tensor.values.html)
 
 **产品支持情况**：
+<!-- end id1430 -->
 
 <!-- npu="910b" id1360 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -9934,9 +9964,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1361 -->
 
+<!-- npu="910b,A3" id1431 -->
 **限制与说明**： 依赖稀疏`tensor`
 
 </div>
+<!-- end id1431 -->
 
 > <font size="3">var()</font>
 

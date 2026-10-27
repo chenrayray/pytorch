@@ -73,6 +73,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id373 -->
 ### torch.ao.quantization.convert
 
 <div style="margin-left: 2em">
@@ -80,6 +81,7 @@
 **原生文档**：[torch.ao.quantization.convert](https://pytorch.org/docs/2.14/generated/torch.ao.quantization.convert.html)
 
 **产品支持情况**：
+<!-- end id373 -->
 
 <!-- npu="910b" id7 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -88,7 +90,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
+<!-- npu="910b,A3" id374 -->
 </div>
+<!-- end id374 -->
 
 ### <code><i>class</i></code> torch.ao.quantization.QuantStub
 

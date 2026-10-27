@@ -42,6 +42,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
+<!-- npu="910b,A3" id653 -->
 > <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
@@ -49,6 +50,7 @@
 **原生文档**：[Optimizer.add_param_group](https://pytorch.org/docs/2.14/generated/torch.optim.Optimizer.add_param_group.html)
 
 **产品支持情况**：
+<!-- end id653 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -57,7 +59,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
+<!-- npu="910b,A3" id654 -->
 </div>
+<!-- end id654 -->
 
 > <font size="3">load_state_dict()</font>
 
@@ -79,6 +83,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id655 -->
 > <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -86,6 +91,7 @@
 **原生文档**：[Optimizer.state_dict](https://pytorch.org/docs/2.14/generated/torch.optim.Optimizer.state_dict.html)
 
 **产品支持情况**：
+<!-- end id655 -->
 
 <!-- npu="910b" id10 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -94,7 +100,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
+<!-- npu="910b,A3" id656 -->
 </div>
+<!-- end id656 -->
 
 > <font size="3">step()</font>
 

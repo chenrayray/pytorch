@@ -122,13 +122,17 @@
 
 </div>
 
+<!-- npu="910b,A3" id46 -->
 ### <code><i>class</i></code> torch.onnx.ONNXProgram
+<!-- end id46 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id47 -->
 **原生文档**：[torch.onnx.ONNXProgram](https://pytorch.org/docs/2.12/onnx_export.html#torch.onnx.ONNXProgram)
 
 **产品支持情况**：
+<!-- end id47 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持

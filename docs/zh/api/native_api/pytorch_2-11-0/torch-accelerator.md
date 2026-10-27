@@ -73,6 +73,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id34 -->
 ### torch.accelerator.set_device_index
 
 <div style="margin-left: 2em">
@@ -80,6 +81,7 @@
 **原生文档**：[torch.accelerator.set_device_index](https://pytorch.org/docs/2.11/generated/torch.accelerator.set_device_index.html)
 
 **产品支持情况**：
+<!-- end id34 -->
 
 <!-- npu="910b" id10 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -88,8 +90,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
+<!-- npu="910b,A3" id35 -->
 </div>
+<!-- end id35 -->
 
+<!-- npu="910b,A3" id36 -->
 ### torch.accelerator.set_device_idx
 
 <div style="margin-left: 2em">
@@ -97,6 +102,7 @@
 **原生文档**：[torch.accelerator.set_device_idx](https://pytorch.org/docs/2.11/generated/torch.accelerator.set_device_idx.html)
 
 **产品支持情况**：
+<!-- end id36 -->
 
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -105,7 +111,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
+<!-- npu="910b,A3" id37 -->
 </div>
+<!-- end id37 -->
 
 ### torch.accelerator.current_device_index
 
@@ -127,6 +135,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id38 -->
 ### torch.accelerator.current_device_idx
 
 <div style="margin-left: 2em">
@@ -134,6 +143,7 @@
 **原生文档**：[torch.accelerator.current_device_idx](https://pytorch.org/docs/2.11/generated/torch.accelerator.current_device_idx.html)
 
 **产品支持情况**：
+<!-- end id38 -->
 
 <!-- npu="910b" id19 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -142,7 +152,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
 
+<!-- npu="910b,A3" id39 -->
 </div>
+<!-- end id39 -->
 
 ### torch.accelerator.set_stream
 

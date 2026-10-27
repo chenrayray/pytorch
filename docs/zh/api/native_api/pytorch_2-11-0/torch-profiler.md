@@ -120,6 +120,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id45 -->
 ### torch.profiler._KinetoProfile.export_memory_timeline
 
 <div style="margin-left: 2em">
@@ -129,6 +130,7 @@
 **NPU 形式名称**：torch_npu.profiler._KinetoProfile.export_memory_timeline
 
 **产品支持情况**：
+<!-- end id45 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -137,7 +139,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
+<!-- npu="910b,A3" id46 -->
 </div>
+<!-- end id46 -->
 
 ### torch.profiler._KinetoProfile.export_stacks
 
@@ -169,6 +173,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id47 -->
 ### torch.profiler.profile
 
 <div style="margin-left: 2em">
@@ -178,6 +183,7 @@
 **NPU 形式名称**：torch_npu.profiler.profile
 
 **产品支持情况**：
+<!-- end id47 -->
 
 <!-- npu="910b" id25 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -186,8 +192,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
 
+<!-- npu="910b,A3" id48 -->
 </div>
+<!-- end id48 -->
 
+<!-- npu="910b,A3" id49 -->
 ### torch.profiler.profile.step
 
 <div style="margin-left: 2em">
@@ -197,6 +206,7 @@
 **NPU 形式名称**：torch_npu.profiler.profile.step
 
 **产品支持情况**：
+<!-- end id49 -->
 
 <!-- npu="910b" id28 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -205,8 +215,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
 
+<!-- npu="910b,A3" id50 -->
 </div>
+<!-- end id50 -->
 
+<!-- npu="910b,A3" id51 -->
 ### <code><i>class</i></code> torch.profiler.ProfilerAction
 
 <div style="margin-left: 2em">
@@ -216,6 +229,7 @@
 **NPU 形式名称**：torch_npu.profiler.ProfilerAction
 
 **产品支持情况**：
+<!-- end id51 -->
 
 <!-- npu="910b" id31 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -224,17 +238,23 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
 
+<!-- npu="910b,A3" id52 -->
 </div>
+<!-- end id52 -->
 
+<!-- npu="910b,A3" id53 -->
 ### <code><i>class</i></code> torch.profiler.ProfilerActivity
+<!-- end id53 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id54 -->
 **原生文档**：[torch.profiler.ProfilerActivity](https://pytorch.org/docs/2.11/profiler.html#torch.profiler.ProfilerActivity)
 
 **NPU 形式名称**：torch_npu.profiler.ProfilerActivity
 
 **产品支持情况**：
+<!-- end id54 -->
 
 <!-- npu="910b" id34 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -253,6 +273,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id55 -->
 ### torch.profiler.schedule
 
 <div style="margin-left: 2em">
@@ -262,6 +283,7 @@
 **NPU 形式名称**：torch_npu.profiler.schedule
 
 **产品支持情况**：
+<!-- end id55 -->
 
 <!-- npu="910b" id40 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -270,8 +292,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id41 -->
 
+<!-- npu="910b,A3" id56 -->
 </div>
+<!-- end id56 -->
 
+<!-- npu="910b,A3" id57 -->
 ### torch.profiler.tensorboard_trace_handler
 
 <div style="margin-left: 2em">
@@ -281,6 +306,7 @@
 **NPU 形式名称**：torch_npu.profiler.tensorboard_trace_handler
 
 **产品支持情况**：
+<!-- end id57 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -289,7 +315,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
+<!-- npu="910b,A3" id58 -->
 </div>
+<!-- end id58 -->
 
 ## Intel Instrumentation and Tracing Technology APIs
 

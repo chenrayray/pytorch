@@ -24,13 +24,17 @@
 
 ## torch.fx.experimental.symbolic_shapes
 
+<!-- npu="910b,A3" id222 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ShapeEnv
+<!-- end id222 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id223 -->
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html)
 
 **产品支持情况**：
+<!-- end id223 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -39,6 +43,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
+<!-- npu="910b,A3" id224 -->
 > <font size="3">add_backed_var_to_val()</font>
 
 <div style="margin-left: 2em">
@@ -46,6 +51,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.add_backed_var_to_val](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.add_backed_var_to_val)
 
 **产品支持情况**：
+<!-- end id224 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -54,8 +60,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
+<!-- npu="910b,A3" id225 -->
 </div>
+<!-- end id225 -->
 
+<!-- npu="910b,A3" id226 -->
 > <font size="3">format_guards()</font>
 
 <div style="margin-left: 2em">
@@ -63,6 +72,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.format_guards](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.format_guards)
 
 **产品支持情况**：
+<!-- end id226 -->
 
 <!-- npu="910b" id7 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -71,8 +81,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
+<!-- npu="910b,A3" id227 -->
 </div>
+<!-- end id227 -->
 
+<!-- npu="910b,A3" id228 -->
 > <font size="3">freeze()</font>
 
 <div style="margin-left: 2em">
@@ -80,6 +93,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.freeze](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.freeze)
 
 **产品支持情况**：
+<!-- end id228 -->
 
 <!-- npu="910b" id10 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -88,8 +102,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
+<!-- npu="910b,A3" id229 -->
 </div>
+<!-- end id229 -->
 
+<!-- npu="910b,A3" id230 -->
 > <font size="3">freeze_runtime_asserts()</font>
 
 <div style="margin-left: 2em">
@@ -97,6 +114,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.freeze_runtime_asserts](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.freeze_runtime_asserts)
 
 **产品支持情况**：
+<!-- end id230 -->
 
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -105,8 +123,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
+<!-- npu="910b,A3" id231 -->
 </div>
+<!-- end id231 -->
 
+<!-- npu="910b,A3" id232 -->
 > <font size="3">get_axioms()</font>
 
 <div style="margin-left: 2em">
@@ -114,6 +135,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.get_axioms](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.get_axioms)
 
 **产品支持情况**：
+<!-- end id232 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -122,8 +144,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
+<!-- npu="910b,A3" id233 -->
 </div>
+<!-- end id233 -->
 
+<!-- npu="910b,A3" id234 -->
 > <font size="3">get_implications()</font>
 
 <div style="margin-left: 2em">
@@ -131,6 +156,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.get_implications](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.get_implications)
 
 **产品支持情况**：
+<!-- end id234 -->
 
 <!-- npu="910b" id19 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -139,8 +165,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
 
+<!-- npu="910b,A3" id235 -->
 </div>
+<!-- end id235 -->
 
+<!-- npu="910b,A3" id236 -->
 > <font size="3">create_symbolic_sizes_strides_storage_offset()</font>
 
 <div style="margin-left: 2em">
@@ -148,6 +177,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symbolic_sizes_strides_storage_offset](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symbolic_sizes_strides_storage_offset)
 
 **产品支持情况**：
+<!-- end id236 -->
 
 <!-- npu="910b" id22 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -156,8 +186,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
+<!-- npu="910b,A3" id237 -->
 </div>
+<!-- end id237 -->
 
+<!-- npu="910b,A3" id238 -->
 > <font size="3">create_symboolnode()</font>
 
 <div style="margin-left: 2em">
@@ -165,6 +198,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symboolnode](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symboolnode)
 
 **产品支持情况**：
+<!-- end id238 -->
 
 <!-- npu="910b" id25 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -173,8 +207,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
 
+<!-- npu="910b,A3" id239 -->
 </div>
+<!-- end id239 -->
 
+<!-- npu="910b,A3" id240 -->
 > <font size="3">create_symfloatnode()</font>
 
 <div style="margin-left: 2em">
@@ -182,6 +219,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symfloatnode](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symfloatnode)
 
 **产品支持情况**：
+<!-- end id240 -->
 
 <!-- npu="910b" id28 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -190,8 +228,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
 
+<!-- npu="910b,A3" id241 -->
 </div>
+<!-- end id241 -->
 
+<!-- npu="910b,A3" id242 -->
 > <font size="3">create_symintnode()</font>
 
 <div style="margin-left: 2em">
@@ -199,6 +240,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symintnode](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symintnode)
 
 **产品支持情况**：
+<!-- end id242 -->
 
 <!-- npu="910b" id31 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -207,8 +249,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
 
+<!-- npu="910b,A3" id243 -->
 </div>
+<!-- end id243 -->
 
+<!-- npu="910b,A3" id244 -->
 > <font size="3">create_unbacked_symbool()</font>
 
 <div style="margin-left: 2em">
@@ -216,6 +261,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unbacked_symbool](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_unbacked_symbool)
 
 **产品支持情况**：
+<!-- end id244 -->
 
 <!-- npu="910b" id34 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -224,8 +270,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
 
+<!-- npu="910b,A3" id245 -->
 </div>
+<!-- end id245 -->
 
+<!-- npu="910b,A3" id246 -->
 > <font size="3">deserialize_symexpr()</font>
 
 <div style="margin-left: 2em">
@@ -233,6 +282,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.deserialize_symexpr](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.deserialize_symexpr)
 
 **产品支持情况**：
+<!-- end id246 -->
 
 <!-- npu="910b" id37 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -241,8 +291,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id38 -->
 
+<!-- npu="910b,A3" id247 -->
 </div>
+<!-- end id247 -->
 
+<!-- npu="910b,A3" id248 -->
 > <font size="3">evaluate_guards_expression()</font>
 
 <div style="margin-left: 2em">
@@ -250,6 +303,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_guards_expression](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_guards_expression)
 
 **产品支持情况**：
+<!-- end id248 -->
 
 <!-- npu="910b" id40 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -258,8 +312,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id41 -->
 
+<!-- npu="910b,A3" id249 -->
 </div>
+<!-- end id249 -->
 
+<!-- npu="910b,A3" id250 -->
 > <font size="3">evaluate_guards_for_args()</font>
 
 <div style="margin-left: 2em">
@@ -267,6 +324,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_guards_for_args](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_guards_for_args)
 
 **产品支持情况**：
+<!-- end id250 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -275,8 +333,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
+<!-- npu="910b,A3" id251 -->
 </div>
+<!-- end id251 -->
 
+<!-- npu="910b,A3" id252 -->
 > <font size="3">evaluate_sym_node()</font>
 
 <div style="margin-left: 2em">
@@ -284,6 +345,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_sym_node](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_sym_node)
 
 **产品支持情况**：
+<!-- end id252 -->
 
 <!-- npu="910b" id46 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -292,8 +354,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id47 -->
 
+<!-- npu="910b,A3" id253 -->
 </div>
+<!-- end id253 -->
 
+<!-- npu="910b,A3" id254 -->
 > <font size="3">evaluate_symexpr()</font>
 
 <div style="margin-left: 2em">
@@ -301,6 +366,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_symexpr](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.evaluate_symexpr)
 
 **产品支持情况**：
+<!-- end id254 -->
 
 <!-- npu="910b" id49 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -309,8 +375,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id50 -->
 
+<!-- npu="910b,A3" id255 -->
 </div>
+<!-- end id255 -->
 
+<!-- npu="910b,A3" id256 -->
 > <font size="3">size_hint()</font>
 
 <div style="margin-left: 2em">
@@ -318,6 +387,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.size_hint](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.size_hint)
 
 **产品支持情况**：
+<!-- end id256 -->
 
 <!-- npu="910b" id52 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -326,8 +396,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id53 -->
 
+<!-- npu="910b,A3" id257 -->
 </div>
+<!-- end id257 -->
 
+<!-- npu="910b,A3" id258 -->
 > <font size="3">suppress_guards()</font>
 
 <div style="margin-left: 2em">
@@ -335,6 +408,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.suppress_guards](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.suppress_guards)
 
 **产品支持情况**：
+<!-- end id258 -->
 
 <!-- npu="910b" id55 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -343,8 +417,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id56 -->
 
+<!-- npu="910b,A3" id259 -->
 </div>
+<!-- end id259 -->
 
+<!-- npu="910b,A3" id260 -->
 > <font size="3">produce_guards_expression()</font>
 
 <div style="margin-left: 2em">
@@ -352,6 +429,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.produce_guards_expression](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.produce_guards_expression)
 
 **产品支持情况**：
+<!-- end id260 -->
 
 <!-- npu="910b" id58 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -360,9 +438,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id59 -->
 
+<!-- npu="910b,A3" id261 -->
 **限制与说明**： `input`仅支持fp32
 
 </div>
+<!-- end id261 -->
 
 > <font size="3">produce_guards_verbose()</font>
 
@@ -372,6 +452,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id262 -->
 > <font size="3">replace()</font>
 
 <div style="margin-left: 2em">
@@ -379,6 +460,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.replace](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.replace)
 
 **产品支持情况**：
+<!-- end id262 -->
 
 <!-- npu="910b" id64 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -387,8 +469,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id65 -->
 
+<!-- npu="910b,A3" id263 -->
 </div>
+<!-- end id263 -->
 
+<!-- npu="910b,A3" id264 -->
 > <font size="3">simplify()</font>
 
 <div style="margin-left: 2em">
@@ -396,6 +481,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.simplify](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.simplify)
 
 **产品支持情况**：
+<!-- end id264 -->
 
 <!-- npu="910b" id67 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -404,8 +490,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id68 -->
 
+<!-- npu="910b,A3" id265 -->
 </div>
+<!-- end id265 -->
 
+<!-- npu="910b,A3" id266 -->
 > <font size="3">create_symbol()</font>
 
 <div style="margin-left: 2em">
@@ -413,6 +502,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symbol](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.create_symbol)
 
 **产品支持情况**：
+<!-- end id266 -->
 
 <!-- npu="910b" id70 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -421,8 +511,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id71 -->
 
+<!-- npu="910b,A3" id267 -->
 </div>
+<!-- end id267 -->
 
+<!-- npu="910b,A3" id268 -->
 > <font size="3">bound_sympy()</font>
 
 <div style="margin-left: 2em">
@@ -430,6 +523,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.bound_sympy](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.bound_sympy)
 
 **产品支持情况**：
+<!-- end id268 -->
 
 <!-- npu="910b" id73 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -438,8 +532,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id74 -->
 
+<!-- npu="910b,A3" id269 -->
 </div>
+<!-- end id269 -->
 
+<!-- npu="910b,A3" id270 -->
 > <font size="3">check_equal()</font>
 
 <div style="margin-left: 2em">
@@ -447,6 +544,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.check_equal](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.check_equal)
 
 **产品支持情况**：
+<!-- end id270 -->
 
 <!-- npu="910b" id76 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -455,8 +553,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id77 -->
 
+<!-- npu="910b,A3" id271 -->
 </div>
+<!-- end id271 -->
 
+<!-- npu="910b,A3" id272 -->
 > <font size="3">cleanup()</font>
 
 <div style="margin-left: 2em">
@@ -464,6 +565,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.cleanup](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.cleanup)
 
 **产品支持情况**：
+<!-- end id272 -->
 
 <!-- npu="910b" id79 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -472,7 +574,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id80 -->
 
+<!-- npu="910b,A3" id273 -->
 </div>
+<!-- end id273 -->
 
 > <font size="3">bind_symbols()</font>
 
@@ -496,6 +600,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id274 -->
 ### torch.fx.experimental.symbolic_shapes.lru_cache
 
 <div style="margin-left: 2em">
@@ -503,6 +608,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.lru_cache](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.lru_cache.html)
 
 **产品支持情况**：
+<!-- end id274 -->
 
 <!-- npu="910b" id85 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -511,8 +617,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id86 -->
 
+<!-- npu="910b,A3" id275 -->
 </div>
+<!-- end id275 -->
 
+<!-- npu="910b,A3" id276 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ShapeEnvSettings
 
 <div style="margin-left: 2em">
@@ -520,6 +629,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnvSettings](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ShapeEnvSettings.html)
 
 **产品支持情况**：
+<!-- end id276 -->
 
 <!-- npu="910b" id88 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -528,8 +638,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
 
+<!-- npu="910b,A3" id277 -->
 </div>
+<!-- end id277 -->
 
+<!-- npu="910b,A3" id278 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StatefulSymbolicContext
 
 <div style="margin-left: 2em">
@@ -537,6 +650,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.StatefulSymbolicContext](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.StatefulSymbolicContext.html)
 
 **产品支持情况**：
+<!-- end id278 -->
 
 <!-- npu="910b" id91 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -545,8 +659,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id92 -->
 
+<!-- npu="910b,A3" id279 -->
 </div>
+<!-- end id279 -->
 
+<!-- npu="910b,A3" id280 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StatelessSymbolicContext
 
 <div style="margin-left: 2em">
@@ -554,6 +671,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.StatelessSymbolicContext](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.StatelessSymbolicContext.html)
 
 **产品支持情况**：
+<!-- end id280 -->
 
 <!-- npu="910b" id94 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -562,8 +680,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id95 -->
 
+<!-- npu="910b,A3" id281 -->
 </div>
+<!-- end id281 -->
 
+<!-- npu="910b,A3" id282 -->
 ### torch.fx.experimental.symbolic_shapes.canonicalize_bool_expr
 
 <div style="margin-left: 2em">
@@ -571,6 +692,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.canonicalize_bool_expr](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.canonicalize_bool_expr.html)
 
 **产品支持情况**：
+<!-- end id282 -->
 
 <!-- npu="910b" id97 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -579,8 +701,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id98 -->
 
+<!-- npu="910b,A3" id283 -->
 </div>
+<!-- end id283 -->
 
+<!-- npu="910b,A3" id284 -->
 ### torch.fx.experimental.symbolic_shapes.check_consistent
 
 <div style="margin-left: 2em">
@@ -588,6 +713,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.check_consistent](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.check_consistent.html)
 
 **产品支持情况**：
+<!-- end id284 -->
 
 <!-- npu="910b" id100 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -596,8 +722,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id101 -->
 
+<!-- npu="910b,A3" id285 -->
 </div>
+<!-- end id285 -->
 
+<!-- npu="910b,A3" id286 -->
 ### torch.fx.experimental.symbolic_shapes.is_accessor_node
 
 <div style="margin-left: 2em">
@@ -605,6 +734,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.is_accessor_node](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.is_accessor_node.html)
 
 **产品支持情况**：
+<!-- end id286 -->
 
 <!-- npu="910b" id103 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -613,8 +743,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id104 -->
 
+<!-- npu="910b,A3" id287 -->
 </div>
+<!-- end id287 -->
 
+<!-- npu="910b,A3" id288 -->
 ### torch.fx.experimental.symbolic_shapes.is_concrete_bool
 
 <div style="margin-left: 2em">
@@ -622,6 +755,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.is_concrete_bool](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.is_concrete_bool.html)
 
 **产品支持情况**：
+<!-- end id288 -->
 
 <!-- npu="910b" id106 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -630,8 +764,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id107 -->
 
+<!-- npu="910b,A3" id289 -->
 </div>
+<!-- end id289 -->
 
+<!-- npu="910b,A3" id290 -->
 ### torch.fx.experimental.symbolic_shapes.is_concrete_float
 
 <div style="margin-left: 2em">
@@ -639,6 +776,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.is_concrete_float](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.is_concrete_float.html)
 
 **产品支持情况**：
+<!-- end id290 -->
 
 <!-- npu="910b" id109 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -647,8 +785,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id110 -->
 
+<!-- npu="910b,A3" id291 -->
 </div>
+<!-- end id291 -->
 
+<!-- npu="910b,A3" id292 -->
 ### torch.fx.experimental.symbolic_shapes.is_concrete_int
 
 <div style="margin-left: 2em">
@@ -656,6 +797,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.is_concrete_int](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.is_concrete_int.html)
 
 **产品支持情况**：
+<!-- end id292 -->
 
 <!-- npu="910b" id112 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -664,15 +806,21 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id113 -->
 
+<!-- npu="910b,A3" id293 -->
 </div>
+<!-- end id293 -->
 
+<!-- npu="910b,A3" id294 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint
+<!-- end id294 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id295 -->
 **原生文档**：[torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint.html)
 
 **产品支持情况**：
+<!-- end id295 -->
 
 <!-- npu="910b" id115 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -681,6 +829,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id116 -->
 
+<!-- npu="910b,A3" id296 -->
 > <font size="3">render()</font>
 
 <div style="margin-left: 2em">
@@ -688,6 +837,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint.render](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint.html#torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint.render)
 
 **产品支持情况**：
+<!-- end id296 -->
 
 <!-- npu="910b" id118 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -696,10 +846,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id119 -->
 
+<!-- npu="910b,A3" id297 -->
 </div>
+<!-- end id297 -->
 
 </div>
 
+<!-- npu="910b,A3" id298 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.SubclassSymbolicContext
 
 <div style="margin-left: 2em">
@@ -707,6 +860,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.SubclassSymbolicContext](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.SubclassSymbolicContext.html)
 
 **产品支持情况**：
+<!-- end id298 -->
 
 <!-- npu="910b" id121 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -715,8 +869,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id122 -->
 
+<!-- npu="910b,A3" id299 -->
 </div>
+<!-- end id299 -->
 
+<!-- npu="910b,A3" id300 -->
 ### torch.fx.experimental.symbolic_shapes.sym_eq
 
 <div style="margin-left: 2em">
@@ -724,6 +881,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.sym_eq](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.sym_eq.html)
 
 **产品支持情况**：
+<!-- end id300 -->
 
 <!-- npu="910b" id124 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -732,8 +890,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id125 -->
 
+<!-- npu="910b,A3" id301 -->
 </div>
+<!-- end id301 -->
 
+<!-- npu="910b,A3" id302 -->
 ### torch.fx.experimental.symbolic_shapes.statically_known_true
 
 <div style="margin-left: 2em">
@@ -741,6 +902,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.statically_known_true](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.statically_known_true.html)
 
 **产品支持情况**：
+<!-- end id302 -->
 
 <!-- npu="910b" id127 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -749,15 +911,21 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id128 -->
 
+<!-- npu="910b,A3" id303 -->
 </div>
+<!-- end id303 -->
 
+<!-- npu="910b,A3" id304 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DivideByKey
+<!-- end id304 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id305 -->
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DivideByKey](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.DivideByKey.html)
 
 **产品支持情况**：
+<!-- end id305 -->
 
 <!-- npu="910b" id130 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -766,6 +934,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id131 -->
 
+<!-- npu="910b,A3" id306 -->
 > <font size="3">get()</font>
 
 <div style="margin-left: 2em">
@@ -773,6 +942,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DivideByKey.get](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.DivideByKey.html#torch.fx.experimental.symbolic_shapes.DivideByKey.get)
 
 **产品支持情况**：
+<!-- end id306 -->
 
 <!-- npu="910b" id133 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -781,10 +951,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id134 -->
 
+<!-- npu="910b,A3" id307 -->
 </div>
+<!-- end id307 -->
 
 </div>
 
+<!-- npu="910b,A3" id308 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.EqualityConstraint
 
 <div style="margin-left: 2em">
@@ -792,6 +965,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.EqualityConstraint](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.EqualityConstraint.html)
 
 **产品支持情况**：
+<!-- end id308 -->
 
 <!-- npu="910b" id136 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -800,8 +974,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id137 -->
 
+<!-- npu="910b,A3" id309 -->
 </div>
+<!-- end id309 -->
 
+<!-- npu="910b,A3" id310 -->
 ### torch.fx.experimental.symbolic_shapes.guard_size_oblivious
 
 <div style="margin-left: 2em">
@@ -809,6 +986,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.guard_size_oblivious](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.guard_size_oblivious.html)
 
 **产品支持情况**：
+<!-- end id310 -->
 
 <!-- npu="910b" id139 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -817,8 +995,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id140 -->
 
+<!-- npu="910b,A3" id311 -->
 </div>
+<!-- end id311 -->
 
+<!-- npu="910b,A3" id312 -->
 ### torch.fx.experimental.symbolic_shapes.has_free_symbols
 
 <div style="margin-left: 2em">
@@ -826,6 +1007,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.has_free_symbols](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.has_free_symbols.html)
 
 **产品支持情况**：
+<!-- end id312 -->
 
 <!-- npu="910b" id142 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -834,12 +1016,15 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id143 -->
 
+<!-- npu="910b,A3" id313 -->
 </div>
+<!-- end id313 -->
 
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id314 -->
 > <font size="3">boxed_run()</font>
 
 <div style="margin-left: 2em">
@@ -847,6 +1032,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.boxed_run](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.boxed_run)
 
 **产品支持情况**：
+<!-- end id314 -->
 
 <!-- npu="910b" id145 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -855,8 +1041,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id146 -->
 
+<!-- npu="910b,A3" id315 -->
 </div>
+<!-- end id315 -->
 
+<!-- npu="910b,A3" id316 -->
 > <font size="3">call_function()</font>
 
 <div style="margin-left: 2em">
@@ -864,6 +1053,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.call_function](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.call_function)
 
 **产品支持情况**：
+<!-- end id316 -->
 
 <!-- npu="910b" id148 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -872,8 +1062,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id149 -->
 
+<!-- npu="910b,A3" id317 -->
 </div>
+<!-- end id317 -->
 
+<!-- npu="910b,A3" id318 -->
 > <font size="3">call_method()</font>
 
 <div style="margin-left: 2em">
@@ -881,6 +1074,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.call_method](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.call_method)
 
 **产品支持情况**：
+<!-- end id318 -->
 
 <!-- npu="910b" id151 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -889,8 +1083,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id152 -->
 
+<!-- npu="910b,A3" id319 -->
 </div>
+<!-- end id319 -->
 
+<!-- npu="910b,A3" id320 -->
 > <font size="3">call_module()</font>
 
 <div style="margin-left: 2em">
@@ -898,6 +1095,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.call_module](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.call_module)
 
 **产品支持情况**：
+<!-- end id320 -->
 
 <!-- npu="910b" id154 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -906,8 +1104,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id155 -->
 
+<!-- npu="910b,A3" id321 -->
 </div>
+<!-- end id321 -->
 
+<!-- npu="910b,A3" id322 -->
 > <font size="3">fetch_args_kwargs_from_env()</font>
 
 <div style="margin-left: 2em">
@@ -915,6 +1116,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.fetch_args_kwargs_from_env](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.fetch_args_kwargs_from_env)
 
 **产品支持情况**：
+<!-- end id322 -->
 
 <!-- npu="910b" id157 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -923,8 +1125,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id158 -->
 
+<!-- npu="910b,A3" id323 -->
 </div>
+<!-- end id323 -->
 
+<!-- npu="910b,A3" id324 -->
 > <font size="3">fetch_attr()</font>
 
 <div style="margin-left: 2em">
@@ -932,6 +1137,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.fetch_attr](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.fetch_attr)
 
 **产品支持情况**：
+<!-- end id324 -->
 
 <!-- npu="910b" id160 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -940,8 +1146,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id161 -->
 
+<!-- npu="910b,A3" id325 -->
 </div>
+<!-- end id325 -->
 
+<!-- npu="910b,A3" id326 -->
 > <font size="3">get_attr()</font>
 
 <div style="margin-left: 2em">
@@ -949,6 +1158,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.get_attr](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.get_attr)
 
 **产品支持情况**：
+<!-- end id326 -->
 
 <!-- npu="910b" id163 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -957,8 +1167,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id164 -->
 
+<!-- npu="910b,A3" id327 -->
 </div>
+<!-- end id327 -->
 
+<!-- npu="910b,A3" id328 -->
 > <font size="3">map_nodes_to_values()</font>
 
 <div style="margin-left: 2em">
@@ -966,6 +1179,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.map_nodes_to_values](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.html#torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts.map_nodes_to_values)
 
 **产品支持情况**：
+<!-- end id328 -->
 
 <!-- npu="910b" id166 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -974,10 +1188,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id167 -->
 
+<!-- npu="910b,A3" id329 -->
 </div>
+<!-- end id329 -->
 
 </div>
 
+<!-- npu="910b,A3" id330 -->
 ### torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings
 
 <div style="margin-left: 2em">
@@ -985,6 +1202,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings.html)
 
 **产品支持情况**：
+<!-- end id330 -->
 
 <!-- npu="910b" id169 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -993,8 +1211,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id170 -->
 
+<!-- npu="910b,A3" id331 -->
 </div>
+<!-- end id331 -->
 
+<!-- npu="910b,A3" id332 -->
 ### torch.fx.experimental.symbolic_shapes.constrain_range
 
 <div style="margin-left: 2em">
@@ -1002,6 +1223,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.constrain_range](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.constrain_range.html)
 
 **产品支持情况**：
+<!-- end id332 -->
 
 <!-- npu="910b" id172 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1010,10 +1232,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id173 -->
 
+<!-- npu="910b,A3" id333 -->
 **限制与说明**： 需通过`torch.compile`获取SymInt
 
 </div>
+<!-- end id333 -->
 
+<!-- npu="910b,A3" id334 -->
 ### torch.fx.experimental.symbolic_shapes.constrain_unify
 
 <div style="margin-left: 2em">
@@ -1021,6 +1246,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.constrain_unify](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.constrain_unify.html)
 
 **产品支持情况**：
+<!-- end id334 -->
 
 <!-- npu="910b" id175 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1029,17 +1255,23 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id176 -->
 
+<!-- npu="910b,A3" id335 -->
 **限制与说明**： 需通过`torch.compile`获取SymInt
 
 </div>
+<!-- end id335 -->
 
+<!-- npu="910b,A3" id336 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ConvertIntKey
+<!-- end id336 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id337 -->
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ConvertIntKey](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ConvertIntKey.html)
 
 **产品支持情况**：
+<!-- end id337 -->
 
 <!-- npu="910b" id178 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1048,6 +1280,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id179 -->
 
+<!-- npu="910b,A3" id338 -->
 > <font size="3">get()</font>
 
 <div style="margin-left: 2em">
@@ -1055,6 +1288,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.ConvertIntKey.get](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.ConvertIntKey.html#torch.fx.experimental.symbolic_shapes.ConvertIntKey.get)
 
 **产品支持情况**：
+<!-- end id338 -->
 
 <!-- npu="910b" id181 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1063,7 +1297,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id182 -->
 
+<!-- npu="910b,A3" id339 -->
 </div>
+<!-- end id339 -->
 
 </div>
 
@@ -1071,6 +1307,7 @@
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id340 -->
 > <font size="3">forced_specializations()</font>
 
 <div style="margin-left: 2em">
@@ -1078,6 +1315,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DimConstraints.forced_specializations](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.DimConstraints.html#torch.fx.experimental.symbolic_shapes.DimConstraints.forced_specializations)
 
 **产品支持情况**：
+<!-- end id340 -->
 
 <!-- npu="910b" id184 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1086,8 +1324,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id185 -->
 
+<!-- npu="910b,A3" id341 -->
 </div>
+<!-- end id341 -->
 
+<!-- npu="910b,A3" id342 -->
 > <font size="3">prettify_results()</font>
 
 <div style="margin-left: 2em">
@@ -1095,6 +1336,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DimConstraints.prettify_results](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.DimConstraints.html#torch.fx.experimental.symbolic_shapes.DimConstraints.prettify_results)
 
 **产品支持情况**：
+<!-- end id342 -->
 
 <!-- npu="910b" id187 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1103,8 +1345,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id188 -->
 
+<!-- npu="910b,A3" id343 -->
 </div>
+<!-- end id343 -->
 
+<!-- npu="910b,A3" id344 -->
 > <font size="3">rewrite_with_congruences()</font>
 
 <div style="margin-left: 2em">
@@ -1112,6 +1357,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DimConstraints.rewrite_with_congruences](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.DimConstraints.html#torch.fx.experimental.symbolic_shapes.DimConstraints.rewrite_with_congruences)
 
 **产品支持情况**：
+<!-- end id344 -->
 
 <!-- npu="910b" id190 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1120,8 +1366,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id191 -->
 
+<!-- npu="910b,A3" id345 -->
 </div>
+<!-- end id345 -->
 
+<!-- npu="910b,A3" id346 -->
 > <font size="3">solve()</font>
 
 <div style="margin-left: 2em">
@@ -1129,6 +1378,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DimConstraints.solve](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.DimConstraints.html#torch.fx.experimental.symbolic_shapes.DimConstraints.solve)
 
 **产品支持情况**：
+<!-- end id346 -->
 
 <!-- npu="910b" id193 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1137,10 +1387,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id194 -->
 
+<!-- npu="910b,A3" id347 -->
 </div>
+<!-- end id347 -->
 
 </div>
 
+<!-- npu="910b,A3" id348 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimDynamic
 
 <div style="margin-left: 2em">
@@ -1148,6 +1401,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.DimDynamic](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.DimDynamic.html)
 
 **产品支持情况**：
+<!-- end id348 -->
 
 <!-- npu="910b" id196 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1156,15 +1410,21 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id197 -->
 
+<!-- npu="910b,A3" id349 -->
 </div>
+<!-- end id349 -->
 
+<!-- npu="910b,A3" id350 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.CallMethodKey
+<!-- end id350 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id351 -->
 **原生文档**：[torch.fx.experimental.symbolic_shapes.CallMethodKey](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.CallMethodKey.html)
 
 **产品支持情况**：
+<!-- end id351 -->
 
 <!-- npu="910b" id199 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1173,6 +1433,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id200 -->
 
+<!-- npu="910b,A3" id352 -->
 > <font size="3">get()</font>
 
 <div style="margin-left: 2em">
@@ -1180,6 +1441,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.CallMethodKey.get](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.CallMethodKey.html#torch.fx.experimental.symbolic_shapes.CallMethodKey.get)
 
 **产品支持情况**：
+<!-- end id352 -->
 
 <!-- npu="910b" id202 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1188,10 +1450,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id203 -->
 
+<!-- npu="910b,A3" id353 -->
 </div>
+<!-- end id353 -->
 
 </div>
 
+<!-- npu="910b,A3" id354 -->
 ### torch.fx.experimental.symbolic_shapes.is_symbolic
 
 <div style="margin-left: 2em">
@@ -1199,6 +1464,7 @@
 **原生文档**：[torch.fx.experimental.symbolic_shapes.is_symbolic](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.symbolic_shapes.is_symbolic.html)
 
 **产品支持情况**：
+<!-- end id354 -->
 
 <!-- npu="910b" id205 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1207,10 +1473,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id206 -->
 
+<!-- npu="910b,A3" id355 -->
 </div>
+<!-- end id355 -->
 
 ## torch.fx.experimental.proxy_tensor
 
+<!-- npu="910b,A3" id356 -->
 ### torch.fx.experimental.proxy_tensor.get_proxy_mode
 
 <div style="margin-left: 2em">
@@ -1218,6 +1487,7 @@
 **原生文档**：[torch.fx.experimental.proxy_tensor.get_proxy_mode](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.proxy_tensor.get_proxy_mode.html)
 
 **产品支持情况**：
+<!-- end id356 -->
 
 <!-- npu="910b" id208 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1226,8 +1496,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id209 -->
 
+<!-- npu="910b,A3" id357 -->
 </div>
+<!-- end id357 -->
 
+<!-- npu="910b,A3" id358 -->
 ### torch.fx.experimental.proxy_tensor.handle_sym_dispatch
 
 <div style="margin-left: 2em">
@@ -1235,6 +1508,7 @@
 **原生文档**：[torch.fx.experimental.proxy_tensor.handle_sym_dispatch](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.proxy_tensor.handle_sym_dispatch.html)
 
 **产品支持情况**：
+<!-- end id358 -->
 
 <!-- npu="910b" id211 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1243,8 +1517,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id212 -->
 
+<!-- npu="910b,A3" id359 -->
 </div>
+<!-- end id359 -->
 
+<!-- npu="910b,A3" id360 -->
 ### torch.fx.experimental.proxy_tensor.make_fx
 
 <div style="margin-left: 2em">
@@ -1252,6 +1529,7 @@
 **原生文档**：[torch.fx.experimental.proxy_tensor.make_fx](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.proxy_tensor.make_fx.html)
 
 **产品支持情况**：
+<!-- end id360 -->
 
 <!-- npu="910b" id214 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1260,8 +1538,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id215 -->
 
+<!-- npu="910b,A3" id361 -->
 </div>
+<!-- end id361 -->
 
+<!-- npu="910b,A3" id362 -->
 ### torch.fx.experimental.proxy_tensor.maybe_disable_thunkify
 
 <div style="margin-left: 2em">
@@ -1269,6 +1550,7 @@
 **原生文档**：[torch.fx.experimental.proxy_tensor.maybe_disable_thunkify](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.proxy_tensor.maybe_disable_thunkify.html)
 
 **产品支持情况**：
+<!-- end id362 -->
 
 <!-- npu="910b" id217 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1277,8 +1559,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id218 -->
 
+<!-- npu="910b,A3" id363 -->
 </div>
+<!-- end id363 -->
 
+<!-- npu="910b,A3" id364 -->
 ### torch.fx.experimental.proxy_tensor.maybe_enable_thunkify
 
 <div style="margin-left: 2em">
@@ -1286,6 +1571,7 @@
 **原生文档**：[torch.fx.experimental.proxy_tensor.maybe_enable_thunkify](https://pytorch.org/docs/2.13/generated/torch.fx.experimental.proxy_tensor.maybe_enable_thunkify.html)
 
 **产品支持情况**：
+<!-- end id364 -->
 
 <!-- npu="910b" id220 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1294,4 +1580,6 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id221 -->
 
+<!-- npu="910b,A3" id365 -->
 </div>
+<!-- end id365 -->

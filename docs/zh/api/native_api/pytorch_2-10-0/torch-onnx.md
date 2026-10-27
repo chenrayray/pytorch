@@ -26,13 +26,17 @@
 
 ## torch.onnx APIs
 
+<!-- npu="910b,A3" id43 -->
 ### <code><i>class</i></code> torch.onnx.ONNXProgram
+<!-- end id43 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id44 -->
 **原生文档**：[torch.onnx.ONNXProgram](https://docs.pytorch.org/docs/2.10/onnx_export.html#torch.onnx.ONNXProgram)
 
 **产品支持情况**：
+<!-- end id44 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持

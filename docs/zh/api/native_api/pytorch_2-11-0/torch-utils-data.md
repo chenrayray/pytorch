@@ -42,6 +42,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id61 -->
 ### <code><i>class</i></code> torch.utils.data.StackDataset
 
 <div style="margin-left: 2em">
@@ -49,6 +50,7 @@
 **原生文档**：[torch.utils.data.StackDataset](https://pytorch.org/docs/2.11/data.html#torch.utils.data.StackDataset)
 
 **产品支持情况**：
+<!-- end id61 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -57,7 +59,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
+<!-- npu="910b,A3" id62 -->
 </div>
+<!-- end id62 -->
 
 ### <code><i>class</i></code> torch.utils.data.ConcatDataset
 

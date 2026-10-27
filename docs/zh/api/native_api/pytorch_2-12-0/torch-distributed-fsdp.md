@@ -56,6 +56,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id108 -->
 > <font size="3">check_is_root()</font>
 
 <div style="margin-left: 2em">
@@ -63,6 +64,7 @@
 **原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.check_is_root](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.check_is_root)
 
 **产品支持情况**：
+<!-- end id108 -->
 
 <!-- npu="910b" id7 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -71,7 +73,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
+<!-- npu="910b,A3" id109 -->
 </div>
+<!-- end id109 -->
 
 > <font size="3">clip_grad_norm_()</font>
 
@@ -121,6 +125,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id110 -->
 > <font size="3">fsdp_modules()</font>
 
 <div style="margin-left: 2em">
@@ -128,6 +133,7 @@
 **原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.fsdp_modules](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.fsdp_modules)
 
 **产品支持情况**：
+<!-- end id110 -->
 
 <!-- npu="910b" id19 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -136,8 +142,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
 
+<!-- npu="910b,A3" id111 -->
 </div>
+<!-- end id111 -->
 
+<!-- npu="910b,A3" id112 -->
 > <font size="3">full_optim_state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -145,6 +154,7 @@
 **原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.full_optim_state_dict](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.full_optim_state_dict)
 
 **产品支持情况**：
+<!-- end id112 -->
 
 <!-- npu="910b" id22 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -153,7 +163,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
+<!-- npu="910b,A3" id113 -->
 </div>
+<!-- end id113 -->
 
 > <font size="3">get_state_dict_type()</font>
 
@@ -239,6 +251,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id114 -->
 > <font size="3">optim_state_dict_to_load()</font>
 
 <div style="margin-left: 2em">
@@ -246,6 +259,7 @@
 **原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.optim_state_dict_to_load](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.optim_state_dict_to_load)
 
 **产品支持情况**：
+<!-- end id114 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -254,7 +268,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
+<!-- npu="910b,A3" id115 -->
 </div>
+<!-- end id115 -->
 
 > <font size="3">register_comm_hook()</font>
 
@@ -316,6 +332,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id116 -->
 > <font size="3">state_dict_type()</font>
 
 <div style="margin-left: 2em">
@@ -323,6 +340,7 @@
 **原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.state_dict_type](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.state_dict_type)
 
 **产品支持情况**：
+<!-- end id116 -->
 
 <!-- npu="910b" id64 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -331,7 +349,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id65 -->
 
+<!-- npu="910b,A3" id117 -->
 </div>
+<!-- end id117 -->
 
 > <font size="3">summon_full_params()</font>
 
@@ -423,6 +443,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id118 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.StateDictConfig
 
 <div style="margin-left: 2em">
@@ -430,6 +451,7 @@
 **原生文档**：[torch.distributed.fsdp.StateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.StateDictConfig)
 
 **产品支持情况**：
+<!-- end id118 -->
 
 <!-- npu="910b" id82 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -438,8 +460,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id83 -->
 
+<!-- npu="910b,A3" id119 -->
 </div>
+<!-- end id119 -->
 
+<!-- npu="910b,A3" id120 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.FullStateDictConfig
 
 <div style="margin-left: 2em">
@@ -447,6 +472,7 @@
 **原生文档**：[torch.distributed.fsdp.FullStateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.FullStateDictConfig)
 
 **产品支持情况**：
+<!-- end id120 -->
 
 <!-- npu="910b" id85 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -455,8 +481,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id86 -->
 
+<!-- npu="910b,A3" id121 -->
 </div>
+<!-- end id121 -->
 
+<!-- npu="910b,A3" id122 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.ShardedStateDictConfig
 
 <div style="margin-left: 2em">
@@ -464,6 +493,7 @@
 **原生文档**：[torch.distributed.fsdp.ShardedStateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.ShardedStateDictConfig)
 
 **产品支持情况**：
+<!-- end id122 -->
 
 <!-- npu="910b" id88 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -472,8 +502,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
 
+<!-- npu="910b,A3" id123 -->
 </div>
+<!-- end id123 -->
 
+<!-- npu="910b,A3" id124 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.LocalStateDictConfig
 
 <div style="margin-left: 2em">
@@ -481,6 +514,7 @@
 **原生文档**：[torch.distributed.fsdp.LocalStateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.LocalStateDictConfig)
 
 **产品支持情况**：
+<!-- end id124 -->
 
 <!-- npu="910b" id91 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -489,8 +523,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id92 -->
 
+<!-- npu="910b,A3" id125 -->
 </div>
+<!-- end id125 -->
 
+<!-- npu="910b,A3" id126 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.OptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -498,6 +535,7 @@
 **原生文档**：[torch.distributed.fsdp.OptimStateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.OptimStateDictConfig)
 
 **产品支持情况**：
+<!-- end id126 -->
 
 <!-- npu="910b" id94 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -506,8 +544,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id95 -->
 
+<!-- npu="910b,A3" id127 -->
 </div>
+<!-- end id127 -->
 
+<!-- npu="910b,A3" id128 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.FullOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -515,6 +556,7 @@
 **原生文档**：[torch.distributed.fsdp.FullOptimStateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.FullOptimStateDictConfig)
 
 **产品支持情况**：
+<!-- end id128 -->
 
 <!-- npu="910b" id97 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -523,8 +565,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id98 -->
 
+<!-- npu="910b,A3" id129 -->
 </div>
+<!-- end id129 -->
 
+<!-- npu="910b,A3" id130 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.ShardedOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -532,6 +577,7 @@
 **原生文档**：[torch.distributed.fsdp.ShardedOptimStateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.ShardedOptimStateDictConfig)
 
 **产品支持情况**：
+<!-- end id130 -->
 
 <!-- npu="910b" id100 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -540,8 +586,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id101 -->
 
+<!-- npu="910b,A3" id131 -->
 </div>
+<!-- end id131 -->
 
+<!-- npu="910b,A3" id132 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.LocalOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -549,6 +598,7 @@
 **原生文档**：[torch.distributed.fsdp.LocalOptimStateDictConfig](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.LocalOptimStateDictConfig)
 
 **产品支持情况**：
+<!-- end id132 -->
 
 <!-- npu="910b" id103 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -557,8 +607,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id104 -->
 
+<!-- npu="910b,A3" id133 -->
 </div>
+<!-- end id133 -->
 
+<!-- npu="910b,A3" id134 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.StateDictSettings
 
 <div style="margin-left: 2em">
@@ -566,6 +619,7 @@
 **原生文档**：[torch.distributed.fsdp.StateDictSettings](https://pytorch.org/docs/2.12/fsdp.html#torch.distributed.fsdp.StateDictSettings)
 
 **产品支持情况**：
+<!-- end id134 -->
 
 <!-- npu="910b" id106 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -574,4 +628,6 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id107 -->
 
+<!-- npu="910b,A3" id135 -->
 </div>
+<!-- end id135 -->

@@ -229,6 +229,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1157 -->
 ### torch.set_default_tensor_type
 
 <div style="margin-left: 2em">
@@ -236,6 +237,7 @@
 **原生文档**：[torch.set_default_tensor_type](https://pytorch.org/docs/2.7/generated/torch.set_default_tensor_type.html)
 
 **产品支持情况**：
+<!-- end id1157 -->
 
 <!-- npu="910b" id28 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -244,9 +246,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
 
+<!-- npu="910b,A3" id1158 -->
 **限制与说明**： 不支持传入`torch.npu.DtypeTensor`类型
 
 </div>
+<!-- end id1158 -->
 
 ### torch.numel
 
@@ -308,6 +312,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1159 -->
 ### torch.tensor
 
 <div style="margin-left: 2em">
@@ -315,6 +320,7 @@
 **原生文档**：[torch.tensor](https://pytorch.org/docs/2.7/generated/torch.tensor.html)
 
 **产品支持情况**：
+<!-- end id1159 -->
 
 <!-- npu="910b" id40 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -323,7 +329,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id41 -->
 
+<!-- npu="910b,A3" id1160 -->
 </div>
+<!-- end id1160 -->
 
 ### torch.sparse_coo_tensor
 
@@ -2767,6 +2775,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1161 -->
 ### torch.set_num_threads
 
 <div style="margin-left: 2em">
@@ -2774,6 +2783,7 @@
 **原生文档**：[torch.set_num_threads](https://pytorch.org/docs/2.7/generated/torch.set_num_threads.html)
 
 **产品支持情况**：
+<!-- end id1161 -->
 
 <!-- npu="910b" id370 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2782,7 +2792,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id371 -->
 
+<!-- npu="910b,A3" id1162 -->
 </div>
+<!-- end id1162 -->
 
 ### torch.get_num_interop_threads
 
@@ -2804,6 +2816,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1163 -->
 ### torch.set_num_interop_threads
 
 <div style="margin-left: 2em">
@@ -2811,6 +2824,7 @@
 **原生文档**：[torch.set_num_interop_threads](https://pytorch.org/docs/2.7/generated/torch.set_num_interop_threads.html)
 
 **产品支持情况**：
+<!-- end id1163 -->
 
 <!-- npu="910b" id376 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2819,7 +2833,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id377 -->
 
+<!-- npu="910b,A3" id1164 -->
 </div>
+<!-- end id1164 -->
 
 ## Locally disabling gradient computation
 
@@ -2863,13 +2879,17 @@
 
 </div>
 
+<!-- npu="910b,A3" id1165 -->
 ### torch.autograd.grad_mode.set_grad_enabled
+<!-- end id1165 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id1166 -->
 **原生文档**：[torch.autograd.grad_mode.set_grad_enabled](https://pytorch.org/docs/2.7/generated/torch.autograd.grad_mode.set_grad_enabled.html)
 
 **产品支持情况**：
+<!-- end id1166 -->
 
 <!-- npu="910b" id385 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2878,6 +2898,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id386 -->
 
+<!-- npu="910b,A3" id1167 -->
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -2885,6 +2906,7 @@
 **原生文档**：[torch.autograd.grad_mode.set_grad_enabled.clone](https://pytorch.org/docs/2.7/generated/torch.autograd.grad_mode.set_grad_enabled.html#torch.autograd.grad_mode.set_grad_enabled.clone)
 
 **产品支持情况**：
+<!-- end id1167 -->
 
 <!-- npu="910b" id388 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2893,7 +2915,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id389 -->
 
+<!-- npu="910b,A3" id1168 -->
 </div>
+<!-- end id1168 -->
 
 </div>
 
@@ -2917,13 +2941,17 @@
 
 </div>
 
+<!-- npu="910b,A3" id1169 -->
 ### torch.autograd.grad_mode.inference_mode
+<!-- end id1169 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id1170 -->
 **原生文档**：[torch.autograd.grad_mode.inference_mode](https://pytorch.org/docs/2.7/generated/torch.autograd.grad_mode.inference_mode.html)
 
 **产品支持情况**：
+<!-- end id1170 -->
 
 <!-- npu="910b" id394 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2932,6 +2960,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id395 -->
 
+<!-- npu="910b,A3" id1171 -->
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -2939,6 +2968,7 @@
 **原生文档**：[torch.autograd.grad_mode.inference_mode.clone](https://pytorch.org/docs/2.7/generated/torch.autograd.grad_mode.inference_mode.html#torch.autograd.grad_mode.inference_mode.clone)
 
 **产品支持情况**：
+<!-- end id1171 -->
 
 <!-- npu="910b" id397 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2947,7 +2977,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id398 -->
 
+<!-- npu="910b,A3" id1172 -->
 </div>
+<!-- end id1172 -->
 
 </div>
 
@@ -7855,6 +7887,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1173 -->
 ### torch.set_float32_matmul_precision
 
 <div style="margin-left: 2em">
@@ -7862,6 +7895,7 @@
 **原生文档**：[torch.set_float32_matmul_precision](https://pytorch.org/docs/2.7/generated/torch.set_float32_matmul_precision.html)
 
 **产品支持情况**：
+<!-- end id1173 -->
 
 <!-- npu="910b" id1054 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7870,10 +7904,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1055 -->
 
+<!-- npu="910b,A3" id1174 -->
 **限制与说明**： 此API在NPU上可调用，但实际功能无效。
 
 </div>
+<!-- end id1174 -->
 
+<!-- npu="910b,A3" id1175 -->
 ### torch.get_float32_matmul_precision
 
 <div style="margin-left: 2em">
@@ -7881,6 +7918,7 @@
 **原生文档**：[torch.get_float32_matmul_precision](https://pytorch.org/docs/2.7/generated/torch.get_float32_matmul_precision.html)
 
 **产品支持情况**：
+<!-- end id1175 -->
 
 <!-- npu="910b" id1057 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7889,7 +7927,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1058 -->
 
+<!-- npu="910b,A3" id1176 -->
 </div>
+<!-- end id1176 -->
 
 ### torch.set_warn_always
 
@@ -8119,6 +8159,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1177 -->
 ### torch.sym_ite
 
 <div style="margin-left: 2em">
@@ -8126,6 +8167,7 @@
 **原生文档**：[torch.sym_ite](https://pytorch.org/docs/2.7/generated/torch.sym_ite.html)
 
 **产品支持情况**：
+<!-- end id1177 -->
 
 <!-- npu="910b" id1090 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8134,7 +8176,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1091 -->
 
+<!-- npu="910b,A3" id1178 -->
 </div>
+<!-- end id1178 -->
 
 ### torch.sym_max
 

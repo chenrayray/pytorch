@@ -2436,6 +2436,7 @@
 
 ## Low-Precision functions
 
+<!-- npu="910b,A3" id327 -->
 ### torch.nn.functional.scaled_mm
 
 <div style="margin-left: 2em">
@@ -2443,6 +2444,7 @@
 **原生文档**：[torch.nn.functional.scaled_mm](https://docs.pytorch.org/docs/2.14/generated/torch.nn.functional.scaled_mm.html)
 
 **产品支持情况**：
+<!-- end id327 -->
 
 <!-- npu="910b" id305 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2451,10 +2453,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id306 -->
 
+<!-- npu="910b,A3" id328 -->
 **限制与说明**： `input`仅支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（`scale_a`和`scale_b`详见约束说明）
 
 </div>
+<!-- end id328 -->
 
+<!-- npu="910b,A3" id329 -->
 ### torch.nn.functional.scaled_grouped_mm
 
 <div style="margin-left: 2em">
@@ -2462,6 +2467,7 @@
 **原生文档**：[torch.nn.functional.scaled_grouped_mm](https://docs.pytorch.org/docs/2.14/generated/torch.nn.functional.scaled_grouped_mm.html)
 
 **产品支持情况**：
+<!-- end id329 -->
 
 <!-- npu="910b" id308 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2470,6 +2476,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id309 -->
 
+<!-- npu="910b,A3" id330 -->
 **限制与说明**： `input`仅支持fp8模式下ScalingType为rowwise，mxfp8模式的排布，mxfp8遵循[aclnnGroupedMatmulV5](https://gitcode.com/cann/ops-transformer/blob/master/gmm/grouped_matmul/docs/aclnnGroupedMatmulV5.md)要求（`scale_a`和`scale_b`详见约束说明）
 
 </div>
+<!-- end id330 -->

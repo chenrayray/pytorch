@@ -275,6 +275,7 @@
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id244 -->
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">
@@ -282,6 +283,7 @@
 **原生文档**：[torch.autograd.graph.Node.name](https://pytorch.org/docs/2.11/generated/torch.autograd.graph.Node.name.html)
 
 **产品支持情况**：
+<!-- end id244 -->
 
 <!-- npu="910b" id28 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -290,8 +292,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
 
+<!-- npu="910b,A3" id245 -->
 </div>
+<!-- end id245 -->
 
+<!-- npu="910b,A3" id246 -->
 > <font size="3">metadata()</font>
 
 <div style="margin-left: 2em">
@@ -299,6 +304,7 @@
 **原生文档**：[torch.autograd.graph.Node.metadata](https://pytorch.org/docs/2.11/generated/torch.autograd.graph.Node.metadata.html)
 
 **产品支持情况**：
+<!-- end id246 -->
 
 <!-- npu="910b" id31 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -307,8 +313,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
 
+<!-- npu="910b,A3" id247 -->
 </div>
+<!-- end id247 -->
 
+<!-- npu="910b,A3" id248 -->
 > <font size="3">next_functions()</font>
 
 <div style="margin-left: 2em">
@@ -316,6 +325,7 @@
 **原生文档**：[torch.autograd.graph.Node.next_functions](https://pytorch.org/docs/2.11/generated/torch.autograd.graph.Node.next_functions.html)
 
 **产品支持情况**：
+<!-- end id248 -->
 
 <!-- npu="910b" id34 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -324,7 +334,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
 
+<!-- npu="910b,A3" id249 -->
 </div>
+<!-- end id249 -->
 
 > <font size="3">register_hook()</font>
 
@@ -514,6 +526,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id250 -->
 ### torch.autograd.functional.jvp
 
 <div style="margin-left: 2em">
@@ -521,6 +534,7 @@
 **原生文档**：[torch.autograd.functional.jvp](https://pytorch.org/docs/2.11/generated/torch.autograd.functional.jvp.html)
 
 **产品支持情况**：
+<!-- end id250 -->
 
 <!-- npu="910b" id64 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -529,10 +543,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id65 -->
 
+<!-- npu="910b,A3" id251 -->
 **限制与说明**： `inputs`仅支持fp32
 
 </div>
+<!-- end id251 -->
 
+<!-- npu="910b,A3" id252 -->
 ### torch.autograd.functional.vhp
 
 <div style="margin-left: 2em">
@@ -540,6 +557,7 @@
 **原生文档**：[torch.autograd.functional.vhp](https://pytorch.org/docs/2.11/generated/torch.autograd.functional.vhp.html)
 
 **产品支持情况**：
+<!-- end id252 -->
 
 <!-- npu="910b" id67 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -548,9 +566,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id68 -->
 
+<!-- npu="910b,A3" id253 -->
 **限制与说明**： `inputs`仅支持fp32
 
 </div>
+<!-- end id253 -->
 
 ### torch.autograd.functional.hvp
 
@@ -634,6 +654,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id254 -->
 > <font size="3">jvp()</font>
 
 <div style="margin-left: 2em">
@@ -641,6 +662,7 @@
 **原生文档**：[torch.autograd.Function.jvp](https://pytorch.org/docs/2.11/generated/torch.autograd.Function.jvp.html)
 
 **产品支持情况**：
+<!-- end id254 -->
 
 <!-- npu="910b" id82 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -649,7 +671,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id83 -->
 
+<!-- npu="910b,A3" id255 -->
 </div>
+<!-- end id255 -->
 
 > <font size="3">vmap()</font>
 
@@ -803,6 +827,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id256 -->
 ### torch.autograd.gradcheck.gradgradcheck
 
 <div style="margin-left: 2em">
@@ -810,6 +835,7 @@
 **原生文档**：[torch.autograd.gradcheck.gradgradcheck](https://pytorch.org/docs/2.11/generated/torch.autograd.gradcheck.gradgradcheck.html)
 
 **产品支持情况**：
+<!-- end id256 -->
 
 <!-- npu="910b" id103 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -818,7 +844,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id104 -->
 
+<!-- npu="910b,A3" id257 -->
 </div>
+<!-- end id257 -->
 
 ### <code><i>class</i></code> torch.autograd.function.NestedIOFunction
 
@@ -1435,6 +1463,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
+<!-- npu="910b,A3" id258 -->
 ### torch.autograd.grad_mode.set_multithreading_enabled
 
 <div style="margin-left: 2em">
@@ -1442,6 +1471,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **原生文档**：[torch.autograd.grad_mode.set_multithreading_enabled](https://pytorch.org/docs/2.11/generated/torch.autograd.grad_mode.set_multithreading_enabled.html)
 
 **产品支持情况**：
+<!-- end id258 -->
 
 <!-- npu="910b" id163 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1450,7 +1480,9 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id164 -->
 
+<!-- npu="910b,A3" id259 -->
 </div>
+<!-- end id259 -->
 
 ## Autograd graph
 
@@ -1458,6 +1490,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id260 -->
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">
@@ -1465,6 +1498,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **原生文档**：[Node.name](https://pytorch.org/docs/2.11/generated/torch.autograd.graph.Node.name.html)
 
 **产品支持情况**：
+<!-- end id260 -->
 
 <!-- npu="910b" id166 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1473,8 +1507,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id167 -->
 
+<!-- npu="910b,A3" id261 -->
 </div>
+<!-- end id261 -->
 
+<!-- npu="910b,A3" id262 -->
 > <font size="3">metadata()</font>
 
 <div style="margin-left: 2em">
@@ -1482,6 +1519,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **原生文档**：[Node.metadata](https://pytorch.org/docs/2.11/generated/torch.autograd.graph.Node.metadata.html)
 
 **产品支持情况**：
+<!-- end id262 -->
 
 <!-- npu="910b" id169 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1490,8 +1528,11 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id170 -->
 
+<!-- npu="910b,A3" id263 -->
 </div>
+<!-- end id263 -->
 
+<!-- npu="910b,A3" id264 -->
 > <font size="3">next_functions()</font>
 
 <div style="margin-left: 2em">
@@ -1499,6 +1540,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 **原生文档**：[Node.next_functions](https://pytorch.org/docs/2.11/generated/torch.autograd.graph.Node.next_functions.html)
 
 **产品支持情况**：
+<!-- end id264 -->
 
 <!-- npu="910b" id172 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1507,7 +1549,9 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id173 -->
 
+<!-- npu="910b,A3" id265 -->
 </div>
+<!-- end id265 -->
 
 > <font size="3">register_hook()</font>
 

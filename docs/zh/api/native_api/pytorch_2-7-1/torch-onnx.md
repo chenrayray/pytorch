@@ -26,6 +26,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id121 -->
 ### torch.onnx.is_onnxrt_backend_supported
 
 <div style="margin-left: 2em">
@@ -33,6 +34,7 @@
 **原生文档**：[torch.onnx.is_onnxrt_backend_supported](https://pytorch.org/docs/2.7/onnx_dynamo_onnxruntime_backend.html#torch.onnx.is_onnxrt_backend_supported)
 
 **产品支持情况**：
+<!-- end id121 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -41,7 +43,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
+<!-- npu="910b,A3" id122 -->
 </div>
+<!-- end id122 -->
 
 ### torch.onnx.verification.check_export_model_diff
 
@@ -207,13 +211,17 @@
 
 </div>
 
+<!-- npu="910b,A3" id123 -->
 ### <code><i>class</i></code> torch.onnx.ONNXProgram
+<!-- end id123 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id124 -->
 **原生文档**：[torch.onnx.ONNXProgram](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram)
 
 **产品支持情况**：
+<!-- end id124 -->
 
 <!-- npu="910b" id22 -->
 - <term>Atlas A2训练系列产品</term>：支持
