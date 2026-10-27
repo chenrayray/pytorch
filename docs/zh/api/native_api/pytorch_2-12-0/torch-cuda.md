@@ -344,6 +344,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id245 -->
 ### torch.cuda.is_initialized
 
 <div style="margin-left: 2em">
@@ -353,6 +354,7 @@
 **NPU 形式名称**：torch_npu.npu.is_initialized
 
 **产品支持情况**：
+<!-- end id245 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -361,7 +363,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
+<!-- npu="910b,A3" id246 -->
 </div>
+<!-- end id246 -->
 
 ### torch.cuda.memory_usage
 
@@ -609,6 +613,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id247 -->
 ### torch.cuda._sanitizer.enable_cuda_sanitizer
 
 <div style="margin-left: 2em">
@@ -618,6 +623,7 @@
 **NPU 形式名称**：torch_npu.npu._sanitizer.enable_npu_sanitizer
 
 **产品支持情况**：
+<!-- end id247 -->
 
 <!-- npu="910b" id70 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -626,7 +632,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id71 -->
 
+<!-- npu="910b,A3" id248 -->
 </div>
+<!-- end id248 -->
 
 ## Random Number Generator
 
@@ -846,6 +854,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id105 -->
 
+<!-- npu="910b,A3" id249 -->
 > <font size="3">wait_stream()</font>
 
 <div style="margin-left: 2em">
@@ -853,6 +862,7 @@
 **原生文档**：[torch.cuda.Stream.wait_stream](https://pytorch.org/docs/2.12/generated/torch.cuda.Stream_class.html#torch.cuda.Stream.wait_stream)
 
 **产品支持情况**：
+<!-- end id249 -->
 
 <!-- npu="910b" id106 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -861,7 +871,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id107 -->
 
+<!-- npu="910b,A3" id250 -->
 </div>
+<!-- end id250 -->
 
 </div>
 
@@ -1464,6 +1476,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id251 -->
 ### torch.cuda.set_per_process_memory_fraction
 
 <div style="margin-left: 2em">
@@ -1473,6 +1486,7 @@
 **NPU 形式名称**：torch_npu.npu.set_per_process_memory_fraction
 
 **产品支持情况**：
+<!-- end id251 -->
 
 <!-- npu="910b" id190 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1481,7 +1495,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id191 -->
 
+<!-- npu="910b,A3" id252 -->
 </div>
+<!-- end id252 -->
 
 ### torch.cuda.memory_cached
 
@@ -1637,6 +1653,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id253 -->
 ### <code><i>class</i></code> torch.cuda.CUDAPluggableAllocator
 
 <div style="margin-left: 2em">
@@ -1646,6 +1663,7 @@
 **NPU 形式名称**：torch_npu.npu.NPUPluggableAllocator
 
 **产品支持情况**：
+<!-- end id253 -->
 
 <!-- npu="910b" id214 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1654,10 +1672,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id215 -->
 
+<!-- npu="910b,A3" id254 -->
 **限制与说明**：该接口涉及高危操作，使用请参考《自定义API》中的“[torch_npu.npu.NPUPluggableAllocator](https://gitcode.com/Ascend/op-plugin/blob/26.2.0/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-NPUPluggableAllocator.md)”章节。
 
 </div>
+<!-- end id254 -->
 
+<!-- npu="910b,A3" id255 -->
 ### torch.cuda.change_current_allocator
 
 <div style="margin-left: 2em">
@@ -1667,6 +1688,7 @@
 **NPU 形式名称**：torch_npu.npu.change_current_allocator
 
 **产品支持情况**：
+<!-- end id255 -->
 
 <!-- npu="910b" id217 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1675,9 +1697,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id218 -->
 
+<!-- npu="910b,A3" id256 -->
 **限制与说明**：该接口涉及高危操作，使用请参考《自定义API》中的“[torch_npu.npu.change_current_allocator](https://gitcode.com/Ascend/op-plugin/blob/26.2.0/docs/zh/custom_APIs/torch_npu-npu/torch-npu-npu-change_current_allocator.md)”章节。
 
 </div>
+<!-- end id256 -->
 
 ### <code><i>class</i></code> torch.cuda.memory.MemPool
 
@@ -1713,6 +1737,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id257 -->
 ### torch.cuda.reset_accumulated_host_memory_stats
 
 <div style="margin-left: 2em">
@@ -1722,6 +1747,7 @@
 **NPU 形式名称**：torch_npu.npu.reset_accumulated_host_memory_stats
 
 **产品支持情况**：
+<!-- end id257 -->
 
 <!-- npu="910b" id223 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1730,7 +1756,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id224 -->
 
+<!-- npu="910b,A3" id258 -->
 </div>
+<!-- end id258 -->
 
 ### torch.cuda.reset_peak_host_memory_stats
 
@@ -1754,6 +1782,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id259 -->
 ### torch.cuda.host_memory_stats_as_nested_dict
 
 <div style="margin-left: 2em">
@@ -1763,6 +1792,7 @@
 **NPU 形式名称**：torch_npu.npu.host_memory_stats_as_nested_dict
 
 **产品支持情况**：
+<!-- end id259 -->
 
 <!-- npu="910b" id229 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1771,7 +1801,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id230 -->
 
+<!-- npu="910b,A3" id260 -->
 </div>
+<!-- end id260 -->
 
 ### torch.cuda.host_memory_stats
 

@@ -42,6 +42,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
+<!-- npu="910b,A3" id653 -->
 > <font size="3">add_param_group()</font>
 
 <div style="margin-left: 2em">
@@ -49,6 +50,7 @@
 **原生文档**：[Optimizer.add_param_group](https://pytorch.org/docs/2.11/generated/torch.optim.Optimizer.add_param_group.html)
 
 **产品支持情况**：
+<!-- end id653 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -57,8 +59,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
+<!-- npu="910b,A3" id654 -->
 </div>
+<!-- end id654 -->
 
+<!-- npu="910b,A3" id655 -->
 > <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -66,6 +71,7 @@
 **原生文档**：[Optimizer.load_state_dict](https://pytorch.org/docs/2.11/generated/torch.optim.Optimizer.load_state_dict.html)
 
 **产品支持情况**：
+<!-- end id655 -->
 
 <!-- npu="910b" id7 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -74,8 +80,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
+<!-- npu="910b,A3" id656 -->
 </div>
+<!-- end id656 -->
 
+<!-- npu="910b,A3" id657 -->
 > <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -83,6 +92,7 @@
 **原生文档**：[Optimizer.state_dict](https://pytorch.org/docs/2.11/generated/torch.optim.Optimizer.state_dict.html)
 
 **产品支持情况**：
+<!-- end id657 -->
 
 <!-- npu="910b" id10 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -91,8 +101,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
+<!-- npu="910b,A3" id658 -->
 </div>
+<!-- end id658 -->
 
+<!-- npu="910b,A3" id659 -->
 > <font size="3">step()</font>
 
 <div style="margin-left: 2em">
@@ -100,6 +113,7 @@
 **原生文档**：[Optimizer.step](https://pytorch.org/docs/2.11/generated/torch.optim.Optimizer.step.html)
 
 **产品支持情况**：
+<!-- end id659 -->
 
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -108,8 +122,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
+<!-- npu="910b,A3" id660 -->
 </div>
+<!-- end id660 -->
 
+<!-- npu="910b,A3" id661 -->
 > <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
@@ -117,6 +134,7 @@
 **原生文档**：[Optimizer.zero_grad](https://pytorch.org/docs/2.11/generated/torch.optim.Optimizer.zero_grad.html)
 
 **产品支持情况**：
+<!-- end id661 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -125,7 +143,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
+<!-- npu="910b,A3" id662 -->
 </div>
+<!-- end id662 -->
 
 </div>
 

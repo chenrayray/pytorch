@@ -26,6 +26,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id106 -->
 ### torch.onnx.is_onnxrt_backend_supported
 
 <div style="margin-left: 2em">
@@ -33,6 +34,7 @@
 **原生文档**：[torch.onnx.is_onnxrt_backend_supported](https://pytorch.org/docs/2.7/onnx_dynamo_onnxruntime_backend.html#torch.onnx.is_onnxrt_backend_supported)
 
 **产品支持情况**：
+<!-- end id106 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -41,7 +43,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
+<!-- npu="910b,A3" id107 -->
 </div>
+<!-- end id107 -->
 
 ### torch.onnx.verification.find_mismatch
 
@@ -167,13 +171,17 @@
 
 </div>
 
+<!-- npu="910b,A3" id108 -->
 ### <code><i>class</i></code> torch.onnx.ONNXProgram
+<!-- end id108 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id109 -->
 **原生文档**：[torch.onnx.ONNXProgram](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram)
 
 **产品支持情况**：
+<!-- end id109 -->
 
 <!-- npu="910b" id22 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -182,6 +190,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
+<!-- npu="910b,A3" id110 -->
 > <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
@@ -189,6 +198,7 @@
 **原生文档**：[torch.onnx.ONNXProgram.model_proto](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.model_proto)
 
 **产品支持情况**：
+<!-- end id110 -->
 
 <!-- npu="910b" id25 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -197,8 +207,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
 
+<!-- npu="910b,A3" id111 -->
 </div>
+<!-- end id111 -->
 
+<!-- npu="910b,A3" id112 -->
 > <font size="3">save()</font>
 
 <div style="margin-left: 2em">
@@ -206,6 +219,7 @@
 **原生文档**：[torch.onnx.ONNXProgram.save](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.save)
 
 **产品支持情况**：
+<!-- end id112 -->
 
 <!-- npu="910b" id28 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -214,7 +228,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
 
+<!-- npu="910b,A3" id113 -->
 </div>
+<!-- end id113 -->
 
 > <font size="3">initialize_inference_session()</font>
 

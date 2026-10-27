@@ -82,6 +82,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id12 -->
 ### torch.library.fallthrough_kernel
 
 <div style="margin-left: 2em">
@@ -89,6 +90,7 @@
 **原生文档**：[torch.library.fallthrough_kernel](https://pytorch.org/docs/2.9/library.html#torch.library.fallthrough_kernel)
 
 **产品支持情况**：
+<!-- end id12 -->
 
 <!-- npu="910b" id10 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -97,4 +99,6 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
+<!-- npu="910b,A3" id13 -->
 </div>
+<!-- end id13 -->

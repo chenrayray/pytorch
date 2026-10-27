@@ -172,6 +172,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id45 -->
 > <font size="3">join_device()</font>
 
 <div style="margin-left: 2em">
@@ -179,6 +180,7 @@
 **原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join_device](https://pytorch.org/docs/2.11/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_device)
 
 **产品支持情况**：
+<!-- end id45 -->
 
 <!-- npu="910b" id28 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -187,8 +189,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
 
+<!-- npu="910b,A3" id46 -->
 </div>
+<!-- end id46 -->
 
+<!-- npu="910b,A3" id47 -->
 > <font size="3">join_hook()</font>
 
 <div style="margin-left: 2em">
@@ -196,6 +201,7 @@
 **原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join_hook](https://pytorch.org/docs/2.11/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_hook)
 
 **产品支持情况**：
+<!-- end id47 -->
 
 <!-- npu="910b" id31 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -204,8 +210,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
 
+<!-- npu="910b,A3" id48 -->
 </div>
+<!-- end id48 -->
 
+<!-- npu="910b,A3" id49 -->
 > <font size="3">join_process_group()</font>
 
 <div style="margin-left: 2em">
@@ -213,6 +222,7 @@
 **原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.join_process_group](https://pytorch.org/docs/2.11/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.join_process_group)
 
 **产品支持情况**：
+<!-- end id49 -->
 
 <!-- npu="910b" id34 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -221,8 +231,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
 
+<!-- npu="910b,A3" id50 -->
 </div>
+<!-- end id50 -->
 
+<!-- npu="910b,A3" id51 -->
 > <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -230,6 +243,7 @@
 **原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.load_state_dict](https://pytorch.org/docs/2.11/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.load_state_dict)
 
 **产品支持情况**：
+<!-- end id51 -->
 
 <!-- npu="910b" id37 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -238,7 +252,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id38 -->
 
+<!-- npu="910b,A3" id52 -->
 </div>
+<!-- end id52 -->
 
 > <font size="3">state_dict()</font>
 
@@ -260,6 +276,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id53 -->
 > <font size="3">step()</font>
 
 <div style="margin-left: 2em">
@@ -267,6 +284,7 @@
 **原生文档**：[torch.distributed.optim.ZeroRedundancyOptimizer.step](https://pytorch.org/docs/2.11/distributed.optim.html#torch.distributed.optim.ZeroRedundancyOptimizer.step)
 
 **产品支持情况**：
+<!-- end id53 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -275,6 +293,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
+<!-- npu="910b,A3" id54 -->
 </div>
+<!-- end id54 -->
 
 </div>

@@ -4172,6 +4172,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1026 -->
 ### <code><i>class</i></code> torch.nn.LSTMCell
 
 <div style="margin-left: 2em">
@@ -4179,6 +4180,7 @@
 **原生文档**：[torch.nn.LSTMCell](https://pytorch.org/docs/2.10/generated/torch.nn.LSTMCell.html)
 
 **产品支持情况**：
+<!-- end id1026 -->
 
 <!-- npu="910b" id570 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4187,9 +4189,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id571 -->
 
+<!-- npu="910b,A3" id1027 -->
 **限制与说明**： 接口暂不支持`jit_compile=False`，如需在该模式下使用，请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../appendixes/example_of_adding_a_binary_blocklist.md)
 
 </div>
+<!-- end id1027 -->
 
 ### <code><i>class</i></code> torch.nn.GRUCell
 
@@ -6709,6 +6713,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1028 -->
 ### torch.nn.utils.parametrizations.orthogonal
 
 <div style="margin-left: 2em">
@@ -6716,6 +6721,7 @@
 **原生文档**：[torch.nn.utils.parametrizations.orthogonal](https://pytorch.org/docs/2.10/generated/torch.nn.utils.parametrizations.orthogonal.html)
 
 **产品支持情况**：
+<!-- end id1028 -->
 
 <!-- npu="910b" id921 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -6724,7 +6730,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id922 -->
 
+<!-- npu="910b,A3" id1029 -->
 </div>
+<!-- end id1029 -->
 
 ### torch.nn.utils.parametrizations.spectral_norm
 

@@ -115,13 +115,17 @@
 
 </div>
 
+<!-- npu="910b,A3" id37 -->
 ### <code><i>class</i></code> torch.onnx.ONNXProgram
+<!-- end id37 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id38 -->
 **原生文档**：[torch.onnx.ONNXProgram](https://pytorch.org/docs/2.14/onnx_export.html#torch.onnx.ONNXProgram)
 
 **产品支持情况**：
+<!-- end id38 -->
 
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -150,6 +154,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id39 -->
 > <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
@@ -157,6 +162,7 @@
 **原生文档**：[torch.onnx.ONNXProgram.model_proto](https://pytorch.org/docs/2.14/onnx.html#torch-onnx-apis)
 
 **产品支持情况**：
+<!-- end id39 -->
 
 <!-- npu="910b" id22 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -165,8 +171,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
+<!-- npu="910b,A3" id40 -->
 </div>
+<!-- end id40 -->
 
+<!-- npu="910b,A3" id41 -->
 > <font size="3">save()</font>
 
 <div style="margin-left: 2em">
@@ -174,6 +183,7 @@
 **原生文档**：[torch.onnx.ONNXProgram.save](https://pytorch.org/docs/2.14/onnx.html#torch-onnx-apis)
 
 **产品支持情况**：
+<!-- end id41 -->
 
 <!-- npu="910b" id25 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -182,7 +192,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
 
+<!-- npu="910b,A3" id42 -->
 </div>
+<!-- end id42 -->
 
 > <font size="3">initialize_inference_session()</font>
 

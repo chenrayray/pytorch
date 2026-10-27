@@ -456,6 +456,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id276 -->
 > <font size="3">find_nodes()</font>
 
 <div style="margin-left: 2em">
@@ -463,6 +464,7 @@
 **原生文档**：[torch.fx.Graph.find_nodes](https://pytorch.org/docs/2.12/fx.html#torch.fx.Graph.find_nodes)
 
 **产品支持情况**：
+<!-- end id276 -->
 
 <!-- npu="910b" id64 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -471,7 +473,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id65 -->
 
+<!-- npu="910b,A3" id277 -->
 </div>
+<!-- end id277 -->
 
 > <font size="3">inserting_after()</font>
 
@@ -621,6 +625,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id278 -->
 > <font size="3">output_node()</font>
 
 <div style="margin-left: 2em">
@@ -628,6 +633,7 @@
 **原生文档**：[torch.fx.Graph.output_node](https://pytorch.org/docs/2.12/fx.html#torch.fx.Graph.output_node)
 
 **产品支持情况**：
+<!-- end id278 -->
 
 <!-- npu="910b" id88 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -636,7 +642,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
 
+<!-- npu="910b,A3" id279 -->
 </div>
+<!-- end id279 -->
 
 > <font size="3">placeholder()</font>
 
@@ -1412,6 +1420,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id280 -->
 > <font size="3">insert_arg()</font>
 
 <div style="margin-left: 2em">
@@ -1419,6 +1428,7 @@
 **原生文档**：[torch.fx.Node.insert_arg](https://pytorch.org/docs/2.12/fx.html#torch.fx.Node.insert_arg)
 
 **产品支持情况**：
+<!-- end id280 -->
 
 <!-- npu="910b" id202 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1427,7 +1437,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id203 -->
 
+<!-- npu="910b,A3" id281 -->
 </div>
+<!-- end id281 -->
 
 </div>
 
@@ -1881,6 +1893,7 @@
 
 ## torch.fx.node
 
+<!-- npu="910b,A3" id282 -->
 ### torch.fx.node.map_arg
 
 <div style="margin-left: 2em">
@@ -1888,6 +1901,7 @@
 **原生文档**：[torch.fx.node.map_arg](https://pytorch.org/docs/2.12/fx.html#torch.fx.node.map_arg)
 
 **产品支持情况**：
+<!-- end id282 -->
 
 <!-- npu="910b" id268 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1896,8 +1910,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id269 -->
 
+<!-- npu="910b,A3" id283 -->
 </div>
+<!-- end id283 -->
 
+<!-- npu="910b,A3" id284 -->
 ### torch.fx.node.map_aggregate
 
 <div style="margin-left: 2em">
@@ -1905,6 +1922,7 @@
 **原生文档**：[torch.fx.node.map_aggregate](https://pytorch.org/docs/2.12/fx.html#torch.fx.node.map_aggregate)
 
 **产品支持情况**：
+<!-- end id284 -->
 
 <!-- npu="910b" id271 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1913,10 +1931,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id272 -->
 
+<!-- npu="910b,A3" id285 -->
 </div>
+<!-- end id285 -->
 
 ## torch.fx.passes.regional_inductor
 
+<!-- npu="910b,A3" id286 -->
 ### torch.fx.passes.regional_inductor.regional_inductor
 
 <div style="margin-left: 2em">
@@ -1924,6 +1945,7 @@
 **原生文档**：[torch.fx.passes.regional_inductor.regional_inductor](https://docs.pytorch.org/docs/2.12/generated/torch.fx.passes.regional_inductor.regional_inductor.html#torch.fx.passes.regional_inductor.regional_inductor)
 
 **产品支持情况**：
+<!-- end id286 -->
 
 <!-- npu="910b" id274 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1932,4 +1954,6 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id275 -->
 
+<!-- npu="910b,A3" id287 -->
 </div>
+<!-- end id287 -->

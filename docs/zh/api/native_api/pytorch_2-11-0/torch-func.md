@@ -51,6 +51,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id36 -->
 ### torch.func.linearize
 
 <div style="margin-left: 2em">
@@ -58,6 +59,7 @@
 **原生文档**：[torch.func.linearize](https://pytorch.org/docs/2.11/generated/torch.func.linearize.html)
 
 **产品支持情况**：
+<!-- end id36 -->
 
 <!-- npu="910b" id7 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -66,7 +68,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
+<!-- npu="910b,A3" id37 -->
 </div>
+<!-- end id37 -->
 
 ### torch.func.jacrev
 
@@ -108,6 +112,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id38 -->
 ### torch.func.grad
 
 <div style="margin-left: 2em">
@@ -115,6 +120,7 @@
 **原生文档**：[torch.func.grad](https://pytorch.org/docs/2.11/generated/torch.func.grad.html)
 
 **产品支持情况**：
+<!-- end id38 -->
 
 <!-- npu="910b" id25 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -123,7 +129,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
 
+<!-- npu="910b,A3" id39 -->
 </div>
+<!-- end id39 -->
 
 ### torch.func.vjp
 
@@ -155,6 +163,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id40 -->
 ### torch.func.stack_module_state
 
 <div style="margin-left: 2em">
@@ -162,6 +171,7 @@
 **原生文档**：[torch.func.stack_module_state](https://pytorch.org/docs/2.11/generated/torch.func.stack_module_state.html)
 
 **产品支持情况**：
+<!-- end id40 -->
 
 <!-- npu="910b" id34 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -170,7 +180,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
 
+<!-- npu="910b,A3" id41 -->
 </div>
+<!-- end id41 -->
 
 ### torch.func.replace_all_batch_norm_modules_
 

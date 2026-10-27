@@ -439,6 +439,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1436 -->
 > <font size="3">mode()</font>
 
 <div style="margin-left: 2em">
@@ -446,6 +447,7 @@
 **原生文档**：[torch.distributions.bernoulli.Bernoulli.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.mode)
 
 **产品支持情况**：
+<!-- end id1436 -->
 
 <!-- npu="910b" id55 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -454,7 +456,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id56 -->
 
+<!-- npu="910b,A3" id1437 -->
 </div>
+<!-- end id1437 -->
 
 > <font size="3">param_shape()</font>
 
@@ -516,6 +520,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1438 -->
 > <font size="3">support()</font>
 
 <div style="margin-left: 2em">
@@ -523,6 +528,7 @@
 **原生文档**：[torch.distributions.bernoulli.Bernoulli.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.bernoulli.Bernoulli.support)
 
 **产品支持情况**：
+<!-- end id1438 -->
 
 <!-- npu="910b" id67 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -531,7 +537,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id68 -->
 
+<!-- npu="910b,A3" id1439 -->
 </div>
+<!-- end id1439 -->
 
 > <font size="3">variance()</font>
 
@@ -655,6 +663,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1440 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -662,6 +671,7 @@
 **原生文档**：[torch.distributions.beta.Beta.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.beta.Beta.expand)
 
 **产品支持情况**：
+<!-- end id1440 -->
 
 <!-- npu="910b" id88 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -670,7 +680,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
 
+<!-- npu="910b,A3" id1441 -->
 </div>
+<!-- end id1441 -->
 
 > <font size="3">has_rsample()</font>
 
@@ -1320,6 +1332,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1442 -->
 > <font size="3">sample()</font>
 
 <div style="margin-left: 2em">
@@ -1327,6 +1340,7 @@
 **原生文档**：[torch.distributions.categorical.Categorical.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.categorical.Categorical.sample)
 
 **产品支持情况**：
+<!-- end id1442 -->
 
 <!-- npu="910b" id187 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1335,7 +1349,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id188 -->
 
+<!-- npu="910b,A3" id1443 -->
 </div>
+<!-- end id1443 -->
 
 > <font size="3">support()</font>
 
@@ -1603,6 +1619,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1444 -->
 > <font size="3">support()</font>
 
 <div style="margin-left: 2em">
@@ -1610,6 +1627,7 @@
 **原生文档**：[torch.distributions.cauchy.Cauchy.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.support)
 
 **产品支持情况**：
+<!-- end id1444 -->
 
 <!-- npu="910b" id229 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1618,8 +1636,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id230 -->
 
+<!-- npu="910b,A3" id1445 -->
 </div>
+<!-- end id1445 -->
 
+<!-- npu="910b,A3" id1446 -->
 > <font size="3">variance()</font>
 
 <div style="margin-left: 2em">
@@ -1627,6 +1648,7 @@
 **原生文档**：[torch.distributions.cauchy.Cauchy.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.cauchy.Cauchy.variance)
 
 **产品支持情况**：
+<!-- end id1446 -->
 
 <!-- npu="910b" id232 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1635,7 +1657,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id233 -->
 
+<!-- npu="910b,A3" id1447 -->
 </div>
+<!-- end id1447 -->
 
 </div>
 
@@ -2681,6 +2705,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1448 -->
 > <font size="3">mean()</font>
 
 <div style="margin-left: 2em">
@@ -2688,6 +2713,7 @@
 **原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.mean)
 
 **产品支持情况**：
+<!-- end id1448 -->
 
 <!-- npu="910b" id388 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2696,8 +2722,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id389 -->
 
+<!-- npu="910b,A3" id1449 -->
 </div>
+<!-- end id1449 -->
 
+<!-- npu="910b,A3" id1450 -->
 > <font size="3">mode()</font>
 
 <div style="margin-left: 2em">
@@ -2705,6 +2734,7 @@
 **原生文档**：[torch.distributions.fishersnedecor.FisherSnedecor.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.fishersnedecor.FisherSnedecor.mode)
 
 **产品支持情况**：
+<!-- end id1450 -->
 
 <!-- npu="910b" id391 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2713,7 +2743,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id392 -->
 
+<!-- npu="910b,A3" id1451 -->
 </div>
+<!-- end id1451 -->
 
 > <font size="3">rsample()</font>
 
@@ -2799,6 +2831,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
+<!-- npu="910b,A3" id1452 -->
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -2806,6 +2839,7 @@
 **原生文档**：[torch.distributions.gamma.Gamma.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.arg_constraints)
 
 **产品支持情况**：
+<!-- end id1452 -->
 
 <!-- npu="910b" id406 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2814,7 +2848,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id407 -->
 
+<!-- npu="910b,A3" id1453 -->
 </div>
+<!-- end id1453 -->
 
 > <font size="3">cdf()</font>
 
@@ -2858,6 +2894,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1454 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -2865,6 +2902,7 @@
 **原生文档**：[torch.distributions.gamma.Gamma.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.expand)
 
 **产品支持情况**：
+<!-- end id1454 -->
 
 <!-- npu="910b" id415 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2873,7 +2911,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id416 -->
 
+<!-- npu="910b,A3" id1455 -->
 </div>
+<!-- end id1455 -->
 
 > <font size="3">has_rsample()</font>
 
@@ -2957,6 +2997,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1456 -->
 > <font size="3">rsample()</font>
 
 <div style="margin-left: 2em">
@@ -2964,6 +3005,7 @@
 **原生文档**：[torch.distributions.gamma.Gamma.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gamma.Gamma.rsample)
 
 **产品支持情况**：
+<!-- end id1456 -->
 
 <!-- npu="910b" id430 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2972,7 +3014,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id431 -->
 
+<!-- npu="910b,A3" id1457 -->
 </div>
+<!-- end id1457 -->
 
 > <font size="3">support()</font>
 
@@ -3036,6 +3080,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id441 -->
 
+<!-- npu="910b,A3" id1458 -->
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -3043,6 +3088,7 @@
 **原生文档**：[torch.distributions.geometric.Geometric.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.geometric.Geometric.arg_constraints)
 
 **产品支持情况**：
+<!-- end id1458 -->
 
 <!-- npu="910b" id442 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3051,7 +3097,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id443 -->
 
+<!-- npu="910b,A3" id1459 -->
 </div>
+<!-- end id1459 -->
 
 > <font size="3">entropy()</font>
 
@@ -3093,6 +3141,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1460 -->
 > <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
@@ -3100,6 +3149,7 @@
 **原生文档**：[torch.distributions.geometric.Geometric.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.geometric.Geometric.log_prob)
 
 **产品支持情况**：
+<!-- end id1460 -->
 
 <!-- npu="910b" id451 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3108,7 +3158,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id452 -->
 
+<!-- npu="910b,A3" id1461 -->
 </div>
+<!-- end id1461 -->
 
 > <font size="3">logits()</font>
 
@@ -3312,6 +3364,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1462 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -3319,6 +3372,7 @@
 **原生文档**：[torch.distributions.gumbel.Gumbel.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.gumbel.Gumbel.expand)
 
 **产品支持情况**：
+<!-- end id1462 -->
 
 <!-- npu="910b" id484 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3327,7 +3381,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id485 -->
 
+<!-- npu="910b,A3" id1463 -->
 </div>
+<!-- end id1463 -->
 
 > <font size="3">log_prob()</font>
 
@@ -3533,6 +3589,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1464 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -3540,6 +3597,7 @@
 **原生文档**：[torch.distributions.half_cauchy.HalfCauchy.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_cauchy.HalfCauchy.expand)
 
 **产品支持情况**：
+<!-- end id1464 -->
 
 <!-- npu="910b" id517 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3548,7 +3606,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id518 -->
 
+<!-- npu="910b,A3" id1465 -->
 </div>
+<!-- end id1465 -->
 
 > <font size="3">has_rsample()</font>
 
@@ -3954,6 +4014,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1466 -->
 > <font size="3">variance()</font>
 
 <div style="margin-left: 2em">
@@ -3961,6 +4022,7 @@
 **原生文档**：[torch.distributions.half_normal.HalfNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.half_normal.HalfNormal.variance)
 
 **产品支持情况**：
+<!-- end id1466 -->
 
 <!-- npu="910b" id580 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3969,7 +4031,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id581 -->
 
+<!-- npu="910b,A3" id1467 -->
 </div>
+<!-- end id1467 -->
 
 </div>
 
@@ -4033,6 +4097,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1468 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -4040,6 +4105,7 @@
 **原生文档**：[torch.distributions.independent.Independent.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.expand)
 
 **产品支持情况**：
+<!-- end id1468 -->
 
 <!-- npu="910b" id592 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4048,8 +4114,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id593 -->
 
+<!-- npu="910b,A3" id1469 -->
 </div>
+<!-- end id1469 -->
 
+<!-- npu="910b,A3" id1470 -->
 > <font size="3">has_enumerate_support()</font>
 
 <div style="margin-left: 2em">
@@ -4057,6 +4126,7 @@
 **原生文档**：[torch.distributions.independent.Independent.has_enumerate_support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.has_enumerate_support)
 
 **产品支持情况**：
+<!-- end id1470 -->
 
 <!-- npu="910b" id595 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4065,8 +4135,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id596 -->
 
+<!-- npu="910b,A3" id1471 -->
 </div>
+<!-- end id1471 -->
 
+<!-- npu="910b,A3" id1472 -->
 > <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
@@ -4074,6 +4147,7 @@
 **原生文档**：[torch.distributions.independent.Independent.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.has_rsample)
 
 **产品支持情况**：
+<!-- end id1472 -->
 
 <!-- npu="910b" id598 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4082,7 +4156,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id599 -->
 
+<!-- npu="910b,A3" id1473 -->
 </div>
+<!-- end id1473 -->
 
 > <font size="3">log_prob()</font>
 
@@ -4164,6 +4240,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1474 -->
 > <font size="3">sample()</font>
 
 <div style="margin-left: 2em">
@@ -4171,6 +4248,7 @@
 **原生文档**：[torch.distributions.independent.Independent.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.independent.Independent.sample)
 
 **产品支持情况**：
+<!-- end id1474 -->
 
 <!-- npu="910b" id613 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4179,7 +4257,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id614 -->
 
+<!-- npu="910b,A3" id1475 -->
 </div>
+<!-- end id1475 -->
 
 > <font size="3">support()</font>
 
@@ -4429,6 +4509,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
+<!-- npu="910b,A3" id1476 -->
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -4436,6 +4517,7 @@
 **原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.arg_constraints)
 
 **产品支持情况**：
+<!-- end id1476 -->
 
 <!-- npu="910b" id652 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4444,8 +4526,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id653 -->
 
+<!-- npu="910b,A3" id1477 -->
 </div>
+<!-- end id1477 -->
 
+<!-- npu="910b,A3" id1478 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -4453,6 +4538,7 @@
 **原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.expand)
 
 **产品支持情况**：
+<!-- end id1478 -->
 
 <!-- npu="910b" id655 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4461,8 +4547,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id656 -->
 
+<!-- npu="910b,A3" id1479 -->
 </div>
+<!-- end id1479 -->
 
+<!-- npu="910b,A3" id1480 -->
 > <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
@@ -4470,6 +4559,7 @@
 **原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.log_prob)
 
 **产品支持情况**：
+<!-- end id1480 -->
 
 <!-- npu="910b" id658 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4478,8 +4568,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id659 -->
 
+<!-- npu="910b,A3" id1481 -->
 </div>
+<!-- end id1481 -->
 
+<!-- npu="910b,A3" id1482 -->
 > <font size="3">sample()</font>
 
 <div style="margin-left: 2em">
@@ -4487,6 +4580,7 @@
 **原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.sample)
 
 **产品支持情况**：
+<!-- end id1482 -->
 
 <!-- npu="910b" id661 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4495,8 +4589,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id662 -->
 
+<!-- npu="910b,A3" id1483 -->
 </div>
+<!-- end id1483 -->
 
+<!-- npu="910b,A3" id1484 -->
 > <font size="3">support()</font>
 
 <div style="margin-left: 2em">
@@ -4504,6 +4601,7 @@
 **原生文档**：[torch.distributions.lkj_cholesky.LKJCholesky.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lkj_cholesky.LKJCholesky.support)
 
 **产品支持情况**：
+<!-- end id1484 -->
 
 <!-- npu="910b" id664 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4512,7 +4610,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id665 -->
 
+<!-- npu="910b,A3" id1485 -->
 </div>
+<!-- end id1485 -->
 
 </div>
 
@@ -4596,6 +4696,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1486 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -4603,6 +4704,7 @@
 **原生文档**：[torch.distributions.laplace.Laplace.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.expand)
 
 **产品支持情况**：
+<!-- end id1486 -->
 
 <!-- npu="910b" id679 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4611,7 +4713,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id680 -->
 
+<!-- npu="910b,A3" id1487 -->
 </div>
+<!-- end id1487 -->
 
 > <font size="3">has_rsample()</font>
 
@@ -4735,6 +4839,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1488 -->
 > <font size="3">stddev()</font>
 
 <div style="margin-left: 2em">
@@ -4742,6 +4847,7 @@
 **原生文档**：[torch.distributions.laplace.Laplace.stddev](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.stddev)
 
 **产品支持情况**：
+<!-- end id1488 -->
 
 <!-- npu="910b" id700 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4750,7 +4856,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id701 -->
 
+<!-- npu="910b,A3" id1489 -->
 </div>
+<!-- end id1489 -->
 
 > <font size="3">support()</font>
 
@@ -4772,6 +4880,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1490 -->
 > <font size="3">variance()</font>
 
 <div style="margin-left: 2em">
@@ -4779,6 +4888,7 @@
 **原生文档**：[torch.distributions.laplace.Laplace.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.laplace.Laplace.variance)
 
 **产品支持情况**：
+<!-- end id1490 -->
 
 <!-- npu="910b" id706 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4787,7 +4897,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id707 -->
 
+<!-- npu="910b,A3" id1491 -->
 </div>
+<!-- end id1491 -->
 
 </div>
 
@@ -4853,6 +4965,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1492 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -4860,6 +4973,7 @@
 **原生文档**：[torch.distributions.log_normal.LogNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.expand)
 
 **产品支持情况**：
+<!-- end id1492 -->
 
 <!-- npu="910b" id718 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4868,8 +4982,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id719 -->
 
+<!-- npu="910b,A3" id1493 -->
 </div>
+<!-- end id1493 -->
 
+<!-- npu="910b,A3" id1494 -->
 > <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
@@ -4877,6 +4994,7 @@
 **原生文档**：[torch.distributions.log_normal.LogNormal.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.has_rsample)
 
 **产品支持情况**：
+<!-- end id1494 -->
 
 <!-- npu="910b" id721 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4885,7 +5003,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id722 -->
 
+<!-- npu="910b,A3" id1495 -->
 </div>
+<!-- end id1495 -->
 
 > <font size="3">loc()</font>
 
@@ -4947,6 +5067,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1496 -->
 > <font size="3">scale()</font>
 
 <div style="margin-left: 2em">
@@ -4954,6 +5075,7 @@
 **原生文档**：[torch.distributions.log_normal.LogNormal.scale](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.log_normal.LogNormal.scale)
 
 **产品支持情况**：
+<!-- end id1496 -->
 
 <!-- npu="910b" id733 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4962,7 +5084,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id734 -->
 
+<!-- npu="910b,A3" id1497 -->
 </div>
+<!-- end id1497 -->
 
 > <font size="3">support()</font>
 
@@ -5066,6 +5190,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1498 -->
 > <font size="3">entropy()</font>
 
 <div style="margin-left: 2em">
@@ -5073,6 +5198,7 @@
 **原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.entropy)
 
 **产品支持情况**：
+<!-- end id1498 -->
 
 <!-- npu="910b" id751 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5081,8 +5207,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id752 -->
 
+<!-- npu="910b,A3" id1499 -->
 </div>
+<!-- end id1499 -->
 
+<!-- npu="910b,A3" id1500 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -5090,6 +5219,7 @@
 **原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.expand)
 
 **产品支持情况**：
+<!-- end id1500 -->
 
 <!-- npu="910b" id754 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5098,8 +5228,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id755 -->
 
+<!-- npu="910b,A3" id1501 -->
 </div>
+<!-- end id1501 -->
 
+<!-- npu="910b,A3" id1502 -->
 > <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
@@ -5107,6 +5240,7 @@
 **原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.has_rsample)
 
 **产品支持情况**：
+<!-- end id1502 -->
 
 <!-- npu="910b" id757 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5115,8 +5249,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id758 -->
 
+<!-- npu="910b,A3" id1503 -->
 </div>
+<!-- end id1503 -->
 
+<!-- npu="910b,A3" id1504 -->
 > <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
@@ -5124,6 +5261,7 @@
 **原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.log_prob)
 
 **产品支持情况**：
+<!-- end id1504 -->
 
 <!-- npu="910b" id760 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5132,7 +5270,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id761 -->
 
+<!-- npu="910b,A3" id1505 -->
 </div>
+<!-- end id1505 -->
 
 > <font size="3">mean()</font>
 
@@ -5214,6 +5354,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1506 -->
 > <font size="3">scale_tril()</font>
 
 <div style="margin-left: 2em">
@@ -5221,6 +5362,7 @@
 **原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.scale_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.scale_tril)
 
 **产品支持情况**：
+<!-- end id1506 -->
 
 <!-- npu="910b" id775 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5229,7 +5371,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id776 -->
 
+<!-- npu="910b,A3" id1507 -->
 </div>
+<!-- end id1507 -->
 
 > <font size="3">support()</font>
 
@@ -5251,6 +5395,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1508 -->
 > <font size="3">variance()</font>
 
 <div style="margin-left: 2em">
@@ -5258,6 +5403,7 @@
 **原生文档**：[torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.lowrank_multivariate_normal.LowRankMultivariateNormal.variance)
 
 **产品支持情况**：
+<!-- end id1508 -->
 
 <!-- npu="910b" id781 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5266,7 +5412,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id782 -->
 
+<!-- npu="910b,A3" id1509 -->
 </div>
+<!-- end id1509 -->
 
 </div>
 
@@ -5350,6 +5498,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1510 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -5357,6 +5506,7 @@
 **原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.expand)
 
 **产品支持情况**：
+<!-- end id1510 -->
 
 <!-- npu="910b" id796 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5365,8 +5515,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id797 -->
 
+<!-- npu="910b,A3" id1511 -->
 </div>
+<!-- end id1511 -->
 
+<!-- npu="910b,A3" id1512 -->
 > <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
@@ -5374,6 +5527,7 @@
 **原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.has_rsample)
 
 **产品支持情况**：
+<!-- end id1512 -->
 
 <!-- npu="910b" id799 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5382,7 +5536,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id800 -->
 
+<!-- npu="910b,A3" id1513 -->
 </div>
+<!-- end id1513 -->
 
 > <font size="3">log_prob()</font>
 
@@ -5404,6 +5560,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1514 -->
 > <font size="3">mean()</font>
 
 <div style="margin-left: 2em">
@@ -5411,6 +5568,7 @@
 **原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.mean)
 
 **产品支持情况**：
+<!-- end id1514 -->
 
 <!-- npu="910b" id805 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5419,7 +5577,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id806 -->
 
+<!-- npu="910b,A3" id1515 -->
 </div>
+<!-- end id1515 -->
 
 > <font size="3">mixture_distribution()</font>
 
@@ -5441,6 +5601,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1516 -->
 > <font size="3">sample()</font>
 
 <div style="margin-left: 2em">
@@ -5448,6 +5609,7 @@
 **原生文档**：[torch.distributions.mixture_same_family.MixtureSameFamily.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.mixture_same_family.MixtureSameFamily.sample)
 
 **产品支持情况**：
+<!-- end id1516 -->
 
 <!-- npu="910b" id811 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5456,7 +5618,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id812 -->
 
+<!-- npu="910b,A3" id1517 -->
 </div>
+<!-- end id1517 -->
 
 > <font size="3">support()</font>
 
@@ -5580,6 +5744,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1518 -->
 > <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
@@ -5587,6 +5752,7 @@
 **原生文档**：[torch.distributions.multinomial.Multinomial.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.log_prob)
 
 **产品支持情况**：
+<!-- end id1518 -->
 
 <!-- npu="910b" id832 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5595,8 +5761,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id833 -->
 
+<!-- npu="910b,A3" id1519 -->
 </div>
+<!-- end id1519 -->
 
+<!-- npu="910b,A3" id1520 -->
 > <font size="3">logits()</font>
 
 <div style="margin-left: 2em">
@@ -5604,6 +5773,7 @@
 **原生文档**：[torch.distributions.multinomial.Multinomial.logits](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.logits)
 
 **产品支持情况**：
+<!-- end id1520 -->
 
 <!-- npu="910b" id835 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5612,7 +5782,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id836 -->
 
+<!-- npu="910b,A3" id1521 -->
 </div>
+<!-- end id1521 -->
 
 > <font size="3">mean()</font>
 
@@ -5674,6 +5846,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1522 -->
 > <font size="3">sample()</font>
 
 <div style="margin-left: 2em">
@@ -5681,6 +5854,7 @@
 **原生文档**：[torch.distributions.multinomial.Multinomial.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multinomial.Multinomial.sample)
 
 **产品支持情况**：
+<!-- end id1522 -->
 
 <!-- npu="910b" id847 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5689,7 +5863,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id848 -->
 
+<!-- npu="910b,A3" id1523 -->
 </div>
+<!-- end id1523 -->
 
 > <font size="3">support()</font>
 
@@ -5815,6 +5991,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1524 -->
 > <font size="3">entropy()</font>
 
 <div style="margin-left: 2em">
@@ -5822,6 +5999,7 @@
 **原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.entropy](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.entropy)
 
 **产品支持情况**：
+<!-- end id1524 -->
 
 <!-- npu="910b" id868 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -5830,7 +6008,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id869 -->
 
+<!-- npu="910b,A3" id1525 -->
 </div>
+<!-- end id1525 -->
 
 > <font size="3">expand()</font>
 
@@ -5996,6 +6176,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1526 -->
 > <font size="3">support()</font>
 
 <div style="margin-left: 2em">
@@ -6003,6 +6184,7 @@
 **原生文档**：[torch.distributions.multivariate_normal.MultivariateNormal.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.multivariate_normal.MultivariateNormal.support)
 
 **产品支持情况**：
+<!-- end id1526 -->
 
 <!-- npu="910b" id895 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -6011,7 +6193,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id896 -->
 
+<!-- npu="910b,A3" id1527 -->
 </div>
+<!-- end id1527 -->
 
 > <font size="3">variance()</font>
 
@@ -6239,6 +6423,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1528 -->
 > <font size="3">support()</font>
 
 <div style="margin-left: 2em">
@@ -6246,6 +6431,7 @@
 **原生文档**：[torch.distributions.negative_binomial.NegativeBinomial.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.negative_binomial.NegativeBinomial.support)
 
 **产品支持情况**：
+<!-- end id1528 -->
 
 <!-- npu="910b" id931 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -6254,7 +6440,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id932 -->
 
+<!-- npu="910b,A3" id1529 -->
 </div>
+<!-- end id1529 -->
 
 > <font size="3">variance()</font>
 
@@ -6488,6 +6676,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1530 -->
 > <font size="3">sample()</font>
 
 <div style="margin-left: 2em">
@@ -6495,6 +6684,7 @@
 **原生文档**：[torch.distributions.normal.Normal.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.normal.Normal.sample)
 
 **产品支持情况**：
+<!-- end id1530 -->
 
 <!-- npu="910b" id967 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -6503,7 +6693,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id968 -->
 
+<!-- npu="910b,A3" id1531 -->
 </div>
+<!-- end id1531 -->
 
 > <font size="3">stddev()</font>
 
@@ -6627,6 +6819,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1532 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -6634,6 +6827,7 @@
 **原生文档**：[torch.distributions.one_hot_categorical.OneHotCategorical.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.one_hot_categorical.OneHotCategorical.expand)
 
 **产品支持情况**：
+<!-- end id1532 -->
 
 <!-- npu="910b" id988 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -6642,7 +6836,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id989 -->
 
+<!-- npu="910b,A3" id1533 -->
 </div>
+<!-- end id1533 -->
 
 > <font size="3">has_enumerate_support()</font>
 
@@ -6906,6 +7102,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1534 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -6913,6 +7110,7 @@
 **原生文档**：[torch.distributions.pareto.Pareto.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.pareto.Pareto.expand)
 
 **产品支持情况**：
+<!-- end id1534 -->
 
 <!-- npu="910b" id1030 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -6921,7 +7119,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1031 -->
 
+<!-- npu="910b,A3" id1535 -->
 </div>
+<!-- end id1535 -->
 
 > <font size="3">mean()</font>
 
@@ -7229,6 +7429,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1536 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -7236,6 +7437,7 @@
 **原生文档**：[torch.distributions.relaxed_bernoulli.RelaxedBernoulli.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_bernoulli.RelaxedBernoulli.expand)
 
 **产品支持情况**：
+<!-- end id1536 -->
 
 <!-- npu="910b" id1078 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7244,7 +7446,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1079 -->
 
+<!-- npu="910b,A3" id1537 -->
 </div>
+<!-- end id1537 -->
 
 > <font size="3">has_rsample()</font>
 
@@ -7672,6 +7876,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1538 -->
 > <font size="3">temperature()</font>
 
 <div style="margin-left: 2em">
@@ -7679,6 +7884,7 @@
 **原生文档**：[torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.temperature](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.relaxed_categorical.RelaxedOneHotCategorical.temperature)
 
 **产品支持情况**：
+<!-- end id1538 -->
 
 <!-- npu="910b" id1144 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7687,7 +7893,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1145 -->
 
+<!-- npu="910b,A3" id1539 -->
 </div>
+<!-- end id1539 -->
 
 </div>
 
@@ -7773,6 +7981,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1540 -->
 > <font size="3">has_rsample()</font>
 
 <div style="margin-left: 2em">
@@ -7780,6 +7989,7 @@
 **原生文档**：[torch.distributions.studentT.StudentT.has_rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.has_rsample)
 
 **产品支持情况**：
+<!-- end id1540 -->
 
 <!-- npu="910b" id1159 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7788,7 +7998,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1160 -->
 
+<!-- npu="910b,A3" id1541 -->
 </div>
+<!-- end id1541 -->
 
 > <font size="3">log_prob()</font>
 
@@ -7810,6 +8022,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1542 -->
 > <font size="3">mean()</font>
 
 <div style="margin-left: 2em">
@@ -7817,6 +8030,7 @@
 **原生文档**：[torch.distributions.studentT.StudentT.mean](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.mean)
 
 **产品支持情况**：
+<!-- end id1542 -->
 
 <!-- npu="910b" id1165 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7825,7 +8039,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1166 -->
 
+<!-- npu="910b,A3" id1543 -->
 </div>
+<!-- end id1543 -->
 
 > <font size="3">mode()</font>
 
@@ -7887,6 +8103,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1544 -->
 > <font size="3">variance()</font>
 
 <div style="margin-left: 2em">
@@ -7894,6 +8111,7 @@
 **原生文档**：[torch.distributions.studentT.StudentT.variance](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.studentT.StudentT.variance)
 
 **产品支持情况**：
+<!-- end id1544 -->
 
 <!-- npu="910b" id1177 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7902,7 +8120,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1178 -->
 
+<!-- npu="910b,A3" id1545 -->
 </div>
+<!-- end id1545 -->
 
 </div>
 
@@ -7926,6 +8146,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1182 -->
 
+<!-- npu="910b,A3" id1546 -->
 > <font size="3">arg_constraints()</font>
 
 <div style="margin-left: 2em">
@@ -7933,6 +8154,7 @@
 **原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.arg_constraints](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.arg_constraints)
 
 **产品支持情况**：
+<!-- end id1546 -->
 
 <!-- npu="910b" id1183 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7941,7 +8163,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1184 -->
 
+<!-- npu="910b,A3" id1547 -->
 </div>
+<!-- end id1547 -->
 
 > <font size="3">cdf()</font>
 
@@ -7963,6 +8187,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1548 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -7970,6 +8195,7 @@
 **原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.expand)
 
 **产品支持情况**：
+<!-- end id1548 -->
 
 <!-- npu="910b" id1189 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -7978,7 +8204,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1190 -->
 
+<!-- npu="910b,A3" id1549 -->
 </div>
+<!-- end id1549 -->
 
 > <font size="3">has_rsample()</font>
 
@@ -8060,6 +8288,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1550 -->
 > <font size="3">sample()</font>
 
 <div style="margin-left: 2em">
@@ -8067,6 +8296,7 @@
 **原生文档**：[torch.distributions.transformed_distribution.TransformedDistribution.sample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transformed_distribution.TransformedDistribution.sample)
 
 **产品支持情况**：
+<!-- end id1550 -->
 
 <!-- npu="910b" id1204 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8075,7 +8305,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1205 -->
 
+<!-- npu="910b,A3" id1551 -->
 </div>
+<!-- end id1551 -->
 
 > <font size="3">support()</font>
 
@@ -8411,6 +8643,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1552 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -8418,6 +8651,7 @@
 **原生文档**：[torch.distributions.von_mises.VonMises.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.von_mises.VonMises.expand)
 
 **产品支持情况**：
+<!-- end id1552 -->
 
 <!-- npu="910b" id1255 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8426,7 +8660,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1256 -->
 
+<!-- npu="910b,A3" id1553 -->
 </div>
+<!-- end id1553 -->
 
 > <font size="3">has_rsample()</font>
 
@@ -8630,6 +8866,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1554 -->
 > <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
@@ -8637,6 +8874,7 @@
 **原生文档**：[torch.distributions.weibull.Weibull.expand](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.weibull.Weibull.expand)
 
 **产品支持情况**：
+<!-- end id1554 -->
 
 <!-- npu="910b" id1288 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8645,7 +8883,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1289 -->
 
+<!-- npu="910b,A3" id1555 -->
 </div>
+<!-- end id1555 -->
 
 > <font size="3">mean()</font>
 
@@ -8731,13 +8971,17 @@
 
 ## Wishart
 
+<!-- npu="910b,A3" id1556 -->
 ### <code><i>class</i></code> torch.distributions.wishart.Wishart
+<!-- end id1556 -->
 
 <div style="margin-left: 2em">
 
+<!-- npu="910b,A3" id1557 -->
 **原生文档**：[torch.distributions.wishart.Wishart](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart)
 
 **产品支持情况**：
+<!-- end id1557 -->
 
 <!-- npu="910b" id1303 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8846,6 +9090,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1558 -->
 > <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
@@ -8853,6 +9098,7 @@
 **原生文档**：[torch.distributions.wishart.Wishart.log_prob](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.log_prob)
 
 **产品支持情况**：
+<!-- end id1558 -->
 
 <!-- npu="910b" id1321 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8861,7 +9107,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1322 -->
 
+<!-- npu="910b,A3" id1559 -->
 </div>
+<!-- end id1559 -->
 
 > <font size="3">mean()</font>
 
@@ -8883,6 +9131,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1560 -->
 > <font size="3">mode()</font>
 
 <div style="margin-left: 2em">
@@ -8890,6 +9139,7 @@
 **原生文档**：[torch.distributions.wishart.Wishart.mode](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.mode)
 
 **产品支持情况**：
+<!-- end id1560 -->
 
 <!-- npu="910b" id1327 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8898,8 +9148,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1328 -->
 
+<!-- npu="910b,A3" id1561 -->
 </div>
+<!-- end id1561 -->
 
+<!-- npu="910b,A3" id1562 -->
 > <font size="3">precision_matrix()</font>
 
 <div style="margin-left: 2em">
@@ -8907,6 +9160,7 @@
 **原生文档**：[torch.distributions.wishart.Wishart.precision_matrix](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.precision_matrix)
 
 **产品支持情况**：
+<!-- end id1562 -->
 
 <!-- npu="910b" id1330 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8915,8 +9169,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1331 -->
 
+<!-- npu="910b,A3" id1563 -->
 </div>
+<!-- end id1563 -->
 
+<!-- npu="910b,A3" id1564 -->
 > <font size="3">rsample()</font>
 
 <div style="margin-left: 2em">
@@ -8924,6 +9181,7 @@
 **原生文档**：[torch.distributions.wishart.Wishart.rsample](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.rsample)
 
 **产品支持情况**：
+<!-- end id1564 -->
 
 <!-- npu="910b" id1333 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8932,8 +9190,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1334 -->
 
+<!-- npu="910b,A3" id1565 -->
 </div>
+<!-- end id1565 -->
 
+<!-- npu="910b,A3" id1566 -->
 > <font size="3">scale_tril()</font>
 
 <div style="margin-left: 2em">
@@ -8941,6 +9202,7 @@
 **原生文档**：[torch.distributions.wishart.Wishart.scale_tril](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.scale_tril)
 
 **产品支持情况**：
+<!-- end id1566 -->
 
 <!-- npu="910b" id1336 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8949,8 +9211,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1337 -->
 
+<!-- npu="910b,A3" id1567 -->
 </div>
+<!-- end id1567 -->
 
+<!-- npu="910b,A3" id1568 -->
 > <font size="3">support()</font>
 
 <div style="margin-left: 2em">
@@ -8958,6 +9223,7 @@
 **原生文档**：[torch.distributions.wishart.Wishart.support](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.wishart.Wishart.support)
 
 **产品支持情况**：
+<!-- end id1568 -->
 
 <!-- npu="910b" id1339 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -8966,7 +9232,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1340 -->
 
+<!-- npu="910b,A3" id1569 -->
 </div>
+<!-- end id1569 -->
 
 > <font size="3">variance()</font>
 
@@ -9078,6 +9346,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1570 -->
 ### <code><i>class</i></code> torch.distributions.transforms.CorrCholeskyTransform
 
 <div style="margin-left: 2em">
@@ -9085,6 +9354,7 @@
 **原生文档**：[torch.distributions.transforms.CorrCholeskyTransform](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.transforms.CorrCholeskyTransform)
 
 **产品支持情况**：
+<!-- end id1570 -->
 
 <!-- npu="910b" id1357 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -9093,7 +9363,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1358 -->
 
+<!-- npu="910b,A3" id1571 -->
 </div>
+<!-- end id1571 -->
 
 ### <code><i>class</i></code> torch.distributions.transforms.ExpTransform
 
@@ -9563,6 +9835,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1428 -->
 
+<!-- npu="910b,A3" id1572 -->
 > <font size="3">register()</font>
 
 <div style="margin-left: 2em">
@@ -9570,6 +9843,7 @@
 **原生文档**：[torch.distributions.constraint_registry.ConstraintRegistry.register](https://pytorch.org/docs/2.7/distributions.html#torch.distributions.constraint_registry.ConstraintRegistry.register)
 
 **产品支持情况**：
+<!-- end id1572 -->
 
 <!-- npu="910b" id1429 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -9578,6 +9852,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1430 -->
 
+<!-- npu="910b,A3" id1573 -->
 </div>
+<!-- end id1573 -->
 
 </div>

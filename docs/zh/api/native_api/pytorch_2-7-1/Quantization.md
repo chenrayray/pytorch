@@ -55,6 +55,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id490 -->
 ### torch.ao.quantization.convert
 
 <div style="margin-left: 2em">
@@ -62,6 +63,7 @@
 **原生文档**：[torch.ao.quantization.convert](https://pytorch.org/docs/2.7/generated/torch.ao.quantization.convert.html)
 
 **产品支持情况**：
+<!-- end id490 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -70,7 +72,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
+<!-- npu="910b,A3" id491 -->
 </div>
+<!-- end id491 -->
 
 ### <code><i>class</i></code> torch.ao.quantization.QuantWrapper
 
@@ -2764,6 +2768,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id492 -->
 > <font size="3">mul()</font>
 
 <div style="margin-left: 2em">
@@ -2771,6 +2776,7 @@
 **原生文档**：[torch.ao.ns._numeric_suite.Shadow.mul](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.mul)
 
 **产品支持情况**：
+<!-- end id492 -->
 
 <!-- npu="910b" id406 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2779,10 +2785,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id407 -->
 
+<!-- npu="910b,A3" id493 -->
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+<!-- end id493 -->
 
+<!-- npu="910b,A3" id494 -->
 > <font size="3">mul_scalar()</font>
 
 <div style="margin-left: 2em">
@@ -2790,6 +2799,7 @@
 **原生文档**：[torch.ao.ns._numeric_suite.Shadow.mul_scalar](https://pytorch.org/docs/2.7/torch.ao.ns._numeric_suite.html#torch.ao.ns._numeric_suite.Shadow.mul_scalar)
 
 **产品支持情况**：
+<!-- end id494 -->
 
 <!-- npu="910b" id409 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2798,9 +2808,11 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id410 -->
 
+<!-- npu="910b,A3" id495 -->
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+<!-- end id495 -->
 
 > <font size="3">cat()</font>
 
