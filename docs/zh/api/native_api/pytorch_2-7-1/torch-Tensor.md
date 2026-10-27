@@ -6331,14 +6331,6 @@
 
 </div>
 
-> <font size="3">smm()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[Tensor.smm](https://pytorch.org/docs/2.7/generated/torch.Tensor.smm.html)
-
-</div>
-
 > <font size="3">mode()</font>
 
 <div style="margin-left: 2em">
