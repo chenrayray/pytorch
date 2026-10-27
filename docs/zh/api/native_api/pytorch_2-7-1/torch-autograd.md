@@ -974,30 +974,6 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-### torch.autograd.profiler.emit_nvtx
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.profiler.emit_nvtx](https://pytorch.org/docs/2.7/autograd.html#torch.autograd.profiler.emit_nvtx)
-
-</div>
-
-### torch.autograd.profiler.emit_itt
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.profiler.emit_itt](https://pytorch.org/docs/2.7/autograd.html#torch.autograd.profiler.emit_itt)
-
-</div>
-
-### torch.autograd.profiler.load_nvprof
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.profiler.load_nvprof](https://pytorch.org/docs/2.7/generated/torch.autograd.profiler.load_nvprof.html)
-
-</div>
-
 ### torch.autograd.profiler.parse_nvprof_trace
 
 <div style="margin-left: 2em">

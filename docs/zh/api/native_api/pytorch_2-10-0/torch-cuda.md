@@ -15,7 +15,6 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [Random Number Generator](#random-number-generator)
-- [Communication collectives](#communication-collectives)
 - [Streams and events](#streams-and-events)
 - [Graphs (beta)](#graphs-beta)
 - [Memory management](#memory-management)
@@ -811,24 +810,6 @@
 <!-- npu="950" id96 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id96 -->
-
-</div>
-
-## Communication collectives
-
-### torch.cuda.comm.scatter
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.comm.scatter](https://pytorch.org/docs/2.10/generated/torch.cuda.comm.scatter.html)
-
-</div>
-
-### torch.cuda.comm.gather
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.comm.gather](https://pytorch.org/docs/2.10/generated/torch.cuda.comm.gather.html)
 
 </div>
 

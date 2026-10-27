@@ -22,30 +22,6 @@
 
 ## API Reference
 
-### <code><i>class</i></code> torch.export.Constraint
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.Constraint](https://pytorch.org/docs/2.7/export.html#torch.export.Constraint)
-
-</div>
-
-### <code><i>class</i></code> torch.export.ExportBackwardSignature
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportBackwardSignature](https://pytorch.org/docs/2.7/export.html#torch.export.ExportBackwardSignature)
-
-</div>
-
-### <code><i>class</i></code> torch.export.ModuleCallEntry
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ModuleCallEntry](https://pytorch.org/docs/2.7/export.html#torch.export.ModuleCallEntry)
-
-</div>
-
 ### torch.export.export
 
 <div style="margin-left: 2em">
@@ -63,53 +39,5 @@
 <!-- npu="950" id12 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id12 -->
-
-</div>
-
-### torch.export.save
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.save](https://pytorch.org/docs/2.7/export.html#torch.export.save)
-
-</div>
-
-### torch.export.load
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.load](https://pytorch.org/docs/2.7/export.html#torch.export.load)
-
-</div>
-
-### <code><i>class</i></code> torch.export.ExportedProgram
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportedProgram](https://pytorch.org/docs/2.7/export.html#torch.export.ExportedProgram)
-
-> <font size="3">module()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportedProgram.module](https://pytorch.org/docs/2.7/export.html#torch.export.ExportedProgram.module)
-
-</div>
-
-</div>
-
-### <code><i>class</i></code> torch.export.ExportGraphSignature
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportGraphSignature](https://pytorch.org/docs/2.7/export.html#torch.export.ExportGraphSignature)
-
-</div>
-
-### <code><i>class</i></code> torch.export.ModuleCallSignature
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ModuleCallSignature](https://pytorch.org/docs/2.7/export.html#torch.export.ModuleCallSignature)
 
 </div>

@@ -406,38 +406,6 @@
 
 </div>
 
-> <font size="3">float8_e4m3fn()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.float8_e4m3fn](https://pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.float8_e4m3fn)
-
-</div>
-
-> <font size="3">float8_e5m2()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.float8_e5m2](https://pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.float8_e5m2)
-
-</div>
-
-> <font size="3">float8_e4m3fnuz()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.float8_e4m3fnuz](https://pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.float8_e4m3fnuz)
-
-</div>
-
-> <font size="3">float8_e5m2fnuz()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.float8_e5m2fnuz](https://pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.float8_e5m2fnuz)
-
-</div>
-
 > <font size="3">from_buffer()</font>
 
 <div style="margin-left: 2em">
@@ -518,14 +486,6 @@
 
 </div>
 
-> <font size="3">hpu()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.hpu](https://pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.hpu)
-
-</div>
-
 > <font size="3">int()</font>
 
 <div style="margin-left: 2em">
@@ -563,14 +523,6 @@
 <!-- npu="950" id90 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id90 -->
-
-</div>
-
-> <font size="3">is_hpu()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.is_hpu](https://pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.is_hpu)
 
 </div>
 
@@ -674,14 +626,6 @@
 <!-- npu="950" id108 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id108 -->
-
-</div>
-
-> <font size="3">mps()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.UntypedStorage.mps](https://pytorch.org/docs/2.11/storage.html#torch.UntypedStorage.mps)
 
 </div>
 
@@ -1884,22 +1828,6 @@
 
 </div>
 
-> <font size="3">float8_e4m3fn()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.float8_e4m3fn](https://pytorch.org/docs/2.11/storage.html#torch.TypedStorage.float8_e4m3fn)
-
-</div>
-
-> <font size="3">float8_e5m2()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.float8_e5m2](https://pytorch.org/docs/2.11/storage.html#torch.TypedStorage.float8_e5m2)
-
-</div>
-
 > <font size="3">from_buffer()</font>
 
 <div style="margin-left: 2em">
@@ -1980,14 +1908,6 @@
 
 </div>
 
-> <font size="3">hpu()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.hpu](https://pytorch.org/docs/2.11/storage.html#torch.TypedStorage.hpu)
-
-</div>
-
 > <font size="3">int()</font>
 
 <div style="margin-left: 2em">
@@ -2025,14 +1945,6 @@
 <!-- npu="950" id315 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id315 -->
-
-</div>
-
-> <font size="3">is_hpu()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.is_hpu](https://pytorch.org/docs/2.11/storage.html#torch.TypedStorage.is_hpu)
 
 </div>
 
@@ -2195,14 +2107,6 @@
 <!-- npu="950" id342 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id342 -->
-
-</div>
-
-> <font size="3">share_memory_()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.TypedStorage.share_memory_](https://pytorch.org/docs/2.11/storage.html#torch.TypedStorage.share_memory_)
 
 </div>
 

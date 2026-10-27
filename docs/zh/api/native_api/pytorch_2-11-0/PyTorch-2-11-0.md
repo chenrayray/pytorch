@@ -102,10 +102,6 @@
 
 - **[torch.utils.data](torch-utils-data.md)**  
 
-- **[torch.utils.dlpack](torch-utils-dlpack.md)**  
-
-- **[torch.utils.mobile\_optimizer](torch-utils-mobile_optimizer.md)**  
-
 - **[torch.utils.model\_zoo](torch-utils-model_zoo.md)**  
 
 - **[torch.utils.tensorboard](torch-utils-tensorboard.md)**  

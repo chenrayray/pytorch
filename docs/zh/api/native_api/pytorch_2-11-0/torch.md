@@ -512,14 +512,6 @@
 
 </div>
 
-### torch.from_dlpack
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.from_dlpack](https://pytorch.org/docs/2.11/generated/torch.from_dlpack.html)
-
-</div>
-
 ### torch.frombuffer
 
 <div style="margin-left: 2em">
@@ -7788,14 +7780,6 @@
 <!-- npu="950" id1040 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1040 -->
-
-</div>
-
-### torch.is_deterministic_algorithms_warn_only_enabled
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.is_deterministic_algorithms_warn_only_enabled](https://pytorch.org/docs/2.11/generated/torch.is_deterministic_algorithms_warn_only_enabled.html)
 
 </div>
 

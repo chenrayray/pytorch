@@ -13,22 +13,6 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.optim.DistributedOptimizer
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.optim.DistributedOptimizer](https://pytorch.org/docs/2.10/distributed.optim.html#torch.distributed.optim.DistributedOptimizer)
-
-> <font size="3">step()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.optim.DistributedOptimizer.step](https://pytorch.org/docs/2.10/distributed.optim.html#torch.distributed.optim.DistributedOptimizer.step)
-
-</div>
-
-</div>
-
 ### <code><i>class</i></code> torch.distributed.optim.PostLocalSGDOptimizer
 
 <div style="margin-left: 2em">

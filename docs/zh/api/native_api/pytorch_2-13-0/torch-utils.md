@@ -20,23 +20,7 @@
 
 </div>
 
-### torch.utils.get_cpp_backtrace
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.get_cpp_backtrace](https://pytorch.org/docs/2.13/generated/torch.utils.get_cpp_backtrace.html)
-
-</div>
-
 ## torch.utils.backend_registration
-
-### torch.utils.generate_methods_for_privateuse1_backend
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.backend_registration.generate_methods_for_privateuse1_backend](https://pytorch.org/docs/2.13/generated/torch.utils.backend_registration.generate_methods_for_privateuse1_backend.html)
-
-</div>
 
 ### torch.utils.rename_privateuse1_backend
 

@@ -12,7 +12,6 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [API Reference](#api-reference)
-- [Intel Instrumentation and Tracing Technology APIs](#intel-instrumentation-and-tracing-technology-apis)
 
 </div>
 
@@ -69,14 +68,6 @@
 <!-- npu="910b,A3" id45 -->
 </div>
 <!-- end id45 -->
-
-### torch.profiler.profile.events
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.profile.events](https://docs.pytorch.org/docs/2.14/profiler.html#torch.profiler.profile.events)
-
-</div>
 
 <!-- npu="910b,A3" id46 -->
 ### torch.profiler.profile.export_chrome_trace
@@ -146,14 +137,6 @@
 <!-- npu="910b,A3" id51 -->
 </div>
 <!-- end id51 -->
-
-### torch.profiler.profile.key_averages
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.profile.key_averages](https://docs.pytorch.org/docs/2.14/profiler.html#torch.profiler.profile.key_averages)
-
-</div>
 
 <!-- npu="910b,A3" id52 -->
 ### torch.profiler.profile
@@ -245,14 +228,6 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
 
-> <font size="3">name()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.ProfilerActivity.name](https://pytorch.org/docs/2.14/profiler.html#torch.profiler.ProfilerActivity.name)
-
-</div>
-
 </div>
 
 <!-- npu="910b,A3" id60 -->
@@ -300,37 +275,3 @@
 <!-- npu="910b,A3" id63 -->
 </div>
 <!-- end id63 -->
-
-## Intel Instrumentation and Tracing Technology APIs
-
-### torch.profiler.itt.is_available
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.itt.is_available](https://pytorch.org/docs/2.14/profiler.html#torch.profiler.itt.is_available)
-
-</div>
-
-### torch.profiler.itt.mark
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.itt.mark](https://pytorch.org/docs/2.14/profiler.html#torch.profiler.itt.mark)
-
-</div>
-
-### torch.profiler.itt.range_push
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.itt.range_push](https://pytorch.org/docs/2.14/profiler.html#torch.profiler.itt.range_push)
-
-</div>
-
-### torch.profiler.itt.range_pop
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.itt.range_pop](https://pytorch.org/docs/2.14/profiler.html#torch.profiler.itt.range_pop)
-
-</div>

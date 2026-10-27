@@ -1194,14 +1194,6 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_server.EtcdServer
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.elastic.rendezvous.etcd_server.EtcdServer](https://pytorch.org/docs/2.14/elastic/rendezvous.html#torch.distributed.elastic.rendezvous.etcd_server.EtcdServer)
-
-</div>
-
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.RendezvousHandler
 
 <div style="margin-left: 2em">

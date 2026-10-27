@@ -234,38 +234,6 @@
 
 </div>
 
-### <code><i>class</i></code> torch.sparse.check_sparse_tensor_invariants
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants](https://pytorch.org/docs/2.9/generated/torch.sparse.check_sparse_tensor_invariants.html)
-
-> <font size="3">disable()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants.disable](https://pytorch.org/docs/2.9/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.disable)
-
-</div>
-
-> <font size="3">enable()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants.enable](https://pytorch.org/docs/2.9/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.enable)
-
-</div>
-
-> <font size="3">is_enabled()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.sparse.check_sparse_tensor_invariants.is_enabled](https://pytorch.org/docs/2.9/generated/torch.sparse.check_sparse_tensor_invariants.html#torch.sparse.check_sparse_tensor_invariants.is_enabled)
-
-</div>
-
-</div>
-
 <!-- npu="910b,A3" id57 -->
 ### torch.sparse_compressed_tensor
 
@@ -286,11 +254,3 @@
 <!-- npu="910b,A3" id58 -->
 </div>
 <!-- end id58 -->
-
-### torch.sparse.as_sparse_gradcheck
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.sparse.as_sparse_gradcheck](https://pytorch.org/docs/2.9/generated/torch.sparse.as_sparse_gradcheck.html)
-
-</div>

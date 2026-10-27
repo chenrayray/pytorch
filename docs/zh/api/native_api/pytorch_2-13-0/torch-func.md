@@ -43,14 +43,6 @@
 
 </div>
 
-### torch.func.jvp
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.jvp](https://pytorch.org/docs/2.13/generated/torch.func.jvp.html)
-
-</div>
-
 <!-- npu="910b,A3" id36 -->
 ### torch.func.linearize
 
@@ -72,46 +64,6 @@
 </div>
 <!-- end id37 -->
 
-### torch.func.jacrev
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.jacrev](https://pytorch.org/docs/2.13/generated/torch.func.jacrev.html)
-
-</div>
-
-### torch.func.jacfwd
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.jacfwd](https://pytorch.org/docs/2.13/generated/torch.func.jacfwd.html)
-
-</div>
-
-### torch.func.hessian
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.hessian](https://pytorch.org/docs/2.13/generated/torch.func.hessian.html)
-
-</div>
-
-### torch.func.functionalize
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.functionalize](https://pytorch.org/docs/2.13/generated/torch.func.functionalize.html)
-
-</div>
-
-### torch.func.vmap
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.vmap](https://pytorch.org/docs/2.13/generated/torch.func.vmap.html)
-
-</div>
-
 <!-- npu="910b,A3" id38 -->
 ### torch.func.grad
 
@@ -132,14 +84,6 @@
 <!-- npu="910b,A3" id39 -->
 </div>
 <!-- end id39 -->
-
-### torch.func.vjp
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.vjp](https://pytorch.org/docs/2.13/generated/torch.func.vjp.html)
-
-</div>
 
 ## Utilities for working with torch.nn.Modules
 
@@ -183,11 +127,3 @@
 <!-- npu="910b,A3" id41 -->
 </div>
 <!-- end id41 -->
-
-### torch.func.replace_all_batch_norm_modules_
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.replace_all_batch_norm_modules_](https://pytorch.org/docs/2.13/generated/torch.func.replace_all_batch_norm_modules_.html)
-
-</div>

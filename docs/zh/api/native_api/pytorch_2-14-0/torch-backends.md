@@ -457,14 +457,6 @@
 
 </div>
 
-### torch.backends.cudnn.benchmark_limit
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.backends.cudnn.benchmark_limit](https://pytorch.org/docs/2.14/backends.html#torch.backends.cudnn.benchmark_limit)
-
-</div>
-
 ## torch.backends.mps
 
 ### torch.backends.mps.is_available
