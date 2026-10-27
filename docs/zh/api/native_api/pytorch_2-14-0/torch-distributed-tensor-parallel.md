@@ -75,14 +75,6 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributed.tensor.parallel.PrepareModuleInput
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.tensor.parallel.PrepareModuleInput](https://pytorch.org/docs/2.14/distributed.tensor.parallel.html#torch.distributed.tensor.parallel.PrepareModuleInput)
-
-</div>
-
 <!-- npu="910b,A3" id20 -->
 ### <code><i>class</i></code> torch.distributed.tensor.parallel.PrepareModuleOutput
 

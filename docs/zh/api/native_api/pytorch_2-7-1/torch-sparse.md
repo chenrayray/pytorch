@@ -334,19 +334,3 @@
 <!-- npu="910b,A3" id58 -->
 </div>
 <!-- end id58 -->
-
-### torch.sparse.as_sparse_gradcheck
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.sparse.as_sparse_gradcheck](https://pytorch.org/docs/2.7/generated/torch.sparse.as_sparse_gradcheck.html)
-
-</div>
-
-### torch.sparse.spdiags
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.sparse.spdiags](https://docs.pytorch.org/docs/2.7/generated/torch.sparse.spdiags.html)
-
-</div>

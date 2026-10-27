@@ -22,14 +22,6 @@
 
 ## API Reference
 
-### <code><i>class</i></code> torch.export.ExportBackwardSignature
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportBackwardSignature](https://docs.pytorch.org/docs/2.10/user_guide/torch_compiler/export/api_reference.html#torch.export.graph_signature.ExportBackwardSignature)
-
-</div>
-
 ### <code><i>class</i></code> torch.export.ModuleCallEntry
 
 <div style="margin-left: 2em">
@@ -427,30 +419,6 @@
 <!-- npu="950" id75 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id75 -->
-
-</div>
-
-### <code><i>class</i></code> torch.export.ExportedProgram
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportedProgram](https://docs.pytorch.org/docs/2.10/user_guide/torch_compiler/export/api_reference.html#torch.export.ExportedProgram)
-
-> <font size="3">module()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportedProgram.module](https://docs.pytorch.org/docs/2.10/user_guide/torch_compiler/export/api_reference.html#torch.export.ExportedProgram.module)
-
-</div>
-
-</div>
-
-### <code><i>class</i></code> torch.export.ExportGraphSignature
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportGraphSignature](https://docs.pytorch.org/docs/2.10/user_guide/torch_compiler/export/api_reference.html#torch.export.graph_signature.ExportGraphSignature)
 
 </div>
 

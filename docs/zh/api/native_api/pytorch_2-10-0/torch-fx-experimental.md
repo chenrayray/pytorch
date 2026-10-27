@@ -423,14 +423,6 @@
 </div>
 <!-- end id256 -->
 
-> <font size="3">produce_guards_verbose()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.fx.experimental.symbolic_shapes.ShapeEnv.produce_guards_verbose](https://pytorch.org/docs/2.10/generated/torch.fx.experimental.symbolic_shapes.ShapeEnv.html#torch.fx.experimental.symbolic_shapes.ShapeEnv.produce_guards_verbose)
-
-</div>
-
 <!-- npu="910b,A3" id257 -->
 > <font size="3">replace()</font>
 

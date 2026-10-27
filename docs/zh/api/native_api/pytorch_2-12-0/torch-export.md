@@ -393,22 +393,6 @@
 
 </div>
 
-### <code><i>class</i></code> torch.export.ExportedProgram
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportedProgram](https://pytorch.org/docs/2.12/user_guide/torch_compiler/export/api_reference.html#torch.export.ExportedProgram)
-
-> <font size="3">module()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ExportedProgram.module](https://pytorch.org/docs/2.12/user_guide/torch_compiler/export/api_reference.html#torch.export.ExportedProgram.module)
-
-</div>
-
-</div>
-
 ### <code><i>class</i></code> torch.export.exported_program.ModuleCallSignature
 
 <div style="margin-left: 2em">

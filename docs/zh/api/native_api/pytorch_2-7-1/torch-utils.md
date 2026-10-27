@@ -32,19 +32,3 @@
 <!-- end id3 -->
 
 </div>
-
-### torch.utils.generate_methods_for_privateuse1_backend
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.generate_methods_for_privateuse1_backend](https://pytorch.org/docs/2.7/generated/torch.utils.generate_methods_for_privateuse1_backend.html)
-
-</div>
-
-### torch.utils.get_cpp_backtrace
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.get_cpp_backtrace](https://pytorch.org/docs/2.7/generated/torch.utils.get_cpp_backtrace.html)
-
-</div>

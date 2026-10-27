@@ -870,14 +870,6 @@
 
 </div>
 
-> <font size="3">sspaddmm()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[Tensor.sspaddmm](https://pytorch.org/docs/2.14/generated/torch.Tensor.sspaddmm.html)
-
-</div>
-
 > <font size="3">addmv()</font>
 
 <div style="margin-left: 2em">
@@ -2698,14 +2690,6 @@
 <!-- end id367 -->
 
 **限制与说明**： `self`仅支持fp16，fp32，int64，bool
-
-</div>
-
-> <font size="3">chalf()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[Tensor.chalf](https://pytorch.org/docs/2.14/generated/torch.Tensor.chalf.html)
 
 </div>
 
@@ -8491,14 +8475,6 @@
 
 </div>
 
-> <font size="3">sparse_mask()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[Tensor.sparse_mask](https://pytorch.org/docs/2.14/generated/torch.Tensor.sparse_mask.html)
-
-</div>
-
 > <font size="3">sparse_dim()</font>
 
 <div style="margin-left: 2em">
@@ -9376,14 +9352,6 @@
 <!-- npu="950" id1281 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1281 -->
-
-</div>
-
-> <font size="3">to_sparse()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[Tensor.to_sparse](https://pytorch.org/docs/2.14/generated/torch.Tensor.to_sparse.html)
 
 </div>
 

@@ -97,14 +97,6 @@
 
 </div>
 
-> <font size="3">flatten_sharded_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.flatten_sharded_optim_state_dict](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.flatten_sharded_optim_state_dict)
-
-</div>
-
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -167,22 +159,6 @@
 </div>
 <!-- end id113 -->
 
-> <font size="3">get_state_dict_type()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.get_state_dict_type](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.get_state_dict_type)
-
-</div>
-
-> <font size="3">module()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.module](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.module)
-
-</div>
-
 > <font size="3">named_buffers()</font>
 
 <div style="margin-left: 2em">
@@ -243,14 +219,6 @@
 
 </div>
 
-> <font size="3">optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.optim_state_dict](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.optim_state_dict)
-
-</div>
-
 <!-- npu="910b,A3" id114 -->
 > <font size="3">optim_state_dict_to_load()</font>
 
@@ -292,46 +260,6 @@
 
 </div>
 
-> <font size="3">rekey_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.rekey_optim_state_dict](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.rekey_optim_state_dict)
-
-</div>
-
-> <font size="3">scatter_full_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.scatter_full_optim_state_dict](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.scatter_full_optim_state_dict)
-
-</div>
-
-> <font size="3">set_state_dict_type()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.set_state_dict_type](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.set_state_dict_type)
-
-</div>
-
-> <font size="3">shard_full_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.shard_full_optim_state_dict](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.shard_full_optim_state_dict)
-
-</div>
-
-> <font size="3">sharded_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.sharded_optim_state_dict](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.sharded_optim_state_dict)
-
-</div>
-
 <!-- npu="910b,A3" id116 -->
 > <font size="3">state_dict_type()</font>
 
@@ -352,14 +280,6 @@
 <!-- npu="910b,A3" id117 -->
 </div>
 <!-- end id117 -->
-
-> <font size="3">summon_full_params()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.summon_full_params](https://pytorch.org/docs/2.7/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.summon_full_params)
-
-</div>
 
 </div>
 

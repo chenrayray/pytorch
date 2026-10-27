@@ -372,14 +372,6 @@
 
 </div>
 
-### torch.onnx.enable_fake_mode
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.onnx.enable_fake_mode](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.enable_fake_mode)
-
-</div>
-
 ### <code><i>class</i></code> torch.onnx.OnnxExporterError
 
 <div style="margin-left: 2em">

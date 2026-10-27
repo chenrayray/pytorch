@@ -156,14 +156,6 @@
 </div>
 <!-- end id42 -->
 
-### torch.accelerator.get_device_capability
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.accelerator.get_device_capability](https://pytorch.org/docs/2.12/generated/torch.accelerator.get_device_capability.html)
-
-</div>
-
 ### torch.accelerator.set_stream
 
 <div style="margin-left: 2em">

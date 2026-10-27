@@ -2406,14 +2406,6 @@
 
 ## torch.ao.nn.quantized.dynamic
 
-### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.Linear
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.nn.quantized.dynamic.Linear](https://pytorch.org/docs/2.10/generated/torch.ao.nn.quantized.dynamic.Linear.html)
-
-</div>
-
 ### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.LSTM
 
 <div style="margin-left: 2em">
