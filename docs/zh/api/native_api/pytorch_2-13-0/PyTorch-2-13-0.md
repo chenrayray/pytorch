@@ -64,7 +64,9 @@
 
 - **[torch.package](torch-package.md)**  
 
+<!-- npu="910b,A3" id1 -->
 - **[torch.profiler](torch-profiler.md)**  
+<!-- end id1 -->
 
 - **[torch.nn.init](torch-nn-init.md)**  
 
@@ -104,7 +106,9 @@
 
 - **[torch.utils.data](torch-utils-data.md)**  
 
+<!-- npu="910b,A3" id2 -->
 - **[torch.utils.model\_zoo](torch-utils-model_zoo.md)**  
+<!-- end id2 -->
 
 - **[torch.utils.tensorboard](torch-utils-tensorboard.md)**  
 

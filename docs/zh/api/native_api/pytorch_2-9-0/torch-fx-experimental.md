@@ -12,7 +12,9 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [torch.fx.experimental.symbolic_shapes](#torchfxexperimentalsymbolic_shapes)
+<!-- npu="910b,A3" id361 -->
 - [torch.fx.experimental.proxy_tensor](#torchfxexperimentalproxy_tensor)
+<!-- end id361 -->
 
 </div>
 
@@ -1448,6 +1450,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id362 -->
 ## torch.fx.experimental.proxy_tensor
 
 <!-- npu="910b,A3" id351 -->
@@ -1554,3 +1557,4 @@
 <!-- npu="910b,A3" id360 -->
 </div>
 <!-- end id360 -->
+<!-- end id362 -->

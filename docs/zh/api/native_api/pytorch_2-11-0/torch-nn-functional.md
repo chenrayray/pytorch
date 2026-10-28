@@ -20,7 +20,9 @@
 - [Distance functions](#distance-functions)
 - [Loss functions](#loss-functions)
 - [Vision functions](#vision-functions)
+<!-- npu="910b,A3" id331 -->
 - [Low-Precision functions](#low-precision-functions)
+<!-- end id331 -->
 
 </div>
 
@@ -2426,6 +2428,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id332 -->
 ## Low-Precision functions
 
 <!-- npu="910b,A3" id327 -->
@@ -2473,3 +2476,4 @@
 
 </div>
 <!-- end id330 -->
+<!-- end id332 -->

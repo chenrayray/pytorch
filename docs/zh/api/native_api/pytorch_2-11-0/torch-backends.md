@@ -10,7 +10,9 @@
 <div style="border:1px solid #d1d5da;margin:10px 0;padding:16px 20px;background-color:#f3f4f5;border-radius:.25rem">
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
+<!-- npu="910b,A3" id108 -->
 - [torch.backends.cpu](#torchbackendscpu)
+<!-- end id108 -->
 - [torch.backends.cuda](#torchbackendscuda)
 - [torch.backends.cudnn](#torchbackendscudnn)
 - [torch.backends.mps](#torchbackendsmps)
@@ -27,6 +29,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id109 -->
 ## torch.backends.cpu
 
 <!-- npu="910b,A3" id98 -->
@@ -50,6 +53,7 @@
 </div>
 <!-- end id99 -->
 
+<!-- end id109 -->
 ## torch.backends.cuda
 
 ### torch.backends.cuda.is_built

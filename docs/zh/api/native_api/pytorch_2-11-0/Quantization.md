@@ -19,7 +19,9 @@
 - [torch.ao.quantization.qconfig](#torchaoquantizationqconfig)
 - [torch.ao.nn.intrinsic](#torchaonnintrinsic)
 - [torch.ao.nn.intrinsic.qat](#torchaonnintrinsicqat)
+<!-- npu="910b,A3" id375 -->
 - [torch.ao.nn.qat](#torchaonnqat)
+<!-- end id375 -->
 - [torch.ao.nn.quantizable](#torchaonnquantizable)
 - [torch.ao.nn.quantized.dynamic](#torchaonnquantizeddynamic)
 
@@ -2378,6 +2380,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id376 -->
 ## torch.ao.nn.qat
 
 ### <code><i>class</i></code> torch.ao.nn.qat.Linear
@@ -2400,6 +2403,7 @@
 
 </div>
 
+<!-- end id376 -->
 ## torch.ao.nn.quantizable
 
 ### <code><i>class</i></code> torch.ao.nn.quantizable.LSTM
