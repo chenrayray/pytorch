@@ -277,6 +277,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id292 -->
 <!-- npu="910b,A3" id252 -->
 ### <code><i>class</i></code> torch.distributed.Backend
 <!-- end id252 -->
@@ -318,6 +319,7 @@
 <!-- end id255 -->
 
 </div>
+<!-- end id292 -->
 
 ## Groups
 
@@ -1127,6 +1129,7 @@
 
 ## Distributed Key-Value Store
 
+<!-- npu="910b,A3" id293 -->
 <!-- npu="910b,A3" id256 -->
 ### <code><i>class</i></code> torch.distributed.PrefixStore
 <!-- end id256 -->
@@ -1189,6 +1192,7 @@
 <!-- end id261 -->
 
 </div>
+<!-- end id293 -->
 
 ### <code><i>class</i></code> torch.distributed.Store
 
@@ -1621,6 +1625,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id294 -->
 <!-- npu="910b,A3" id284 -->
 ### <code><i>class</i></code> torch.distributed.HashStore
 <!-- end id284 -->
@@ -1662,6 +1667,7 @@
 <!-- end id287 -->
 
 </div>
+<!-- end id294 -->
 
 ### <code><i>class</i></code> torch.distributed.FileStore
 

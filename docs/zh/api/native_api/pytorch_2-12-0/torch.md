@@ -30,6 +30,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1178 -->
 ### _`class`_ torch.classes.torchvision.GPUDecoder
 
 <div style="margin-left: 2em">
@@ -44,6 +45,7 @@
 **限制与说明**：该接口依赖torchvision GPU decoder扩展，当前Ascend/aarch64环境未提供gpu_decoder.so，无法注册到torch.classes.torchvision
 
 </div>
+<!-- end id1178 -->
 
 ## Tensors
 
@@ -2878,6 +2880,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1179 -->
 <!-- npu="910b,A3" id1164 -->
 ### <code><i>class</i></code> torch.autograd.grad_mode.set_grad_enabled
 <!-- end id1164 -->
@@ -2919,6 +2922,7 @@
 <!-- end id1167 -->
 
 </div>
+<!-- end id1179 -->
 
 ### torch.is_grad_enabled
 
@@ -2940,6 +2944,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1180 -->
 <!-- npu="910b,A3" id1168 -->
 ### <code><i>class</i></code> torch.autograd.grad_mode.inference_mode
 <!-- end id1168 -->
@@ -2981,6 +2986,7 @@
 <!-- end id1171 -->
 
 </div>
+<!-- end id1180 -->
 
 ### torch.is_inference_mode_enabled
 

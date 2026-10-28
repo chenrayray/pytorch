@@ -1135,6 +1135,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id430 -->
 <!-- npu="910b,A3" id394 -->
 ### <code><i>class</i></code> torch.BFloat16Storage
 <!-- end id394 -->
@@ -1176,7 +1177,9 @@
 <!-- end id397 -->
 
 </div>
+<!-- end id430 -->
 
+<!-- npu="910b,A3" id431 -->
 <!-- npu="910b,A3" id398 -->
 ### <code><i>class</i></code> torch.ComplexDoubleStorage
 <!-- end id398 -->
@@ -1218,7 +1221,9 @@
 <!-- end id401 -->
 
 </div>
+<!-- end id431 -->
 
+<!-- npu="910b,A3" id432 -->
 <!-- npu="910b,A3" id402 -->
 ### <code><i>class</i></code> torch.ComplexFloatStorage
 <!-- end id402 -->
@@ -1260,7 +1265,9 @@
 <!-- end id405 -->
 
 </div>
+<!-- end id432 -->
 
+<!-- npu="910b,A3" id433 -->
 <!-- npu="910b,A3" id406 -->
 ### <code><i>class</i></code> torch.QUInt8Storage
 <!-- end id406 -->
@@ -1304,7 +1311,9 @@
 **限制与说明**： 支持uint8
 
 </div>
+<!-- end id433 -->
 
+<!-- npu="910b,A3" id434 -->
 <!-- npu="910b,A3" id410 -->
 ### <code><i>class</i></code> torch.QInt8Storage
 <!-- end id410 -->
@@ -1348,7 +1357,9 @@
 <!-- end id413 -->
 
 </div>
+<!-- end id434 -->
 
+<!-- npu="910b,A3" id435 -->
 ### <code><i>class</i></code> torch.QInt32Storage
 
 <div style="margin-left: 2em">
@@ -1379,6 +1390,7 @@
 <!-- end id415 -->
 
 </div>
+<!-- end id435 -->
 
 ### <code><i>class</i></code> torch.QUInt4x2Storage
 

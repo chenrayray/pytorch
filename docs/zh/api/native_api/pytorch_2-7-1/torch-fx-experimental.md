@@ -804,6 +804,7 @@
 </div>
 <!-- end id297 -->
 
+<!-- npu="910b,A3" id370 -->
 <!-- npu="910b,A3" id298 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint
 <!-- end id298 -->
@@ -845,6 +846,7 @@
 <!-- end id301 -->
 
 </div>
+<!-- end id370 -->
 
 <!-- npu="910b,A3" id302 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.SubclassSymbolicContext
@@ -909,6 +911,7 @@
 </div>
 <!-- end id307 -->
 
+<!-- npu="910b,A3" id371 -->
 <!-- npu="910b,A3" id308 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DivideByKey
 <!-- end id308 -->
@@ -950,6 +953,7 @@
 <!-- end id311 -->
 
 </div>
+<!-- end id371 -->
 
 <!-- npu="910b,A3" id312 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.EqualityConstraint
@@ -1054,6 +1058,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id372 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts
 
 <div style="margin-left: 2em">
@@ -1227,6 +1232,7 @@
 <!-- end id333 -->
 
 </div>
+<!-- end id372 -->
 
 <!-- npu="910b,A3" id334 -->
 ### torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings
@@ -1295,6 +1301,7 @@
 </div>
 <!-- end id339 -->
 
+<!-- npu="910b,A3" id373 -->
 <!-- npu="910b,A3" id340 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ConvertIntKey
 <!-- end id340 -->
@@ -1336,7 +1343,9 @@
 <!-- end id343 -->
 
 </div>
+<!-- end id373 -->
 
+<!-- npu="910b,A3" id374 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimConstraints
 
 <div style="margin-left: 2em">
@@ -1426,6 +1435,7 @@
 <!-- end id351 -->
 
 </div>
+<!-- end id374 -->
 
 <!-- npu="910b,A3" id352 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimDynamic
@@ -1448,6 +1458,7 @@
 </div>
 <!-- end id353 -->
 
+<!-- npu="910b,A3" id375 -->
 <!-- npu="910b,A3" id354 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.CallMethodKey
 <!-- end id354 -->
@@ -1489,6 +1500,7 @@
 <!-- end id357 -->
 
 </div>
+<!-- end id375 -->
 
 <!-- npu="910b,A3" id369 -->
 ## torch.fx.experimental.proxy_tensor

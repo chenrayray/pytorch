@@ -804,6 +804,7 @@
 </div>
 <!-- end id300 -->
 
+<!-- npu="910b,A3" id375 -->
 <!-- npu="910b,A3" id301 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint
 <!-- end id301 -->
@@ -845,6 +846,7 @@
 <!-- end id304 -->
 
 </div>
+<!-- end id375 -->
 
 <!-- npu="910b,A3" id305 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.SubclassSymbolicContext
@@ -909,6 +911,7 @@
 </div>
 <!-- end id310 -->
 
+<!-- npu="910b,A3" id376 -->
 <!-- npu="910b,A3" id311 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DivideByKey
 <!-- end id311 -->
@@ -950,6 +953,7 @@
 <!-- end id314 -->
 
 </div>
+<!-- end id376 -->
 
 <!-- npu="910b,A3" id315 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.EqualityConstraint
@@ -1054,6 +1058,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id377 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.PropagateUnbackedSymInts
 
 <div style="margin-left: 2em">
@@ -1227,6 +1232,7 @@
 <!-- end id336 -->
 
 </div>
+<!-- end id377 -->
 
 <!-- npu="910b,A3" id337 -->
 ### torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings
@@ -1295,6 +1301,7 @@
 </div>
 <!-- end id342 -->
 
+<!-- npu="910b,A3" id378 -->
 <!-- npu="910b,A3" id343 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ConvertIntKey
 <!-- end id343 -->
@@ -1336,7 +1343,9 @@
 <!-- end id346 -->
 
 </div>
+<!-- end id378 -->
 
+<!-- npu="910b,A3" id379 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimConstraints
 
 <div style="margin-left: 2em">
@@ -1426,6 +1435,7 @@
 <!-- end id354 -->
 
 </div>
+<!-- end id379 -->
 
 <!-- npu="910b,A3" id355 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimDynamic
@@ -1448,6 +1458,7 @@
 </div>
 <!-- end id356 -->
 
+<!-- npu="910b,A3" id380 -->
 <!-- npu="910b,A3" id357 -->
 ### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.CallMethodKey
 <!-- end id357 -->
@@ -1489,6 +1500,7 @@
 <!-- end id360 -->
 
 </div>
+<!-- end id380 -->
 
 <!-- npu="910b,A3" id361 -->
 ### torch.fx.experimental.symbolic_shapes.is_symbolic

@@ -225,6 +225,7 @@
 </div>
 <!-- end id52 -->
 
+<!-- npu="910b,A3" id59 -->
 <!-- npu="910b,A3" id53 -->
 ### <code><i>class</i></code> torch.profiler.ProfilerActivity
 <!-- end id53 -->
@@ -247,6 +248,7 @@
 <!-- end id35 -->
 
 </div>
+<!-- end id59 -->
 
 <!-- npu="910b,A3" id55 -->
 ### torch.profiler.schedule

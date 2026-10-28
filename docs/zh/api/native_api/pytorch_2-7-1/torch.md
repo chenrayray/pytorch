@@ -30,6 +30,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1179 -->
 ### _`class`_ torch.classes.torchvision.GPUDecoder
 
 <div style="margin-left: 2em">
@@ -44,6 +45,7 @@
 **限制与说明**：该接口依赖torchvision GPU decoder扩展，当前Ascend/aarch64环境未提供gpu_decoder.so，无法注册到torch.classes.torchvision
 
 </div>
+<!-- end id1179 -->
 
 ## Tensors
 

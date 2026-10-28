@@ -103,6 +103,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id316 -->
 <!-- npu="910b,A3" id249 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.stateful.Stateful
 <!-- end id249 -->
@@ -165,6 +166,7 @@
 <!-- end id254 -->
 
 </div>
+<!-- end id316 -->
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.FileSystemReader
 
@@ -226,6 +228,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id317 -->
 <!-- npu="910b,A3" id255 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.BlockingAsyncStager
 <!-- end id255 -->
@@ -288,6 +291,7 @@
 <!-- end id260 -->
 
 </div>
+<!-- end id317 -->
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.DefaultSavePlanner
 
@@ -1476,6 +1480,7 @@
 </div>
 <!-- end id298 -->
 
+<!-- npu="910b,A3" id318 -->
 <!-- npu="910b,A3" id299 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.planner.WriteItem
 <!-- end id299 -->
@@ -1517,6 +1522,7 @@
 <!-- end id302 -->
 
 </div>
+<!-- end id318 -->
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.planner.TensorWriteData
 
@@ -1538,6 +1544,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id319 -->
 <!-- npu="910b,A3" id303 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.AsyncStager
 <!-- end id303 -->
@@ -1621,7 +1628,9 @@
 <!-- end id310 -->
 
 </div>
+<!-- end id319 -->
 
+<!-- npu="910b,A3" id320 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.DefaultStager
 
 <div style="margin-left: 2em">
@@ -1701,6 +1710,7 @@
 </div>
 
 </div>
+<!-- end id320 -->
 
 <!-- npu="910b,A3" id311 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.state_dict.StateDictOptions
