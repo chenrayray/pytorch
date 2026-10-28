@@ -20,6 +20,26 @@
 
 </div>
 
+### torch.sparse.sum
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.sum](https://docs.pytorch.org/docs/2.7/generated/torch.sparse.sum.html#torch.sparse.sum)
+
+**产品支持情况**：
+
+<!-- npu="910b" id59 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id59 -->
+<!-- npu="A3" id60 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id60 -->
+<!-- npu="950" id61 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id61 -->
+
+</div>
+
 ## Supported operations
 
 ### <code><i>class</i></code> torch.Tensor

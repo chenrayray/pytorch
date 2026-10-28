@@ -22,6 +22,26 @@
 
 ## torch.utils.backend_registration
 
+### torch.utils.swap_tensors
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.utils.swap_tensors](https://docs.pytorch.org/docs/2.13/generated/torch.utils.swap_tensors.html#torch.utils.swap_tensors)
+
+**产品支持情况**：
+
+<!-- npu="910b" id10 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id10 -->
+<!-- npu="A3" id11 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id11 -->
+<!-- npu="950" id12 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id12 -->
+
+</div>
+
 ### torch.utils.rename_privateuse1_backend
 
 <div style="margin-left: 2em">

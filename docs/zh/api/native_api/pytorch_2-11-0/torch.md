@@ -11,6 +11,7 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [Tensors](#tensors)
+- [Accelerators](#accelerators)
 - [Generators](#generators)
 - [Random sampling](#random-sampling)
 - [Serialization](#serialization)
@@ -19,6 +20,7 @@
 - [Math operations](#math-operations)
 - [Utilities](#utilities)
 - [Symbolic Numbers](#symbolic-numbers)
+- [Control Flow](#control-flow)
 - [Optimizations](#optimizations)
 - [Operator Tags](#operator-tags)
 
@@ -27,6 +29,226 @@
 <div style="display:none;">
 
 ## &#8203;torch
+
+</div>
+
+### torch.ao.ns.fx.utils.compute_cosine_similarity
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.ns.fx.utils.compute_cosine_similarity](https://docs.pytorch.org/docs/2.11/quantization.html#torch.ao.ns.fx.utils.compute_cosine_similarity)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1171 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1171 -->
+<!-- npu="A3" id1172 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1172 -->
+<!-- npu="950" id1173 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1173 -->
+
+</div>
+
+### torch.ao.ns.fx.utils.compute_normalized_l2_error
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.ns.fx.utils.compute_normalized_l2_error](https://docs.pytorch.org/docs/2.11/quantization.html#torch.ao.ns.fx.utils.compute_normalized_l2_error)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1174 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1174 -->
+<!-- npu="A3" id1175 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1175 -->
+<!-- npu="950" id1176 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1176 -->
+
+</div>
+
+### torch.signal.windows.bartlett
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.bartlett](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.bartlett.html#torch.signal.windows.bartlett)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1273 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1273 -->
+<!-- npu="A3" id1274 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1274 -->
+<!-- npu="950" id1275 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1275 -->
+
+</div>
+
+### torch.signal.windows.blackman
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.blackman](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.blackman.html#torch.signal.windows.blackman)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1276 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1276 -->
+<!-- npu="A3" id1277 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1277 -->
+<!-- npu="950" id1278 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1278 -->
+
+</div>
+
+### torch.signal.windows.cosine
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.cosine](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.cosine.html#torch.signal.windows.cosine)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1279 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1279 -->
+<!-- npu="A3" id1280 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1280 -->
+<!-- npu="950" id1281 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1281 -->
+
+</div>
+
+### torch.signal.windows.gaussian
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.gaussian](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.gaussian.html#torch.signal.windows.gaussian)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1282 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1282 -->
+<!-- npu="A3" id1283 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1283 -->
+<!-- npu="950" id1284 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1284 -->
+
+</div>
+
+### torch.signal.windows.general_hamming
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.general_hamming](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.general_hamming.html#torch.signal.windows.general_hamming)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1285 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1285 -->
+<!-- npu="A3" id1286 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1286 -->
+<!-- npu="950" id1287 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1287 -->
+
+</div>
+
+### torch.signal.windows.hamming
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.hamming](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.hamming.html#torch.signal.windows.hamming)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1288 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1288 -->
+<!-- npu="A3" id1289 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1289 -->
+<!-- npu="950" id1290 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1290 -->
+
+</div>
+
+### torch.signal.windows.hann
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.hann](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.hann.html#torch.signal.windows.hann)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1291 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1291 -->
+<!-- npu="A3" id1292 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1292 -->
+<!-- npu="950" id1293 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1293 -->
+
+</div>
+
+### torch.signal.windows.kaiser
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.kaiser](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.kaiser.html#torch.signal.windows.kaiser)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1294 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1294 -->
+<!-- npu="A3" id1295 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1295 -->
+<!-- npu="950" id1296 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1296 -->
+
+</div>
+
+### torch.signal.windows.nuttall
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signal.windows.nuttall](https://docs.pytorch.org/docs/2.11/generated/torch.signal.windows.nuttall.html#torch.signal.windows.nuttall)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1297 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1297 -->
+<!-- npu="A3" id1298 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1298 -->
+<!-- npu="950" id1299 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1299 -->
 
 </div>
 
@@ -211,6 +433,26 @@
 <!-- npu="950" id27 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id27 -->
+
+</div>
+
+### torch.get_default_device
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.get_default_device](https://docs.pytorch.org/docs/2.11/generated/torch.get_default_device.html#torch.get_default_device)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1219 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1219 -->
+<!-- npu="A3" id1220 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1220 -->
+<!-- npu="950" id1221 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1221 -->
 
 </div>
 
@@ -687,6 +929,26 @@
 
 </div>
 
+### torch.logspace
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.logspace](https://docs.pytorch.org/docs/2.11/generated/torch.logspace.html#torch.logspace)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1246 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1246 -->
+<!-- npu="A3" id1247 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1247 -->
+<!-- npu="950" id1248 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1248 -->
+
+</div>
+
 ### torch.eye
 
 <div style="margin-left: 2em">
@@ -899,6 +1161,26 @@
 
 </div>
 
+### torch.imag
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.imag](https://docs.pytorch.org/docs/2.11/generated/torch.imag.html#torch.imag)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1231 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1231 -->
+<!-- npu="A3" id1232 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1232 -->
+<!-- npu="950" id1233 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1233 -->
+
+</div>
+
 ### torch.polar
 
 <div style="margin-left: 2em">
@@ -941,6 +1223,26 @@
 <!-- npu="950" id132 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id132 -->
+
+</div>
+
+### torch.adjoint
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.adjoint](https://docs.pytorch.org/docs/2.11/generated/torch.adjoint.html#torch.adjoint)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1168 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1168 -->
+<!-- npu="A3" id1169 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1169 -->
+<!-- npu="950" id1170 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1170 -->
 
 </div>
 
@@ -1107,6 +1409,26 @@
 <!-- end id155 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
+
+</div>
+
+### torch.column_stack
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.column_stack](https://docs.pytorch.org/docs/2.11/generated/torch.column_stack.html#torch.column_stack)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1189 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1189 -->
+<!-- npu="A3" id1190 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1190 -->
+<!-- npu="950" id1191 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1191 -->
 
 </div>
 
@@ -1514,6 +1836,26 @@
 
 </div>
 
+### torch.select
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.select](https://docs.pytorch.org/docs/2.11/generated/torch.select.html#torch.select)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1270 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1270 -->
+<!-- npu="A3" id1271 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1271 -->
+<!-- npu="950" id1272 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1272 -->
+
+</div>
+
 ### torch.scatter
 
 <div style="margin-left: 2em">
@@ -1909,6 +2251,26 @@
 
 </div>
 
+### torch.unbind
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.unbind](https://docs.pytorch.org/docs/2.11/generated/torch.unbind.html#torch.unbind)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1306 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1306 -->
+<!-- npu="A3" id1307 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1307 -->
+<!-- npu="950" id1308 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1308 -->
+
+</div>
+
 ### torch.unsqueeze
 
 <div style="margin-left: 2em">
@@ -1997,6 +2359,48 @@
 
 - `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 - 不支持8维度的shape
+
+</div>
+
+## Accelerators
+
+### <code><i>class</i></code> torch.Stream
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.Stream](https://docs.pytorch.org/docs/2.11/generated/torch.Stream.html#torch.Stream)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1300 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1300 -->
+<!-- npu="A3" id1301 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1301 -->
+<!-- npu="950" id1302 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1302 -->
+
+</div>
+
+### <code><i>class</i></code> torch.Event
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.Event](https://docs.pytorch.org/docs/2.11/generated/torch.Event.html#torch.Event)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1312 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1312 -->
+<!-- npu="A3" id1313 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1313 -->
+<!-- npu="950" id1314 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1314 -->
 
 </div>
 
@@ -3629,6 +4033,26 @@
 
 </div>
 
+### torch.conj_physical
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.conj_physical](https://docs.pytorch.org/docs/2.11/generated/torch.conj_physical.html#torch.conj_physical)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1195 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1195 -->
+<!-- npu="A3" id1196 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1196 -->
+<!-- npu="950" id1197 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1197 -->
+
+</div>
+
 ### torch.copysign
 
 <div style="margin-left: 2em">
@@ -3896,6 +4320,46 @@
 
 </div>
 
+### torch.fake_quantize_per_channel_affine
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fake_quantize_per_channel_affine](https://docs.pytorch.org/docs/2.11/generated/torch.fake_quantize_per_channel_affine.html#torch.fake_quantize_per_channel_affine)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1201 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1201 -->
+<!-- npu="A3" id1202 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1202 -->
+<!-- npu="950" id1203 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1203 -->
+
+</div>
+
+### torch.fake_quantize_per_tensor_affine
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fake_quantize_per_tensor_affine](https://docs.pytorch.org/docs/2.11/generated/torch.fake_quantize_per_tensor_affine.html#torch.fake_quantize_per_tensor_affine)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1204 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1204 -->
+<!-- npu="A3" id1205 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1205 -->
+<!-- npu="950" id1206 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1206 -->
+
+</div>
+
 ### torch.fix
 
 <div style="margin-left: 2em">
@@ -4006,6 +4470,26 @@
 
 </div>
 
+### torch.frexp
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.frexp](https://docs.pytorch.org/docs/2.11/generated/torch.frexp.html#torch.frexp)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1213 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1213 -->
+<!-- npu="A3" id1214 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1214 -->
+<!-- npu="950" id1215 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1215 -->
+
+</div>
+
 ### torch.gradient
 
 <div style="margin-left: 2em">
@@ -4069,6 +4553,26 @@
 <!-- end id548 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
+
+</div>
+
+### torch.lgamma
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.lgamma](https://docs.pytorch.org/docs/2.11/generated/torch.lgamma.html#torch.lgamma)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1237 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1237 -->
+<!-- npu="A3" id1238 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1238 -->
+<!-- npu="950" id1239 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1239 -->
 
 </div>
 
@@ -4321,6 +4825,26 @@
 
 </div>
 
+### torch.hypot
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.hypot](https://docs.pytorch.org/docs/2.11/generated/torch.hypot.html#torch.hypot)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1228 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1228 -->
+<!-- npu="A3" id1229 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1229 -->
+<!-- npu="950" id1230 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1230 -->
+
+</div>
+
 ### torch.mul
 
 <div style="margin-left: 2em">
@@ -4428,6 +4952,26 @@
 <!-- end id596 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int8，int32，int64，complex64，complex128
+
+</div>
+
+### torch.nextafter
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nextafter](https://docs.pytorch.org/docs/2.11/generated/torch.nextafter.html#torch.nextafter)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1255 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1255 -->
+<!-- npu="A3" id1256 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1256 -->
+<!-- npu="950" id1257 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1257 -->
 
 </div>
 
@@ -4648,6 +5192,26 @@
 <!-- end id626 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int32，int64，bool，complex64，complex128
+
+</div>
+
+### torch.signbit
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.signbit](https://docs.pytorch.org/docs/2.11/generated/torch.signbit.html#torch.signbit)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1165 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1165 -->
+<!-- npu="A3" id1166 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1166 -->
+<!-- npu="950" id1167 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1167 -->
 
 </div>
 
@@ -5210,6 +5774,26 @@
 
 </div>
 
+### torch.mode
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.mode](https://docs.pytorch.org/docs/2.11/generated/torch.mode.html#torch.mode)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1252 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1252 -->
+<!-- npu="A3" id1253 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1253 -->
+<!-- npu="950" id1254 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1254 -->
+
+</div>
+
 ### torch.norm
 
 <div style="margin-left: 2em">
@@ -5276,6 +5860,26 @@
 <!-- end id710 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
+
+</div>
+
+### torch.quantile
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.quantile](https://docs.pytorch.org/docs/2.11/generated/torch.quantile.html#torch.quantile)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1264 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1264 -->
+<!-- npu="A3" id1265 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1265 -->
+<!-- npu="950" id1266 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1266 -->
 
 </div>
 
@@ -5979,6 +6583,46 @@
 
 </div>
 
+### torch.fmax
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fmax](https://docs.pytorch.org/docs/2.11/generated/torch.fmax.html#torch.fmax)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1207 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1207 -->
+<!-- npu="A3" id1208 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1208 -->
+<!-- npu="950" id1209 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1209 -->
+
+</div>
+
+### torch.fmin
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fmin](https://docs.pytorch.org/docs/2.11/generated/torch.fmin.html#torch.fmin)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1210 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1210 -->
+<!-- npu="A3" id1211 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1211 -->
+<!-- npu="950" id1212 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1212 -->
+
+</div>
+
 ### torch.ne
 
 <div style="margin-left: 2em">
@@ -6120,6 +6764,66 @@
 
 - `input`仅支持fp32，fp64，complex64，complex128
 - 若算子超时，需要用官方接口`set_op_execute_time_out`进行设置，调高超时阈值以延长判断时间
+
+</div>
+
+### torch.bartlett_window
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.bartlett_window](https://docs.pytorch.org/docs/2.11/generated/torch.bartlett_window.html#torch.bartlett_window)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1177 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1177 -->
+<!-- npu="A3" id1178 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1178 -->
+<!-- npu="950" id1179 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1179 -->
+
+</div>
+
+### torch.blackman_window
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.blackman_window](https://docs.pytorch.org/docs/2.11/generated/torch.blackman_window.html#torch.blackman_window)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1180 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1180 -->
+<!-- npu="A3" id1181 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1181 -->
+<!-- npu="950" id1182 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1182 -->
+
+</div>
+
+### torch.hamming_window
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.hamming_window](https://docs.pytorch.org/docs/2.11/generated/torch.hamming_window.html#torch.hamming_window)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1225 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1225 -->
+<!-- npu="A3" id1226 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1226 -->
+<!-- npu="950" id1227 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1227 -->
 
 </div>
 
@@ -6583,6 +7287,26 @@
 
 </div>
 
+### torch.diagflat
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.diagflat](https://docs.pytorch.org/docs/2.11/generated/torch.diagflat.html#torch.diagflat)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1198 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1198 -->
+<!-- npu="A3" id1199 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1199 -->
+<!-- npu="950" id1200 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1200 -->
+
+</div>
+
 ### torch.diagonal
 
 <div style="margin-left: 2em">
@@ -6765,6 +7489,46 @@
 
 </div>
 
+### torch.rot90
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.rot90](https://docs.pytorch.org/docs/2.11/generated/torch.rot90.html#torch.rot90)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1267 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1267 -->
+<!-- npu="A3" id1268 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1268 -->
+<!-- npu="950" id1269 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1269 -->
+
+</div>
+
+### torch.gcd
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.gcd](https://docs.pytorch.org/docs/2.11/generated/torch.gcd.html#torch.gcd)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1216 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1216 -->
+<!-- npu="A3" id1217 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1217 -->
+<!-- npu="950" id1218 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1218 -->
+
+</div>
+
 ### torch.histc
 
 <div style="margin-left: 2em">
@@ -6809,6 +7573,46 @@
 <!-- end id914 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
+
+</div>
+
+### torch.lcm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.lcm](https://docs.pytorch.org/docs/2.11/generated/torch.lcm.html#torch.lcm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1234 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1234 -->
+<!-- npu="A3" id1235 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1235 -->
+<!-- npu="950" id1236 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1236 -->
+
+</div>
+
+### torch.logcumsumexp
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.logcumsumexp](https://docs.pytorch.org/docs/2.11/generated/torch.logcumsumexp.html#torch.logcumsumexp)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1243 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1243 -->
+<!-- npu="A3" id1244 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1244 -->
+<!-- npu="950" id1245 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1245 -->
 
 </div>
 
@@ -7026,6 +7830,26 @@
 <!-- npu="950" id944 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id944 -->
+
+</div>
+
+### torch.vander
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.vander](https://docs.pytorch.org/docs/2.11/generated/torch.vander.html#torch.vander)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1309 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1309 -->
+<!-- npu="A3" id1310 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1310 -->
+<!-- npu="950" id1311 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1311 -->
 
 </div>
 
@@ -7267,6 +8091,46 @@
 
 </div>
 
+### torch.cholesky_inverse
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cholesky_inverse](https://docs.pytorch.org/docs/2.11/generated/torch.cholesky_inverse.html#torch.cholesky_inverse)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1183 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1183 -->
+<!-- npu="A3" id1184 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1184 -->
+<!-- npu="950" id1185 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1185 -->
+
+</div>
+
+### torch.cholesky_solve
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cholesky_solve](https://docs.pytorch.org/docs/2.11/generated/torch.cholesky_solve.html#torch.cholesky_solve)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1186 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1186 -->
+<!-- npu="A3" id1187 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1187 -->
+<!-- npu="950" id1188 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1188 -->
+
+</div>
+
 ### torch.dot
 
 <div style="margin-left: 2em">
@@ -7311,6 +8175,26 @@
 
 - `input`仅支持fp32，complex64，complex128
 - 可能回退至CPU执行
+
+</div>
+
+### torch.lu_unpack
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.lu_unpack](https://docs.pytorch.org/docs/2.11/generated/torch.lu_unpack.html#torch.lu_unpack)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1249 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1249 -->
+<!-- npu="A3" id1250 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1250 -->
+<!-- npu="950" id1251 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1251 -->
 
 </div>
 
@@ -7394,6 +8278,26 @@
 
 </div>
 
+### torch.ormqr
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ormqr](https://docs.pytorch.org/docs/2.11/generated/torch.ormqr.html#torch.ormqr)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1258 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1258 -->
+<!-- npu="A3" id1259 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1259 -->
+<!-- npu="950" id1260 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1260 -->
+
+</div>
+
 ### torch.qr
 
 <div style="margin-left: 2em">
@@ -7411,6 +8315,66 @@
 <!-- npu="950" id992 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id992 -->
+
+</div>
+
+### torch.svd_lowrank
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.svd_lowrank](https://docs.pytorch.org/docs/2.11/generated/torch.svd_lowrank.html#torch.svd_lowrank)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1303 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1303 -->
+<!-- npu="A3" id1304 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1304 -->
+<!-- npu="950" id1305 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1305 -->
+
+</div>
+
+### torch.pca_lowrank
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.pca_lowrank](https://docs.pytorch.org/docs/2.11/generated/torch.pca_lowrank.html#torch.pca_lowrank)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1261 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1261 -->
+<!-- npu="A3" id1262 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1262 -->
+<!-- npu="950" id1263 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1263 -->
+
+</div>
+
+### torch.lobpcg
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.lobpcg](https://docs.pytorch.org/docs/2.11/generated/torch.lobpcg.html#torch.lobpcg)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1240 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1240 -->
+<!-- npu="A3" id1241 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1241 -->
+<!-- npu="950" id1242 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1242 -->
 
 </div>
 
@@ -7891,6 +8855,26 @@
 
 </div>
 
+### torch.get_device_module
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.get_device_module](https://docs.pytorch.org/docs/2.11/generated/torch.get_device_module.html#torch.get_device_module)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1222 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1222 -->
+<!-- npu="A3" id1223 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1223 -->
+<!-- npu="950" id1224 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1224 -->
+
+</div>
+
 ### torch.is_warn_always_enabled
 
 <div style="margin-left: 2em">
@@ -8141,6 +9125,28 @@
 <!-- npu="950" id1094 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1094 -->
+
+</div>
+
+## Control Flow
+
+### torch.cond
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cond](https://docs.pytorch.org/docs/2.11/generated/torch.cond.html#torch.cond)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1192 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1192 -->
+<!-- npu="A3" id1193 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1193 -->
+<!-- npu="950" id1194 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1194 -->
 
 </div>
 

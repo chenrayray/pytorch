@@ -11,7 +11,7 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [API Reference](#api-reference)
-<!-- npu="910b,A3" id288 -->
+<!-- npu="910b,A3,950" id288 -->
 - [torch.fx.node](#torchfxnode)
 <!-- end id288 -->
 <!-- npu="910b,A3" id289 -->
@@ -1895,8 +1895,28 @@
 
 </div>
 
-<!-- npu="910b,A3" id290 -->
+<!-- npu="910b,A3,950" id290 -->
 ## torch.fx.node
+
+### torch.fx.node.has_side_effect
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fx.node.has_side_effect](https://docs.pytorch.org/docs/2.14/generated/torch.fx.node.has_side_effect.html#torch.fx.node.has_side_effect)
+
+**产品支持情况**：
+
+<!-- npu="910b" id292 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id292 -->
+<!-- npu="A3" id293 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id293 -->
+<!-- npu="950" id294 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id294 -->
+
+</div>
 
 <!-- npu="910b,A3" id282 -->
 ### torch.fx.node.map_arg

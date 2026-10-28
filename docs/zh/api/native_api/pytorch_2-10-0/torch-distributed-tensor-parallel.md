@@ -75,6 +75,26 @@
 
 </div>
 
+### <code><i>class</i></code> torch.distributed.tensor.parallel.SequenceParallel
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.tensor.parallel.SequenceParallel](https://docs.pytorch.org/docs/2.10/distributed.tensor.parallel.html#torch.distributed.tensor.parallel.SequenceParallel)
+
+**产品支持情况**：
+
+<!-- npu="910b" id22 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id22 -->
+<!-- npu="A3" id23 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id23 -->
+<!-- npu="950" id24 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id24 -->
+
+</div>
+
 <!-- npu="910b,A3" id20 -->
 ### <code><i>class</i></code> torch.distributed.tensor.parallel.PrepareModuleOutput
 

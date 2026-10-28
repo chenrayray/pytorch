@@ -529,6 +529,26 @@
 
 ## Point-to-point communication
 
+### torch.distributed.send_object_list
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.send_object_list](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.send_object_list)
+
+**产品支持情况**：
+
+<!-- npu="910b" id286 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id286 -->
+<!-- npu="A3" id287 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id287 -->
+<!-- npu="950" id288 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id288 -->
+
+</div>
+
 ### torch.distributed.batch_isend_irecv
 
 <div style="margin-left: 2em">
@@ -788,6 +808,166 @@
   import torch_npu
   torch_npu.npu.use_compatible_impl(True)
   ```
+
+</div>
+
+### <code><i>class</i></code> torch.distributed.Work
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work)
+
+**产品支持情况**：
+
+<!-- npu="910b" id289 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id289 -->
+<!-- npu="A3" id290 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id290 -->
+<!-- npu="950" id291 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id291 -->
+
+> <font size="3">boxed()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work.boxed](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work.boxed)
+
+**产品支持情况**：
+
+<!-- npu="910b" id292 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id292 -->
+<!-- npu="A3" id293 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id293 -->
+<!-- npu="950" id294 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id294 -->
+
+</div>
+
+> <font size="3">exception()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work.exception](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work.exception)
+
+**产品支持情况**：
+
+<!-- npu="910b" id295 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id295 -->
+<!-- npu="A3" id296 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id296 -->
+<!-- npu="950" id297 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id297 -->
+
+</div>
+
+> <font size="3">get_future()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work.get_future](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work.get_future)
+
+**产品支持情况**：
+
+<!-- npu="910b" id298 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id298 -->
+<!-- npu="A3" id299 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id299 -->
+<!-- npu="950" id300 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id300 -->
+
+</div>
+
+> <font size="3">is_completed()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work.is_completed](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work.is_completed)
+
+**产品支持情况**：
+
+<!-- npu="910b" id301 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id301 -->
+<!-- npu="A3" id302 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id302 -->
+<!-- npu="950" id303 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id303 -->
+
+</div>
+
+> <font size="3">source_rank()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work.source_rank](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work.source_rank)
+
+**产品支持情况**：
+
+<!-- npu="910b" id304 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id304 -->
+<!-- npu="A3" id305 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id305 -->
+<!-- npu="950" id306 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id306 -->
+
+</div>
+
+> <font size="3">synchronize()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work.synchronize](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work.synchronize)
+
+**产品支持情况**：
+
+<!-- npu="910b" id307 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id307 -->
+<!-- npu="A3" id308 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id308 -->
+<!-- npu="950" id309 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id309 -->
+
+</div>
+
+> <font size="3">wait()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.Work.wait](https://docs.pytorch.org/docs/2.12/distributed.html#torch.distributed.Work.wait)
+
+**产品支持情况**：
+
+<!-- npu="910b" id310 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id310 -->
+<!-- npu="A3" id311 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id311 -->
+<!-- npu="950" id312 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id312 -->
+
+</div>
 
 </div>
 
