@@ -1,4 +1,3 @@
-<!-- npu="910b,A3" id64 -->
 # torch.profiler
 
 > [!NOTE]
@@ -276,4 +275,3 @@
 <!-- npu="910b,A3" id63 -->
 </div>
 <!-- end id63 -->
-<!-- end id64 -->

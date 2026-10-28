@@ -1,4 +1,3 @@
-<!-- npu="910b,A3" id5 -->
 # torch.utils.model\_zoo
 
 > [!NOTE]
@@ -34,4 +33,3 @@
 <!-- npu="910b,A3" id4 -->
 </div>
 <!-- end id4 -->
-<!-- end id5 -->
