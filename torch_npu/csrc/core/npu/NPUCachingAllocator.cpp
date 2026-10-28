@@ -998,6 +998,7 @@ class DeviceCachingAllocator {
 
   std::atomic<CreateContextFn> context_recorder_;
   RecordContext record_context_ = RecordContext::NEVER;
+  std::unordered_set<TraceEntry::Action> skip_actions_list;
   c10::RingBuffer<TraceEntry> alloc_buffer;
 
   // XXX - maybe we should generalize and have multiple events
@@ -1035,10 +1036,16 @@ class DeviceCachingAllocator {
       bool enabled,
       CreateContextFn context_recorder,
       size_t alloc_trace_max_entries,
-      RecordContext when) {
+      RecordContext when,
+      const std::vector<std::string>& skip_actions) {
     std::unique_lock<std::recursive_mutex> lock(mutex);
     TORCH_CHECK(when == RecordContext::NEVER || context_recorder, PTA_ERROR(ErrCode::INTERNAL));
     record_history = enabled;
+    skip_actions_list.clear();
+    for (const auto& action_str : skip_actions) {
+      auto action = parseTraceEntryAction(action_str);
+      skip_actions_list.insert(action);
+    }
     context_recorder_.store(record_history ? context_recorder : nullptr);
     alloc_buffer.setMaxEntries(alloc_trace_max_entries);
     record_context_ = enabled ? when : RecordContext::NEVER;
@@ -2159,11 +2166,16 @@ class DeviceCachingAllocator {
     return result;
   }
 
-  std::vector<TraceEntry> trace() {
+  std::vector<TraceEntry> trace(const std::function<c10::time_t(c10::approx_time_t)>& tsc_to_us) {
     std::lock_guard<std::recursive_mutex> lock(mutex);
     std::vector<TraceEntry> result;
     alloc_buffer.getEntries(result);
 
+    // Convert all the timestamps from approximate clock ticks to epoch time
+    // in microseconds.
+    for (auto& te : result) {
+      te.time_.t_ = tsc_to_us(te.time_.approx_t_);
+    }
     return result;
   }
 
@@ -3510,6 +3522,7 @@ class DeviceCachingAllocator {
         size,
         stream,
         mempool_id,
+        c10::getApproximateTime(),
         record_context_ >= RecordContext::ALLOC ? std::move(context) : nullptr);
 
     // Callbacks should not include any Pytorch call
@@ -3518,7 +3531,10 @@ class DeviceCachingAllocator {
     }
 
     if (record_history) {
-      alloc_buffer.insertEntries(te);
+      bool should_skip = skip_actions_list.contains(action);
+      if (!should_skip) {
+        alloc_buffer.insertEntries(te);
+      }
     }
   }
 };
@@ -3658,10 +3674,14 @@ class NpuCachingAllocator : public NPUAllocator {
     device_allocator[device]->setMemoryFraction(fraction);
   }
 
-  void recordHistory(bool enabled, CreateContextFn context_recorder, size_t alloc_trace_max_entries, RecordContext when)
-      override {
+  void recordHistory(
+      bool enabled,
+      CreateContextFn context_recorder,
+      size_t alloc_trace_max_entries,
+      RecordContext when,
+      const std::vector<std::string>& skip_actions) override {
     for (auto& allocator : device_allocator) {
-      allocator->recordHistory(enabled, context_recorder, alloc_trace_max_entries, when);
+      allocator->recordHistory(enabled, context_recorder, alloc_trace_max_entries, when, skip_actions);
     }
   }
 
@@ -3909,11 +3929,19 @@ class NpuCachingAllocator : public NPUAllocator {
     return;
   }
 
+  c10::ApproximateClockToUnixTimeConverter clock_converter;
+
   SnapshotInfo snapshot(MempoolId_t mempool_id) override {
     SnapshotInfo result;
     int count = static_cast<int>(device_allocator.size());
+
+    // Set-up converter to convert timestamps from approximate clock ticks
+    // to microseconds.
+    auto tsc_to_ns = clock_converter.makeConverter();
+    auto tsc_to_us = [=](c10::approx_time_t t_approx) { return tsc_to_ns(t_approx) / 1000; };
+
     for (int i = 0; i < count; i++) {
-      result.device_traces.emplace_back(device_allocator[i]->trace());
+      result.device_traces.emplace_back(device_allocator[i]->trace(tsc_to_us));
       auto snap = device_allocator[i]->snapshot(mempool_id);
       result.segments.insert(result.segments.end(), snap.begin(), snap.end());
     }

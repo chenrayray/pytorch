@@ -11,7 +11,7 @@
 #include "torch_npu/csrc/framework/InferFormat.h"
 #include "torch_npu/csrc/framework/utils/CalcuOpUtil.h"
 #ifndef BUILD_LIBTORCH
-#include "torch_npu/csrc/profiler/utils.h"
+#include "torch_npu/csrc/profiler/record_function.h"
 #endif
 #include "torch_npu/csrc/core/npu/npu_log.h"
 
@@ -164,7 +164,7 @@ static void check_tensor_size(
   return;
 }
 
-void OpPreparation::check_tensor(
+TORCH_NPU_API void OpPreparation::check_tensor(
     const std::initializer_list<at::Tensor>& src_list,
     at::Tensor& dst,
     at::ScalarType expect_dtype,

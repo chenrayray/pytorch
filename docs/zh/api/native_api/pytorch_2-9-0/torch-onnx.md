@@ -312,3 +312,25 @@
 <!-- end id36 -->
 
 </div>
+
+### <code><i>class</i></code> torch.onnx.verification.VerificationInfo
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.verification.VerificationInfo](https://pytorch.org/docs/2.9/onnx_verification.html#torch.onnx.verification.VerificationInfo)
+
+**产品支持情况**：
+
+<!-- npu="910b" id45 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id45 -->
+<!-- npu="A3" id46 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id46 -->
+<!-- npu="950" id47 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id47 -->
+
+**限制与说明**：`from_tensors`通过`.cpu()`将输入复制到CPU后计算差异直方图；输入张量可位于NPU，接口本身不保证差异计算在NPU上执行。
+
+</div>

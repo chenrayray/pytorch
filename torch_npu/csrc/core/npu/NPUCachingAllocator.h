@@ -1,6 +1,7 @@
 #pragma once
 
 #include <c10/core/CachingDeviceAllocator.h>
+#include <c10/util/ApproximateClock.h>
 #include <c10/util/Registry.h>
 #include <c10/util/SmallVector.h>
 #include "torch_npu/csrc/logging/LogContext.h"
@@ -13,6 +14,7 @@
 
 #include <mutex>
 #include <atomic>
+#include <unordered_map>
 
 inline std::shared_ptr<npu_logging::Logger>& GetLoggerMem() {
   static std::shared_ptr<npu_logging::Logger> loggerMem = npu_logging::logging().getLogger("torch_npu.memory");
@@ -114,6 +116,14 @@ struct AllocatorState {
   virtual ~AllocatorState() = default;
 };
 
+// Timestamp storage for trace entries. At record time it holds the raw
+// approximate-clock tick (approx_t_); at snapshot time it is overwritten in
+// place with unix epoch microseconds (t_).
+union trace_time_ {
+  c10::time_t t_;
+  c10::approx_time_t approx_t_;
+};
+
 struct TraceEntry {
   enum Action {
     ALLOC, // API made to the caching allocator for new memory
@@ -141,6 +151,7 @@ struct TraceEntry {
       size_t size,
       aclrtStream stream,
       MempoolId_t mempool = {0, 0},
+      c10::approx_time_t time = 0,
       std::shared_ptr<c10::GatheredContext> context = nullptr)
       : action_(action),
         device_(device),
@@ -148,7 +159,9 @@ struct TraceEntry {
         context_(std::move(context)),
         stream_(stream),
         size_(size),
-        mempool_(std::move(mempool)) {}
+        mempool_(std::move(mempool)) {
+    time_.approx_t_ = time;
+  }
   Action action_;
   int device_;
   int64_t addr_; // for OOM, this is the amount of free bytes reported by cuda
@@ -156,7 +169,25 @@ struct TraceEntry {
   aclrtStream stream_;
   int64_t size_;
   MempoolId_t mempool_;
+  trace_time_ time_{};
 };
+
+inline TraceEntry::Action parseTraceEntryAction(const std::string& action) {
+  static const std::unordered_map<std::string, TraceEntry::Action> actions = {
+      {"alloc", TraceEntry::Action::ALLOC},
+      {"free_requested", TraceEntry::Action::FREE_REQUESTED},
+      {"free_completed", TraceEntry::Action::FREE_COMPLETED},
+      {"segment_alloc", TraceEntry::Action::SEGMENT_ALLOC},
+      {"segment_free", TraceEntry::Action::SEGMENT_FREE},
+      {"segment_map", TraceEntry::Action::SEGMENT_MAP},
+      {"segment_unmap", TraceEntry::Action::SEGMENT_UNMAP},
+      {"snapshot", TraceEntry::Action::SNAPSHOT},
+      {"oom", TraceEntry::Action::OOM},
+      {"workspace_snapshot", TraceEntry::Action::WORKSPACE_SNAPSHOT}};
+  auto it = actions.find(action);
+  TORCH_CHECK(it != actions.end(), "Unknown memory history action: ", action, PTA_ERROR(ErrCode::PARAM));
+  return it->second;
+}
 
 struct SnapshotInfo {
   std::vector<SegmentInfo> segments;
@@ -300,7 +331,8 @@ class NPUAllocator : public c10::DeviceAllocator {
       bool enabled,
       CreateContextFn context_recorder,
       size_t alloc_trace_max_entries,
-      RecordContext when) = 0;
+      RecordContext when,
+      const std::vector<std::string>& skip_actions) = 0;
   virtual void attachOutOfMemoryObserver(OutOfMemoryObserver observer) = 0;
   virtual void attachOomRejectionObserver(OomRejectionObserver observer) = 0;
   virtual bool checkUceInMemPool(int device) = 0;
@@ -492,8 +524,9 @@ inline void recordHistory(
     bool enabled,
     CreateContextFn context_recorder,
     size_t alloc_trace_max_entries,
-    RecordContext when) {
-  return get()->recordHistory(enabled, context_recorder, alloc_trace_max_entries, when);
+    RecordContext when,
+    const std::vector<std::string>& skip_actions) {
+  return get()->recordHistory(enabled, context_recorder, alloc_trace_max_entries, when, skip_actions);
 }
 
 inline bool isHistoryEnabled() {

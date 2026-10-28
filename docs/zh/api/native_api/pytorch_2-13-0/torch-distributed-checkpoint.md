@@ -1518,6 +1518,26 @@
 
 </div>
 
+### <code><i>class</i></code> torch.distributed.checkpoint.planner.TensorWriteData
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.checkpoint.planner.TensorWriteData](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.planner.TensorWriteData)
+
+**产品支持情况**：
+
+<!-- npu="910b" id313 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id313 -->
+<!-- npu="A3" id314 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id314 -->
+<!-- npu="950" id315 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id315 -->
+
+</div>
+
 <!-- npu="910b,A3" id303 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.AsyncStager
 <!-- end id303 -->
