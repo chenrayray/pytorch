@@ -2825,6 +2825,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1163 -->
 <!-- npu="910b,A3" id1149 -->
 ### <code><i>class</i></code> torch.autograd.grad_mode.set_grad_enabled
 <!-- end id1149 -->
@@ -2866,6 +2867,7 @@
 <!-- end id1152 -->
 
 </div>
+<!-- end id1163 -->
 
 ### torch.is_grad_enabled
 
@@ -2887,6 +2889,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id1164 -->
 <!-- npu="910b,A3" id1153 -->
 ### <code><i>class</i></code> torch.autograd.grad_mode.inference_mode
 <!-- end id1153 -->
@@ -2928,6 +2931,7 @@
 <!-- end id1156 -->
 
 </div>
+<!-- end id1164 -->
 
 ### torch.is_inference_mode_enabled
 

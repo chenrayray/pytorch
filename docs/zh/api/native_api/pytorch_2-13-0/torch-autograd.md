@@ -868,6 +868,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 ## Autograd graph
 
+<!-- npu="910b,A3" id226 -->
 ### <code><i>class</i></code> torch.autograd.graph.Node
 
 <div style="margin-left: 2em">
@@ -978,6 +979,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- end id225 -->
 
 </div>
+<!-- end id226 -->
 
 ### torch.autograd.graph.saved_tensors_hooks
 
