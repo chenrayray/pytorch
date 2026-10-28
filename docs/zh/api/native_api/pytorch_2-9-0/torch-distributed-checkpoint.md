@@ -584,7 +584,7 @@
 </div>
 <!-- end id253 -->
 
-<!-- npu="910b,A3" id254 -->
+<!-- npu="910b,A3,950" id254 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader
 <!-- end id254 -->
 

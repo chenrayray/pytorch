@@ -22,7 +22,7 @@
 
 ## Tensor class reference
 
-<!-- npu="910b,A3" id1413 -->
+<!-- npu="910b,A3,950" id1413 -->
 ### <code><i>class</i></code> torch.Tensor
 <!-- end id1413 -->
 

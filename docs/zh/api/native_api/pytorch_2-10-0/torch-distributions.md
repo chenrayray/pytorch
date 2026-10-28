@@ -8971,7 +8971,7 @@
 
 ## Wishart
 
-<!-- npu="910b,A3" id1556 -->
+<!-- npu="910b,A3,950" id1556 -->
 ### <code><i>class</i></code> torch.distributions.wishart.Wishart
 <!-- end id1556 -->
 
