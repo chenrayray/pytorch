@@ -88,6 +88,8 @@
 
 - **[torch.random](torch-random.md)**  
 
+- **[torch.Size](torch-Size.md)**
+
 - **[torch.sparse](torch-sparse.md)**  
 
 - **[torch.Storage](torch-Storage.md)**  

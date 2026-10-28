@@ -32,3 +32,23 @@
 <!-- end id3 -->
 
 </div>
+
+### torch.utils.swap_tensors
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.utils.swap_tensors](https://docs.pytorch.org/docs/2.12/generated/torch.utils.swap_tensors.html#torch.utils.swap_tensors)
+
+**产品支持情况**：
+
+<!-- npu="910b" id4 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id4 -->
+<!-- npu="A3" id5 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id5 -->
+<!-- npu="950" id6 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id6 -->
+
+</div>

@@ -42,6 +42,26 @@
 
 </div>
 
+### torch.distributed.checkpoint.state_dict_saver.async_save
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.checkpoint.state_dict_saver.async_save](https://docs.pytorch.org/docs/2.9/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_saver.async_save)
+
+**产品支持情况**：
+
+<!-- npu="910b" id313 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id313 -->
+<!-- npu="A3" id314 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id314 -->
+<!-- npu="950" id315 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id315 -->
+
+</div>
+
 ### torch.distributed.checkpoint.state_dict_saver.save_state_dict
 
 <div style="margin-left: 2em">
@@ -59,6 +79,26 @@
 <!-- npu="950" id6 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
+
+</div>
+
+### torch.distributed.checkpoint.state_dict_loader.load
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.checkpoint.state_dict_loader.load](https://docs.pytorch.org/docs/2.9/distributed.checkpoint.html#torch.distributed.checkpoint.state_dict_loader.load)
+
+**产品支持情况**：
+
+<!-- npu="910b" id310 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id310 -->
+<!-- npu="A3" id311 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id311 -->
+<!-- npu="950" id312 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id312 -->
 
 </div>
 
@@ -685,6 +725,46 @@
 <!-- npu="910b,A3" id269 -->
 </div>
 <!-- end id269 -->
+
+### torch.distributed.checkpoint.format_utils.dcp_to_torch_save
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.checkpoint.format_utils.dcp_to_torch_save](https://docs.pytorch.org/docs/2.9/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.dcp_to_torch_save)
+
+**产品支持情况**：
+
+<!-- npu="910b" id307 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id307 -->
+<!-- npu="A3" id308 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id308 -->
+<!-- npu="950" id309 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id309 -->
+
+</div>
+
+### torch.distributed.checkpoint.format_utils.torch_save_to_dcp
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.checkpoint.format_utils.torch_save_to_dcp](https://docs.pytorch.org/docs/2.9/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.torch_save_to_dcp)
+
+**产品支持情况**：
+
+<!-- npu="910b" id316 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id316 -->
+<!-- npu="A3" id317 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id317 -->
+<!-- npu="950" id318 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id318 -->
+
+</div>
 
 <!-- npu="910b,A3,950" id270 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader

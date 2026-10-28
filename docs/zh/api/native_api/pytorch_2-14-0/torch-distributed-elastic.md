@@ -10,7 +10,9 @@
 <div style="border:1px solid #d1d5da;margin:10px 0;padding:16px 20px;background-color:#f3f4f5;border-radius:.25rem">
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
+<!-- npu="910b,A3" id442 -->
 - [torchrun (Elastic Launch)](#torchrun-elastic-launch)
+<!-- end id442 -->
 - [Elastic Agent](#elastic-agent)
 - [Multiprocessing](#multiprocessing)
 - [Error Propagation](#error-propagation)
@@ -30,6 +32,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id443 -->
 ## torchrun (Elastic Launch)
 
 ### torch.distributed.run.main
@@ -52,6 +55,7 @@
 
 </div>
 
+<!-- end id443 -->
 ## Elastic Agent
 
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.ElasticAgent
