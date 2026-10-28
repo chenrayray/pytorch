@@ -11,8 +11,12 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [API Reference](#api-reference)
+<!-- npu="910b,A3" id288 -->
 - [torch.fx.node](#torchfxnode)
+<!-- end id288 -->
+<!-- npu="910b,A3" id289 -->
 - [torch.fx.passes.regional_inductor](#torchfxpassesregional_inductor)
+<!-- end id289 -->
 
 </div>
 
@@ -1891,6 +1895,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id290 -->
 ## torch.fx.node
 
 <!-- npu="910b,A3" id282 -->
@@ -1935,6 +1940,8 @@
 </div>
 <!-- end id285 -->
 
+<!-- end id290 -->
+<!-- npu="910b,A3" id291 -->
 ## torch.fx.passes.regional_inductor
 
 <!-- npu="910b,A3" id286 -->
@@ -1957,3 +1964,4 @@
 <!-- npu="910b,A3" id287 -->
 </div>
 <!-- end id287 -->
+<!-- end id291 -->
