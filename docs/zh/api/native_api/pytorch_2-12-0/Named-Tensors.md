@@ -22,7 +22,7 @@
 
 ## Named tensor API reference
 
-<!-- npu="910b,A3" id25 -->
+<!-- npu="910b,A3,950" id25 -->
 ### <code><i>class</i></code> torch.Tensor
 <!-- end id25 -->
 
