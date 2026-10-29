@@ -144,7 +144,7 @@
 
 **原生文档**：[torch.autograd.forward_ad.enter_dual_level](https://pytorch.org/docs/2.11/generated/torch.autograd.forward_ad.enter_dual_level.html#torch-autograd-forward-ad-enter-dual-level)
 
-**支持情况**：
+**产品支持情况**：
 
 <!-- npu="910b" id214 -->
 - <term>Atlas A2 训练系列产品</term>：支持

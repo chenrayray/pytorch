@@ -3113,7 +3113,7 @@
 
 **原生文档**：[torch.serialization.safe_globals](https://pytorch.org/docs/2.7/notes/serialization.html#torch.serialization.safe_globals)
 
-**支持情况**：
+**产品支持情况**：
 
 <!-- npu="910b" id364 -->
 - <term>Atlas A2训练系列产品</term>：支持
