@@ -198,6 +198,26 @@
 
 </div>
 
+### torch.linalg.svd
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.svd](https://docs.pytorch.org/docs/2.7/generated/torch.linalg.svd.html#torch.linalg.svd)
+
+**产品支持情况**：
+
+<!-- npu="910b" id67 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id67 -->
+<!-- npu="A3" id68 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id68 -->
+<!-- npu="950" id69 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id69 -->
+
+</div>
+
 ### torch.linalg.svdvals
 
 <div style="margin-left: 2em">
