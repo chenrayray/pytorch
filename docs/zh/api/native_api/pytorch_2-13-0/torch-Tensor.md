@@ -8635,6 +8635,26 @@
 
 </div>
 
+> <font size="3">sigmoid()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.Tensor.sigmoid](https://docs.pytorch.org/docs/2.13/generated/torch.Tensor.sigmoid.html#torch.Tensor.sigmoid)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1522 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1522 -->
+<!-- npu="A3" id1523 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1523 -->
+<!-- npu="950" id1524 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1524 -->
+
+</div>
+
 > <font size="3">sigmoid_()</font>
 
 <div style="margin-left: 2em">

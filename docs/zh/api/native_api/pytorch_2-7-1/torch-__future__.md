@@ -52,3 +52,22 @@
 <!-- end id6 -->
 
 </div>
+### torch.\_\_future\_\_.get\_swap\_module\_params\_on\_conversion
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.\_\_future\_\_.get\_swap\_module\_params\_on\_conversion](https://docs.pytorch.org/docs/2.7/future_mod.html#torch.__future__.get_swap_module_params_on_conversion)
+
+**产品支持情况**：
+
+<!-- npu="910b" id7 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id7 -->
+<!-- npu="A3" id8 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id8 -->
+<!-- npu="950" id9 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id9 -->
+
+</div>

@@ -52,6 +52,26 @@
 
 </div>
 
+### torch.linalg.vector\_norm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.vector\_norm](https://docs.pytorch.org/docs/2.12/generated/torch.linalg.vector_norm.html#torch.linalg.vector_norm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id64 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id64 -->
+<!-- npu="A3" id65 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id65 -->
+<!-- npu="950" id66 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id66 -->
+
+</div>
+
 ### torch.linalg.matrix_norm
 
 <div style="margin-left: 2em">
@@ -155,6 +175,26 @@
 <!-- npu="950" id27 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id27 -->
+
+</div>
+
+### torch.linalg.svd
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.svd](https://docs.pytorch.org/docs/2.12/generated/torch.linalg.svd.html#torch.linalg.svd)
+
+**产品支持情况**：
+
+<!-- npu="910b" id67 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id67 -->
+<!-- npu="A3" id68 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id68 -->
+<!-- npu="950" id69 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id69 -->
 
 </div>
 

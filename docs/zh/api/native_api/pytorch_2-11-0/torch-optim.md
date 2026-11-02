@@ -3449,6 +3449,26 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id668 -->
 
+> <font size="3">get_last_lr()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.optim.lr\_scheduler.LRScheduler.get\_last\_lr](https://docs.pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.LRScheduler.html#torch.optim.lr_scheduler.LRScheduler.get_last_lr)
+
+**产品支持情况**：
+
+<!-- npu="910b" id717 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id717 -->
+<!-- npu="A3" id718 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id718 -->
+<!-- npu="950" id719 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id719 -->
+
+</div>
+
 > <font size="3">get_lr()</font>
 
 <div style="margin-left: 2em">
@@ -3466,6 +3486,46 @@
 <!-- npu="950" id671 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id671 -->
+
+</div>
+
+> <font size="3">load_state_dict()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.optim.lr\_scheduler.LRScheduler.load\_state\_dict](https://docs.pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.LRScheduler.html#torch.optim.lr_scheduler.LRScheduler.load_state_dict)
+
+**产品支持情况**：
+
+<!-- npu="910b" id720 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id720 -->
+<!-- npu="A3" id721 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id721 -->
+<!-- npu="950" id722 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id722 -->
+
+</div>
+
+> <font size="3">step()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.optim.lr\_scheduler.LRScheduler.step](https://docs.pytorch.org/docs/2.11/generated/torch.optim.lr_scheduler.LRScheduler.html#torch.optim.lr_scheduler.LRScheduler.step)
+
+**产品支持情况**：
+
+<!-- npu="910b" id723 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id723 -->
+<!-- npu="A3" id724 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id724 -->
+<!-- npu="950" id725 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id725 -->
 
 </div>
 
