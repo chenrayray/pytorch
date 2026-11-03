@@ -343,6 +343,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id30 -->
 > <font size="3">set_module_name()</font>
 
 <div style="margin-left: 2em">
@@ -357,11 +358,9 @@
 <!-- npu="A3" id29 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id30 -->
 
 </div>
+<!-- end id30 -->
 
 > <font size="3">set_module_name_object_type_order()</font>
 

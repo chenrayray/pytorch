@@ -1403,6 +1403,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id144 -->
 > <font size="3">debug_dump()</font>
 
 <div style="margin-left: 2em">
@@ -1417,9 +1418,6 @@
 <!-- npu="A3" id143 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id143 -->
-<!-- npu="950" id144 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id144 -->
 
 **限制与说明**：
 
@@ -1427,6 +1425,7 @@
 - 导出文件内容为json格式
 
 </div>
+<!-- end id144 -->
 
 > <font size="3">enable_debug_mode()</font>
 
@@ -1448,6 +1447,7 @@
 
 </div>
 
+<!-- npu="910b,A3" id147 -->
 > <font size="3">pool()</font>
 
 <div style="margin-left: 2em">
@@ -1462,13 +1462,11 @@
 <!-- npu="A3" id146 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id146 -->
-<!-- npu="950" id147 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id147 -->
 
 **限制与说明**： 当前仅支持推理场景，不支持训练场景
 
 </div>
+<!-- end id147 -->
 
 > <font size="3">replay()</font>
 
