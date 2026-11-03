@@ -12,7 +12,7 @@ PyTorch Dynamo（PyTorch的图捕获前端，负责将Python字节码转换为�
 |---|---|---|
 | inductor | NPU/CPU推理与训练 | 支持 |
 | npugraph_ex | NPU推理与训练 | 支持 |
-| npugraph | NPU推理与训练 | 支持 |
+| npugraphs | NPU推理与训练 | 支持 |
 | aot_eager | 调试用途 | 支持 |
 | TorchAir-GE | NPU推理与训练 | 支持 |
 
@@ -258,7 +258,7 @@ compiled = torch.compile(
 ## 约束说明
 
 - PyTorch版本：必须为2.10.0及以上版本。
-- TorchNPU版本：必须安装与PyTorch版本配套的版本，具体请参考[版本配套](../../../../../COMPATIBILITY.md)。
+- TorchNPU版本：必须安装与PyTorch版本配套的版本，具体请参考[版本配套](https://gitcode.com/Ascend/pytorch/blob/master/COMPATIBILITY.md)。
 
 ## 相关文档
 
