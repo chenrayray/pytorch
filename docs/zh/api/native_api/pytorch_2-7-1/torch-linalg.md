@@ -444,7 +444,6 @@
 
 </div>
 
-
 ## Matrix Functions
 
 ### torch.linalg.matrix\_power
