@@ -92,6 +92,46 @@
 
 </div>
 
+### torch.linalg.det
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.det](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.det.html#torch.linalg.det)
+
+**产品支持情况**：
+
+<!-- npu="910b" id70 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id70 -->
+<!-- npu="A3" id71 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id71 -->
+<!-- npu="950" id72 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id72 -->
+
+</div>
+
+### torch.linalg.cond
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.cond](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.cond.html#torch.linalg.cond)
+
+**产品支持情况**：
+
+<!-- npu="910b" id76 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id76 -->
+<!-- npu="A3" id77 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id77 -->
+<!-- npu="950" id78 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id78 -->
+
+</div>
+
 ## Decompositions
 
 ### torch.linalg.cholesky
@@ -158,6 +198,66 @@
 
 </div>
 
+### torch.linalg.lu\_factor
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.lu\_factor](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.lu_factor.html#torch.linalg.lu_factor)
+
+**产品支持情况**：
+
+<!-- npu="910b" id79 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id79 -->
+<!-- npu="A3" id80 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id80 -->
+<!-- npu="950" id81 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id81 -->
+
+</div>
+
+### torch.linalg.eig
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.eig](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.eig.html#torch.linalg.eig)
+
+**产品支持情况**：
+
+<!-- npu="910b" id82 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id82 -->
+<!-- npu="A3" id83 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id83 -->
+<!-- npu="950" id84 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id84 -->
+
+</div>
+
+### torch.linalg.eigvals
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.eigvals](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.eigvals.html#torch.linalg.eigvals)
+
+**产品支持情况**：
+
+<!-- npu="910b" id85 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id85 -->
+<!-- npu="A3" id86 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id86 -->
+<!-- npu="950" id87 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id87 -->
+
+</div>
+
 ### torch.linalg.eigh
 
 <div style="margin-left: 2em">
@@ -175,6 +275,26 @@
 <!-- npu="950" id27 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id27 -->
+
+</div>
+
+### torch.linalg.eigvalsh
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.eigvalsh](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.eigvalsh.html#torch.linalg.eigvalsh)
+
+**产品支持情况**：
+
+<!-- npu="910b" id88 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id88 -->
+<!-- npu="A3" id89 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id89 -->
+<!-- npu="950" id90 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id90 -->
 
 </div>
 
@@ -220,6 +340,26 @@
 
 ## Solvers
 
+### torch.linalg.lu\_solve
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.lu\_solve](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.lu_solve.html#torch.linalg.lu_solve)
+
+**产品支持情况**：
+
+<!-- npu="910b" id94 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id94 -->
+<!-- npu="A3" id95 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id95 -->
+<!-- npu="950" id96 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id96 -->
+
+</div>
+
 ### torch.linalg.lstsq
 
 <div style="margin-left: 2em">
@@ -239,6 +379,26 @@
 <!-- end id12 -->
 
 **限制与说明**： 可能回退至CPU执行
+
+</div>
+
+### torch.linalg.solve
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.solve](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.solve.html#torch.linalg.solve)
+
+**产品支持情况**：
+
+<!-- npu="910b" id91 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id91 -->
+<!-- npu="A3" id92 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id92 -->
+<!-- npu="950" id93 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id93 -->
 
 </div>
 
@@ -328,6 +488,26 @@
 
 </div>
 
+### torch.linalg.matrix\_power
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.matrix\_power](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.matrix_power.html#torch.linalg.matrix_power)
+
+**产品支持情况**：
+
+<!-- npu="910b" id97 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id97 -->
+<!-- npu="A3" id98 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id98 -->
+<!-- npu="950" id99 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id99 -->
+
+</div>
+
 ## Matrix Products
 
 ### torch.linalg.cross
@@ -392,6 +572,46 @@
 <!-- npu="950" id63 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id63 -->
+
+</div>
+
+### torch.linalg.multi\_dot
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.multi\_dot](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.multi_dot.html#torch.linalg.multi_dot)
+
+**产品支持情况**：
+
+<!-- npu="910b" id100 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id100 -->
+<!-- npu="A3" id101 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id101 -->
+<!-- npu="950" id102 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id102 -->
+
+</div>
+
+### torch.linalg.householder\_product
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.householder\_product](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.householder_product.html#torch.linalg.householder_product)
+
+**产品支持情况**：
+
+<!-- npu="910b" id103 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id103 -->
+<!-- npu="A3" id104 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id104 -->
+<!-- npu="950" id105 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id105 -->
 
 </div>
 
@@ -461,6 +681,26 @@
 
 ## Experimental Functions
 
+### torch.linalg.cholesky\_ex
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.cholesky\_ex](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.cholesky_ex.html#torch.linalg.cholesky_ex)
+
+**产品支持情况**：
+
+<!-- npu="910b" id106 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id106 -->
+<!-- npu="A3" id107 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id107 -->
+<!-- npu="950" id108 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id108 -->
+
+</div>
+
 ### torch.linalg.inv_ex
 
 <div style="margin-left: 2em">
@@ -481,6 +721,46 @@
 
 </div>
 
+### torch.linalg.solve\_ex
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.solve\_ex](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.solve_ex.html#torch.linalg.solve_ex)
+
+**产品支持情况**：
+
+<!-- npu="910b" id109 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id109 -->
+<!-- npu="A3" id110 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id110 -->
+<!-- npu="950" id111 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id111 -->
+
+</div>
+
+### torch.linalg.lu\_factor\_ex
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.lu\_factor\_ex](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.lu_factor_ex.html#torch.linalg.lu_factor_ex)
+
+**产品支持情况**：
+
+<!-- npu="910b" id112 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id112 -->
+<!-- npu="A3" id113 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id113 -->
+<!-- npu="950" id114 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id114 -->
+
+</div>
+
 ### torch.linalg.ldl_factor
 
 <div style="margin-left: 2em">
@@ -498,6 +778,26 @@
 <!-- npu="950" id21 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
+
+</div>
+
+### torch.linalg.ldl\_factor\_ex
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.ldl\_factor\_ex](https://docs.pytorch.org/docs/2.14/generated/torch.linalg.ldl_factor_ex.html#torch.linalg.ldl_factor_ex)
+
+**产品支持情况**：
+
+<!-- npu="910b" id115 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id115 -->
+<!-- npu="A3" id116 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id116 -->
+<!-- npu="950" id117 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id117 -->
 
 </div>
 

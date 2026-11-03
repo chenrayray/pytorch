@@ -1913,6 +1913,26 @@
 
 ## Logging
 
+### <code><i>class</i></code> torch.distributed.DistError
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.DistError](https://docs.pytorch.org/docs/2.9/distributed.html#torch.distributed.DistError)
+
+**产品支持情况**：
+
+<!-- npu="910b" id319 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id319 -->
+<!-- npu="A3" id320 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id320 -->
+<!-- npu="950" id321 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id321 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.distributed.DistBackendError
 
 <div style="margin-left: 2em">

@@ -20,6 +20,12 @@
 - [Memory management](#memory-management)
 - [NVIDIA Tools Extension (NVTX)](#nvidia-tools-extension-nvtx)
 
+- [Communication collectives](#communication-collectives)
+
+- [Jiterator (beta)](#jiterator-beta)
+
+- [GPUDirect Storage (prototype)](#gpudirect-storage-prototype)
+
 </div>
 
 <div style="display:none;">
@@ -276,6 +282,26 @@
 
 </div>
 
+### torch.cuda.get\_stream\_from\_external
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.get\_stream\_from\_external](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.get_stream_from_external.html#torch.cuda.get_stream_from_external)
+
+**产品支持情况**：
+
+<!-- npu="910b" id299 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id299 -->
+<!-- npu="A3" id300 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id300 -->
+<!-- npu="950" id301 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id301 -->
+
+</div>
+
 ### torch.cuda.get_sync_debug_mode
 
 <div style="margin-left: 2em">
@@ -406,6 +432,26 @@
 <!-- npu="910b,A3" id240 -->
 </div>
 <!-- end id240 -->
+
+### torch.cuda.is\_tf32\_supported
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.is\_tf32\_supported](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.is_tf32_supported.html#torch.cuda.is_tf32_supported)
+
+**产品支持情况**：
+
+<!-- npu="910b" id302 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id302 -->
+<!-- npu="A3" id303 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id303 -->
+<!-- npu="950" id304 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id304 -->
+
+</div>
 
 ### torch.cuda.memory_usage
 
@@ -871,6 +917,69 @@
 <!-- npu="950" id96 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id96 -->
+
+</div>
+
+
+## Communication collectives
+
+### torch.cuda.comm.broadcast
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.comm.broadcast](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.comm.broadcast.html#torch.cuda.comm.broadcast)
+
+**产品支持情况**：
+
+<!-- npu="910b" id305 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id305 -->
+<!-- npu="A3" id306 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id306 -->
+<!-- npu="950" id307 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id307 -->
+
+</div>
+
+### torch.cuda.comm.broadcast\_coalesced
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.comm.broadcast\_coalesced](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.comm.broadcast_coalesced.html#torch.cuda.comm.broadcast_coalesced)
+
+**产品支持情况**：
+
+<!-- npu="910b" id308 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id308 -->
+<!-- npu="A3" id309 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id309 -->
+<!-- npu="950" id310 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id310 -->
+
+</div>
+
+### torch.cuda.comm.reduce\_add
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.comm.reduce\_add](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.comm.reduce_add.html#torch.cuda.comm.reduce_add)
+
+**产品支持情况**：
+
+<!-- npu="910b" id311 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id311 -->
+<!-- npu="A3" id312 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id312 -->
+<!-- npu="950" id313 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id313 -->
 
 </div>
 
@@ -1502,6 +1611,26 @@
 
 </div>
 
+### torch.cuda.get\_per\_process\_memory\_fraction
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.get\_per\_process\_memory\_fraction](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.get_per_process_memory_fraction.html#torch.cuda.memory.get_per_process_memory_fraction)
+
+**产品支持情况**：
+
+<!-- npu="910b" id314 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id314 -->
+<!-- npu="A3" id315 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id315 -->
+<!-- npu="950" id316 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id316 -->
+
+</div>
+
 ### torch.cuda.mem_get_info
 
 <div style="margin-left: 2em">
@@ -1565,6 +1694,26 @@
 <!-- npu="950" id174 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id174 -->
+
+</div>
+
+### torch.cuda.memory\_snapshot
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.memory\_snapshot](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.memory_snapshot.html#torch.cuda.memory.memory_snapshot)
+
+**产品支持情况**：
+
+<!-- npu="910b" id320 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id320 -->
+<!-- npu="A3" id321 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id321 -->
+<!-- npu="950" id322 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id322 -->
 
 </div>
 
@@ -1938,6 +2087,86 @@
 - Ascend 950DT支持使用默认NPU缓存分配器创建内存池，不支持通过`allocator`参数指定`NPUPluggableAllocator`。
 <!-- end id238 -->
 
+> <font size="3">allocator</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.MemPool.allocator](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.MemPool.html#torch.cuda.memory.MemPool.allocator)
+
+**产品支持情况**：
+
+<!-- npu="910b" id329 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id329 -->
+<!-- npu="A3" id330 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id330 -->
+<!-- npu="950" id331 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id331 -->
+
+</div>
+
+> <font size="3">id</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.MemPool.id](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.MemPool.html#torch.cuda.memory.MemPool.id)
+
+**产品支持情况**：
+
+<!-- npu="910b" id332 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id332 -->
+<!-- npu="A3" id333 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id333 -->
+<!-- npu="950" id334 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id334 -->
+
+</div>
+
+> <font size="3">snapshot()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.MemPool.snapshot](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.MemPool.html#torch.cuda.memory.MemPool.snapshot)
+
+**产品支持情况**：
+
+<!-- npu="910b" id335 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id335 -->
+<!-- npu="A3" id336 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id336 -->
+<!-- npu="950" id337 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id337 -->
+
+</div>
+
+> <font size="3">use_count()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.MemPool.use\_count](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.MemPool.html#torch.cuda.memory.MemPool.use_count)
+
+**产品支持情况**：
+
+<!-- npu="910b" id338 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id338 -->
+<!-- npu="A3" id339 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id339 -->
+<!-- npu="950" id340 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id340 -->
+
+</div>
+
 </div>
 
 ### torch.cuda.reset_peak_host_memory_stats
@@ -1959,6 +2188,26 @@
 <!-- npu="950" id225 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id225 -->
+
+</div>
+
+### torch.cuda.reset\_accumulated\_memory\_stats
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.reset\_accumulated\_memory\_stats](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.reset_accumulated_memory_stats.html#torch.cuda.memory.reset_accumulated_memory_stats)
+
+**产品支持情况**：
+
+<!-- npu="910b" id317 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id317 -->
+<!-- npu="A3" id318 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id318 -->
+<!-- npu="950" id319 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id319 -->
 
 </div>
 
@@ -2083,5 +2332,116 @@
 <!-- npu="950" id271 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id271 -->
+
+</div>
+
+## Jiterator (beta)
+
+### torch.cuda.jiterator.\_create\_multi\_output\_jit\_fn
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.jiterator.\_create\_multi\_output\_jit\_fn](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.jiterator._create_multi_output_jit_fn.html#torch.cuda.jiterator._create_multi_output_jit_fn)
+
+**产品支持情况**：
+
+<!-- npu="910b" id323 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id323 -->
+<!-- npu="A3" id324 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id324 -->
+<!-- npu="950" id325 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id325 -->
+
+</div>
+
+
+## GPUDirect Storage (prototype)
+
+### torch.cuda.gds.gds\_deregister\_buffer
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.gds.gds\_deregister\_buffer](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.gds.gds_deregister_buffer.html#torch.cuda.gds.gds_deregister_buffer)
+
+**产品支持情况**：
+
+<!-- npu="910b" id326 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id326 -->
+<!-- npu="A3" id327 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id327 -->
+<!-- npu="950" id328 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id328 -->
+
+</div>
+
+### <code><i>class</i></code> torch.cuda.gds.GdsFile
+
+<div style="margin-left: 2em">
+
+> <font size="3">deregister_handle()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.gds.GdsFile.deregister\_handle](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.gds.GdsFile.html#torch.cuda.gds.GdsFile.deregister_handle)
+
+**产品支持情况**：
+
+<!-- npu="910b" id341 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id341 -->
+<!-- npu="A3" id342 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id342 -->
+<!-- npu="950" id343 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id343 -->
+
+</div>
+
+> <font size="3">register_handle()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.gds.GdsFile.register\_handle](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.gds.GdsFile.html#torch.cuda.gds.GdsFile.register_handle)
+
+**产品支持情况**：
+
+<!-- npu="910b" id344 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id344 -->
+<!-- npu="A3" id345 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id345 -->
+<!-- npu="950" id346 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id346 -->
+
+</div>
+
+> <font size="3">save_storage()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.gds.GdsFile.save\_storage](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.gds.GdsFile.html#torch.cuda.gds.GdsFile.save_storage)
+
+**产品支持情况**：
+
+<!-- npu="910b" id347 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id347 -->
+<!-- npu="A3" id348 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id348 -->
+<!-- npu="950" id349 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id349 -->
+
+</div>
 
 </div>

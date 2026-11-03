@@ -334,7 +334,29 @@
 
 </div>
 
-<!-- npu="910b,A3" id57 -->
+
+
+### torch.sparse.mm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sparse.mm](https://docs.pytorch.org/docs/2.14/generated/torch.sparse.mm.html#torch.sparse.mm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id62 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id62 -->
+<!-- npu="A3" id63 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id63 -->
+<!-- npu="950" id64 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id64 -->
+
+</div>
+
+<!-- npu="910b,A3" id65 -->
 ### torch.sparse_compressed_tensor
 
 <div style="margin-left: 2em">
@@ -342,7 +364,7 @@
 **原生文档**：[torch.sparse_compressed_tensor](https://pytorch.org/docs/2.14/generated/torch.sparse_compressed_tensor.html)
 
 **产品支持情况**：
-<!-- end id57 -->
+<!-- end id65 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持

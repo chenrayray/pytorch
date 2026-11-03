@@ -242,3 +242,29 @@
 <!-- end id33 -->
 
 </div>
+
+### <code><i>class</i></code> torch.nn.attention.flex\_attention.BlockMask
+
+<div style="margin-left: 2em">
+
+> <font size="3">from_kv_blocks()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.attention.flex\_attention.BlockMask.from\_kv\_blocks](https://docs.pytorch.org/docs/2.14/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask.from_kv_blocks)
+
+**产品支持情况**：
+
+<!-- npu="910b" id34 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id34 -->
+<!-- npu="A3" id35 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id35 -->
+<!-- npu="950" id36 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id36 -->
+
+</div>
+
+</div>

@@ -683,6 +683,26 @@
 
 </div>
 
+> <font size="3">mark_dirty()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.autograd.function.NestedIOFunction.mark\_dirty](https://docs.pytorch.org/docs/2.12/generated/torch.autograd.function.NestedIOFunction.html#torch.autograd.function.NestedIOFunction.mark_dirty)
+
+**产品支持情况**：
+
+<!-- npu="910b" id269 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id269 -->
+<!-- npu="A3" id270 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id270 -->
+<!-- npu="950" id271 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id271 -->
+
+</div>
+
 > <font size="3">save_for_backward()</font>
 
 <div style="margin-left: 2em">
@@ -1345,6 +1365,26 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- end id180 -->
 
 </div>
+
+</div>
+
+### torch.autograd.graph.increment\_version
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.autograd.graph.increment\_version](https://docs.pytorch.org/docs/2.12/generated/torch.autograd.graph.increment_version.html#torch.autograd.graph.increment_version)
+
+**产品支持情况**：
+
+<!-- npu="910b" id266 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id266 -->
+<!-- npu="A3" id267 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id267 -->
+<!-- npu="950" id268 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id268 -->
 
 </div>
 

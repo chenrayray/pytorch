@@ -5,6 +5,8 @@
 - **[torch](torch.md)**
 
 - **[torch.nn](torch-nn.md)**
+- [Aliases in torch.nn](torch-nn-aliases.md)
+
 
 - **[torch.nn.functional](torch-nn-functional.md)**
 
@@ -21,6 +23,14 @@
 - **[torch.accelerator](torch-accelerator.md)**
 
 - **[torch.cuda](torch-cuda.md)**
+- [torch.cuda.memory](torch-cuda-memory.md)
+- [torch.cuda.tunable](torch-cuda-tunable.md)
+- [torch.xpu](torch-xpu.md)
+- [torch.mtia](torch-mtia.md)
+
+
+
+
 
 - **[torch.backends](torch-backends.md)**
 
@@ -57,6 +67,8 @@
 - **[torch.linalg](torch-linalg.md)**
 
 - **[torch.monitor](torch-monitor.md)**
+- [torch.signal](torch-signal.md)
+
 
 - **[torch.special](torch-special.md)**
 
@@ -117,6 +129,10 @@
 - **[torch.\_\_config\_\_](torch-__config__.md)**
 
 - **[torch.\_\_future\_\_](torch-__future__.md)**
+<!-- npu="910b,A3" id3 -->
+- [torch.\_logging](torch-_logging.md)
+<!-- end id3 -->
+
 
 - **[torch.distributed.fsdp.fully_shard](torch-distributed-fsdp-fully_shard.md)**
 
