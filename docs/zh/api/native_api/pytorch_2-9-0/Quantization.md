@@ -246,7 +246,6 @@
 
 </div>
 
-
 ## torch.ao.quantization.quantize_fx
 
 <!-- npu="910b,A3" id452 -->
@@ -1434,7 +1433,6 @@
 <!-- end id189 -->
 
 </div>
-
 
 ## PT2 Export (pt2e) Numeric Debugger
 
@@ -3320,9 +3318,7 @@
 
 </div>
 
-
 ## torch.ao.nn.intrinsic.quantized
-
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.BNReLU2d
 
@@ -3344,8 +3340,6 @@
 
 </div>
 
-
-
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.BNReLU3d
 
 <div style="margin-left: 2em">
@@ -3365,8 +3359,6 @@
 <!-- end id502 -->
 
 </div>
-
-
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.ConvReLU1d
 
@@ -3388,8 +3380,6 @@
 
 </div>
 
-
-
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.ConvReLU2d
 
 <div style="margin-left: 2em">
@@ -3410,9 +3400,7 @@
 
 </div>
 
-
 ## torch.ao.nn.qat
-
 
 ### <code><i>class</i></code> torch.ao.nn.qat.Conv2d
 
@@ -3434,8 +3422,6 @@
 
 </div>
 
-
-
 ### <code><i>class</i></code> torch.ao.nn.qat.Conv3d
 
 <div style="margin-left: 2em">
@@ -3455,7 +3441,6 @@
 <!-- end id518 -->
 
 </div>
-
 
 ### <code><i>class</i></code> torch.ao.nn.qat.Linear
 
@@ -3870,7 +3855,6 @@
 <!-- end id567 -->
 
 </div>
-
 
 ## torch.ao.nn.quantized.functional
 

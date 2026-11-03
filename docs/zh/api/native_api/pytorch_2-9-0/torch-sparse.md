@@ -254,8 +254,6 @@
 
 </div>
 
-
-
 ### torch.sparse.mm
 
 <div style="margin-left: 2em">

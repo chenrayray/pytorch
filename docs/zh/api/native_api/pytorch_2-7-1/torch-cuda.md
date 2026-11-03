@@ -1025,7 +1025,6 @@
 
 </div>
 
-
 ## Communication collectives
 
 ### torch.cuda.comm.broadcast
@@ -2339,7 +2338,6 @@
 <!-- end id322 -->
 
 </div>
-
 
 ## GPUDirect Storage (prototype)
 
