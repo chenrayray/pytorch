@@ -512,6 +512,46 @@
 
 </div>
 
+### torch.special.sinc
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.special.sinc](https://docs.pytorch.org/docs/2.11/special.html#torch.special.sinc)
+
+**产品支持情况**：
+
+<!-- npu="910b" id97 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id97 -->
+<!-- npu="A3" id98 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id98 -->
+<!-- npu="950" id99 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id99 -->
+
+</div>
+
+### torch.special.softmax
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.special.softmax](https://docs.pytorch.org/docs/2.11/special.html#torch.special.softmax)
+
+**产品支持情况**：
+
+<!-- npu="910b" id100 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id100 -->
+<!-- npu="A3" id101 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id101 -->
+<!-- npu="950" id102 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id102 -->
+
+</div>
+
 ### torch.special.spherical_bessel_j0
 
 <div style="margin-left: 2em">
@@ -593,6 +633,26 @@
 <!-- end id24 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
+
+</div>
+
+### torch.special.log\_softmax
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.special.log\_softmax](https://docs.pytorch.org/docs/2.11/special.html#torch.special.log_softmax)
+
+**产品支持情况**：
+
+<!-- npu="910b" id94 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id94 -->
+<!-- npu="A3" id95 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id95 -->
+<!-- npu="950" id96 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id96 -->
 
 </div>
 

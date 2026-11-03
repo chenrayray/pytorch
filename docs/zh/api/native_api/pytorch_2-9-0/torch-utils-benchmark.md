@@ -131,6 +131,46 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
 
+> <font size="3">merge()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.utils.benchmark.Measurement.merge](https://docs.pytorch.org/docs/2.9/benchmark_utils.html#torch.utils.benchmark.Measurement.merge)
+
+**产品支持情况**：
+
+<!-- npu="910b" id55 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id55 -->
+<!-- npu="A3" id56 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id56 -->
+<!-- npu="950" id57 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id57 -->
+
+</div>
+
+> <font size="3">significant_figures</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.utils.benchmark.Measurement.significant\_figures](https://docs.pytorch.org/docs/2.9/benchmark_utils.html#torch.utils.benchmark.Measurement.significant_figures)
+
+**产品支持情况**：
+
+<!-- npu="910b" id58 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id58 -->
+<!-- npu="A3" id59 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id59 -->
+<!-- npu="950" id60 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id60 -->
+
+</div>
+
 </div>
 
 ### <code><i>class</i></code> torch.utils.benchmark.CallgrindStats

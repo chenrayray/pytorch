@@ -257,3 +257,29 @@
 <!-- end id36 -->
 
 </div>
+
+### <code><i>class</i></code> torch.onnx.verification.VerificationInfo
+
+<div style="margin-left: 2em">
+
+> <font size="3">from_tensors()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.verification.VerificationInfo.from\_tensors](https://docs.pytorch.org/docs/2.11/onnx_verification.html#torch.onnx.verification.VerificationInfo.from_tensors)
+
+**产品支持情况**：
+
+<!-- npu="910b" id43 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id43 -->
+<!-- npu="A3" id44 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id44 -->
+<!-- npu="950" id45 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id45 -->
+
+</div>
+
+</div>

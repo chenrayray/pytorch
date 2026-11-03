@@ -189,6 +189,46 @@
 
 </div>
 
+### torch.fft.rfft2
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fft.rfft2](https://docs.pytorch.org/docs/2.10/generated/torch.fft.rfft2.html#torch.fft.rfft2)
+
+**产品支持情况**：
+
+<!-- npu="910b" id59 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id59 -->
+<!-- npu="A3" id60 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id60 -->
+<!-- npu="950" id61 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id61 -->
+
+</div>
+
+### torch.fft.irfft2
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fft.irfft2](https://docs.pytorch.org/docs/2.10/generated/torch.fft.irfft2.html#torch.fft.irfft2)
+
+**产品支持情况**：
+
+<!-- npu="910b" id62 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id62 -->
+<!-- npu="A3" id63 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id63 -->
+<!-- npu="950" id64 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id64 -->
+
+</div>
+
 ### torch.fft.rfftn
 
 <div style="margin-left: 2em">
@@ -217,6 +257,26 @@
         - $2^n$，n为23以内
         - 2, 3, 5, 7任意相乘，例如：2\*2\*2\*3\*3\*5\*7\*7，但结果需在1000000以内
         - 200以内质数任意相乘，结果需在100000以内
+
+</div>
+
+### torch.fft.irfftn
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.fft.irfftn](https://docs.pytorch.org/docs/2.10/generated/torch.fft.irfftn.html#torch.fft.irfftn)
+
+**产品支持情况**：
+
+<!-- npu="910b" id65 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id65 -->
+<!-- npu="A3" id66 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id66 -->
+<!-- npu="950" id67 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id67 -->
 
 </div>
 

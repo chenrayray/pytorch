@@ -61,3 +61,23 @@
 <!-- end id9 -->
 
 </div>
+
+### torch.utils.set\_module
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.utils.set\_module](https://docs.pytorch.org/docs/2.14/generated/torch.utils.set_module.html#torch.utils.set_module)
+
+**产品支持情况**：
+
+<!-- npu="910b" id13 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id13 -->
+<!-- npu="A3" id14 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id14 -->
+<!-- npu="950" id15 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id15 -->
+
+</div>

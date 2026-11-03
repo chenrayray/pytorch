@@ -1839,6 +1839,26 @@
 
 ## Logging
 
+### <code><i>class</i></code> torch.distributed.DistError
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.DistError](https://docs.pytorch.org/docs/2.14/distributed.html#torch.distributed.DistError)
+
+**产品支持情况**：
+
+<!-- npu="910b" id306 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id306 -->
+<!-- npu="A3" id307 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id307 -->
+<!-- npu="950" id308 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id308 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.distributed.DistBackendError
 
 <div style="margin-left: 2em">
@@ -1856,5 +1876,25 @@
 <!-- npu="950" id231 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id231 -->
+
+</div>
+
+### <code><i>class</i></code> torch.distributed.DistNetworkError
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.DistNetworkError](https://docs.pytorch.org/docs/2.14/distributed.html#torch.distributed.DistNetworkError)
+
+**产品支持情况**：
+
+<!-- npu="910b" id309 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id309 -->
+<!-- npu="A3" id310 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id310 -->
+<!-- npu="950" id311 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id311 -->
 
 </div>

@@ -13,6 +13,8 @@
 - [Function Transforms](#function-transforms)
 - [Utilities for working with torch.nn.Modules](#utilities-for-working-with-torchnnmodules)
 
+- [Debug utilities](#debug-utilities)
+
 </div>
 
 <div style="display:none;">
@@ -127,3 +129,25 @@
 <!-- npu="910b,A3" id41 -->
 </div>
 <!-- end id41 -->
+
+## Debug utilities
+
+### torch.func.debug\_unwrap
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.func.debug\_unwrap](https://docs.pytorch.org/docs/2.10/generated/torch.func.debug_unwrap.html#torch.func.debug_unwrap)
+
+**产品支持情况**：
+
+<!-- npu="910b" id42 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id42 -->
+<!-- npu="A3" id43 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id43 -->
+<!-- npu="950" id44 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id44 -->
+
+</div>
