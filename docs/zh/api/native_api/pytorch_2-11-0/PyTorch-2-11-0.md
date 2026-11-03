@@ -130,7 +130,7 @@
 
 - **[torch.distributed.fsdp.fully_shard](torch-distributed-fsdp-fully_shard.md)**  
 
-- **[torch.distributed.tensor](torch-distributed-tensor.md)**   
+- **[torch.distributed.tensor](torch-distributed-tensor.md)**
 
 - **[torch.nested](torch-nested.md)**  
 

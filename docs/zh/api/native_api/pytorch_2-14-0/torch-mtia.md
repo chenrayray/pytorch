@@ -6,6 +6,12 @@
 > - 若 API 标注有“限制与说明”，请结合具体说明使用。
 > - API 用法和参数请参阅[上游 PyTorch 文档](https://docs.pytorch.org/docs/2.14/mtia.html)。
 
+<div style="display:none;">
+
+## &#8203;torch.mtia
+
+</div>
+
 ### torch.mtia.set\_rng\_state
 
 <div style="margin-left: 2em">

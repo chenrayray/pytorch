@@ -6,6 +6,12 @@
 > - 若 API 标注有“限制与说明”，请结合具体说明使用。
 > - API 用法和参数请参阅[上游 PyTorch 文档](https://docs.pytorch.org/docs/2.14/logging.html)。
 
+<div style="display:none;">
+
+## &#8203;torch._logging
+
+</div>
+
 <!-- npu="910b,A3" id4 -->
 ### torch.\_logging.set\_logs
 
