@@ -2379,6 +2379,146 @@
 
 </div>
 
+### torch.ao.quantization.fake\_quantize.default\_fake\_quant
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fake_quant.html#torch.ao.quantization.fake_quantize.default_fake_quant)
+
+**产品支持情况**：
+
+<!-- npu="910b" id629 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id629 -->
+<!-- npu="A3" id630 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id630 -->
+<!-- npu="950" id631 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id631 -->
+
+</div>
+
+### torch.ao.quantization.fake\_quantize.default\_fused\_act\_fake\_quant
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fused\_act\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fused_act_fake_quant.html#torch.ao.quantization.fake_quantize.default_fused_act_fake_quant)
+
+**产品支持情况**：
+
+<!-- npu="910b" id632 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id632 -->
+<!-- npu="A3" id633 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id633 -->
+<!-- npu="950" id634 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id634 -->
+
+</div>
+
+### torch.ao.quantization.fake\_quantize.default\_fused\_per\_channel\_wt\_fake\_quant
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fused\_per\_channel\_wt\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fused_per_channel_wt_fake_quant.html#torch.ao.quantization.fake_quantize.default_fused_per_channel_wt_fake_quant)
+
+**产品支持情况**：
+
+<!-- npu="910b" id635 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id635 -->
+<!-- npu="A3" id636 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id636 -->
+<!-- npu="950" id637 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id637 -->
+
+</div>
+
+### torch.ao.quantization.fake\_quantize.default\_fused\_wt\_fake\_quant
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fused\_wt\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fused_wt_fake_quant.html#torch.ao.quantization.fake_quantize.default_fused_wt_fake_quant)
+
+**产品支持情况**：
+
+<!-- npu="910b" id638 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id638 -->
+<!-- npu="A3" id639 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id639 -->
+<!-- npu="950" id640 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id640 -->
+
+</div>
+
+### torch.ao.quantization.fake\_quantize.default\_histogram\_fake\_quant
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.fake\_quantize.default\_histogram\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_histogram_fake_quant.html#torch.ao.quantization.fake_quantize.default_histogram_fake_quant)
+
+**产品支持情况**：
+
+<!-- npu="910b" id641 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id641 -->
+<!-- npu="A3" id642 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id642 -->
+<!-- npu="950" id643 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id643 -->
+
+</div>
+
+### torch.ao.quantization.fake\_quantize.default\_per\_channel\_weight\_fake\_quant
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.fake\_quantize.default\_per\_channel\_weight\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_per_channel_weight_fake_quant.html#torch.ao.quantization.fake_quantize.default_per_channel_weight_fake_quant)
+
+**产品支持情况**：
+
+<!-- npu="910b" id644 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id644 -->
+<!-- npu="A3" id645 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id645 -->
+<!-- npu="950" id646 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id646 -->
+
+</div>
+
+### torch.ao.quantization.fake\_quantize.default\_weight\_fake\_quant
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.fake\_quantize.default\_weight\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_weight_fake_quant.html#torch.ao.quantization.fake_quantize.default_weight_fake_quant)
+
+**产品支持情况**：
+
+<!-- npu="910b" id647 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id647 -->
+<!-- npu="A3" id648 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id648 -->
+<!-- npu="950" id649 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id649 -->
+
+</div>
+
 ## torch.ao.quantization.qconfig
 
 ### <code><i>class</i></code> torch.ao.quantization.qconfig.QConfig
@@ -4128,151 +4268,5 @@
 <!-- end id372 -->
 
 **限制与说明**： `input`仅支持fp32
-
-</div>
-
-### <code><i>class</i></code> torch.ao.quantization.fake\_quantize
-
-<div style="margin-left: 2em">
-
-> <font size="3">default_fake_quant</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fake_quant.html#torch.ao.quantization.fake_quantize.default_fake_quant)
-
-**产品支持情况**：
-
-<!-- npu="910b" id629 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id629 -->
-<!-- npu="A3" id630 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id630 -->
-<!-- npu="950" id631 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id631 -->
-
-</div>
-
-> <font size="3">default_fused_act_fake_quant</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fused\_act\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fused_act_fake_quant.html#torch.ao.quantization.fake_quantize.default_fused_act_fake_quant)
-
-**产品支持情况**：
-
-<!-- npu="910b" id632 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id632 -->
-<!-- npu="A3" id633 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id633 -->
-<!-- npu="950" id634 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id634 -->
-
-</div>
-
-> <font size="3">default_fused_per_channel_wt_fake_quant</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fused\_per\_channel\_wt\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fused_per_channel_wt_fake_quant.html#torch.ao.quantization.fake_quantize.default_fused_per_channel_wt_fake_quant)
-
-**产品支持情况**：
-
-<!-- npu="910b" id635 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id635 -->
-<!-- npu="A3" id636 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id636 -->
-<!-- npu="950" id637 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id637 -->
-
-</div>
-
-> <font size="3">default_fused_wt_fake_quant</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.fake\_quantize.default\_fused\_wt\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_fused_wt_fake_quant.html#torch.ao.quantization.fake_quantize.default_fused_wt_fake_quant)
-
-**产品支持情况**：
-
-<!-- npu="910b" id638 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id638 -->
-<!-- npu="A3" id639 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id639 -->
-<!-- npu="950" id640 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id640 -->
-
-</div>
-
-> <font size="3">default_histogram_fake_quant</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.fake\_quantize.default\_histogram\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_histogram_fake_quant.html#torch.ao.quantization.fake_quantize.default_histogram_fake_quant)
-
-**产品支持情况**：
-
-<!-- npu="910b" id641 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id641 -->
-<!-- npu="A3" id642 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id642 -->
-<!-- npu="950" id643 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id643 -->
-
-</div>
-
-> <font size="3">default_per_channel_weight_fake_quant</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.fake\_quantize.default\_per\_channel\_weight\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_per_channel_weight_fake_quant.html#torch.ao.quantization.fake_quantize.default_per_channel_weight_fake_quant)
-
-**产品支持情况**：
-
-<!-- npu="910b" id644 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id644 -->
-<!-- npu="A3" id645 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id645 -->
-<!-- npu="950" id646 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id646 -->
-
-</div>
-
-> <font size="3">default_weight_fake_quant</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.fake\_quantize.default\_weight\_fake\_quant](https://docs.pytorch.org/docs/2.14/generated/torch.ao.quantization.fake_quantize.default_weight_fake_quant.html#torch.ao.quantization.fake_quantize.default_weight_fake_quant)
-
-**产品支持情况**：
-
-<!-- npu="910b" id647 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id647 -->
-<!-- npu="A3" id648 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id648 -->
-<!-- npu="950" id649 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id649 -->
-
-</div>
 
 </div>
