@@ -31,6 +31,7 @@
 - [torch.ao.quantization.quantize_fx](#torchaoquantizationquantize_fx)
 
 - [torch.ao.nn.intrinsic.quantized](#torchaonnintrinsicquantized)
+
 </div>
 
 <div style="display:none;">

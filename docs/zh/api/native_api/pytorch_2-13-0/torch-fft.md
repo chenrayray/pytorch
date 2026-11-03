@@ -8,7 +8,7 @@
 > - 使用以下接口，需要配置以下信息：
 >
 >   `source {CANN包安装路径}/nnal/atb/set_env.sh`
-> 
+>
 >   `source {CANN包安装路径}/nnal/asdsip/set_env.sh`
 > - 目录下罗列的模块和原生文档一致，对于模块的相关说明请查看原生文档[LINK](https://pytorch.org/docs/2.13/fft.html)。
 
