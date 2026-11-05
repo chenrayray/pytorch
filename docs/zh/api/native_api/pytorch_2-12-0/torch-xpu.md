@@ -2,9 +2,10 @@
 
 > [!NOTE]
 >
-> - 本清单提供已验证的产品支持信息，未经过验证的产品暂不纳入。
-> - 若 API 标注有“限制与说明”，请结合具体说明使用。
-> - API 用法和参数请参阅[上游 PyTorch 文档](https://docs.pytorch.org/docs/2.12/xpu.html)。
+> - 若API标注有“限制与说明”，表示该API在昇腾NPU上的支持度和原生版本存在差异，请务必查阅具体说明，以确保适配昇腾NPU平台。
+> - 部分API虽在[上游PyTorch文档](https://pytorch.org/docs/2.12/)中存在，但未收录于本支持清单。此类API尚未验证，请谨慎使用。我们将持续进行验证工作，并在验证完成后更新文档。
+> - 产品支持范围说明：文档中仅提供已验证的产品信息，未经过验证产品暂不纳入。
+> - 目录下罗列的模块和原生文档一致，对于模块的相关说明请查看原生文档[LINK](https://docs.pytorch.org/docs/2.12/xpu.html)。
 
 ## Random Number Generator
 
