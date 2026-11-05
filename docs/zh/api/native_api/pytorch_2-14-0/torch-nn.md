@@ -6304,46 +6304,6 @@
 
 </div>
 
-### torch.nn.utils.parametrizations.weight_norm
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.utils.parametrizations.weight_norm](https://docs.pytorch.org/docs/2.14/generated/torch.nn.utils.parametrizations.weight_norm.html#torch.nn.utils.parametrizations.weight_norm)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1085 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1085 -->
-<!-- npu="A3" id1086 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1086 -->
-<!-- npu="950" id1087 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1087 -->
-
-</div>
-
-### torch.nn.parameter.is_lazy
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.parameter.is_lazy](https://pytorch.org/docs/2.14/generated/torch.nn.parameter.is_lazy.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id759 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id759 -->
-<!-- npu="A3" id760 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id760 -->
-<!-- npu="950" id761 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id761 -->
-
-</div>
-
 ### <code><i>class</i></code> torch.nn.utils.prune.BasePruningMethod
 
 <div style="margin-left: 2em">
@@ -7296,6 +7256,26 @@
 
 </div>
 
+### torch.nn.utils.prune.identity
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.utils.prune.identity](https://pytorch.org/docs/2.14/generated/torch.nn.utils.prune.identity_function.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id912 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id912 -->
+<!-- npu="A3" id913 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id913 -->
+<!-- npu="950" id914 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id914 -->
+
+</div>
+
 ### torch.nn.utils.prune.random_unstructured
 
 <div style="margin-left: 2em">
@@ -7396,26 +7376,6 @@
 
 </div>
 
-### torch.nn.utils.prune.identity
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.utils.prune.identity](https://pytorch.org/docs/2.14/generated/torch.nn.utils.prune.identity_function.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id912 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id912 -->
-<!-- npu="A3" id913 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id913 -->
-<!-- npu="950" id914 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id914 -->
-
-</div>
-
 ### torch.nn.utils.prune.custom_from_mask
 
 <div style="margin-left: 2em">
@@ -7498,6 +7458,26 @@
 <!-- npu="910b,A3" id1029 -->
 </div>
 <!-- end id1029 -->
+
+### torch.nn.utils.parametrizations.weight_norm
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.utils.parametrizations.weight_norm](https://docs.pytorch.org/docs/2.14/generated/torch.nn.utils.parametrizations.weight_norm.html#torch.nn.utils.parametrizations.weight_norm)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1085 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1085 -->
+<!-- npu="A3" id1086 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1086 -->
+<!-- npu="950" id1087 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1087 -->
+
+</div>
 
 ### torch.nn.utils.parametrizations.spectral_norm
 
@@ -7988,6 +7968,26 @@
 <!-- npu="950" id998 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id998 -->
+
+</div>
+
+### torch.nn.parameter.is_lazy
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.parameter.is_lazy](https://pytorch.org/docs/2.14/generated/torch.nn.parameter.is_lazy.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id759 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id759 -->
+<!-- npu="A3" id760 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id760 -->
+<!-- npu="950" id761 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id761 -->
 
 </div>
 

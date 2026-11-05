@@ -22,26 +22,6 @@
 
 ## API Reference
 
-### <code><i>class</i></code> torch.package.EmptyMatchError
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.package.EmptyMatchError](https://pytorch.org/docs/2.10/package.html#torch.package.EmptyMatchError)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
-
-</div>
-
 ### <code><i>class</i></code> torch.package.PackagingError
 
 <div style="margin-left: 2em">
@@ -59,6 +39,26 @@
 <!-- npu="950" id6 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
+
+</div>
+
+### <code><i>class</i></code> torch.package.EmptyMatchError
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.package.EmptyMatchError](https://pytorch.org/docs/2.10/package.html#torch.package.EmptyMatchError)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1 -->
+<!-- npu="A3" id2 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2 -->
+<!-- npu="950" id3 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id3 -->
 
 </div>
 

@@ -102,6 +102,26 @@
 
 </div>
 
+### torch.overrides.handle_torch_function
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.overrides.handle_torch_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.handle_torch_function)
+
+**产品支持情况**：
+
+<!-- npu="910b" id22 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id22 -->
+<!-- npu="A3" id23 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id23 -->
+<!-- npu="950" id24 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id24 -->
+
+</div>
+
 ### torch.overrides.has_torch_function
 
 <div style="margin-left: 2em">
@@ -119,6 +139,26 @@
 <!-- npu="950" id15 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id15 -->
+
+</div>
+
+### torch.overrides.is_tensor_like
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.overrides.is_tensor_like](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.is_tensor_like)
+
+**产品支持情况**：
+
+<!-- npu="910b" id25 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id25 -->
+<!-- npu="A3" id26 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id26 -->
+<!-- npu="950" id27 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id27 -->
 
 </div>
 
@@ -159,45 +199,5 @@
 <!-- npu="950" id21 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
-
-</div>
-
-### torch.overrides.handle_torch_function
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.overrides.handle_torch_function](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.handle_torch_function)
-
-**产品支持情况**：
-
-<!-- npu="910b" id22 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id22 -->
-<!-- npu="A3" id23 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id23 -->
-<!-- npu="950" id24 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id24 -->
-
-</div>
-
-### torch.overrides.is_tensor_like
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.overrides.is_tensor_like](https://pytorch.org/docs/2.13/torch.overrides.html#torch.overrides.is_tensor_like)
-
-**产品支持情况**：
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id27 -->
 
 </div>

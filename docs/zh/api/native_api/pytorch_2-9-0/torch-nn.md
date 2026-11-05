@@ -7253,6 +7253,26 @@
 
 </div>
 
+### torch.nn.utils.prune.identity
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.utils.prune.identity](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.identity.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id909 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id909 -->
+<!-- npu="A3" id910 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id910 -->
+<!-- npu="950" id911 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id911 -->
+
+</div>
+
 ### torch.nn.utils.prune.random_unstructured
 
 <div style="margin-left: 2em">
@@ -7350,26 +7370,6 @@
 <!-- npu="950" id908 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id908 -->
-
-</div>
-
-### torch.nn.utils.prune.identity
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.utils.prune.identity](https://pytorch.org/docs/2.9/generated/torch.nn.utils.prune.identity.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id909 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id909 -->
-<!-- npu="A3" id910 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id910 -->
-<!-- npu="950" id911 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id911 -->
 
 </div>
 

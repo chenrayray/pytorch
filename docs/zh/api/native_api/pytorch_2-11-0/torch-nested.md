@@ -44,6 +44,26 @@
 
 </div>
 
+### torch.nested.nested_tensor_from_jagged
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nested.nested_tensor_from_jagged](https://pytorch.org/docs/2.11/nested.html#torch.nested.nested_tensor_from_jagged)
+
+**产品支持情况**：
+
+<!-- npu="910b" id10 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id10 -->
+<!-- npu="A3" id11 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id11 -->
+<!-- npu="950" id12 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id12 -->
+
+</div>
+
 ### torch.nested.as_nested_tensor
 
 <div style="margin-left: 2em">
@@ -83,26 +103,6 @@
 <!-- npu="950" id9 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
-
-</div>
-
-### torch.nested.nested_tensor_from_jagged
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nested.nested_tensor_from_jagged](https://pytorch.org/docs/2.11/nested.html#torch.nested.nested_tensor_from_jagged)
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
 
 </div>
 

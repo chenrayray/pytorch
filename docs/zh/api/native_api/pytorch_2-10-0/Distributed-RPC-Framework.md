@@ -25,6 +25,111 @@
 
 ## RPC
 
+### torch.distributed.rpc.init_rpc
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.init_rpc](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.init_rpc)
+
+**产品支持情况**：
+
+<!-- npu="910b" id16 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id16 -->
+<!-- npu="A3" id17 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id17 -->
+<!-- npu="950" id18 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id18 -->
+
+**限制与说明**：
+
+- NPU设备启用rpc时需要在`init_rpc`中进行特定的设置：`backend`绑定`rpc.backend_registry.BackendType.NPU_TENSORPIPE`；
+- options绑定`NPUTensorPipeRpcBackendOptions`，需要`from torch_npu.distributed.rpc.options import NPUTensorPipeRpcBackendOptions`并设置options选项，参数格式和原生`TensorPipeRpcBackendOptions`相同。
+
+</div>
+
+### torch.distributed.rpc.rpc_sync
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.rpc_sync](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.rpc_sync)
+
+**产品支持情况**：
+
+<!-- npu="910b" id31 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id31 -->
+<!-- npu="A3" id32 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id32 -->
+<!-- npu="950" id33 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id33 -->
+
+</div>
+
+### torch.distributed.rpc.rpc_async
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.rpc_async](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.rpc_async)
+
+**产品支持情况**：
+
+<!-- npu="910b" id34 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id34 -->
+<!-- npu="A3" id35 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id35 -->
+<!-- npu="950" id36 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id36 -->
+
+</div>
+
+### torch.distributed.rpc.remote
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.remote](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.remote)
+
+**产品支持情况**：
+
+<!-- npu="910b" id37 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id37 -->
+<!-- npu="A3" id38 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id38 -->
+<!-- npu="950" id39 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id39 -->
+
+</div>
+
+### torch.distributed.rpc.get_worker_info
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.get_worker_info](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.get_worker_info)
+
+**产品支持情况**：
+
+<!-- npu="910b" id19 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id19 -->
+<!-- npu="A3" id20 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id20 -->
+<!-- npu="950" id21 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id21 -->
+
+</div>
+
 ### torch.distributed.rpc.shutdown
 
 <div style="margin-left: 2em">
@@ -45,6 +150,66 @@
 
 </div>
 
+### <code><i>class</i></code> torch.distributed.rpc.WorkerInfo
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.WorkerInfo](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.WorkerInfo)
+
+**产品支持情况**：
+
+<!-- npu="910b" id22 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id22 -->
+<!-- npu="A3" id23 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id23 -->
+<!-- npu="950" id24 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id24 -->
+
+> <font size="3">id</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.WorkerInfo.id](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.WorkerInfo.id)
+
+**产品支持情况**：
+
+<!-- npu="910b" id61 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id61 -->
+<!-- npu="A3" id62 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id62 -->
+<!-- npu="950" id63 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id63 -->
+
+</div>
+
+> <font size="3">name</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.WorkerInfo.name](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.WorkerInfo.name)
+
+**产品支持情况**：
+
+<!-- npu="910b" id64 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id64 -->
+<!-- npu="A3" id65 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id65 -->
+<!-- npu="950" id66 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id66 -->
+
+</div>
+
+</div>
+
 ### torch.distributed.rpc.functions.async_execution
 
 <div style="margin-left: 2em">
@@ -62,6 +227,86 @@
 <!-- npu="950" id6 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
+
+</div>
+
+### <code><i>class</i></code> torch.distributed.rpc.BackendType
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.BackendType](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.BackendType)
+
+**产品支持情况**：
+
+<!-- npu="910b" id25 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id25 -->
+<!-- npu="A3" id26 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id26 -->
+<!-- npu="950" id27 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id27 -->
+
+</div>
+
+### <code><i>class</i></code> torch.distributed.rpc.RpcBackendOptions
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.RpcBackendOptions](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.RpcBackendOptions)
+
+**产品支持情况**：
+
+<!-- npu="910b" id28 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id28 -->
+<!-- npu="A3" id29 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id29 -->
+<!-- npu="950" id30 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id30 -->
+
+> <font size="3">init_method</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.RpcBackendOptions.init\_method](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.RpcBackendOptions.init_method)
+
+**产品支持情况**：
+
+<!-- npu="910b" id67 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id67 -->
+<!-- npu="A3" id68 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id68 -->
+<!-- npu="950" id69 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id69 -->
+
+</div>
+
+> <font size="3">rpc_timeout</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.rpc.RpcBackendOptions.rpc\_timeout](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.RpcBackendOptions.rpc_timeout)
+
+**产品支持情况**：
+
+<!-- npu="910b" id70 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id70 -->
+<!-- npu="A3" id71 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id71 -->
+<!-- npu="950" id72 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id72 -->
+
+</div>
 
 </div>
 
@@ -188,251 +433,6 @@
 **限制与说明**：建议使用已适配的`torch_npu.distributed.rpc.options.NPUTensorPipeRpcBackendOptions.set_devices`
 
 </div>
-
-</div>
-
-### torch.distributed.rpc.init_rpc
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.init_rpc](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.init_rpc)
-
-**产品支持情况**：
-
-<!-- npu="910b" id16 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id16 -->
-<!-- npu="A3" id17 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id17 -->
-<!-- npu="950" id18 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id18 -->
-
-**限制与说明**：
-
-- NPU设备启用rpc时需要在`init_rpc`中进行特定的设置：`backend`绑定`rpc.backend_registry.BackendType.NPU_TENSORPIPE`；
-- options绑定`NPUTensorPipeRpcBackendOptions`，需要`from torch_npu.distributed.rpc.options import NPUTensorPipeRpcBackendOptions`并设置options选项，参数格式和原生`TensorPipeRpcBackendOptions`相同。
-
-</div>
-
-### torch.distributed.rpc.get_worker_info
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.get_worker_info](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.get_worker_info)
-
-**产品支持情况**：
-
-<!-- npu="910b" id19 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id19 -->
-<!-- npu="A3" id20 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id20 -->
-<!-- npu="950" id21 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id21 -->
-
-</div>
-
-### <code><i>class</i></code> torch.distributed.rpc.WorkerInfo
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.WorkerInfo](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.WorkerInfo)
-
-**产品支持情况**：
-
-<!-- npu="910b" id22 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id22 -->
-<!-- npu="A3" id23 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id23 -->
-<!-- npu="950" id24 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id24 -->
-
-> <font size="3">id</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.WorkerInfo.id](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.WorkerInfo.id)
-
-**产品支持情况**：
-
-<!-- npu="910b" id61 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id61 -->
-<!-- npu="A3" id62 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id62 -->
-<!-- npu="950" id63 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id63 -->
-
-</div>
-
-> <font size="3">name</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.WorkerInfo.name](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.WorkerInfo.name)
-
-**产品支持情况**：
-
-<!-- npu="910b" id64 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id64 -->
-<!-- npu="A3" id65 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id65 -->
-<!-- npu="950" id66 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id66 -->
-
-</div>
-
-</div>
-
-### <code><i>class</i></code> torch.distributed.rpc.BackendType
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.BackendType](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.BackendType)
-
-**产品支持情况**：
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id27 -->
-
-</div>
-
-### <code><i>class</i></code> torch.distributed.rpc.RpcBackendOptions
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.RpcBackendOptions](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.RpcBackendOptions)
-
-**产品支持情况**：
-
-<!-- npu="910b" id28 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id28 -->
-<!-- npu="A3" id29 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id30 -->
-
-> <font size="3">init_method</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.RpcBackendOptions.init\_method](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.RpcBackendOptions.init_method)
-
-**产品支持情况**：
-
-<!-- npu="910b" id67 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id67 -->
-<!-- npu="A3" id68 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id68 -->
-<!-- npu="950" id69 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id69 -->
-
-</div>
-
-> <font size="3">rpc_timeout</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.RpcBackendOptions.rpc\_timeout](https://docs.pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.RpcBackendOptions.rpc_timeout)
-
-**产品支持情况**：
-
-<!-- npu="910b" id70 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id70 -->
-<!-- npu="A3" id71 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id71 -->
-<!-- npu="950" id72 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id72 -->
-
-</div>
-
-</div>
-
-### torch.distributed.rpc.rpc_sync
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.rpc_sync](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.rpc_sync)
-
-**产品支持情况**：
-
-<!-- npu="910b" id31 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id31 -->
-<!-- npu="A3" id32 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id32 -->
-<!-- npu="950" id33 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id33 -->
-
-</div>
-
-### torch.distributed.rpc.rpc_async
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.rpc_async](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.rpc_async)
-
-**产品支持情况**：
-
-<!-- npu="910b" id34 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id34 -->
-<!-- npu="A3" id35 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id35 -->
-<!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id36 -->
-
-</div>
-
-### torch.distributed.rpc.remote
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.rpc.remote](https://pytorch.org/docs/2.10/rpc.html#torch.distributed.rpc.remote)
-
-**产品支持情况**：
-
-<!-- npu="910b" id37 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id37 -->
-<!-- npu="A3" id38 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id38 -->
-<!-- npu="950" id39 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id39 -->
 
 </div>
 

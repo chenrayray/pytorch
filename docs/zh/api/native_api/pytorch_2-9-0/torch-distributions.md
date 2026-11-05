@@ -10129,26 +10129,6 @@
 
 </div>
 
-### <code><i>class</i></code> torch.distributions.transforms.StackTransform
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributions.transforms.StackTransform](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.transforms.StackTransform)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1384 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1384 -->
-<!-- npu="A3" id1385 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1385 -->
-<!-- npu="950" id1386 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1386 -->
-
-</div>
-
 ### <code><i>class</i></code> torch.distributions.transforms.SoftmaxTransform
 
 <div style="margin-left: 2em">
@@ -10166,6 +10146,26 @@
 <!-- npu="950" id1389 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1389 -->
+
+</div>
+
+### <code><i>class</i></code> torch.distributions.transforms.StackTransform
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributions.transforms.StackTransform](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.transforms.StackTransform)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1384 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1384 -->
+<!-- npu="A3" id1385 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1385 -->
+<!-- npu="950" id1386 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1386 -->
 
 </div>
 
@@ -10351,6 +10351,26 @@
 
 </div>
 
+### torch.distributions.constraints.cat
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributions.constraints.cat](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.constraints.cat)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1420 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1420 -->
+<!-- npu="A3" id1421 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1421 -->
+<!-- npu="950" id1422 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1422 -->
+
+</div>
+
 ### torch.distributions.constraints.dependent_property
 
 <div style="margin-left: 2em">
@@ -10448,26 +10468,6 @@
 <!-- npu="950" id1419 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1419 -->
-
-</div>
-
-### torch.distributions.constraints.cat
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributions.constraints.cat](https://pytorch.org/docs/2.9/distributions.html#torch.distributions.constraints.cat)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1420 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1420 -->
-<!-- npu="A3" id1421 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1421 -->
-<!-- npu="950" id1422 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1422 -->
 
 </div>
 

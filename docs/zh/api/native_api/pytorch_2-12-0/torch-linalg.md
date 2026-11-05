@@ -340,48 +340,6 @@
 
 ## Solvers
 
-### torch.linalg.lu\_solve
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.linalg.lu\_solve](https://docs.pytorch.org/docs/2.12/generated/torch.linalg.lu_solve.html#torch.linalg.lu_solve)
-
-**产品支持情况**：
-
-<!-- npu="910b" id94 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id94 -->
-<!-- npu="A3" id95 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id95 -->
-<!-- npu="950" id96 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id96 -->
-
-</div>
-
-### torch.linalg.lstsq
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.linalg.lstsq](https://pytorch.org/docs/2.12/generated/torch.linalg.lstsq.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
-
-**限制与说明**： 可能回退至CPU执行
-
-</div>
-
 ### torch.linalg.solve
 
 <div style="margin-left: 2em">
@@ -421,6 +379,48 @@
 <!-- end id15 -->
 
 **限制与说明**： `A`、`B`仅支持fp32，fp64，complex64，complex128
+
+</div>
+
+### torch.linalg.lu\_solve
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.lu\_solve](https://docs.pytorch.org/docs/2.12/generated/torch.linalg.lu_solve.html#torch.linalg.lu_solve)
+
+**产品支持情况**：
+
+<!-- npu="910b" id94 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id94 -->
+<!-- npu="A3" id95 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id95 -->
+<!-- npu="950" id96 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id96 -->
+
+</div>
+
+### torch.linalg.lstsq
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.linalg.lstsq](https://pytorch.org/docs/2.12/generated/torch.linalg.lstsq.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id10 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id10 -->
+<!-- npu="A3" id11 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id11 -->
+<!-- npu="950" id12 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id12 -->
+
+**限制与说明**： 可能回退至CPU执行
 
 </div>
 

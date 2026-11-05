@@ -25,6 +25,27 @@
 
 ## Function Transforms
 
+<!-- npu="910b,A3" id38 -->
+### torch.func.grad
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.func.grad](https://pytorch.org/docs/2.10/generated/torch.func.grad.html)
+
+**产品支持情况**：
+<!-- end id38 -->
+
+<!-- npu="910b" id25 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id25 -->
+<!-- npu="A3" id26 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id26 -->
+
+<!-- npu="910b,A3" id39 -->
+</div>
+<!-- end id39 -->
+
 ### torch.func.grad_and_value
 
 <div style="margin-left: 2em">
@@ -65,27 +86,6 @@
 <!-- npu="910b,A3" id37 -->
 </div>
 <!-- end id37 -->
-
-<!-- npu="910b,A3" id38 -->
-### torch.func.grad
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.func.grad](https://pytorch.org/docs/2.10/generated/torch.func.grad.html)
-
-**产品支持情况**：
-<!-- end id38 -->
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id26 -->
-
-<!-- npu="910b,A3" id39 -->
-</div>
-<!-- end id39 -->
 
 ## Utilities for working with torch.nn.Modules
 

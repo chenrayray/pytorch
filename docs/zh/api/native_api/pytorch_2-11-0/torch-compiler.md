@@ -73,26 +73,6 @@
 
 </div>
 
-### torch.compiler.set_stance
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.compiler.set_stance](https://pytorch.org/docs/2.11/generated/torch.compiler.set_stance.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
-
-</div>
-
 ### torch.compiler.assume_constant_result
 
 <div style="margin-left: 2em">
@@ -150,6 +130,26 @@
 <!-- npu="950" id21 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
+
+</div>
+
+### torch.compiler.set_stance
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.compiler.set_stance](https://pytorch.org/docs/2.11/generated/torch.compiler.set_stance.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id10 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id10 -->
+<!-- npu="A3" id11 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id11 -->
+<!-- npu="950" id12 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id12 -->
 
 </div>
 

@@ -467,47 +467,6 @@
 
 ## Numerical gradient checking
 
-### torch.autograd.gradcheck.gradcheck
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.gradcheck.gradcheck](https://pytorch.org/docs/2.7/generated/torch.autograd.gradcheck.gradcheck.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id100 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id100 -->
-<!-- npu="A3" id101 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id101 -->
-<!-- npu="950" id102 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id102 -->
-
-</div>
-
-<!-- npu="910b,A3" id212 -->
-### torch.autograd.gradcheck.gradgradcheck
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.gradcheck.gradgradcheck](https://pytorch.org/docs/2.7/generated/torch.autograd.gradcheck.gradgradcheck.html)
-
-**产品支持情况**：
-<!-- end id212 -->
-
-<!-- npu="910b" id103 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id103 -->
-<!-- npu="A3" id104 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id104 -->
-
-<!-- npu="910b,A3" id213 -->
-</div>
-<!-- end id213 -->
-
 ### <code><i>class</i></code> torch.autograd.function.NestedIOFunction
 
 <div style="margin-left: 2em">
@@ -607,6 +566,47 @@
 </div>
 
 </div>
+
+### torch.autograd.gradcheck.gradcheck
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.autograd.gradcheck.gradcheck](https://pytorch.org/docs/2.7/generated/torch.autograd.gradcheck.gradcheck.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id100 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id100 -->
+<!-- npu="A3" id101 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id101 -->
+<!-- npu="950" id102 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id102 -->
+
+</div>
+
+<!-- npu="910b,A3" id212 -->
+### torch.autograd.gradcheck.gradgradcheck
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.autograd.gradcheck.gradgradcheck](https://pytorch.org/docs/2.7/generated/torch.autograd.gradcheck.gradgradcheck.html)
+
+**产品支持情况**：
+<!-- end id212 -->
+
+<!-- npu="910b" id103 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id103 -->
+<!-- npu="A3" id104 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id104 -->
+
+<!-- npu="910b,A3" id213 -->
+</div>
+<!-- end id213 -->
 
 ## Profiler
 

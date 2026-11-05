@@ -182,6 +182,26 @@
 
 </div>
 
+### torch.monitor.data_value_t
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.monitor.data_value_t](https://pytorch.org/docs/2.14/monitor.html#torch.monitor.data_value_t)
+
+**产品支持情况**：
+
+<!-- npu="910b" id58 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id58 -->
+<!-- npu="A3" id59 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id59 -->
+<!-- npu="950" id60 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id60 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.monitor.Event
 
 <div style="margin-left: 2em">
@@ -399,25 +419,5 @@
 <!-- end id57 -->
 
 </div>
-
-</div>
-
-### torch.monitor.data_value_t
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.monitor.data_value_t](https://pytorch.org/docs/2.14/monitor.html#torch.monitor.data_value_t)
-
-**产品支持情况**：
-
-<!-- npu="910b" id58 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id58 -->
-<!-- npu="A3" id59 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id59 -->
-<!-- npu="950" id60 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id60 -->
 
 </div>

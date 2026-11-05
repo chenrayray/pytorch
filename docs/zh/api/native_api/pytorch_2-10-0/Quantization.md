@@ -12,6 +12,8 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [torch.ao.quantization](#torchaoquantization)
+
+- [torch.ao.quantization.quantize_fx](#torchaoquantizationquantize_fx)
 - [torch.ao.quantization.qconfig_mapping](#torchaoquantizationqconfig_mapping)
 - [torch.ao.quantization.backend_config](#torchaoquantizationbackend_config)
 - [torch.ao.quantization.fx.custom_config](#torchaoquantizationfxcustom_config)
@@ -21,16 +23,14 @@
 - [torch.ao.nn.intrinsic](#torchaonnintrinsic)
 - [torch.ao.nn.intrinsic.qat](#torchaonnintrinsicqat)
 
+- [torch.ao.nn.intrinsic.quantized](#torchaonnintrinsicquantized)
+
 - [torch.ao.nn.qat](#torchaonnqat)
 - [torch.ao.nn.quantized](#torchaonnquantized)
 - [torch.ao.nn.quantized.functional](#torchaonnquantizedfunctional)
 - [torch.ao.nn.quantizable](#torchaonnquantizable)
 - [torch.ao.nn.quantized.dynamic](#torchaonnquantizeddynamic)
 - [Numerical Debugging Tooling](#numerical-debugging-tooling)
-
-- [torch.ao.quantization.quantize_fx](#torchaoquantizationquantize_fx)
-
-- [torch.ao.nn.intrinsic.quantized](#torchaonnintrinsicquantized)
 
 </div>
 
@@ -82,26 +82,6 @@
 <!-- npu="910b,A3" id374 -->
 </div>
 <!-- end id374 -->
-
-### <code><i>class</i></code> torch.ao.quantization.QuantWrapper
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.quantization.QuantWrapper](https://pytorch.org/docs/2.10/generated/torch.ao.quantization.QuantWrapper.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id9 -->
-
-</div>
 
 ### <code><i>class</i></code> torch.ao.quantization.fuse\_modules.fuse\_modules
 
@@ -160,6 +140,26 @@
 <!-- npu="950" id15 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id15 -->
+
+</div>
+
+### <code><i>class</i></code> torch.ao.quantization.QuantWrapper
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.quantization.QuantWrapper](https://pytorch.org/docs/2.10/generated/torch.ao.quantization.QuantWrapper.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id7 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id7 -->
+<!-- npu="A3" id8 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id8 -->
+<!-- npu="950" id9 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id9 -->
 
 </div>
 

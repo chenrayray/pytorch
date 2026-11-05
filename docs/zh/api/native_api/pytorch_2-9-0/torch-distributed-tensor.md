@@ -214,28 +214,6 @@
 
 ## Different ways to create a DTensor
 
-### torch.distributed.tensor.distribute_module
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.tensor.distribute_module](https://pytorch.org/docs/2.9/distributed.tensor.html#torch.distributed.tensor.distribute_module)
-
-**产品支持情况**：
-
-<!-- npu="910b" id19 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id19 -->
-<!-- npu="A3" id20 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id20 -->
-<!-- npu="950" id21 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id21 -->
-
-**限制与说明**： `input`仅支持bf16，fp16，fp32
-
-</div>
-
 ### torch.distributed.tensor.distribute_tensor
 
 <div style="margin-left: 2em">
@@ -255,6 +233,28 @@
 <!-- end id24 -->
 
 **限制与说明**： `tensor`仅支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64，bool
+
+</div>
+
+### torch.distributed.tensor.distribute_module
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.distributed.tensor.distribute_module](https://pytorch.org/docs/2.9/distributed.tensor.html#torch.distributed.tensor.distribute_module)
+
+**产品支持情况**：
+
+<!-- npu="910b" id19 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id19 -->
+<!-- npu="A3" id20 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id20 -->
+<!-- npu="950" id21 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id21 -->
+
+**限制与说明**： `input`仅支持bf16，fp16，fp32
 
 </div>
 

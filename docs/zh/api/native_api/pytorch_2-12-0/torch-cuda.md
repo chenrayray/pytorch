@@ -15,12 +15,12 @@
 <div style="margin: 8px 0"><font size="5"><b>目录</b></font></div>
 
 - [Random Number Generator](#random-number-generator)
+
+- [Communication collectives](#communication-collectives)
 - [Streams and events](#streams-and-events)
 - [Graphs (beta)](#graphs-beta)
 - [Memory management](#memory-management)
 - [NVIDIA Tools Extension (NVTX)](#nvidia-tools-extension-nvtx)
-
-- [Communication collectives](#communication-collectives)
 
 - [Jiterator (beta)](#jiterator-beta)
 
@@ -97,6 +97,28 @@
 <!-- npu="950" id9 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
+
+</div>
+
+### torch.cuda.current_device
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.current_device](https://pytorch.org/docs/2.12/generated/torch.cuda.current_device.html)
+
+**NPU 形式名称**：torch_npu.npu.current_device
+
+**产品支持情况**：
+
+<!-- npu="910b" id52 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id52 -->
+<!-- npu="A3" id53 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id53 -->
+<!-- npu="950" id54 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id54 -->
 
 </div>
 
@@ -492,28 +514,6 @@
 <!-- npu="950" id51 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id51 -->
-
-</div>
-
-### torch.cuda.current_device
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.current_device](https://pytorch.org/docs/2.12/generated/torch.cuda.current_device.html)
-
-**NPU 形式名称**：torch_npu.npu.current_device
-
-**产品支持情况**：
-
-<!-- npu="910b" id52 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id52 -->
-<!-- npu="A3" id53 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id53 -->
-<!-- npu="950" id54 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id54 -->
 
 </div>
 
@@ -1672,6 +1672,94 @@
 
 </div>
 
+### torch.cuda.reset\_accumulated\_memory\_stats
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.reset\_accumulated\_memory\_stats](https://docs.pytorch.org/docs/2.12/generated/torch.cuda.memory.reset_accumulated_memory_stats.html#torch.cuda.memory.reset_accumulated_memory_stats)
+
+**产品支持情况**：
+
+<!-- npu="910b" id327 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id327 -->
+<!-- npu="A3" id328 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id328 -->
+<!-- npu="950" id329 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id329 -->
+
+</div>
+
+### torch.cuda.host_memory_stats
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.host_memory_stats](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.host_memory_stats.html)
+
+**NPU 形式名称**：torch_npu.npu.host_memory_stats
+
+**产品支持情况**：
+
+<!-- npu="910b" id232 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id232 -->
+<!-- npu="A3" id233 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id233 -->
+<!-- npu="950" id234 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id234 -->
+
+</div>
+
+<!-- npu="910b,A3" id259 -->
+### torch.cuda.host_memory_stats_as_nested_dict
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.host_memory_stats_as_nested_dict](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.host_memory_stats_as_nested_dict.html)
+
+**NPU 形式名称**：torch_npu.npu.host_memory_stats_as_nested_dict
+
+**产品支持情况**：
+<!-- end id259 -->
+
+<!-- npu="910b" id229 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id229 -->
+<!-- npu="A3" id230 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id230 -->
+
+<!-- npu="910b,A3" id260 -->
+</div>
+<!-- end id260 -->
+
+<!-- npu="910b,A3" id257 -->
+### torch.cuda.reset_accumulated_host_memory_stats
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.reset_accumulated_host_memory_stats](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.reset_accumulated_host_memory_stats.html)
+
+**NPU 形式名称**：torch_npu.npu.reset_accumulated_host_memory_stats
+
+**产品支持情况**：
+<!-- end id257 -->
+
+<!-- npu="910b" id223 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id223 -->
+<!-- npu="A3" id224 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id224 -->
+
+<!-- npu="910b,A3" id258 -->
+</div>
+<!-- end id258 -->
+
 ### torch.cuda.memory_summary
 
 <div style="margin-left: 2em">
@@ -1935,6 +2023,28 @@
 
 </div>
 
+### torch.cuda.reset_peak_host_memory_stats
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.reset_peak_host_memory_stats](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.reset_peak_host_memory_stats.html)
+
+**NPU 形式名称**：torch_npu.npu.reset_peak_host_memory_stats
+
+**产品支持情况**：
+
+<!-- npu="910b" id226 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id226 -->
+<!-- npu="A3" id227 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id227 -->
+<!-- npu="950" id228 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id228 -->
+
+</div>
+
 ### torch.cuda.caching_allocator_alloc
 
 <div style="margin-left: 2em">
@@ -2142,116 +2252,6 @@
 <!-- end id347 -->
 
 </div>
-
-</div>
-
-<!-- npu="910b,A3" id257 -->
-### torch.cuda.reset_accumulated_host_memory_stats
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.reset_accumulated_host_memory_stats](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.reset_accumulated_host_memory_stats.html)
-
-**NPU 形式名称**：torch_npu.npu.reset_accumulated_host_memory_stats
-
-**产品支持情况**：
-<!-- end id257 -->
-
-<!-- npu="910b" id223 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id223 -->
-<!-- npu="A3" id224 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id224 -->
-
-<!-- npu="910b,A3" id258 -->
-</div>
-<!-- end id258 -->
-
-### torch.cuda.reset_peak_host_memory_stats
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.reset_peak_host_memory_stats](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.reset_peak_host_memory_stats.html)
-
-**NPU 形式名称**：torch_npu.npu.reset_peak_host_memory_stats
-
-**产品支持情况**：
-
-<!-- npu="910b" id226 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id226 -->
-<!-- npu="A3" id227 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id227 -->
-<!-- npu="950" id228 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id228 -->
-
-</div>
-
-<!-- npu="910b,A3" id259 -->
-### torch.cuda.host_memory_stats_as_nested_dict
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.host_memory_stats_as_nested_dict](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.host_memory_stats_as_nested_dict.html)
-
-**NPU 形式名称**：torch_npu.npu.host_memory_stats_as_nested_dict
-
-**产品支持情况**：
-<!-- end id259 -->
-
-<!-- npu="910b" id229 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id229 -->
-<!-- npu="A3" id230 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id230 -->
-
-<!-- npu="910b,A3" id260 -->
-</div>
-<!-- end id260 -->
-
-### torch.cuda.reset\_accumulated\_memory\_stats
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.reset\_accumulated\_memory\_stats](https://docs.pytorch.org/docs/2.12/generated/torch.cuda.memory.reset_accumulated_memory_stats.html#torch.cuda.memory.reset_accumulated_memory_stats)
-
-**产品支持情况**：
-
-<!-- npu="910b" id327 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id327 -->
-<!-- npu="A3" id328 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id328 -->
-<!-- npu="950" id329 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id329 -->
-
-</div>
-
-### torch.cuda.host_memory_stats
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.host_memory_stats](https://pytorch.org/docs/2.12/generated/torch.cuda.memory.host_memory_stats.html)
-
-**NPU 形式名称**：torch_npu.npu.host_memory_stats
-
-**产品支持情况**：
-
-<!-- npu="910b" id232 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id232 -->
-<!-- npu="A3" id233 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id233 -->
-<!-- npu="950" id234 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id234 -->
 
 </div>
 

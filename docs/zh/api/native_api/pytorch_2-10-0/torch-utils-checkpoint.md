@@ -33,6 +33,49 @@
 
 </div>
 
+### torch.utils.checkpoint.checkpoint_sequential
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.utils.checkpoint.checkpoint_sequential](https://pytorch.org/docs/2.10/checkpoint.html#torch.utils.checkpoint.checkpoint_sequential)
+
+**产品支持情况**：
+
+<!-- npu="910b" id16 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id16 -->
+<!-- npu="A3" id17 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id17 -->
+<!-- npu="950" id18 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id18 -->
+
+**限制与说明**：`input`仅支持fp32
+
+</div>
+
+<!-- npu="910b,A3" id23 -->
+### torch.utils.checkpoint.set_checkpoint_debug_enabled
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.utils.checkpoint.set_checkpoint_debug_enabled](https://pytorch.org/docs/2.10/checkpoint.html#torch.utils.checkpoint.set_checkpoint_debug_enabled)
+
+**产品支持情况**：
+<!-- end id23 -->
+
+<!-- npu="910b" id13 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id13 -->
+<!-- npu="A3" id14 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id14 -->
+
+<!-- npu="910b,A3" id24 -->
+</div>
+<!-- end id24 -->
+
 ### <code><i>class</i></code> torch.utils.checkpoint.CheckpointPolicy
 
 <div style="margin-left: 2em">
@@ -94,46 +137,3 @@
 <!-- npu="910b,A3" id22 -->
 </div>
 <!-- end id22 -->
-
-<!-- npu="910b,A3" id23 -->
-### torch.utils.checkpoint.set_checkpoint_debug_enabled
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.checkpoint.set_checkpoint_debug_enabled](https://pytorch.org/docs/2.10/checkpoint.html#torch.utils.checkpoint.set_checkpoint_debug_enabled)
-
-**产品支持情况**：
-<!-- end id23 -->
-
-<!-- npu="910b" id13 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id13 -->
-<!-- npu="A3" id14 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id14 -->
-
-<!-- npu="910b,A3" id24 -->
-</div>
-<!-- end id24 -->
-
-### torch.utils.checkpoint.checkpoint_sequential
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.utils.checkpoint.checkpoint_sequential](https://pytorch.org/docs/2.10/checkpoint.html#torch.utils.checkpoint.checkpoint_sequential)
-
-**产品支持情况**：
-
-<!-- npu="910b" id16 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id16 -->
-<!-- npu="A3" id17 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id17 -->
-<!-- npu="950" id18 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id18 -->
-
-**限制与说明**：`input`仅支持fp32
-
-</div>
