@@ -21,10 +21,12 @@
 - **[torch.accelerator](torch-accelerator.md)**  
 
 - **[torch.cuda](torch-cuda.md)**  
+  - [TunableOp](torch-cuda-tunable.md)
 - [torch.cuda.memory](torch-cuda-memory.md)
-- [torch.cuda.tunable](torch-cuda-tunable.md)
 - [torch.xpu](torch-xpu.md)
+<!-- npu="950" id3 -->
 - [torch.mtia](torch-mtia.md)
+<!-- end id3 -->
 
 - **[torch.backends](torch-backends.md)**  
 

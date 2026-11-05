@@ -23,6 +23,8 @@
 
 - [Jiterator (beta)](#jiterator-beta)
 
+- [TunableOp](#tunableop)
+
 - [GPUDirect Storage (prototype)](#gpudirect-storage-prototype)
 
 </div>
@@ -2336,6 +2338,10 @@
 <!-- end id322 -->
 
 </div>
+
+## TunableOp
+
+有关 TunableOp 的 API 支持情况，请参见[TunableOp](torch-cuda-tunable.md)。
 
 ## GPUDirect Storage (prototype)
 
