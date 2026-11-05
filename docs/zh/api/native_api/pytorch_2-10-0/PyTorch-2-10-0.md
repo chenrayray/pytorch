@@ -21,7 +21,6 @@
 - **[torch.accelerator](torch-accelerator.md)**
 
 - **[torch.cuda](torch-cuda.md)**
-  - [TunableOp](torch-cuda-tunable.md)
 <!-- npu="910b,A3" id2 -->
 - [torch.\_logging](torch-_logging.md)
 <!-- end id2 -->
