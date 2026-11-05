@@ -935,28 +935,6 @@
 
 </div>
 
-> <font size="3">register_load_state_dict_pre_hook()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.jit.ScriptModule.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_load_state_dict_pre_hook)
-
-**产品支持情况**：
-
-<!-- npu="910b" id133 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id133 -->
-<!-- npu="A3" id134 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id134 -->
-<!-- npu="950" id135 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id135 -->
-
-**限制与说明**：`input`仅支持fp32
-
-</div>
-
 > <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
@@ -979,23 +957,23 @@
 
 </div>
 
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.jit.ScriptModule.register_state_dict_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_state_dict_pre_hook)
+**原生文档**：[torch.jit.ScriptModule.register_load_state_dict_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_load_state_dict_pre_hook)
 
 **产品支持情况**：
 
-<!-- npu="910b" id145 -->
+<!-- npu="910b" id133 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id145 -->
-<!-- npu="A3" id146 -->
+<!-- end id133 -->
+<!-- npu="A3" id134 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id146 -->
-<!-- npu="950" id147 -->
-- <term>Ascend 950DT系列产品</term>：不支持
-<!-- end id147 -->
+<!-- end id134 -->
+<!-- npu="950" id135 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id135 -->
 
 **限制与说明**：`input`仅支持fp32
 
@@ -1018,6 +996,28 @@
 <!-- npu="950" id150 -->
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id150 -->
+
+**限制与说明**：`input`仅支持fp32
+
+</div>
+
+> <font size="3">register_state_dict_pre_hook()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.jit.ScriptModule.register_state_dict_pre_hook](https://pytorch.org/docs/2.7/generated/torch.jit.ScriptModule.html#torch.jit.ScriptModule.register_state_dict_pre_hook)
+
+**产品支持情况**：
+
+<!-- npu="910b" id145 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id145 -->
+<!-- npu="A3" id146 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id146 -->
+<!-- npu="950" id147 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id147 -->
 
 **限制与说明**：`input`仅支持fp32
 

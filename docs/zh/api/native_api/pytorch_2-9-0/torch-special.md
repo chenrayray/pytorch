@@ -412,6 +412,28 @@
 
 </div>
 
+### torch.special.log1p
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.special.log1p](https://pytorch.org/docs/2.9/special.html#torch.special.log1p)
+
+**产品支持情况**：
+
+<!-- npu="910b" id22 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id22 -->
+<!-- npu="A3" id23 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id23 -->
+<!-- npu="950" id24 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id24 -->
+
+**限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
+
+</div>
+
 ### torch.special.log_ndtr
 
 <div style="margin-left: 2em">
@@ -429,6 +451,73 @@
 <!-- npu="950" id72 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id72 -->
+
+</div>
+
+### torch.special.log\_softmax
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.special.log\_softmax](https://docs.pytorch.org/docs/2.9/special.html#torch.special.log_softmax)
+
+**产品支持情况**：
+
+<!-- npu="910b" id94 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id94 -->
+<!-- npu="A3" id95 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id95 -->
+<!-- npu="950" id96 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id96 -->
+
+</div>
+
+### torch.special.logsumexp
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.special.logsumexp](https://pytorch.org/docs/2.9/special.html#torch.special.logsumexp)
+
+**产品支持情况**：
+
+<!-- npu="910b" id25 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id25 -->
+<!-- npu="A3" id26 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id26 -->
+<!-- npu="950" id27 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id27 -->
+
+**限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
+
+</div>
+
+### torch.special.multigammaln
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.special.multigammaln](https://pytorch.org/docs/2.9/special.html#torch.special.multigammaln)
+
+**产品支持情况**：
+
+<!-- npu="910b" id28 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id28 -->
+<!-- npu="A3" id29 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id29 -->
+<!-- npu="950" id30 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id30 -->
+
+**限制与说明**：
+
+- `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
+- 参数`p`需为正整数，且`input`元素需满足`input > (p - 1) / 2`，否则结果为`nan`或`inf`
 
 </div>
 
@@ -631,94 +720,5 @@
 <!-- end id21 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
-
-</div>
-
-### torch.special.log1p
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.special.log1p](https://pytorch.org/docs/2.9/special.html#torch.special.log1p)
-
-**产品支持情况**：
-
-<!-- npu="910b" id22 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id22 -->
-<!-- npu="A3" id23 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id23 -->
-<!-- npu="950" id24 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id24 -->
-
-**限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
-
-</div>
-
-### torch.special.log\_softmax
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.special.log\_softmax](https://docs.pytorch.org/docs/2.9/special.html#torch.special.log_softmax)
-
-**产品支持情况**：
-
-<!-- npu="910b" id94 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id94 -->
-<!-- npu="A3" id95 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id95 -->
-<!-- npu="950" id96 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id96 -->
-
-</div>
-
-### torch.special.logsumexp
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.special.logsumexp](https://pytorch.org/docs/2.9/special.html#torch.special.logsumexp)
-
-**产品支持情况**：
-
-<!-- npu="910b" id25 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id25 -->
-<!-- npu="A3" id26 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id26 -->
-<!-- npu="950" id27 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id27 -->
-
-**限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
-
-</div>
-
-### torch.special.multigammaln
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.special.multigammaln](https://pytorch.org/docs/2.9/special.html#torch.special.multigammaln)
-
-**产品支持情况**：
-
-<!-- npu="910b" id28 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id28 -->
-<!-- npu="A3" id29 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id30 -->
-
-**限制与说明**：
-
-- `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
-- 参数`p`需为正整数，且`input`元素需满足`input > (p - 1) / 2`，否则结果为`nan`或`inf`
 
 </div>

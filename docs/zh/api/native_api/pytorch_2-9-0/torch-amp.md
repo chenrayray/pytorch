@@ -23,6 +23,28 @@
 
 ## Autocasting
 
+### torch.autocast
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.autocast](https://pytorch.org/docs/2.9/amp.html#torch.autocast)
+
+**NPU 形式名称**：torch.autocast
+
+**产品支持情况**：
+
+<!-- npu="910b" id10 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id10 -->
+<!-- npu="A3" id11 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id11 -->
+<!-- npu="950" id12 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id12 -->
+
+</div>
+
 ### torch.amp.custom_fwd
 
 <div style="margin-left: 2em">
@@ -40,6 +62,28 @@
 <!-- npu="950" id27 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id27 -->
+
+</div>
+
+### torch.amp.custom_bwd
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.amp.custom_bwd](https://pytorch.org/docs/2.9/amp.html#torch.amp.custom_bwd)
+
+**NPU 形式名称**：torch_npu.npu.amp.custom_bwd
+
+**产品支持情况**：
+
+<!-- npu="910b" id19 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id19 -->
+<!-- npu="A3" id20 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id20 -->
+<!-- npu="950" id21 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id21 -->
 
 </div>
 
@@ -65,25 +109,25 @@
 
 </div>
 
-### torch.amp.custom_bwd
+### torch.cuda.amp.custom_fwd
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.amp.custom_bwd](https://pytorch.org/docs/2.9/amp.html#torch.amp.custom_bwd)
+**原生文档**：[torch.cuda.amp.custom_fwd](https://pytorch.org/docs/2.9/amp.html#torch.cuda.amp.custom_fwd)
 
-**NPU 形式名称**：torch_npu.npu.amp.custom_bwd
+**NPU 形式名称**：torch_npu.npu.amp.custom_fwd
 
 **产品支持情况**：
 
-<!-- npu="910b" id19 -->
+<!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id19 -->
-<!-- npu="A3" id20 -->
+<!-- end id13 -->
+<!-- npu="A3" id14 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id20 -->
-<!-- npu="950" id21 -->
+<!-- end id14 -->
+<!-- npu="950" id15 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id21 -->
+<!-- end id15 -->
 
 </div>
 
@@ -128,50 +172,6 @@
 <!-- npu="950" id9 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
-
-</div>
-
-### torch.autocast
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autocast](https://pytorch.org/docs/2.9/amp.html#torch.autocast)
-
-**NPU 形式名称**：torch.autocast
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
-
-</div>
-
-### torch.cuda.amp.custom_fwd
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.amp.custom_fwd](https://pytorch.org/docs/2.9/amp.html#torch.cuda.amp.custom_fwd)
-
-**NPU 形式名称**：torch_npu.npu.amp.custom_fwd
-
-**产品支持情况**：
-
-<!-- npu="910b" id13 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id13 -->
-<!-- npu="A3" id14 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id14 -->
-<!-- npu="950" id15 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id15 -->
 
 </div>
 

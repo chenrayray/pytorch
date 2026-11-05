@@ -22,26 +22,6 @@
 
 ## Loading models from Hub
 
-### torch.hub.download_url_to_file
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.hub.download_url_to_file](https://pytorch.org/docs/2.7/hub.html#torch.hub.download_url_to_file)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1 -->
-<!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id2 -->
-<!-- npu="950" id3 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id3 -->
-
-</div>
-
 ### torch.hub.list
 
 <div style="margin-left: 2em">
@@ -59,26 +39,6 @@
 <!-- npu="950" id6 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
-
-</div>
-
-### torch.hub.load_state_dict_from_url
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.hub.load_state_dict_from_url](https://pytorch.org/docs/2.7/hub.html#torch.hub.load_state_dict_from_url)
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id9 -->
 
 </div>
 
@@ -120,6 +80,46 @@
 <!-- npu="950" id15 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id15 -->
+
+</div>
+
+### torch.hub.download_url_to_file
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.hub.download_url_to_file](https://pytorch.org/docs/2.7/hub.html#torch.hub.download_url_to_file)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1 -->
+<!-- npu="A3" id2 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2 -->
+<!-- npu="950" id3 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id3 -->
+
+</div>
+
+### torch.hub.load_state_dict_from_url
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.hub.load_state_dict_from_url](https://pytorch.org/docs/2.7/hub.html#torch.hub.load_state_dict_from_url)
+
+**产品支持情况**：
+
+<!-- npu="910b" id7 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id7 -->
+<!-- npu="A3" id8 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id8 -->
+<!-- npu="950" id9 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id9 -->
 
 </div>
 

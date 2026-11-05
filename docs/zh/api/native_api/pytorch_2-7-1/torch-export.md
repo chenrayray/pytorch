@@ -22,26 +22,6 @@
 
 ## API Reference
 
-### <code><i>class</i></code> torch.export.ModuleCallEntry
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ModuleCallEntry](https://pytorch.org/docs/2.7/export.html#torch.export.ModuleCallEntry)
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id9 -->
-
-</div>
-
 ### torch.export.export
 
 <div style="margin-left: 2em">
@@ -119,6 +99,46 @@
 <!-- npu="950" id33 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id33 -->
+
+</div>
+
+### <code><i>class</i></code> torch.export.ModuleCallSignature
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.export.ModuleCallSignature](https://pytorch.org/docs/2.7/export.html#torch.export.ModuleCallSignature)
+
+**产品支持情况**：
+
+<!-- npu="910b" id28 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id28 -->
+<!-- npu="A3" id29 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id29 -->
+<!-- npu="950" id30 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id30 -->
+
+</div>
+
+### <code><i>class</i></code> torch.export.ModuleCallEntry
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.export.ModuleCallEntry](https://pytorch.org/docs/2.7/export.html#torch.export.ModuleCallEntry)
+
+**产品支持情况**：
+
+<!-- npu="910b" id7 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id7 -->
+<!-- npu="A3" id8 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id8 -->
+<!-- npu="950" id9 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id9 -->
 
 </div>
 
@@ -342,6 +362,26 @@
 
 </div>
 
+### <code><i>class</i></code> torch.export.graph_signature.SymIntArgument
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.export.graph_signature.SymIntArgument](https://pytorch.org/docs/2.7/export.html#torch.export.graph_signature.SymIntArgument)
+
+**产品支持情况**：
+
+<!-- npu="910b" id73 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id73 -->
+<!-- npu="A3" id74 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id74 -->
+<!-- npu="950" id75 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id75 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.export.graph_signature.SymBoolArgument
 
 <div style="margin-left: 2em">
@@ -379,66 +419,6 @@
 <!-- npu="950" id72 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id72 -->
-
-</div>
-
-### <code><i>class</i></code> torch.export.graph_signature.SymIntArgument
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.graph_signature.SymIntArgument](https://pytorch.org/docs/2.7/export.html#torch.export.graph_signature.SymIntArgument)
-
-**产品支持情况**：
-
-<!-- npu="910b" id73 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id73 -->
-<!-- npu="A3" id74 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id74 -->
-<!-- npu="950" id75 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id75 -->
-
-</div>
-
-### torch.export.passes.move_to_device_pass
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.passes.move_to_device_pass](https://pytorch.org/docs/2.7/export.html#torch.export.passes.move_to_device_pass)
-
-**产品支持情况**：
-
-<!-- npu="910b" id76 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id76 -->
-<!-- npu="A3" id77 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id77 -->
-<!-- npu="950" id78 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id78 -->
-
-</div>
-
-### <code><i>class</i></code> torch.export.ModuleCallSignature
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.export.ModuleCallSignature](https://pytorch.org/docs/2.7/export.html#torch.export.ModuleCallSignature)
-
-**产品支持情况**：
-
-<!-- npu="910b" id28 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id28 -->
-<!-- npu="A3" id29 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id29 -->
-<!-- npu="950" id30 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id30 -->
 
 </div>
 
@@ -539,5 +519,25 @@
 <!-- npu="950" id87 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id87 -->
+
+</div>
+
+### torch.export.passes.move_to_device_pass
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.export.passes.move_to_device_pass](https://pytorch.org/docs/2.7/export.html#torch.export.passes.move_to_device_pass)
+
+**产品支持情况**：
+
+<!-- npu="910b" id76 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id76 -->
+<!-- npu="A3" id77 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id77 -->
+<!-- npu="950" id78 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id78 -->
 
 </div>
