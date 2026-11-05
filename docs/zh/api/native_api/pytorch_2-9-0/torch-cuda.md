@@ -2335,7 +2335,245 @@
 
 ## TunableOp
 
-有关 TunableOp 的 API 支持情况，请参见[TunableOp](torch-cuda-tunable.md)。
+### torch.cuda.tunable.is\_enabled
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.is\_enabled](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.is_enabled)
+
+**产品支持情况**：
+
+<!-- npu="910b" id347 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id347 -->
+<!-- npu="A3" id348 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id348 -->
+<!-- npu="950" id349 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id349 -->
+
+</div>
+
+### torch.cuda.tunable.tuning\_is\_enabled
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.tuning\_is\_enabled](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.tuning_is_enabled)
+
+**产品支持情况**：
+
+<!-- npu="910b" id350 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id350 -->
+<!-- npu="A3" id351 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id351 -->
+<!-- npu="950" id352 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id352 -->
+
+</div>
+
+### torch.cuda.tunable.record\_untuned\_enable
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.record\_untuned\_enable](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.record_untuned_enable)
+
+**产品支持情况**：
+
+<!-- npu="910b" id353 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id353 -->
+<!-- npu="A3" id354 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id354 -->
+<!-- npu="950" id355 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id355 -->
+
+</div>
+
+### torch.cuda.tunable.record\_untuned\_is\_enabled
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.record\_untuned\_is\_enabled](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.record_untuned_is_enabled)
+
+**产品支持情况**：
+
+<!-- npu="910b" id356 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id356 -->
+<!-- npu="A3" id357 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id357 -->
+<!-- npu="950" id358 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id358 -->
+
+</div>
+
+### torch.cuda.tunable.get\_max\_tuning\_duration
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.get\_max\_tuning\_duration](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.get_max_tuning_duration)
+
+**产品支持情况**：
+
+<!-- npu="910b" id359 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id359 -->
+<!-- npu="A3" id360 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id360 -->
+<!-- npu="950" id361 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id361 -->
+
+</div>
+
+### torch.cuda.tunable.get\_max\_tuning\_iterations
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.get\_max\_tuning\_iterations](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.get_max_tuning_iterations)
+
+**产品支持情况**：
+
+<!-- npu="910b" id362 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id362 -->
+<!-- npu="A3" id363 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id363 -->
+<!-- npu="950" id364 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id364 -->
+
+</div>
+
+### torch.cuda.tunable.set\_filename
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.set\_filename](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.set_filename)
+
+**产品支持情况**：
+
+<!-- npu="910b" id365 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id365 -->
+<!-- npu="A3" id366 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id366 -->
+<!-- npu="950" id367 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id367 -->
+
+</div>
+
+### torch.cuda.tunable.get\_filename
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.get\_filename](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.get_filename)
+
+**产品支持情况**：
+
+<!-- npu="910b" id368 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id368 -->
+<!-- npu="A3" id369 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id369 -->
+<!-- npu="950" id370 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id370 -->
+
+</div>
+
+### torch.cuda.tunable.get\_validators
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.get\_validators](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.get_validators)
+
+**产品支持情况**：
+
+<!-- npu="910b" id371 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id371 -->
+<!-- npu="A3" id372 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id372 -->
+<!-- npu="950" id373 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id373 -->
+
+</div>
+
+### torch.cuda.tunable.write\_file\_on\_exit
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.write\_file\_on\_exit](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.write_file_on_exit)
+
+**产品支持情况**：
+
+<!-- npu="910b" id374 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id374 -->
+<!-- npu="A3" id375 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id375 -->
+<!-- npu="950" id376 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id376 -->
+
+</div>
+
+### torch.cuda.tunable.tune\_gemm\_in\_file
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.tune\_gemm\_in\_file](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.tune_gemm_in_file)
+
+**产品支持情况**：
+
+<!-- npu="910b" id377 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id377 -->
+<!-- npu="A3" id378 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id378 -->
+<!-- npu="950" id379 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id379 -->
+
+</div>
+
+### torch.cuda.tunable.get\_rotating\_buffer\_size
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cuda.tunable.get\_rotating\_buffer\_size](https://docs.pytorch.org/docs/2.9/cuda.tunable.html#torch.cuda.tunable.get_rotating_buffer_size)
+
+**产品支持情况**：
+
+<!-- npu="910b" id380 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id380 -->
+<!-- npu="A3" id381 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id381 -->
+<!-- npu="950" id382 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id382 -->
+
+</div>
 
 ## GPUDirect Storage (prototype)
 
