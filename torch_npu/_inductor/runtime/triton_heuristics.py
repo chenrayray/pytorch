@@ -34,6 +34,7 @@ from torch.utils._ordered_set import OrderedSet
 from torch._inductor.runtime.triton_heuristics import (
     CachingAutotuner,
     CachingAutotunerPlugin,
+    _enforce_reduction_config_block_minimums,
     DEFER,
     HeuristicType,
     unique_configs,
@@ -50,6 +51,7 @@ from torch._inductor.runtime.triton_heuristics import (
     GridExpr,
     config_to_dict,
     config_from_dict,
+    compute_required_storage_length,
 )
 from .symbolic_grouping import (
     UnsupportedGroupedPlan,
@@ -99,7 +101,6 @@ from ..profiler import simple_trace_handler, mspti_batch_benchmark
 
 kernel_idx = count()
 benchmarker = TritonBenchmarker()
-
 
 def _metadata_value(metadata, name, default=None):
     """Read a compiler metadata field from both supported metadata shapes."""
@@ -604,6 +605,10 @@ class TritonCompileResultNpu(TritonCompileResult):
         launcher.runnable = True
         launcher.n_regs = getattr(binary, "n_regs", None)
         launcher.n_spills = getattr(binary, "n_spills", None)
+        binary_hash = getattr(binary, "hash", None)
+        launcher.cache_hash = (
+            triton_hash_to_path_key(binary_hash) if binary_hash is not None else None
+        )
         launcher.shared = binary_shared
         launcher.store_cubin = self.inductor_meta.get("store_cubin", False)
         # store this global variable to avoid the high overhead of reading it when calling run
@@ -630,7 +635,6 @@ class _NPUSkipPrecompilePlugin(CachingAutotunerPlugin):
         if getattr(autotuner, "skip_precompile", False):
             return None
         return DEFER
-
 
 class NPUCachingAutotuner(CachingAutotuner):
     def __init__(
@@ -667,6 +671,61 @@ class NPUCachingAutotuner(CachingAutotuner):
         self.best_candidate_config = None
         self.best_runtime_blocks = ()
         self.best_launcher = None
+
+    def copy_args_to_cpu_if_needed(self, *args, **kwargs):
+        if not self.optimize_mem:
+            return {}
+
+        copies = {}
+        try:
+            if torch.accelerator.current_accelerator() is None:
+                return {}
+            budget = (
+                torch.accelerator.max_memory_allocated()
+                - torch.accelerator.memory_allocated()
+            )
+        except RuntimeError:
+            return {}
+
+        def maybe_copy(name, arg):
+            if name in self.mutated_arg_names and arg.device.type in (
+                "cuda",
+                "xpu",
+                "npu",
+            ):
+                nonlocal budget
+                assert isinstance(arg, torch.Tensor)
+                required_storage_length = compute_required_storage_length(
+                    arg.size(), arg.stride(), 0,
+                )
+                size = required_storage_length * arg.element_size()
+                if size > budget:
+                    try:
+                        cpu_arg = torch.empty_strided(
+                            (required_storage_length,),
+                            (1,),
+                            dtype=arg.dtype,
+                            device="cpu",
+                            pin_memory=True,
+                        )
+                        cpu_arg.copy_(
+                            arg.as_strided(
+                                (required_storage_length,), (1,)
+                            ),
+                            non_blocking=True,
+                        )
+                    except RuntimeError:
+                        cpu_arg = arg.to("cpu")
+                    copies[name] = (arg, cpu_arg)
+                else:
+                    budget -= size
+
+        for name, arg in zip(self.fn.arg_names, args):
+            maybe_copy(name, arg)
+        for name, arg in kwargs.items():
+            maybe_copy(name, arg)
+
+        return copies
 
     def _set_best_candidate(
         self,
@@ -1260,8 +1319,16 @@ class NPUCachingAutotuner(CachingAutotuner):
             "triton_meta": self.triton_meta,
             "def_args": input_launcher.def_args,
             "call_args": input_launcher.call_args,
-            "runtime_blocks": dict(
-                zip(self.runtime_block_arg_names, self.best_runtime_blocks)
+            "runtime_blocks": (
+                dict(zip(self.runtime_block_arg_names, self.best_runtime_blocks))
+                if self.best_runtime_blocks
+                else (
+                    dict(
+                        self.compiled_candidate_entries[0]["candidate"]["runtime_blocks"]
+                    )
+                    if self.compiled_candidate_entries
+                    else {}
+                )
             ),
             "mix_mode": input_launcher.bin.metadata.mix_mode,
             "parallel_mode": input_launcher.bin.metadata.parallel_mode,
@@ -1345,7 +1412,7 @@ class NPUCachingAutotuner(CachingAutotuner):
         self._precompile_worker_with(self._precompile_configs_parallel)
 
     # bench method is called by torch, grid can not be modified
-    def bench(self, launcher, *args, with_profiler=False, runtime_blocks=None, **kwargs):
+    def bench(self, launcher, *args, with_profiler=None, runtime_blocks=None, **kwargs):
         """Measure the performance of a given launcher"""
 
         if not self.custom_kernel and launcher.n_spills > self.inductor_meta.get(
@@ -1369,10 +1436,13 @@ class NPUCachingAutotuner(CachingAutotuner):
             launcher,
             launch_args,
             args,
+            with_profiler=with_profiler,
             **kwargs,
         )
 
-    def _bench_with_launch_args(self, launcher, launch_args, reset_args, **kwargs):
+    def _bench_with_launch_args(
+        self, launcher, launch_args, reset_args, with_profiler=None, **kwargs
+    ):
         device_interface = self.get_device_interface()
         stream = device_interface.get_raw_stream(device_interface.current_device())
 
@@ -1385,10 +1455,14 @@ class NPUCachingAutotuner(CachingAutotuner):
                 stream=stream,
             )
 
-        if (
-            self.inductor_meta.get("profile_bandwidth_with_do_bench_using_profiling", False)
-            and not npu_profiler_session_active()
-        ):
+        # Align with upstream CachingAutotuner.bench(): `with_profiler` is the
+        # per-autotuner switch fed by
+        # inductor_meta["profile_bandwidth_with_do_bench_using_profiling"].
+        if with_profiler is None:
+            with_profiler = self.inductor_meta.get(
+                "profile_bandwidth_with_do_bench_using_profiling", False
+            )
+        if with_profiler and not npu_profiler_session_active():
             return do_bench_using_profiling_npu(kernel_call, rep=1)
 
         return benchmarker.benchmark_gpu(kernel_call, rep=1, device_type='npu', is_vetted_benchmarking=True)
@@ -1698,7 +1772,14 @@ class NPUCachingAutotuner(CachingAutotuner):
                 if self.best_candidate_config is not None
                 else self.launchers[0].config
             )
-            self.save_cache_hook(best_config, self.autotune_time_taken_ns)
+            self.save_cache_hook(
+                best_config,
+                self.autotune_time_taken_ns,
+                found_by_coordesc=self.inductor_meta.get(
+                    "coordinate_descent_tuning", False
+                ),
+                triton_cache_hash=getattr(self.launchers[0], "cache_hash", None)
+            )
 
     @lru_cache(None)
     def get_fx_graph_dump_path(self):
@@ -1909,7 +1990,14 @@ class NPUCachingAutotuner(CachingAutotuner):
                     if self.best_candidate_config is not None
                     else self.launchers[0].config
                 )
-                self.save_cache_hook(best_config, 0)
+                self.save_cache_hook(
+                    best_config,
+                    0,
+                    found_by_coordesc=self.inductor_meta.get(
+                        "coordinate_descent_tuning", False
+                    ),
+                    triton_cache_hash=getattr(self.launchers[0], "cache_hash", None)
+                )
         else:
             self.autotune_to_one_config(*args, **kwargs)
         log.info("%s benchmark elapsed time %ss", self.get_fn_name(), time.perf_counter() - autotune_start_time)
@@ -3021,21 +3109,43 @@ class NPUSymbolicGroupedAutotuner(NPUCachingAutotuner):
         )
 
 class NPUDebugAutotuner(NPUCostModelAutotuner):
-    def __init__(self, *args, regex_filter="", **kwargs):
+    def __init__(
+        self,
+        *args,
+        regex_filter="",
+        with_profiler=False,
+        with_bandwidth_info=True,
+        **kwargs,
+    ):
+        # Mirror upstream DebugAutotuner: with_profiler / with_bandwidth_info are
+        # consumed here instead of being forwarded to the base autotuner, which
+        # does not accept them.
         self.regex_filter = regex_filter
+        self.with_profiler = with_profiler
+        self.with_bandwidth_info = with_bandwidth_info
         super().__init__(*args, **kwargs)
         self.cached = None
 
-    def run(self, *args, input_grid, stream):
+    def run(self, *args, stream, **kwargs):
+        # Mirror upstream DebugAutotuner.run(): the generated wrapper only passes
+        # the kernel arguments plus `stream`, and the NPU launcher derives its own
+        # grid, so there is no `input_grid` to forward here.
+        if not self.with_bandwidth_info:
+            kwargs.setdefault("benchmark_run", True)
+            super().run(*args, stream=stream, **kwargs)
+            return
         possible_names = _find_names(self)
-        kernel_name = f"{max(possible_names, key=len)}"
+        if possible_names:
+            kernel_name = f"{max(possible_names, key=len)}"
+        else:
+            kernel_name = self.inductor_meta.get("kernel_name") or self.fn.__name__
         if not re.match(self.regex_filter, kernel_name):
             return
-        super().run(*args, grid=input_grid, stream=stream)
+        super().run(*args, stream=stream, **kwargs)
         (launcher,) = self.launchers
 
         if self.cached is None:
-            ms = self.bench(launcher, *args, input_grid=input_grid)
+            ms = self.bench(launcher, *args, with_profiler=self.with_profiler)
             num_in_out_ptrs = len(
                 [
                     arg_name
@@ -3061,16 +3171,25 @@ def cached_autotune(
     filename=None,
     inductor_meta=None,
     custom_kernel=False,
+    caching_autotuner_cls=None,
+    debug_autotuner_cls=NPUDebugAutotuner,
 ):
     """
     A copy of triton.autotune that calls our subclass.  Our subclass
     has additional debugging, error handling, and on-disk caching.
     """
+    inductor_meta = {} if inductor_meta is None else inductor_meta
+    if size_hints is not None and heuristic_type in (
+        HeuristicType.REDUCTION,
+        HeuristicType.PERSISTENT_REDUCTION,
+    ):
+        configs = _enforce_reduction_config_block_minimums(
+            configs, size_hints, inductor_meta
+        )
     configs = unique_configs(configs)
     if not (len(configs) == 1 or filename):
         raise RuntimeError("assert len(configs) == 1 or filename")
 
-    inductor_meta = {} if inductor_meta is None else inductor_meta
     disabled = inductor_meta.get("force_disable_caches", False)
 
     # on disk caching logic and/or remote caching
@@ -3105,7 +3224,7 @@ def cached_autotune(
     def decorator(fn):
 
         if inductor_meta.get("profile_bandwidth"):
-            return NPUDebugAutotuner(
+            return debug_autotuner_cls(
                 fn,
                 triton_meta=triton_meta,
                 inductor_meta=inductor_meta,
@@ -3125,7 +3244,7 @@ def cached_autotune(
                 with_bandwidth_info=True,
             )
 
-        if npu_config.fasta_autotune:
+        if caching_autotuner_cls is None and npu_config.fasta_autotune:
             from .fasta_autotune import NPUFastAutotuner
             return NPUFastAutotuner(
                 fn,
@@ -3142,7 +3261,7 @@ def cached_autotune(
                 filename=filename,
             )
 
-        if inductor_meta.get("group_enabled", False):
+        if caching_autotuner_cls is None and inductor_meta.get("group_enabled", False):
             return NPUSymbolicGroupedAutotuner(
                 fn,
                 triton_meta=triton_meta,
@@ -3158,7 +3277,7 @@ def cached_autotune(
                 filename=filename,
             )
 
-        autotuner_cls = (
+        autotuner_cls = caching_autotuner_cls or (
             NPUCostModelAutotuner
             if npu_config.enable_costmodel_prefilter
             else NPUCachingAutotuner

@@ -14,6 +14,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import inspect
+
 import sympy
 
 import torch._ops
@@ -23,6 +25,13 @@ from torch._inductor import lowering
 from torch._inductor.decomposition import decompositions
 from torch._inductor.ir import ExpandView, TensorBox
 from torch._inductor.ir import Reduction, Pointwise
+
+# `strict_reduction` only exists in newer upstream `Reduction.create`.
+# The torch 2.13 lane has no such parameter, so forwarding it unconditionally
+# raises `TypeError: unexpected keyword argument 'strict_reduction'` there.
+_SUPPORTS_STRICT_REDUCTION = (
+    "strict_reduction" in inspect.signature(Reduction.create).parameters
+)
 from torch._inductor.lowering import (
     lowerings,
     make_fallback,
@@ -142,7 +151,12 @@ if npu_config.dump_fx_graph:
     scheduler._prune_redundant_deps = _npu_prune_redundant_deps
     Scheduler._get_unmet_dep_nodes = _npu_get_unmet_dep_nodes
 
-def make_reduction(reduction_type: ReductionType, override_return_dtype=None):
+def make_reduction(
+    reduction_type: ReductionType,
+    override_return_dtype=None,
+    *,
+    strict_reduction: bool = False,
+):
     def inner(x, axis=None, keepdims=False, *, dtype=None):
         kwargs = _make_reduction_inner(
             x,
@@ -151,6 +165,11 @@ def make_reduction(reduction_type: ReductionType, override_return_dtype=None):
             dtype=dtype,
             override_return_dtype=override_return_dtype,
             reduction_type=reduction_type,
+        )
+        strict_kwargs = (
+            {"strict_reduction": strict_reduction}
+            if _SUPPORTS_STRICT_REDUCTION
+            else {}
         )
         if npu_config.dump_fx_graph:
             node_name = f'reduction_{next(node_id)}'
@@ -161,10 +180,12 @@ def make_reduction(reduction_type: ReductionType, override_return_dtype=None):
                                       input_node=x,
                                       node_name=node_name,
                                       traced_graph=new_graph,
+                                      **strict_kwargs,
                                       **kwargs)
         else:
             result = Reduction.create(reduction_type=reduction_type,
                                       input_node=x,
+                                      **strict_kwargs,
                                       **kwargs)
         if isinstance(
             result.data.data,  # type: ignore[attr-defined]
@@ -194,35 +215,49 @@ def _npu_fractional_pooling_offsets(
     in_sz = in_sz[dim]
     kernel_sz = kernel_sz[dim]
     samples_loader = samples.make_loader()
+    sample_dim = dim if ndims == 3 else ndims - 1 - dim
+    dtype = samples.get_dtype()
+    compute_dtype = get_computation_dtype(dtype)
+
+    def round_to_input_dtype(value):
+        # Preserve CPU eager scalar_t rounding before integer truncation.
+        value = ops.to_dtype(value, dtype, use_compute_types=False)
+        return ops.to_dtype(value, compute_dtype)
 
     def load(prefix, i):
         samples_shape = samples.get_size()
 
         if len(samples_shape) == 3:
             if len(prefix) == 1:
-                sample = samples_loader([0, prefix[0], ndims - 1 - dim])
+                sample = samples_loader([0, prefix[0], sample_dim])
             elif len(prefix) >= 2:
                 sample = samples_loader(
-                    [prefix[0], prefix[1], ndims - 1 - dim]
+                    [prefix[0], prefix[1], sample_dim]
                 )
             else:
-                sample = samples_loader([0, 0, ndims - 1 - dim])
+                sample = samples_loader([0, 0, sample_dim])
         else:
-            sample = samples_loader([*prefix, ndims - 1 - dim])
+            sample = samples_loader([*prefix, sample_dim])
 
-        i_expr = ops.index_expr(i, samples.get_dtype())
+        i_index = ops.index_expr(i, torch.int64)
+        i_expr = round_to_input_dtype(i_index)
         diff = ops.index_expr(in_sz - kernel_sz, torch.int64)
         out_sz_expr = ops.index_expr(out_sz - 1, torch.int64)
-        alpha = ops.truediv(
-            ops.to_dtype(diff, torch.float32),
-            ops.to_dtype(out_sz_expr, torch.float32),
+        safe_den = ops.where(ops.eq(out_sz_expr, 0), 1, out_sz_expr)
+        alpha = round_to_input_dtype(
+            ops.truediv(
+                round_to_input_dtype(diff),
+                round_to_input_dtype(safe_den),
+            )
         )
         alpha = ops.where(ops.eq(out_sz_expr, 0), 0, alpha)
-        seq_i = ops.trunc((i_expr + sample) * alpha) - ops.trunc(
-            sample * alpha
-        )
-        seq_i = ops.to_dtype(seq_i, torch.int64)
-        mask = ops.lt(i_expr, out_sz_expr)
+        shifted = round_to_input_dtype(i_expr + sample)
+        left = round_to_input_dtype(shifted * alpha)
+        right = round_to_input_dtype(sample * alpha)
+        left = ops.to_dtype(ops.trunc(left), torch.int64)
+        right = ops.to_dtype(ops.trunc(right), torch.int64)
+        seq_i = left - right
+        mask = ops.lt(i_index, out_sz_expr)
         return ops.indirect_indexing(
             ops.where(mask, seq_i, diff), sympy.sympify(in_sz)
         )

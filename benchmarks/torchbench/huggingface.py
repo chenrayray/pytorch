@@ -41,6 +41,7 @@ import warnings
 
 import torch
 from common import BenchmarkRunner, main, reset_rng_state
+from huggingface_llm_models import HF_LLM_MODELS
 from torch._dynamo.testing import collect_results
 from torch._dynamo.utils import clone_inputs
 
@@ -134,7 +135,6 @@ for cls in imports:
 # EXTRA_MODELS consumes these through normal name references, so bind them
 # statically as well (the exec loop above is invisible to flake8).
 from transformers import AutoConfig, AutoModelForMaskedLM  # noqa: E402
-
 
 # These models contain the models present in huggingface_models_list. It is a
 # combination of models supported by HF Fx parser and some manually supplied
@@ -479,6 +479,14 @@ EXTRA_MODELS = {
         lambda: AutoConfig.from_pretrained("allenai/longformer-base-4096"),
         AutoModelForMaskedLM,
     ),
+    "GoogleFnet": (
+        lambda: AutoConfig.from_pretrained("google/fnet-base"),
+        AutoModelForMaskedLM,
+    ),
+    "YituTechConvBert": (
+        lambda: AutoConfig.from_pretrained("YituTech/conv-bert-base"),
+        AutoModelForMaskedLM,
+    ),
 }
 
 # Real-shape LLM entries (random-init configs, no weight download; eager
@@ -630,15 +638,6 @@ class HuggingfaceRunner(BenchmarkRunner):
     def fp32_only_models(self):
         return FP32_ONLY_MODELS.union(NPU_FP32_ONLY_MODELS)
 
-    @property
-    def skip_accuracy_check_as_eager_non_deterministic(self):
-        # NPU eager loss-path kernels are sporadically 1-2 ulp
-        # non-bitwise-reproducible (device-level, backend-independent).
-        # Upstream exempts known-non-deterministic models from the tol=0
-        # eager gate but only in training mode; extend to inference here.
-        # Downstream numerical comparisons still run.
-        return {"DistillGPT2", "gemma_2_2b", "T5Small", "T5ForConditionalGeneration"}
-
     def _get_model_cls_and_config(self, model_name):
         if model_name not in EXTRA_MODELS:
             model_cls = get_module_cls_by_model_name(model_name)
@@ -680,9 +679,16 @@ class HuggingfaceRunner(BenchmarkRunner):
         is_training = self.args.training
         dtype = torch.float32
         reset_rng_state()
-        model_cls, config = self._get_model_cls_and_config(model_name)
-        model = self._download_model(model_name)
-        model = model.to(device, dtype=dtype)
+        if model_name in HF_LLM_MODELS:
+            model, example_inputs = HF_LLM_MODELS[model_name].get_model_and_inputs(
+                model_name, device
+            )
+            model_cls = type(model)
+            config = model.config
+        else:
+            model_cls, config = self._get_model_cls_and_config(model_name)
+            model = self._download_model(model_name)
+            model = model.to(device, dtype=dtype)
         if model_name in BATCH_SIZE_KNOWN_MODELS:
             batch_size_default = BATCH_SIZE_KNOWN_MODELS[model_name]
         elif batch_size is None:
@@ -706,14 +712,21 @@ class HuggingfaceRunner(BenchmarkRunner):
         if model_name in NPU_ACC_FORCE_BATCH_SIZE:
             batch_size = 4
 
-        example_inputs = generate_inputs_for_model(
-            model_cls, model, model_name, batch_size, device, include_loss_args=True
-        )
+        if model_name not in HF_LLM_MODELS:
+            example_inputs = generate_inputs_for_model(
+                model_cls, model, model_name, batch_size, device, include_loss_args=True
+            )
 
         # So we can check for correct gradients without eliminating the dropout computation
         for attr in dir(config):
             if "drop" in attr and isinstance(getattr(config, attr), float):
                 setattr(config, attr, 1e-30)
+
+            # Turning off kv cache for torchbench models. This is not the right
+            # thing to do, but the pt2 dashboard is outdated. Real transformers
+            # benchmarks will be added soon using a different infra.
+            if hasattr(model, "config") and hasattr(model.config, "use_cache"):
+                model.config.use_cache = False
 
         if is_training and not (self.args.accuracy and model_name in ONLY_EVAL_MODE):
             model.train()

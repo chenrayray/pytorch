@@ -62,6 +62,8 @@ def _matmul_triton(self, other):
 
 def _matmul_backward_inductor(grad, self, other, mask):
     """Decompose matmul backward locally for the Triton Inductor backend."""
+    from torch.fx.experimental.symbolic_shapes import guard_or_false
+
     dim_self = self.dim()
     dim_other = other.dim()
 
@@ -70,6 +72,18 @@ def _matmul_backward_inductor(grad, self, other, mask):
     size_other = other.size()
     grad_self = None
     grad_other = None
+
+    if dim_self >= 3 and dim_other >= 3:
+        if all(guard_or_false(size == 1) for size in size_self[:-2]):
+            grad_self, grad_other = _matmul_backward_inductor(
+                grad, self.reshape(size_self[-2:]), other, mask
+            )
+            return (grad_self.reshape(size_self) if mask[0] else None), grad_other
+        if all(guard_or_false(size == 1) for size in size_other[:-2]):
+            grad_self, grad_other = _matmul_backward_inductor(
+                grad, self, other.reshape(size_other[-2:]), mask
+            )
+            return grad_self, (grad_other.reshape(size_other) if mask[1] else None)
 
     def matmul_backward_1d_1d():
         nonlocal grad_self, grad_other
@@ -167,6 +181,41 @@ def _matmul_backward_inductor(grad, self, other, mask):
         )
 
     return grad_self, grad_other
+
+
+def _batch_norm_with_update_inductor(
+    input, weight, bias, running_mean, running_var, momentum, eps, *, functional=False
+):
+    from torch._decomp.decompositions import (
+        _batch_norm_with_update,
+        _batch_norm_with_update_functional,
+    )
+
+    generic = _batch_norm_with_update_functional if functional else _batch_norm_with_update
+    result = generic(input, weight, bias, running_mean, running_var, momentum, eps)
+    if (
+        input.device.type != "npu"
+        or input.dtype != torch.float16
+        or running_mean.dtype != torch.float16
+    ):
+        return result
+
+    # The NPU CPU fallback normalizes with saved statistics rounded to input dtype.
+    mean = result[1].to(input.dtype)
+    rstd = result[2].to(input.dtype)
+    shape = [1, input.shape[1]] + [1] * (input.dim() - 2)
+    output = (input.float() - mean.float().reshape(shape)) * rstd.float().reshape(shape)
+    if weight is not None:
+        output = output * weight.float().reshape(shape)
+    if bias is not None:
+        output = output + bias.float().reshape(shape)
+    if functional:
+        result = (
+            *result[:4],
+            result[4].to(running_mean.dtype),
+            result[5].to(running_var.dtype),
+        )
+    return (output.to(input.dtype), mean, rstd, *result[3:])
 
 
 def _register_triton_decompositions():
@@ -682,7 +731,9 @@ def _override_plain_softmax_width_decomp():
     routes it to aclnnSoftmax at runtime. Narrow rows keep the upstream
     decomposition verbatim (fusion with neighbours is profitable,
     BertForMaskedLM). Dynamic/symbolic widths fall back to the upstream
-    decomposition (conservative)."""
+    decomposition (conservative). Device-gated: non-NPU tensors always take
+    the upstream decomposition so importing torch_npu cannot divert their
+    compile path (same gate as the native_dropout override, #4939)."""
     from .triton_experimental import config as te_cfg
 
     orig = decompositions.get(aten._softmax.default)
@@ -690,6 +741,11 @@ def _override_plain_softmax_width_decomp():
         return
 
     def _softmax_width_routed(x, dim, half_to_float=False):
+        # Non-NPU tensors keep the upstream decomposition; wide-row aclnn
+        # direct-dispatch is an NPU-only optimization (device gate follows
+        # the native_dropout override, #4939).
+        if x.device.type != "npu":
+            return orig(x, dim, half_to_float)
         bound = te_cfg.softmax_aclnn_max_fuse_numel
         if bound > 0:
             try:
@@ -1140,6 +1196,11 @@ def _register_triton_experimental_decompositions():
     _override_gelu_decomp()
     _override_rms_norm_decomp()
     _override_native_dropout_decomp()
+
+    decompositions[aten._batch_norm_with_update.default] = _batch_norm_with_update_inductor
+    decompositions[aten._batch_norm_with_update_functional.default] = functools.partial(
+        _batch_norm_with_update_inductor, functional=True
+    )
 
     _npu_rng_gate()
 

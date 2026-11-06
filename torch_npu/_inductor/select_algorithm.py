@@ -295,9 +295,19 @@ class _NPUTritonBenchmarkRequestMixin:
         if self.kernel_has_output_arg:
             launch_args.append(out)
         launch_args.extend(self.extra_args)
+        # NPUDebugAutotuner is the NPU counterpart of upstream DebugAutotuner, but
+        # it subclasses NPUCostModelAutotuner, so the upstream isinstance check
+        # below does not match it.  Like upstream DebugAutotuner.run(), it
+        # consumes `benchmark_run` itself, so the benchmark closure must not
+        # forward it (otherwise run() would receive it twice).
+        from .runtime.triton_heuristics import NPUDebugAutotuner
+
         if isinstance(
             getattr(mod, self.kernel_name),
-            torch._inductor.runtime.triton_heuristics.DebugAutotuner,
+            (
+                torch._inductor.runtime.triton_heuristics.DebugAutotuner,
+                NPUDebugAutotuner,
+            ),
         ):
             return functools.partial(
                 run_method,
@@ -1502,10 +1512,9 @@ def patch_algorithm_selector() -> None:
                 return make_benchmark_fn()(choices)
 
         if config.autotune_in_subproc:
-            from torch._inductor.autotune_process import tuning_pool
+            from torch._inductor.autotune_process import get_tuning_process_pool
 
-            # do the optional warmup
-            tuning_pool.initialize()
+            get_tuning_process_pool()
 
         def do_autotuning(precompile_fn, choices_override=None):
             effective_choices = choices_override if choices_override is not None else choices
@@ -1564,7 +1573,7 @@ def patch_algorithm_selector() -> None:
                 )
 
             for feedback_fn in self.feedback_saver_fns:
-                feedback_fn(timings, name, input_nodes, effective_choices)
+                feedback_fn(timings, name, input_nodes, effective_choices, None, {})
 
             return timings
 

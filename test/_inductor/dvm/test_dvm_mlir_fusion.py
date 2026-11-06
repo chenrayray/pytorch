@@ -3,6 +3,7 @@ import ast
 import os
 import subprocess
 import sys
+import tempfile
 import textwrap
 from unittest import mock
 
@@ -524,6 +525,34 @@ class TestDvmByMlir(TestCase):
         self.assertEqual(expect, result, atol=1e-3, rtol=1e-3)
         self.assertNotIn("dvm_fused_matmul_backward", code)
 
+    @parametrize("dtype", [torch.float16, torch.bfloat16])
+    @parametrize("bias", [False, True])
+    def test_npu_linear_uses_dvm_fusion(self, dtype, bias):
+        def model(x, weight, bias, grad):
+            y = torch.ops.npu.npu_linear.default(x, weight, bias)
+            dx, dw = torch.ops.npu.npu_linear_backward.default(grad, x, weight)
+            return torch.relu(y), dx, dw
+
+        x = torch.randn(32, 64, device="npu", dtype=dtype) * 0.1
+        weight = torch.randn(48, 64, device="npu", dtype=dtype) * 0.1
+        grad = torch.randn(32, 48, device="npu", dtype=dtype) * 0.1
+        bias = torch.randn(48, device="npu", dtype=dtype) * 0.1 if bias else None
+        with torch.no_grad():
+            expect = model(x, weight, bias, grad)
+            result, codes = self._run_and_get_code_with_dvm(
+                model, x, weight, bias, grad
+            )
+
+        self.assertEqual(expect, result, atol=1e-2, rtol=1e-2)
+        code = "\n".join(codes)
+        self.assertGreaterEqual(code.count("k.matmul("), 3)
+        self.assertTrue(any(
+            "k.matmul(" in kernel and "k.maximum(" in kernel
+            for kernel in code.split("@dvm.kernel")[1:]
+        ))
+        self.assertNotIn("torch.ops.npu.npu_linear.default(", code)
+        self.assertNotIn("torch.ops.npu.npu_linear_backward.default(", code)
+
     @parametrize("op", ["mm", "bmm", "addmm", "baddbmm"])
     def test_matmul_uses_dvm_fusion(self, op):
         if op == "addmm":
@@ -757,6 +786,39 @@ class TestDvmByMlir(TestCase):
 
         self.assertEqual(expect, result)
         self.assertIn("@dvm.kernel", "\n".join(codes))
+
+    def test_attention_sequence_lengths(self):
+        script = textwrap.dedent("""
+            import torch
+            import torch_npu
+
+            for lengths in ([8, 16], None):
+                torch._dynamo.reset()
+                layout = "BNSD" if lengths is None else "TND"
+                shape = (2, 2, 8, 64) if lengths is None else (16, 2, 64)
+
+                def model(q, k, v):
+                    return torch_npu.npu_fusion_attention(
+                        q, k, v, 2, layout, scale=0.125,
+                        actual_seq_qlen=lengths, actual_seq_kvlen=lengths,
+                    )[0]
+
+                inputs = [
+                    torch.randn(shape, device="npu", dtype=torch.float16)
+                    for _ in range(3)
+                ]
+                expected = model(*inputs)
+                actual = torch.compile(model, fullgraph=True, dynamic=True)(*inputs)
+                torch.testing.assert_close(actual, expected, atol=2e-3, rtol=2e-3)
+        """)
+        # Backend initialization changes process-wide state; isolate this regression.
+        with tempfile.TemporaryDirectory() as workdir:
+            result = subprocess.run(
+                [sys.executable, "-c", script], cwd=workdir,
+                env=dict(os.environ, TORCHINDUCTOR_NPU_BACKEND="dvm"), text=True,
+                stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=180,
+            )
+        self.assertEqual(result.returncode, 0, result.stdout)
 
 
 instantiate_parametrized_tests(TestDvmByMlir)

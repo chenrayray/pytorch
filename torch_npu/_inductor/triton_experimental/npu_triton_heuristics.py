@@ -27,6 +27,7 @@ import logging
 import math
 import operator
 import os
+import time
 from . import config as ncfg
 import weakref
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -558,46 +559,72 @@ class NPUCachingAutotuner(CachingAutotuner):
                 self.autotune_to_one_config(*args, **kwargs)
 
         (launcher,) = self.launchers
-        # Once autotune converges to a single launcher the convergence check above is dead
-        # weight per launch. Rebind instance run to a closure calling the launcher directly,
-        # dropping this autotuner frame (~1.85us/launch). The closure still routes through
-        # self so a later launcher swap (recursively_apply_fns after repartition) is picked
-        # up: identity check, fall back to the slow path if the launcher set changed.
+        result = launcher(*args, **kwargs, stream=stream)
         if not benchmark_run:
-            self.run = self._make_fast_run(launcher)
-        return launcher(*args, **kwargs, stream=stream)
+            cached = self._build_fast_launcher(launcher)
+            self._cached_launcher = cached if cached is not None else launcher
+            self.run = self._make_fast_run(launcher, self._cached_launcher)
+        return result
 
-    def _make_fast_run(self, launcher):
-        """Build the converged fast-path ``run`` bound to a single launcher."""
+    def _make_fast_run(self, launcher, cached):
+        """Bind steady-state dispatch to the selected launcher."""
         launchers = self.launchers
 
         def fast_run(*args, stream, benchmark_run=False, **kwargs):
-            # If the launcher set was rebuilt under us (repartition, cache
-            # invalidation), drop back to the full path and re-converge.
-            if self.launchers is not launchers or benchmark_run:
-                del self.run  # restore the class method
-                return self.run(*args, stream=stream,
-                                benchmark_run=benchmark_run, **kwargs)
-            # Inductor-generated callers always invoke ``kernel.run(*pos,
-            # stream=stream0)`` with no extra kwargs, so keep that path free of
-            # the empty ``**kwargs`` dict build + unpack. Only the rare caller
-            # that actually passes kwargs takes the general branch.
-            if kwargs:
+            # A rebuilt launcher set replaces the list.
+            if self.launchers is not launchers:
+                del self.run
+                self._cached_launcher = None
+                return self.run(
+                    *args, stream=stream, benchmark_run=benchmark_run, **kwargs
+                )
+            if benchmark_run or kwargs:
                 return launcher(*args, **kwargs, stream=stream)
-            return launcher(*args, stream=stream)
+            return cached(*args, stream=stream)
 
         return fast_run
 
+    def prepare_for_pickle(self):
+        # The instance-bound closure is local and retains its loaded kernel.
+        self.__dict__.pop("run", None)
+        return super().prepare_for_pickle()
+
+    def release_benchmark_artifacts(self):
+        self.__dict__.pop("run", None)
+        return super().release_benchmark_artifacts()
+
     def _make_launchers(self):
+        if len(self.launchers) == len(self.compile_results):
+            return
         super()._make_launchers()
         downcast_args = self.triton_meta.get("downcast_args")
         if not downcast_args:
             return
         mutated = set(self.mutated_arg_names or ())
         self.launchers = [
-            _wrap_launcher_with_downcast(launcher, downcast_args=downcast_args, mutated_arg_names=mutated)
+            _wrap_launcher_with_downcast(
+                launcher,
+                downcast_args=downcast_args, mutated_arg_names=mutated,
+            )
             for launcher in self.launchers
         ]
+
+    def _build_fast_launcher(self, launcher):
+        if not self.inductor_meta.get("use_fast_triton_launcher", config.use_fast_triton_launcher):
+            return None
+        from .static_launcher.fast_launcher import build_fast_launcher
+
+        original = getattr(launcher, "_npu_original_launcher", launcher)
+        if original is not launcher and not getattr(launcher, "_npu_downcast_wrapper", False):
+            return None
+        optimized = build_fast_launcher(original)
+        if optimized is not None and original is not launcher:
+            optimized = _wrap_launcher_with_downcast(
+                optimized,
+                downcast_args=self.triton_meta.get("downcast_args", {}),
+                mutated_arg_names=set(self.mutated_arg_names or ()),
+            )
+        return optimized
 
     @staticmethod
     def _close_static_launcher(launcher) -> None:
@@ -1118,11 +1145,9 @@ class NPUCachingAutotuner(CachingAutotuner):
         def do_event_benchmark(tilling_kernel_list):
             """Per-launcher grouped NPU-event timing.
 
-            This opens no profiler and needs no LD_PRELOAD. _do_bench_npu times
-            groups of repeated kernel
-            launches with one event pair and divides by the inner repeat count,
-            which amortizes event-record/launch bookkeeping overhead for small
-            (~10-100us) kernels.
+            This opens no profiler and needs no LD_PRELOAD. Kernels without
+            reset arguments use grouped events. Reset kernels use individual
+            event pairs to exclude per-launch initialization.
             """
             out = []
             for idx, launcher in enumerate(self.launchers):
@@ -1137,15 +1162,19 @@ class NPUCachingAutotuner(CachingAutotuner):
                     # Clone outside the measured event window, but reset the
                     # launched buffers before every invocation. Unlike upstream
                     # bench(), these clones are reused rather than recreated
-                    # from the reset source on each call. Event timings include
-                    # the initialization required by the kernel.
+                    # from the reset source on each call.
                     cloned_args, cloned_kwargs = self.clone_args(*bench_args, **bench_kwargs)
 
                     def direct_call():
-                        self.reset_to_zero_args(*cloned_args, **cloned_kwargs)
                         launcher(*cloned_args, **cloned_kwargs, stream=stream)
 
-                    out.append(self._do_bench_npu(direct_call, device_interface))
+                    if self.reset_to_zero_arg_names:
+                        def prepare():
+                            self.reset_to_zero_args(*cloned_args, **cloned_kwargs)
+
+                        out.append(self._do_bench_npu(direct_call, device_interface, prepare=prepare))
+                    else:
+                        out.append(self._do_bench_npu(direct_call, device_interface))
                 except Exception as e:
                     log.debug("[AUTOTUNE] event bench failed for %s idx=%s cfg=%s: %s",  # noqa: G200
                               self.fn.__name__, idx, launcher.config, e)
@@ -1252,12 +1281,25 @@ class NPUCachingAutotuner(CachingAutotuner):
             args, kwargs = self._clone_all_args_for_autotune(args, kwargs)
         cpu_copies = self.copy_args_to_cpu_if_needed(*args, **kwargs)
 
+        if self.reset_to_zero_arg_names:
+            cloned_args, cloned_kwargs = (), {}
+
+            def prepare():
+                nonlocal cloned_args, cloned_kwargs
+                cloned_args, cloned_kwargs = self.maybe_clone_args(cpu_copies, *args, **kwargs)
+                self.reset_to_zero_args(*cloned_args, **cloned_kwargs)
+
+            def launch():
+                launcher(*cloned_args, **cloned_kwargs, stream=stream)
+
+            def cleanup():
+                self.restore_args_from_cpu(cpu_copies)
+
+            return self._do_bench_npu(launch, device_interface, prepare=prepare, cleanup=cleanup)
+
         def kernel_call():
             cloned_args, cloned_kwargs = self.maybe_clone_args(cpu_copies, *args, **kwargs)
-            # Initialize the actual launch arguments, including the first call
-            # and buffers restored from CPU after each invocation.
             try:
-                self.reset_to_zero_args(*cloned_args, **cloned_kwargs)
                 launcher(*cloned_args, **cloned_kwargs, stream=stream)
             finally:
                 self.restore_args_from_cpu(cpu_copies)
@@ -1265,21 +1307,75 @@ class NPUCachingAutotuner(CachingAutotuner):
         return self._do_bench_npu(kernel_call, device_interface)
 
     @staticmethod
-    def _do_bench_npu(fn, device_interface, warmup=25, rep=100):
-        """Grouped NPU-event benchmark.
+    def _do_bench_npu(fn, device_interface, warmup=25, rep=100, *, prepare=None, cleanup=None):
+        """NPU-event benchmark with optional per-launch setup outside timing.
 
         A single event pair around one tiny kernel includes event-record and
         launch bookkeeping overhead comparable to 10-100us kernels, which makes
         autotune rankings noisy. Time groups of repeated launches with one event
-        pair and divide by the inner repeat count; this keeps event overhead to
-        sub-us scale for small kernels while still avoiding profiler sessions.
-        Caller-side initialization inside fn is included in these intervals.
+        pair and divide by the inner repeat count to amortize event overhead.
+        With setup, use individual event pairs so buffer initialization is not
+        measured, flushing the cache before each sample. These samples use full
+        setup wall time to estimate warmup/rep budgets, capped at 10 warmup
+        launches and ncfg.event_bench_max_samples measured ones. Host enqueue
+        gaps can still affect rankings.
         Returns milliseconds.
         """
-        fn()
+        try:
+            if prepare is not None:
+                prepare()
+            fn()
+        finally:
+            if cleanup is not None:
+                cleanup()
         device_interface.synchronize()
 
         cache = torch.empty(int(256e6 // 4), dtype=torch.int, device="npu")
+        if prepare is not None:
+            # Per-launch samples cannot amortize event overhead by grouping.
+            # Bound their count independently and budget the full setup cost.
+            sample_limit = max(1, ncfg.event_bench_max_samples)
+            event_pairs = [
+                (device_interface.Event(enable_timing=True), device_interface.Event(enable_timing=True))
+                for _ in range(sample_limit)
+            ]
+            # Initialize event handles before measuring kernel intervals.
+            for start_event, end_event in event_pairs:
+                start_event.record()
+                end_event.record()
+            device_interface.synchronize()
+
+            def sample(start_event, end_event):
+                cache.zero_()
+                try:
+                    prepare()
+                    start_event.record()
+                    try:
+                        fn()
+                    finally:
+                        end_event.record()
+                finally:
+                    if cleanup is not None:
+                        cleanup()
+
+            started = time.perf_counter()
+            sample(*event_pairs[0])
+            device_interface.synchronize()
+            sample_cost_ms = max((time.perf_counter() - started) * 1000, 1e-6)
+            # The untimed call above and this estimate are already two warm
+            # launches, so warmup_count only buys extra ones. It reaches 0 when
+            # a single setup+launch already exceeds the whole warmup budget;
+            # forcing another there would overshoot it for the slowest configs.
+            warmup_count = max(0, min(10, int(warmup / sample_cost_ms)))
+            sample_count = max(3, min(sample_limit, int(rep / sample_cost_ms)))
+            for _ in range(warmup_count):
+                sample(*event_pairs[0])
+            device_interface.synchronize()
+            for start_event, end_event in event_pairs[:sample_count]:
+                sample(start_event, end_event)
+            device_interface.synchronize()
+            times = sorted(start.elapsed_time(end) for start, end in event_pairs[:sample_count])
+            return times[len(times) // 2]
 
         def _time_group(inner_repeats):
             start_event = device_interface.Event(enable_timing=True)
@@ -1306,7 +1402,11 @@ class NPUCachingAutotuner(CachingAutotuner):
 
         for _ in range(n_warmup_groups):
             for _ in range(inner_repeats):
-                fn()
+                try:
+                    fn()
+                finally:
+                    if cleanup is not None:
+                        cleanup()
         device_interface.synchronize()
 
         times = [_time_group(inner_repeats) for _ in range(n_repeat_groups)]
@@ -1561,6 +1661,19 @@ npu_dedup_downcast = ncfg.dedup_downcast
 _downcast_memo: dict = {}
 
 
+def _is_npugraph_tree_warmup_active() -> bool:
+    """Return whether this thread is running in an NPU graph-tree warmup pool."""
+    try:
+        from torch_npu.npu._graph_tree import get_obj, local
+
+        containers = get_obj(local, "npu_tree_manager_containers")
+        container = containers.get(torch.npu.current_device())
+        manager = None if container is None else container.tree_manager
+        return manager is not None and manager.in_warmup
+    except (AttributeError, RuntimeError):
+        return False
+
+
 def _reachable_span(t):
     """Storage cells covered by ``t`` from its data_ptr: ``1 + max reachable
     offset``; zero-size dims contribute nothing. Negative strides cannot
@@ -1622,7 +1735,21 @@ def _memoized_downcast(src, dst_dtype):
     """Return the layout-preserving cast of ``src``, reusing a cached copy
     while ``src`` is alive and unmutated. Falls back to a plain cast if
     memoization is disabled or the tensor is not weak-referenceable."""
-    if not npu_dedup_downcast:
+    # A cached tensor allocated during NPU graph warmup/capture would outlive
+    # the compiled function through this module-level dictionary. Graph trees
+    # can only manage private-pool allocations represented by graph
+    # inputs/outputs, so retaining such a temporary violates their
+    # memory-pool invariant: the pool ends up with a live block that no
+    # recorded graph accounts for, and check_memory_pool() rejects it.
+    # ``is_current_stream_capturing`` precisely identifies capture. Graph-tree
+    # warmup also allocates from the private graph pool without capturing, so
+    # it needs a separate runtime guard. ``cudagraph_trees`` itself is not a
+    # guard: it defaults to True even during ordinary execution.
+    if (
+        not npu_dedup_downcast
+        or torch_npu.npu.is_current_stream_capturing()
+        or _is_npugraph_tree_warmup_active()
+    ):
         return _to_dtype_preserving_layout(src, dst_dtype)
     key = id(src)
     try:
@@ -1748,11 +1875,13 @@ def _wrap_launcher_with_downcast(launcher, downcast_args, mutated_arg_names):
     for attr in (
         "config", "runnable", "n_regs", "n_spills", "shared", "store_cubin",
         "fn", "bin", "def_args", "call_args", "_npu_def_args", "cache_hash",
-        "_is_static", "_expected_positional_count",
+        "_is_static", "_is_fast_static", "_static_kernel_owner",
+        "_expected_positional_count",
     ):
         if hasattr(launcher, attr):
             setattr(wrapped, attr, getattr(launcher, attr))
     wrapped._npu_original_launcher = launcher
+    wrapped._npu_downcast_wrapper = True
     return wrapped
 
 

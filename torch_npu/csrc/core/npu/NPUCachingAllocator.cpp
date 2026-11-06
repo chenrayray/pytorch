@@ -63,6 +63,9 @@ namespace c10_npu {
 namespace NPUCachingAllocator {
 C10_DEFINE_REGISTRY(FreeNPUMemoryCallbacksRegistry, FreeMemoryCallback);
 
+// counter to track order for Mempool Registration
+static std::atomic<int32_t> registration_counter_global{-1};
+
 //
 // Yet another caching allocator for NPU device allocations.
 //
@@ -218,6 +221,7 @@ struct Block {
   int event_count; // number of outstanding NPU events
   int gc_count{0}; // counter for prioritizing older / less useful blocks for
                    // garbage collection
+  int32_t registration_counter{-1}; // counter to track order for Mempool Registration
   ExpandableSegment* expandable_segment_{nullptr};
   bool is_safe{true};
   void* hccl_work_ptr{nullptr};
@@ -422,6 +426,20 @@ struct ExpandableSegment {
       TORCH_NPU_MEMORY_LOGD("Alloc memory from physical device for block %zu", i);
       auto status = c10_npu::acl::AclrtMallocPhysical(&handle, segment_size_, &prop, 0);
       if (status == ACL_ERROR_RT_MEMORY_ALLOCATION) {
+        size_t device_free = 0;
+        size_t device_total = 0;
+        (void)aclrtGetMemInfo(ACL_HBM_MEM, &device_free, &device_total);
+        TORCH_NPU_MEMORY_LOGW(
+            "expandable_segments: memory mapping failed with OOM on device %d "
+            "while trying to map %zu bytes (free: %zu, total: %zu).",
+            static_cast<int>(device_),
+            segment_size_,
+            device_free,
+            device_total);
+        // aclrtMallocPhysical above returned ACL_ERROR_RT_MEMORY_ALLOCATION and treated it
+        // like a sticky runtime error. Which means we need to clear it.
+        // Unlike the corresponding CUDA Driver API.
+        (void)c10_npu::acl::AclrtGetLastError(ACL_RT_THREAD_LEVEL);
         for (auto j : c10::irange(begin, i)) {
           auto h = handles_.at(j).value();
           handles_.at(j) = c10::nullopt;
@@ -672,6 +690,9 @@ static bool BlockComparatorSize(const Block* a, const Block* b) {
   }
   if (a->size != b->size) {
     return a->size < b->size;
+  }
+  if (a->registration_counter != b->registration_counter) {
+    return a->registration_counter < b->registration_counter;
   }
   return reinterpret_cast<uintptr_t>(a->ptr) < reinterpret_cast<uintptr_t>(b->ptr);
 }
@@ -1412,6 +1433,7 @@ class DeviceCachingAllocator {
 
         Block* block = new Block(params.device(), params.stream(), size - offset_size, params.pool, align_ptr);
         block->expandable_segment_ = remaining->expandable_segment_;
+        block->registration_counter = remaining->registration_counter;
         block->next = remaining->next;
         if (block->next) {
           block->next->prev = block;
@@ -1457,6 +1479,7 @@ class DeviceCachingAllocator {
 
       block = new Block(device, stream, size, pool, block->ptr);
       block->expandable_segment_ = remaining->expandable_segment_;
+      block->registration_counter = remaining->registration_counter;
       block->prev = remaining->prev;
       if (block->prev) {
         block->prev->next = block;
@@ -2129,6 +2152,7 @@ class DeviceCachingAllocator {
       result.emplace_back();
       SegmentInfo& segment_info = result.back();
       segment_info.device = head_block->device;
+      segment_info.registration_counter = head_block->registration_counter;
       segment_info.address = reinterpret_cast<int64_t>(head_block->ptr);
       segment_info.stream = head_block->stream;
       segment_info.is_large = (!head_block->pool->is_small);
@@ -2489,6 +2513,7 @@ class DeviceCachingAllocator {
     }
     candidate->mapped = false;
     candidate->expandable_segment_ = es;
+    candidate->registration_counter = registration_counter_global.fetch_add(1, std::memory_order_relaxed) + 1;
     pool->unmapped.insert(candidate);
     return candidate;
   }
@@ -2519,6 +2544,7 @@ class DeviceCachingAllocator {
           static_cast<char*>(to_map->ptr) + mapped_range.size);
       remaining->mapped = false;
       remaining->expandable_segment_ = to_map->expandable_segment_;
+      remaining->registration_counter = to_map->registration_counter;
       remaining->splice(to_map, to_map->next);
       pool.unmapped.insert(remaining);
       to_map->size = mapped_range.size;
@@ -3025,6 +3051,18 @@ class DeviceCachingAllocator {
         }
       }
       if (p.err != ACL_ERROR_NONE) {
+        if (p.err == ACL_ERROR_RT_MEMORY_ALLOCATION) {
+          // If this is the first attempt (!isRetry), we can forgive and clear
+          // CANN's internal error state.
+          //
+          // If this is the second attempt (isRetry), malloc's TORCH_CHECK_WITH
+          // will take over to throw a helpful exception. The user can choose
+          // to catch the exception, free some stuff in their script, and
+          // attempt the allocation again. In this case, we can also forgive and
+          // clear CANN's internal error state.
+          (void)c10_npu::acl::AclrtGetLastError(ACL_RT_THREAD_LEVEL);
+        }
+        // malloc() handles non-OOM errors after its allocation attempts.
         return false;
       }
     }
@@ -3038,6 +3076,7 @@ class DeviceCachingAllocator {
 
     total_allocated_memory += size;
     p.block = new Block(p.device(), p.stream(), size, p.pool, (char*)ptr);
+    p.block->registration_counter = registration_counter_global.fetch_add(1, std::memory_order_relaxed) + 1;
     for_each_selected_stat_type(p.stat_types, [&](size_t stat_type) {
       update_stat(stats.segment[stat_type], 1);
       update_stat(stats.reserved_bytes[stat_type], size);
@@ -3265,6 +3304,7 @@ class DeviceCachingAllocator {
       // prev? -> before_free -> block
       Block* before_free = new Block(block->device, block->stream, before_size, block->pool, block->ptr);
       before_free->expandable_segment_ = block->expandable_segment_;
+      before_free->registration_counter = block->registration_counter;
       before_free->splice(block->prev, block);
       block->pool->blocks.insert(before_free);
     }
@@ -3275,6 +3315,7 @@ class DeviceCachingAllocator {
       Block* after_free = new Block(
           block->device, block->stream, after_size, block->pool, static_cast<char*>(unmapped.ptr) + unmapped.size);
       after_free->expandable_segment_ = block->expandable_segment_;
+      after_free->registration_counter = block->registration_counter;
       after_free->splice(block, block->next);
       block->pool->blocks.insert(after_free);
     }
