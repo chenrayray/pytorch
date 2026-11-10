@@ -20,6 +20,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_zeta"></a>
+
 ### torch.special.zeta
 
 <div style="margin-left: 2em">
@@ -42,6 +44,8 @@
 
 ## Functions
 
+<a class="method_anchor" id="torch_special_airy_ai"></a>
+
 ### torch.special.airy_ai
 
 <div style="margin-left: 2em">
@@ -61,6 +65,8 @@
 <!-- end id33 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_bessel_j0"></a>
 
 ### torch.special.bessel_j0
 
@@ -82,6 +88,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_bessel_j1"></a>
+
 ### torch.special.bessel_j1
 
 <div style="margin-left: 2em">
@@ -101,6 +109,8 @@
 <!-- end id39 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_digamma"></a>
 
 ### torch.special.digamma
 
@@ -122,6 +132,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_entr"></a>
+
 ### torch.special.entr
 
 <div style="margin-left: 2em">
@@ -141,6 +153,8 @@
 <!-- end id45 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_erf"></a>
 
 ### torch.special.erf
 
@@ -164,6 +178,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_erfc"></a>
+
 ### torch.special.erfc
 
 <div style="margin-left: 2em">
@@ -186,6 +202,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_erfcx"></a>
+
 ### torch.special.erfcx
 
 <div style="margin-left: 2em">
@@ -205,6 +223,8 @@
 <!-- end id48 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_erfinv"></a>
 
 ### torch.special.erfinv
 
@@ -228,6 +248,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_exp2"></a>
+
 ### torch.special.exp2
 
 <div style="margin-left: 2em">
@@ -249,6 +271,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_special_expit"></a>
 
 ### torch.special.expit
 
@@ -272,6 +296,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_gammainc"></a>
+
 ### torch.special.gammainc
 
 <div style="margin-left: 2em">
@@ -291,6 +317,8 @@
 <!-- end id51 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_gammaincc"></a>
 
 ### torch.special.gammaincc
 
@@ -312,6 +340,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_gammaln"></a>
+
 ### torch.special.gammaln
 
 <div style="margin-left: 2em">
@@ -331,6 +361,8 @@
 <!-- end id57 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_i0"></a>
 
 ### torch.special.i0
 
@@ -352,6 +384,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_i0e"></a>
+
 ### torch.special.i0e
 
 <div style="margin-left: 2em">
@@ -371,6 +405,8 @@
 <!-- end id63 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_i1"></a>
 
 ### torch.special.i1
 
@@ -392,6 +428,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_i1e"></a>
+
 ### torch.special.i1e
 
 <div style="margin-left: 2em">
@@ -411,6 +449,8 @@
 <!-- end id69 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_log1p"></a>
 
 ### torch.special.log1p
 
@@ -434,6 +474,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_log_ndtr"></a>
+
 ### torch.special.log_ndtr
 
 <div style="margin-left: 2em">
@@ -454,6 +496,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_log_softmax"></a>
+
 ### torch.special.log\_softmax
 
 <div style="margin-left: 2em">
@@ -473,6 +517,8 @@
 <!-- end id96 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_logsumexp"></a>
 
 ### torch.special.logsumexp
 
@@ -495,6 +541,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_special_multigammaln"></a>
 
 ### torch.special.multigammaln
 
@@ -521,6 +569,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_ndtr"></a>
+
 ### torch.special.ndtr
 
 <div style="margin-left: 2em">
@@ -540,6 +590,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_ndtri"></a>
 
 ### torch.special.ndtri
 
@@ -561,6 +613,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_polygamma"></a>
+
 ### torch.special.polygamma
 
 <div style="margin-left: 2em">
@@ -580,6 +634,8 @@
 <!-- end id78 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_scaled_modified_bessel_k0"></a>
 
 ### torch.special.scaled_modified_bessel_k0
 
@@ -601,6 +657,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_scaled_modified_bessel_k1"></a>
+
 ### torch.special.scaled_modified_bessel_k1
 
 <div style="margin-left: 2em">
@@ -620,6 +678,8 @@
 <!-- end id84 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_sinc"></a>
 
 ### torch.special.sinc
 
@@ -641,6 +701,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_softmax"></a>
+
 ### torch.special.softmax
 
 <div style="margin-left: 2em">
@@ -660,6 +722,8 @@
 <!-- end id102 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_spherical_bessel_j0"></a>
 
 ### torch.special.spherical_bessel_j0
 
@@ -681,6 +745,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_special_xlog1py"></a>
+
 ### torch.special.xlog1py
 
 <div style="margin-left: 2em">
@@ -700,6 +766,8 @@
 <!-- end id90 -->
 
 </div>
+
+<a class="method_anchor" id="torch_special_xlogy"></a>
 
 ### torch.special.xlogy
 

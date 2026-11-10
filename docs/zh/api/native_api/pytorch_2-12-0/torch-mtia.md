@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_mtia_set_rng_state"></a>
+
 ### torch.mtia.set\_rng\_state
 
 <div style="margin-left: 2em">

@@ -9,6 +9,8 @@
 
 ## torch.signal.windows
 
+<a class="method_anchor" id="torch_signal_windows_exponential"></a>
+
 ### torch.signal.windows.exponential
 
 <div style="margin-left: 2em">
@@ -28,6 +30,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_signal_windows_general_cosine"></a>
 
 ### torch.signal.windows.general\_cosine
 

@@ -24,6 +24,8 @@
 
 ## Function Transforms
 
+<a class="method_anchor" id="torch_func_vmap"></a>
+
 ### torch.func.vmap
 
 <div style="margin-left: 2em">
@@ -43,6 +45,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_func_grad"></a>
 
 ### torch.func.grad
 
@@ -64,6 +68,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_func_grad_and_value"></a>
+
 ### torch.func.grad_and_value
 
 <div style="margin-left: 2em">
@@ -83,6 +89,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_func_vjp"></a>
 
 ### torch.func.vjp
 
@@ -104,6 +112,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_func_jvp"></a>
+
 ### torch.func.jvp
 
 <div style="margin-left: 2em">
@@ -123,6 +133,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_func_linearize"></a>
 
 ### torch.func.linearize
 
@@ -144,6 +156,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_func_jacrev"></a>
+
 ### torch.func.jacrev
 
 <div style="margin-left: 2em">
@@ -163,6 +177,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_func_jacfwd"></a>
 
 ### torch.func.jacfwd
 
@@ -184,6 +200,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_func_hessian"></a>
+
 ### torch.func.hessian
 
 <div style="margin-left: 2em">
@@ -203,6 +221,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_func_functionalize"></a>
 
 ### torch.func.functionalize
 
@@ -226,6 +246,8 @@
 
 ## Utilities for working with torch.nn.Modules
 
+<a class="method_anchor" id="torch_func_functional_call"></a>
+
 ### torch.func.functional_call
 
 <div style="margin-left: 2em">
@@ -246,6 +268,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_func_stack_module_state"></a>
+
 ### torch.func.stack_module_state
 
 <div style="margin-left: 2em">
@@ -265,6 +289,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_func_replace_all_batch_norm_modules_"></a>
 
 ### torch.func.replace_all_batch_norm_modules_
 
@@ -287,6 +313,8 @@
 </div>
 
 ## Debug utilities
+
+<a class="method_anchor" id="torch_func_debug_unwrap"></a>
 
 ### torch.func.debug_unwrap
 

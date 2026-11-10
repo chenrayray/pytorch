@@ -9,6 +9,8 @@
 
 ## torch.signal.windows
 
+<a class="method_anchor" id="torch_signal_windows_bartlett"></a>
+
 ### torch.signal.windows.bartlett
 
 <div style="margin-left: 2em">
@@ -28,6 +30,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_signal_windows_blackman"></a>
 
 ### torch.signal.windows.blackman
 
@@ -49,6 +53,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_signal_windows_cosine"></a>
+
 ### torch.signal.windows.cosine
 
 <div style="margin-left: 2em">
@@ -68,6 +74,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_signal_windows_exponential"></a>
 
 ### torch.signal.windows.exponential
 
@@ -89,6 +97,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_signal_windows_gaussian"></a>
+
 ### torch.signal.windows.gaussian
 
 <div style="margin-left: 2em">
@@ -108,6 +118,8 @@
 <!-- end id15 -->
 
 </div>
+
+<a class="method_anchor" id="torch_signal_windows_general_cosine"></a>
 
 ### torch.signal.windows.general\_cosine
 
@@ -129,6 +141,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_signal_windows_general_hamming"></a>
+
 ### torch.signal.windows.general\_hamming
 
 <div style="margin-left: 2em">
@@ -148,6 +162,8 @@
 <!-- end id21 -->
 
 </div>
+
+<a class="method_anchor" id="torch_signal_windows_hamming"></a>
 
 ### torch.signal.windows.hamming
 
@@ -169,6 +185,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_signal_windows_hann"></a>
+
 ### torch.signal.windows.hann
 
 <div style="margin-left: 2em">
@@ -189,6 +207,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_signal_windows_kaiser"></a>
+
 ### torch.signal.windows.kaiser
 
 <div style="margin-left: 2em">
@@ -208,6 +228,8 @@
 <!-- end id30 -->
 
 </div>
+
+<a class="method_anchor" id="torch_signal_windows_nuttall"></a>
 
 ### torch.signal.windows.nuttall
 

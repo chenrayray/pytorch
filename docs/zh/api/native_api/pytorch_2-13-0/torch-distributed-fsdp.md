@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.FullyShardedDataParallel
 
 <div style="margin-left: 2em">
@@ -36,6 +38,8 @@
 - `input`仅支持bf16，fp16，fp32
 - 在昇腾NPU场景中使用FSDP，推荐传入`device_id=torch.device("npu:0")`设备相关参数
 
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_apply"></a>
+
 > <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
@@ -57,6 +61,8 @@
 </div>
 
 <!-- npu="910b,A3" id108 -->
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_check_is_root"></a>
+
 > <font size="3">check_is_root()</font>
 
 <div style="margin-left: 2em">
@@ -77,6 +83,8 @@
 </div>
 <!-- end id109 -->
 
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_clip_grad_norm_"></a>
+
 > <font size="3">clip_grad_norm_()</font>
 
 <div style="margin-left: 2em">
@@ -96,6 +104,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -118,6 +128,8 @@
 </div>
 
 <!-- npu="910b,A3" id110 -->
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_fsdp_modules"></a>
+
 > <font size="3">fsdp_modules()</font>
 
 <div style="margin-left: 2em">
@@ -139,6 +151,8 @@
 <!-- end id111 -->
 
 <!-- npu="910b,A3" id112 -->
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_full_optim_state_dict"></a>
+
 > <font size="3">full_optim_state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -158,6 +172,8 @@
 <!-- npu="910b,A3" id113 -->
 </div>
 <!-- end id113 -->
+
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_named_buffers"></a>
 
 > <font size="3">named_buffers()</font>
 
@@ -179,6 +195,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_named_parameters"></a>
+
 > <font size="3">named_parameters()</font>
 
 <div style="margin-left: 2em">
@@ -198,6 +216,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_no_sync"></a>
 
 > <font size="3">no_sync()</font>
 
@@ -220,6 +240,8 @@
 </div>
 
 <!-- npu="910b,A3" id114 -->
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_optim_state_dict_to_load"></a>
+
 > <font size="3">optim_state_dict_to_load()</font>
 
 <div style="margin-left: 2em">
@@ -239,6 +261,8 @@
 <!-- npu="910b,A3" id115 -->
 </div>
 <!-- end id115 -->
+
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_register_comm_hook"></a>
 
 > <font size="3">register_comm_hook()</font>
 
@@ -261,6 +285,8 @@
 </div>
 
 <!-- npu="910b,A3" id116 -->
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_state_dict_type"></a>
+
 > <font size="3">state_dict_type()</font>
 
 <div style="margin-left: 2em">
@@ -283,6 +309,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_fsdp_BackwardPrefetch"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.BackwardPrefetch
 
 <div style="margin-left: 2em">
@@ -302,6 +330,8 @@
 <!-- end id72 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_fsdp_ShardingStrategy"></a>
 
 ### <code><i>class</i></code> torch.distributed.fsdp.ShardingStrategy
 
@@ -323,6 +353,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_fsdp_MixedPrecision"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.MixedPrecision
 
 <div style="margin-left: 2em">
@@ -342,6 +374,8 @@
 <!-- end id78 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_fsdp_CPUOffload"></a>
 
 ### <code><i>class</i></code> torch.distributed.fsdp.CPUOffload
 
@@ -364,6 +398,8 @@
 </div>
 
 <!-- npu="910b,A3" id118 -->
+<a class="method_anchor" id="torch_distributed_fsdp_StateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.StateDictConfig
 
 <div style="margin-left: 2em">
@@ -385,6 +421,8 @@
 <!-- end id119 -->
 
 <!-- npu="910b,A3" id120 -->
+<a class="method_anchor" id="torch_distributed_fsdp_FullStateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.FullStateDictConfig
 
 <div style="margin-left: 2em">
@@ -406,6 +444,8 @@
 <!-- end id121 -->
 
 <!-- npu="910b,A3" id122 -->
+<a class="method_anchor" id="torch_distributed_fsdp_ShardedStateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.ShardedStateDictConfig
 
 <div style="margin-left: 2em">
@@ -427,6 +467,8 @@
 <!-- end id123 -->
 
 <!-- npu="910b,A3" id124 -->
+<a class="method_anchor" id="torch_distributed_fsdp_LocalStateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.LocalStateDictConfig
 
 <div style="margin-left: 2em">
@@ -448,6 +490,8 @@
 <!-- end id125 -->
 
 <!-- npu="910b,A3" id126 -->
+<a class="method_anchor" id="torch_distributed_fsdp_OptimStateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.OptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -469,6 +513,8 @@
 <!-- end id127 -->
 
 <!-- npu="910b,A3" id128 -->
+<a class="method_anchor" id="torch_distributed_fsdp_FullOptimStateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.FullOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -490,6 +536,8 @@
 <!-- end id129 -->
 
 <!-- npu="910b,A3" id130 -->
+<a class="method_anchor" id="torch_distributed_fsdp_ShardedOptimStateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.ShardedOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -511,6 +559,8 @@
 <!-- end id131 -->
 
 <!-- npu="910b,A3" id132 -->
+<a class="method_anchor" id="torch_distributed_fsdp_LocalOptimStateDictConfig"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.LocalOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -532,6 +582,8 @@
 <!-- end id133 -->
 
 <!-- npu="910b,A3" id134 -->
+<a class="method_anchor" id="torch_distributed_fsdp_StateDictSettings"></a>
+
 ### <code><i>class</i></code> torch.distributed.fsdp.StateDictSettings
 
 <div style="margin-left: 2em">

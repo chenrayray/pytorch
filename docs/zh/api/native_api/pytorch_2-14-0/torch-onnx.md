@@ -22,6 +22,8 @@
 
 ## torch.onnx APIs
 
+<a class="method_anchor" id="torch_onnx_OnnxExporterError"></a>
+
 ### <code><i>class</i></code> torch.onnx.OnnxExporterError
 
 <div style="margin-left: 2em">
@@ -41,6 +43,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_register_custom_op_symbolic"></a>
 
 ### torch.onnx.register_custom_op_symbolic
 
@@ -62,6 +66,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_unregister_custom_op_symbolic"></a>
+
 ### torch.onnx.unregister_custom_op_symbolic
 
 <div style="margin-left: 2em">
@@ -82,6 +88,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_select_model_mode_for_export"></a>
+
 ### torch.onnx.select_model_mode_for_export
 
 <div style="margin-left: 2em">
@@ -101,6 +109,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_is_in_onnx_export"></a>
 
 ### torch.onnx.is_in_onnx_export
 
@@ -123,6 +133,8 @@
 </div>
 
 <!-- npu="910b,A3,950" id43 -->
+<a class="method_anchor" id="torch_onnx_ONNXProgram"></a>
+
 ### <code><i>class</i></code> torch.onnx.ONNXProgram
 <!-- end id43 -->
 
@@ -140,6 +152,8 @@
 <!-- npu="A3" id17 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
+
+<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
 
 > <font size="3">apply_weights()</font>
 
@@ -161,6 +175,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
+
 > <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
@@ -180,6 +196,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
 
 > <font size="3">save()</font>
 
@@ -201,6 +219,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
+
 > <font size="3">initialize_inference_session()</font>
 
 <div style="margin-left: 2em">
@@ -221,6 +241,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_ONNXProgram_release"></a>
+
 > <font size="3">release()</font>
 
 <div style="margin-left: 2em">
@@ -240,6 +262,8 @@
 <!-- end id39 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_ONNXProgram_optimize"></a>
 
 > <font size="3">optimize()</font>
 
@@ -263,6 +287,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_export"></a>
+
 ### torch.onnx.export
 
 <div style="margin-left: 2em">
@@ -282,6 +308,8 @@
 <!-- end id33 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_verification_verify_onnx_program"></a>
 
 ### torch.onnx.verification.verify_onnx_program
 
@@ -303,6 +331,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_verification_VerificationInfo"></a>
+
 ### <code><i>class</i></code> torch.onnx.verification.VerificationInfo
 
 <div style="margin-left: 2em">
@@ -320,6 +350,8 @@
 <!-- npu="950" id47 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id47 -->
+
+<a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
 
 > <font size="3"><code><i>classmethod</i></code> from_tensors()</font>
 

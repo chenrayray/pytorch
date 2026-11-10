@@ -23,6 +23,8 @@
 
 ## Creating TorchScript Code
 
+<a class="method_anchor" id="torch_jit_script"></a>
+
 ### torch.jit.script
 
 <div style="margin-left: 2em">
@@ -42,6 +44,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_trace"></a>
 
 ### torch.jit.trace
 
@@ -65,6 +69,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_script_if_tracing"></a>
+
 ### torch.jit.script_if_tracing
 
 <div style="margin-left: 2em">
@@ -86,6 +92,8 @@
 **限制与说明**： `input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_trace_module"></a>
 
 ### torch.jit.trace_module
 
@@ -110,6 +118,8 @@
 </div>
 
 <!-- npu="910b,A3" id244 -->
+<a class="method_anchor" id="torch_jit_fork"></a>
+
 ### torch.jit.fork
 
 <div style="margin-left: 2em">
@@ -131,6 +141,8 @@
 <!-- end id245 -->
 
 <!-- npu="910b,A3" id246 -->
+<a class="method_anchor" id="torch_jit_wait"></a>
+
 ### torch.jit.wait
 
 <div style="margin-left: 2em">
@@ -150,6 +162,8 @@
 <!-- npu="910b,A3" id247 -->
 </div>
 <!-- end id247 -->
+
+<a class="method_anchor" id="torch_jit_ScriptModule"></a>
 
 ### <code><i>class</i></code> torch.jit.ScriptModule
 
@@ -171,6 +185,8 @@
 
 **限制与说明**：`input`仅支持fp32
 
+<a class="method_anchor" id="torch_jit_ScriptModule_add_module"></a>
+
 > <font size="3">add_module()</font>
 
 <div style="margin-left: 2em">
@@ -190,6 +206,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_apply"></a>
 
 > <font size="3">apply()</font>
 
@@ -213,6 +231,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_bfloat16"></a>
+
 > <font size="3">bfloat16()</font>
 
 <div style="margin-left: 2em">
@@ -232,6 +252,8 @@
 <!-- end id30 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_buffers"></a>
 
 > <font size="3">buffers()</font>
 
@@ -255,6 +277,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_children"></a>
+
 > <font size="3">children()</font>
 
 <div style="margin-left: 2em">
@@ -274,6 +298,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_code"></a>
 
 > <font size="3">code()</font>
 
@@ -295,6 +321,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_code_with_constants"></a>
+
 > <font size="3">code_with_constants()</font>
 
 <div style="margin-left: 2em">
@@ -315,6 +343,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_compile"></a>
+
 > <font size="3">compile()</font>
 
 <div style="margin-left: 2em">
@@ -334,6 +364,8 @@
 <!-- end id45 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_cpu"></a>
 
 > <font size="3">cpu()</font>
 
@@ -357,6 +389,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_cuda"></a>
+
 > <font size="3">cuda()</font>
 
 <div style="margin-left: 2em">
@@ -378,6 +412,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_double"></a>
 
 > <font size="3">double()</font>
 
@@ -401,6 +437,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_eval"></a>
+
 > <font size="3">eval()</font>
 
 <div style="margin-left: 2em">
@@ -422,6 +460,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_extra_repr"></a>
 
 > <font size="3">extra_repr()</font>
 
@@ -445,6 +485,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_float"></a>
+
 > <font size="3">float()</font>
 
 <div style="margin-left: 2em">
@@ -466,6 +508,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_get_buffer"></a>
 
 > <font size="3">get_buffer()</font>
 
@@ -489,6 +533,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_get_parameter"></a>
+
 > <font size="3">get_parameter()</font>
 
 <div style="margin-left: 2em">
@@ -510,6 +556,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_get_submodule"></a>
 
 > <font size="3">get_submodule()</font>
 
@@ -533,6 +581,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_graph"></a>
+
 > <font size="3">graph()</font>
 
 <div style="margin-left: 2em">
@@ -552,6 +602,8 @@
 <!-- end id78 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_half"></a>
 
 > <font size="3">half()</font>
 
@@ -575,6 +627,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_inlined_graph"></a>
+
 > <font size="3">inlined_graph</font>
 
 <div style="margin-left: 2em">
@@ -594,6 +648,8 @@
 <!-- end id84 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_ipu"></a>
 
 > <font size="3">ipu()</font>
 
@@ -617,6 +673,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_load_state_dict"></a>
+
 > <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -637,6 +695,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_modules"></a>
+
 > <font size="3">modules()</font>
 
 <div style="margin-left: 2em">
@@ -656,6 +716,8 @@
 <!-- end id93 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_mtia"></a>
 
 > <font size="3">mtia()</font>
 
@@ -679,6 +741,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_named_buffers"></a>
+
 > <font size="3">named_buffers()</font>
 
 <div style="margin-left: 2em">
@@ -700,6 +764,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_named_children"></a>
 
 > <font size="3">named_children()</font>
 
@@ -723,6 +789,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_named_modules"></a>
+
 > <font size="3">named_modules()</font>
 
 <div style="margin-left: 2em">
@@ -744,6 +812,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_named_parameters"></a>
 
 > <font size="3">named_parameters()</font>
 
@@ -767,6 +837,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_parameters"></a>
+
 > <font size="3">parameters()</font>
 
 <div style="margin-left: 2em">
@@ -788,6 +860,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_register_backward_hook"></a>
 
 > <font size="3">register_backward_hook()</font>
 
@@ -811,6 +885,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_register_forward_hook"></a>
+
 > <font size="3">register_forward_hook()</font>
 
 <div style="margin-left: 2em">
@@ -832,6 +908,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_register_forward_pre_hook"></a>
 
 > <font size="3">register_forward_pre_hook()</font>
 
@@ -855,6 +933,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_register_full_backward_hook"></a>
+
 > <font size="3">register_full_backward_hook()</font>
 
 <div style="margin-left: 2em">
@@ -876,6 +956,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_register_full_backward_pre_hook"></a>
 
 > <font size="3">register_full_backward_pre_hook()</font>
 
@@ -899,6 +981,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_register_load_state_dict_post_hook"></a>
+
 > <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
@@ -920,6 +1004,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_register_load_state_dict_pre_hook"></a>
 
 > <font size="3">register_load_state_dict_pre_hook()</font>
 
@@ -943,6 +1029,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_register_state_dict_post_hook"></a>
+
 > <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
@@ -964,6 +1052,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_register_state_dict_pre_hook"></a>
 
 > <font size="3">register_state_dict_pre_hook()</font>
 
@@ -987,6 +1077,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_requires_grad_"></a>
+
 > <font size="3">requires_grad_()</font>
 
 <div style="margin-left: 2em">
@@ -1008,6 +1100,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_save"></a>
 
 > <font size="3">save()</font>
 
@@ -1031,6 +1125,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_state_dict"></a>
+
 > <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -1052,6 +1148,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_to"></a>
 
 > <font size="3">to()</font>
 
@@ -1075,6 +1173,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_to_empty"></a>
+
 > <font size="3">to_empty()</font>
 
 <div style="margin-left: 2em">
@@ -1096,6 +1196,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_train"></a>
 
 > <font size="3">train()</font>
 
@@ -1119,6 +1221,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_type"></a>
+
 > <font size="3">type()</font>
 
 <div style="margin-left: 2em">
@@ -1141,6 +1245,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptModule_xpu"></a>
+
 > <font size="3">xpu()</font>
 
 <div style="margin-left: 2em">
@@ -1162,6 +1268,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptModule_zero_grad"></a>
 
 > <font size="3">zero_grad()</font>
 
@@ -1187,6 +1295,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptFunction"></a>
+
 ### <code><i>class</i></code> torch.jit.ScriptFunction
 
 <div style="margin-left: 2em">
@@ -1206,6 +1316,8 @@
 <!-- end id183 -->
 
 **限制与说明**：`input`仅支持fp32
+
+<a class="method_anchor" id="torch_jit_ScriptFunction_get_debug_state"></a>
 
 > <font size="3">get_debug_state()</font>
 
@@ -1229,6 +1341,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_ScriptFunction_save"></a>
+
 > <font size="3">save()</font>
 
 <div style="margin-left: 2em">
@@ -1250,6 +1364,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ScriptFunction_save_to_buffer"></a>
 
 > <font size="3">save_to_buffer()</font>
 
@@ -1273,6 +1389,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_freeze"></a>
+
 ### torch.jit.freeze
 
 <div style="margin-left: 2em">
@@ -1292,6 +1410,8 @@
 <!-- end id195 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_optimize_for_inference"></a>
 
 ### torch.jit.optimize_for_inference
 
@@ -1313,6 +1433,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_enable_onednn_fusion"></a>
+
 ### torch.jit.enable_onednn_fusion
 
 <div style="margin-left: 2em">
@@ -1332,6 +1454,8 @@
 <!-- end id201 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_onednn_fusion_enabled"></a>
 
 ### torch.jit.onednn_fusion_enabled
 
@@ -1354,6 +1478,8 @@
 </div>
 
 <!-- npu="910b,A3" id248 -->
+<a class="method_anchor" id="torch_jit_set_fusion_strategy"></a>
+
 ### torch.jit.set_fusion_strategy
 
 <div style="margin-left: 2em">
@@ -1375,6 +1501,8 @@
 <!-- end id249 -->
 
 <!-- npu="910b,A3" id250 -->
+<a class="method_anchor" id="torch_jit_strict_fusion"></a>
+
 ### torch.jit.strict_fusion
 
 <div style="margin-left: 2em">
@@ -1394,6 +1522,8 @@
 <!-- npu="910b,A3" id251 -->
 </div>
 <!-- end id251 -->
+
+<a class="method_anchor" id="torch_jit_save"></a>
 
 ### torch.jit.save
 
@@ -1415,6 +1545,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_load"></a>
+
 ### torch.jit.load
 
 <div style="margin-left: 2em">
@@ -1434,6 +1566,8 @@
 <!-- end id216 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_ignore"></a>
 
 ### torch.jit.ignore
 
@@ -1455,6 +1589,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_unused"></a>
+
 ### torch.jit.unused
 
 <div style="margin-left: 2em">
@@ -1474,6 +1610,8 @@
 <!-- end id222 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_isinstance"></a>
 
 ### torch.jit.isinstance
 
@@ -1495,6 +1633,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_Attribute"></a>
+
 ### <code><i>class</i></code> torch.jit.Attribute
 
 <div style="margin-left: 2em">
@@ -1514,6 +1654,8 @@
 <!-- end id228 -->
 
 **限制与说明**：`input`仅支持fp32
+
+<a class="method_anchor" id="torch_jit_Attribute_count"></a>
 
 > <font size="3">count()</font>
 
@@ -1537,6 +1679,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_Attribute_index"></a>
+
 > <font size="3">index()</font>
 
 <div style="margin-left: 2em">
@@ -1559,6 +1703,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_jit_Attribute_type"></a>
+
 > <font size="3">type()</font>
 
 <div style="margin-left: 2em">
@@ -1578,6 +1724,8 @@
 <!-- end id237 -->
 
 </div>
+
+<a class="method_anchor" id="torch_jit_Attribute_value"></a>
 
 > <font size="3">value()</font>
 
@@ -1600,6 +1748,8 @@
 </div>
 
 </div>
+
+<a class="method_anchor" id="torch_jit_annotate"></a>
 
 ### torch.jit.annotate
 

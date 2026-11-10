@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_checkpoint_checkpoint"></a>
+
 ### torch.utils.checkpoint.checkpoint
 
 <div style="margin-left: 2em">
@@ -33,6 +35,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_checkpoint_get_device_states"></a>
+
 ### torch.utils.checkpoint.get_device_states
 
 <div style="margin-left: 2em">
@@ -52,6 +56,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_checkpoint_checkpoint_sequential"></a>
 
 ### torch.utils.checkpoint.checkpoint_sequential
 
@@ -75,6 +81,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_checkpoint_set_checkpoint_debug_enabled"></a>
+
 ### torch.utils.checkpoint.set_checkpoint_debug_enabled
 
 <div style="margin-left: 2em">
@@ -94,6 +102,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_checkpoint_CheckpointPolicy"></a>
 
 ### <code><i>class</i></code> torch.utils.checkpoint.CheckpointPolicy
 
@@ -116,6 +126,8 @@
 </div>
 
 <!-- npu="910b,A3" id22 -->
+<a class="method_anchor" id="torch_utils_checkpoint_SelectiveCheckpointContext"></a>
+
 ### <code><i>class</i></code> torch.utils.checkpoint.SelectiveCheckpointContext
 
 <div style="margin-left: 2em">
@@ -137,6 +149,8 @@
 <!-- end id23 -->
 
 <!-- npu="910b,A3" id24 -->
+<a class="method_anchor" id="torch_utils_checkpoint_create_selective_checkpoint_contexts"></a>
+
 ### torch.utils.checkpoint.create_selective_checkpoint_contexts
 
 <div style="margin-left: 2em">

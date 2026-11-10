@@ -23,6 +23,8 @@
 ## Additional resources
 
 <!-- npu="910b,A3" id247 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_optimizer_load_sharded_optimizer_state_dict"></a>
+
 ### torch.distributed.checkpoint.optimizer.load_sharded_optimizer_state_dict
 
 <div style="margin-left: 2em">
@@ -42,6 +44,8 @@
 <!-- npu="910b,A3" id248 -->
 </div>
 <!-- end id248 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_saver_save"></a>
 
 ### torch.distributed.checkpoint.state_dict_saver.save
 
@@ -63,6 +67,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_saver_async_save"></a>
+
 ### torch.distributed.checkpoint.state_dict_saver.async_save
 
 <div style="margin-left: 2em">
@@ -82,6 +88,8 @@
 <!-- end id329 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_saver_save_state_dict"></a>
 
 ### torch.distributed.checkpoint.state_dict_saver.save_state_dict
 
@@ -105,6 +113,8 @@
 
 <!-- npu="910b,A3" id316 -->
 <!-- npu="910b,A3" id249 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_stateful_Stateful"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.stateful.Stateful
 <!-- end id249 -->
 
@@ -124,6 +134,8 @@
 <!-- end id14 -->
 
 <!-- npu="910b,A3" id251 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_stateful_Stateful_load_state_dict"></a>
+
 > <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -145,6 +157,8 @@
 <!-- end id252 -->
 
 <!-- npu="910b,A3" id253 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_stateful_Stateful_state_dict"></a>
+
 > <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
@@ -168,6 +182,8 @@
 </div>
 <!-- end id316 -->
 
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_loader_load"></a>
+
 ### torch.distributed.checkpoint.state_dict_loader.load
 
 <div style="margin-left: 2em">
@@ -187,6 +203,8 @@
 <!-- end id326 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_loader_load_state_dict"></a>
 
 ### torch.distributed.checkpoint.state_dict_loader.load_state_dict
 
@@ -209,6 +227,8 @@
 </div>
 
 <!-- npu="910b,A3" id320 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_DefaultStager"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.DefaultStager
 
 <div style="margin-left: 2em">
@@ -226,6 +246,8 @@
 <!-- npu="950" id231 -->
 - <term>Ascend 950DT系列产品</term>：未验证（A5无多卡环境）
 <!-- end id231 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_DefaultStager_close"></a>
 
 > <font size="3">close()</font>
 
@@ -247,6 +269,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_DefaultStager_stage"></a>
+
 > <font size="3">stage()</font>
 
 <div style="margin-left: 2em">
@@ -266,6 +290,8 @@
 <!-- end id237 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_DefaultStager_synchronize_staging"></a>
 
 > <font size="3">synchronize_staging()</font>
 
@@ -292,6 +318,8 @@
 
 <!-- npu="910b,A3" id317 -->
 <!-- npu="910b,A3" id255 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_BlockingAsyncStager"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.BlockingAsyncStager
 <!-- end id255 -->
 
@@ -311,6 +339,8 @@
 <!-- end id29 -->
 
 <!-- npu="910b,A3" id257 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_BlockingAsyncStager_stage"></a>
+
 > <font size="3">stage()</font>
 
 <div style="margin-left: 2em">
@@ -332,6 +362,8 @@
 <!-- end id258 -->
 
 <!-- npu="910b,A3" id259 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_BlockingAsyncStager_synchronize_staging"></a>
+
 > <font size="3">synchronize_staging()</font>
 
 <div style="margin-left: 2em">
@@ -355,6 +387,8 @@
 </div>
 <!-- end id317 -->
 
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_StagingOptions"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.StagingOptions
 
 <div style="margin-left: 2em">
@@ -375,6 +409,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.StorageReader
 
 <div style="margin-left: 2em">
@@ -392,6 +428,8 @@
 <!-- npu="950" id102 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id102 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader_prepare_global_plan"></a>
 
 > <font size="3">prepare_global_plan()</font>
 
@@ -413,6 +451,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader_prepare_local_plan"></a>
+
 > <font size="3">prepare_local_plan()</font>
 
 <div style="margin-left: 2em">
@@ -432,6 +472,8 @@
 <!-- end id108 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader_read_data"></a>
 
 > <font size="3">read_data()</font>
 
@@ -453,6 +495,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader_read_metadata"></a>
+
 > <font size="3">read_metadata()</font>
 
 <div style="margin-left: 2em">
@@ -473,6 +517,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader_reset"></a>
+
 > <font size="3">reset()</font>
 
 <div style="margin-left: 2em">
@@ -492,6 +538,8 @@
 <!-- end id117 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader_set_up_storage_reader"></a>
 
 > <font size="3">set_up_storage_reader()</font>
 
@@ -514,6 +562,8 @@
 </div>
 
 <!-- npu="910b,A3" id289 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageReader_validate_checkpoint_id"></a>
+
 > <font size="3">validate_checkpoint_id()</font>
 
 <div style="margin-left: 2em">
@@ -536,6 +586,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.StorageWriter
 
 <div style="margin-left: 2em">
@@ -553,6 +605,8 @@
 <!-- npu="950" id126 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id126 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_finish"></a>
 
 > <font size="3">finish()</font>
 
@@ -574,6 +628,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_prepare_global_plan"></a>
+
 > <font size="3">prepare_global_plan()</font>
 
 <div style="margin-left: 2em">
@@ -593,6 +649,8 @@
 <!-- end id132 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_prepare_local_plan"></a>
 
 > <font size="3">prepare_local_plan()</font>
 
@@ -614,6 +672,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_reset"></a>
+
 > <font size="3">reset()</font>
 
 <div style="margin-left: 2em">
@@ -634,6 +694,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_set_up_storage_writer"></a>
+
 > <font size="3">set_up_storage_writer()</font>
 
 <div style="margin-left: 2em">
@@ -653,6 +715,8 @@
 <!-- end id141 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_storage_meta"></a>
 
 > <font size="3">storage_meta()</font>
 
@@ -675,6 +739,8 @@
 </div>
 
 <!-- npu="910b,A3" id291 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_validate_checkpoint_id"></a>
+
 > <font size="3">validate_checkpoint_id()</font>
 
 <div style="margin-left: 2em">
@@ -694,6 +760,8 @@
 <!-- npu="910b,A3" id292 -->
 </div>
 <!-- end id292 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_StorageWriter_write_data"></a>
 
 > <font size="3">write_data()</font>
 
@@ -717,6 +785,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_metadata_StorageMeta"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.metadata.StorageMeta
 
 <div style="margin-left: 2em">
@@ -737,11 +807,15 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_metadata_TensorProperties"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.metadata.TensorProperties
 
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.distributed.checkpoint.metadata.TensorProperties](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.metadata.TensorProperties)
+
+<a class="method_anchor" id="torch_distributed_checkpoint_metadata_TensorProperties_create_from_tensor"></a>
 
 > <font size="3">create_from_tensor()</font>
 
@@ -765,6 +839,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.LoadPlanner
 
 <div style="margin-left: 2em">
@@ -782,6 +858,8 @@
 <!-- npu="950" id156 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id156 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner_commit_tensor"></a>
 
 > <font size="3">commit_tensor()</font>
 
@@ -803,6 +881,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner_create_global_plan"></a>
+
 > <font size="3">create_global_plan()</font>
 
 <div style="margin-left: 2em">
@@ -822,6 +902,8 @@
 <!-- end id162 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner_create_local_plan"></a>
 
 > <font size="3">create_local_plan()</font>
 
@@ -843,6 +925,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner_finish_plan"></a>
+
 > <font size="3">finish_plan()</font>
 
 <div style="margin-left: 2em">
@@ -862,6 +946,8 @@
 <!-- end id168 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner_load_bytes"></a>
 
 > <font size="3">load_bytes()</font>
 
@@ -883,6 +969,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner_resolve_tensor"></a>
+
 > <font size="3">resolve_tensor()</font>
 
 <div style="margin-left: 2em">
@@ -902,6 +990,8 @@
 <!-- end id174 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlanner_set_up_planner"></a>
 
 > <font size="3">set_up_planner()</font>
 
@@ -926,6 +1016,8 @@
 </div>
 
 <!-- npu="910b,A3" id293 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_LoadPlan"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.LoadPlan
 
 <div style="margin-left: 2em">
@@ -947,6 +1039,8 @@
 <!-- end id294 -->
 
 <!-- npu="910b,A3" id295 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_ReadItem"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.ReadItem
 
 <div style="margin-left: 2em">
@@ -968,6 +1062,8 @@
 <!-- end id296 -->
 
 <!-- npu="910b,A3,950" id273 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader
 <!-- end id273 -->
 
@@ -987,6 +1083,8 @@
 <!-- end id74 -->
 
 <!-- npu="910b,A3" id275 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_read_metadata"></a>
+
 > <font size="3">read_metadata()</font>
 
 <div style="margin-left: 2em">
@@ -1008,6 +1106,8 @@
 <!-- end id276 -->
 
 <!-- npu="910b,A3" id277 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_prepare_local_plan"></a>
+
 > <font size="3">prepare_local_plan()</font>
 
 <div style="margin-left: 2em">
@@ -1029,6 +1129,8 @@
 <!-- end id278 -->
 
 <!-- npu="910b,A3" id279 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_prepare_global_plan"></a>
+
 > <font size="3">prepare_global_plan()</font>
 
 <div style="margin-left: 2em">
@@ -1048,6 +1150,8 @@
 <!-- npu="910b,A3" id280 -->
 </div>
 <!-- end id280 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_read_data"></a>
 
 > <font size="3">read_data()</font>
 
@@ -1070,6 +1174,8 @@
 </div>
 
 <!-- npu="910b,A3" id281 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_reset"></a>
+
 > <font size="3">reset()</font>
 
 <div style="margin-left: 2em">
@@ -1091,6 +1197,8 @@
 <!-- end id282 -->
 
 <!-- npu="910b,A3" id283 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_set_up_storage_reader"></a>
+
 > <font size="3">set_up_storage_reader()</font>
 
 <div style="margin-left: 2em">
@@ -1112,6 +1220,8 @@
 <!-- end id284 -->
 
 <!-- npu="910b,A3" id285 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_validate_checkpoint_id"></a>
+
 > <font size="3">validate_checkpoint_id()</font>
 
 <div style="margin-left: 2em">
@@ -1134,6 +1244,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_SavePlanner"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.SavePlanner
 
 <div style="margin-left: 2em">
@@ -1151,6 +1263,8 @@
 <!-- npu="950" id189 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id189 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_SavePlanner_create_global_plan"></a>
 
 > <font size="3">create_global_plan()</font>
 
@@ -1172,6 +1286,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_SavePlanner_create_local_plan"></a>
+
 > <font size="3">create_local_plan()</font>
 
 <div style="margin-left: 2em">
@@ -1191,6 +1307,8 @@
 <!-- end id195 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_SavePlanner_finish_plan"></a>
 
 > <font size="3">finish_plan()</font>
 
@@ -1212,6 +1330,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_SavePlanner_resolve_data"></a>
+
 > <font size="3">resolve_data()</font>
 
 <div style="margin-left: 2em">
@@ -1231,6 +1351,8 @@
 <!-- end id201 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_SavePlanner_set_up_planner"></a>
 
 > <font size="3">set_up_planner()</font>
 
@@ -1255,6 +1377,8 @@
 </div>
 
 <!-- npu="910b,A3" id297 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_SavePlan"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.SavePlan
 
 <div style="margin-left: 2em">
@@ -1274,6 +1398,8 @@
 <!-- npu="910b,A3" id298 -->
 </div>
 <!-- end id298 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_planner_TensorWriteData"></a>
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.planner.TensorWriteData
 
@@ -1295,6 +1421,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_FileSystemReader"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.FileSystemReader
 
 <div style="margin-left: 2em">
@@ -1314,6 +1442,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_FileSystemWriter"></a>
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.FileSystemWriter
 
@@ -1335,6 +1465,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_DefaultSavePlanner"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.DefaultSavePlanner
 
 <div style="margin-left: 2em">
@@ -1352,6 +1484,8 @@
 <!-- npu="950" id39 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id39 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_DefaultSavePlanner_lookup_object"></a>
 
 > <font size="3">lookup_object()</font>
 
@@ -1372,6 +1506,8 @@
 <!-- end id42 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_DefaultSavePlanner_transform_object"></a>
 
 > <font size="3">transform_object()</font>
 
@@ -1395,6 +1531,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_checkpoint_DefaultLoadPlanner"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.DefaultLoadPlanner
 
 <div style="margin-left: 2em">
@@ -1412,6 +1550,8 @@
 <!-- npu="950" id48 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id48 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_DefaultLoadPlanner_lookup_tensor"></a>
 
 > <font size="3">lookup_tensor()</font>
 
@@ -1432,6 +1572,8 @@
 <!-- end id51 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_DefaultLoadPlanner_transform_tensor"></a>
 
 > <font size="3">transform_tensor()</font>
 
@@ -1456,6 +1598,8 @@
 </div>
 
 <!-- npu="910b,A3" id261 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_get_state_dict"></a>
+
 ### torch.distributed.checkpoint.state_dict.get_state_dict
 
 <div style="margin-left: 2em">
@@ -1475,6 +1619,8 @@
 <!-- npu="910b,A3" id262 -->
 </div>
 <!-- end id262 -->
+
+<a class="method_anchor" id="torch_distributed_checkpoint_metadata_MetadataIndex"></a>
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.metadata.MetadataIndex
 
@@ -1497,6 +1643,8 @@
 </div>
 
 <!-- npu="910b,A3" id263 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_get_model_state_dict"></a>
+
 ### torch.distributed.checkpoint.state_dict.get_model_state_dict
 
 <div style="margin-left: 2em">
@@ -1518,6 +1666,8 @@
 <!-- end id264 -->
 
 <!-- npu="910b,A3" id265 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_get_optimizer_state_dict"></a>
+
 ### torch.distributed.checkpoint.state_dict.get_optimizer_state_dict
 
 <div style="margin-left: 2em">
@@ -1540,6 +1690,8 @@
 
 <!-- npu="910b,A3" id318 -->
 <!-- npu="910b,A3" id299 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_planner_WriteItem"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.planner.WriteItem
 <!-- end id299 -->
 
@@ -1559,6 +1711,8 @@
 <!-- end id209 -->
 
 <!-- npu="910b,A3" id301 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_planner_WriteItem_tensor_storage_size"></a>
+
 > <font size="3">tensor_storage_size()</font>
 
 <div style="margin-left: 2em">
@@ -1583,6 +1737,8 @@
 <!-- end id318 -->
 
 <!-- npu="910b,A3" id267 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_set_state_dict"></a>
+
 ### torch.distributed.checkpoint.state_dict.set_state_dict
 
 <div style="margin-left: 2em">
@@ -1605,6 +1761,8 @@
 
 <!-- npu="910b,A3" id319 -->
 <!-- npu="910b,A3" id303 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_AsyncStager"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.AsyncStager
 <!-- end id303 -->
 
@@ -1624,6 +1782,8 @@
 <!-- end id215 -->
 
 <!-- npu="910b,A3" id305 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_AsyncStager_should_synchronize_after_execute"></a>
+
 > <font size="3">should_synchronize_after_execute()</font>
 
 <div style="margin-left: 2em">
@@ -1645,6 +1805,8 @@
 <!-- end id306 -->
 
 <!-- npu="910b,A3" id307 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_AsyncStager_stage"></a>
+
 > <font size="3">stage()</font>
 
 <div style="margin-left: 2em">
@@ -1666,6 +1828,8 @@
 <!-- end id308 -->
 
 <!-- npu="910b,A3" id309 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_staging_AsyncStager_synchronize_staging"></a>
+
 > <font size="3">synchronize_staging()</font>
 
 <div style="margin-left: 2em">
@@ -1690,6 +1854,8 @@
 <!-- end id319 -->
 
 <!-- npu="910b,A3" id269 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_set_model_state_dict"></a>
+
 ### torch.distributed.checkpoint.state_dict.set_model_state_dict
 
 <div style="margin-left: 2em">
@@ -1711,6 +1877,8 @@
 <!-- end id270 -->
 
 <!-- npu="910b,A3" id271 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_set_optimizer_state_dict"></a>
+
 ### torch.distributed.checkpoint.state_dict.set_optimizer_state_dict
 
 <div style="margin-left: 2em">
@@ -1732,6 +1900,8 @@
 <!-- end id272 -->
 
 <!-- npu="910b,A3" id311 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_state_dict_StateDictOptions"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.state_dict.StateDictOptions
 
 <div style="margin-left: 2em">
@@ -1752,6 +1922,8 @@
 </div>
 <!-- end id312 -->
 
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_dcp_to_torch_save"></a>
+
 ### torch.distributed.checkpoint.format_utils.dcp_to_torch_save
 
 <div style="margin-left: 2em">
@@ -1771,6 +1943,8 @@
 <!-- end id323 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_torch_save_to_dcp"></a>
 
 ### torch.distributed.checkpoint.format_utils.torch_save_to_dcp
 
@@ -1793,6 +1967,8 @@
 </div>
 
 <!-- npu="910b,A3" id287 -->
+<a class="method_anchor" id="torch_distributed_checkpoint_format_utils_DynamicMetaLoadPlanner"></a>
+
 ### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.DynamicMetaLoadPlanner
 
 <div style="margin-left: 2em">

@@ -21,6 +21,8 @@
 </div>
 
 <!-- npu="910b,A3" id67 -->
+<a class="method_anchor" id="torch_utils_data_IterDataPipe"></a>
+
 ### <code><i>class</i></code> torch.utils.data.IterDataPipe
 
 <div style="margin-left: 2em">
@@ -44,6 +46,8 @@
 <!-- end id68 -->
 
 <!-- npu="910b,A3" id69 -->
+<a class="method_anchor" id="torch_utils_data_MapDataPipe"></a>
+
 ### <code><i>class</i></code> torch.utils.data.MapDataPipe
 
 <div style="margin-left: 2em">
@@ -66,6 +70,8 @@
 </div>
 <!-- end id70 -->
 
+<a class="method_anchor" id="torch_utils_data_random_split"></a>
+
 ### torch.utils.data.random_split
 
 <div style="margin-left: 2em">
@@ -87,6 +93,8 @@
 </div>
 
 ## Memory Pinning
+
+<a class="method_anchor" id="torch_utils_data_DataLoader"></a>
 
 ### <code><i>class</i></code> torch.utils.data.DataLoader
 
@@ -113,6 +121,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_Dataset"></a>
+
 ### <code><i>class</i></code> torch.utils.data.Dataset
 
 <div style="margin-left: 2em">
@@ -135,6 +145,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_IterableDataset"></a>
+
 ### <code><i>class</i></code> torch.utils.data.IterableDataset
 
 <div style="margin-left: 2em">
@@ -154,6 +166,8 @@
 <!-- end id54 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_data_TensorDataset"></a>
 
 ### <code><i>class</i></code> torch.utils.data.TensorDataset
 
@@ -176,6 +190,8 @@
 </div>
 
 <!-- npu="910b,A3" id71 -->
+<a class="method_anchor" id="torch_utils_data_StackDataset"></a>
+
 ### <code><i>class</i></code> torch.utils.data.StackDataset
 
 <div style="margin-left: 2em">
@@ -195,6 +211,8 @@
 <!-- npu="910b,A3" id72 -->
 </div>
 <!-- end id72 -->
+
+<a class="method_anchor" id="torch_utils_data_ConcatDataset"></a>
 
 ### <code><i>class</i></code> torch.utils.data.ConcatDataset
 
@@ -216,6 +234,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_ChainDataset"></a>
+
 ### <code><i>class</i></code> torch.utils.data.ChainDataset
 
 <div style="margin-left: 2em">
@@ -235,6 +255,8 @@
 <!-- end id21 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_data_Subset"></a>
 
 ### <code><i>class</i></code> torch.utils.data.Subset
 
@@ -258,6 +280,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data__utils_collate_collate"></a>
+
 ### torch.utils.data._utils.collate.collate
 
 <div style="margin-left: 2em">
@@ -279,6 +303,8 @@
 **限制与说明**： `batch`仅支持int64
 
 </div>
+
+<a class="method_anchor" id="torch_utils_data_default_collate"></a>
 
 ### torch.utils.data.default_collate
 
@@ -302,6 +328,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_default_convert"></a>
+
 ### torch.utils.data.default_convert
 
 <div style="margin-left: 2em">
@@ -321,6 +349,8 @@
 <!-- end id27 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_data_distributed_DistributedSampler"></a>
 
 ### <code><i>class</i></code> torch.utils.data.distributed.DistributedSampler
 
@@ -344,6 +374,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_get_worker_info"></a>
+
 ### torch.utils.data.get_worker_info
 
 <div style="margin-left: 2em">
@@ -363,6 +395,8 @@
 <!-- end id63 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_data_Sampler"></a>
 
 ### <code><i>class</i></code> torch.utils.data.Sampler
 
@@ -386,6 +420,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_SequentialSampler"></a>
+
 ### <code><i>class</i></code> torch.utils.data.SequentialSampler
 
 <div style="margin-left: 2em">
@@ -407,6 +443,8 @@
 **限制与说明**： `data_source`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_utils_data_RandomSampler"></a>
 
 ### <code><i>class</i></code> torch.utils.data.RandomSampler
 
@@ -430,6 +468,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_SubsetRandomSampler"></a>
+
 ### <code><i>class</i></code> torch.utils.data.SubsetRandomSampler
 
 <div style="margin-left: 2em">
@@ -452,6 +492,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_data_WeightedRandomSampler"></a>
+
 ### <code><i>class</i></code> torch.utils.data.WeightedRandomSampler
 
 <div style="margin-left: 2em">
@@ -473,6 +515,8 @@
 **限制与说明**： `weights`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_utils_data_BatchSampler"></a>
 
 ### <code><i>class</i></code> torch.utils.data.BatchSampler
 

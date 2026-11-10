@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_calculate_gain"></a>
+
 ### torch.nn.init.calculate_gain
 
 <div style="margin-left: 2em">
@@ -32,6 +34,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_init_uniform_"></a>
 
 ### torch.nn.init.uniform_
 
@@ -55,6 +59,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_normal_"></a>
+
 ### torch.nn.init.normal_
 
 <div style="margin-left: 2em">
@@ -76,6 +82,8 @@
 **限制与说明**：`tensor`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_init_constant_"></a>
 
 ### torch.nn.init.constant_
 
@@ -99,6 +107,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_ones_"></a>
+
 ### torch.nn.init.ones_
 
 <div style="margin-left: 2em">
@@ -120,6 +130,8 @@
 **限制与说明**：`tensor`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_init_zeros_"></a>
 
 ### torch.nn.init.zeros_
 
@@ -143,6 +155,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_eye_"></a>
+
 ### torch.nn.init.eye_
 
 <div style="margin-left: 2em">
@@ -165,6 +179,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_dirac_"></a>
+
 ### torch.nn.init.dirac_
 
 <div style="margin-left: 2em">
@@ -184,6 +200,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_init_xavier_uniform_"></a>
 
 ### torch.nn.init.xavier_uniform_
 
@@ -207,6 +225,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_xavier_normal_"></a>
+
 ### torch.nn.init.xavier_normal_
 
 <div style="margin-left: 2em">
@@ -228,6 +248,8 @@
 **限制与说明**：`tensor`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_init_kaiming_uniform_"></a>
 
 ### torch.nn.init.kaiming_uniform_
 
@@ -251,6 +273,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_kaiming_normal_"></a>
+
 ### torch.nn.init.kaiming_normal_
 
 <div style="margin-left: 2em">
@@ -273,6 +297,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_init_trunc_normal_"></a>
+
 ### torch.nn.init.trunc_normal_
 
 <div style="margin-left: 2em">
@@ -292,6 +318,8 @@
 <!-- end id39 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_init_orthogonal_"></a>
 
 ### torch.nn.init.orthogonal_
 
@@ -316,6 +344,8 @@
 </div>
 
 <!-- npu="910b,A3" id45 -->
+<a class="method_anchor" id="torch_nn_init_sparse_"></a>
+
 ### torch.nn.init.sparse_
 
 <div style="margin-left: 2em">

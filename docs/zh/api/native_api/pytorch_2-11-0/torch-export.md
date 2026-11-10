@@ -22,6 +22,8 @@
 
 ## API Reference
 
+<a class="method_anchor" id="torch_export_export"></a>
+
 ### torch.export.export
 
 <div style="margin-left: 2em">
@@ -41,6 +43,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_save"></a>
 
 ### torch.export.save
 
@@ -62,6 +66,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_load"></a>
+
 ### torch.export.load
 
 <div style="margin-left: 2em">
@@ -82,6 +88,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_unflatten_FlatArgsAdapter"></a>
+
 ### <code><i>class</i></code> torch.export.unflatten.FlatArgsAdapter
 
 <div style="margin-left: 2em">
@@ -99,6 +107,8 @@
 <!-- npu="950" id84 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id84 -->
+
+<a class="method_anchor" id="torch_export_unflatten_FlatArgsAdapter_adapt"></a>
 
 > <font size="3">adapt()</font>
 
@@ -122,6 +132,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_unflatten_InterpreterModule"></a>
+
 ### <code><i>class</i></code> torch.export.unflatten.InterpreterModule
 
 <div style="margin-left: 2em">
@@ -141,6 +153,8 @@
 <!-- end id72 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_unflatten_InterpreterModuleDispatcher"></a>
 
 ### <code><i>class</i></code> torch.export.unflatten.InterpreterModuleDispatcher
 
@@ -162,6 +176,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_unflatten_unflatten"></a>
+
 ### torch.export.unflatten.unflatten
 
 <div style="margin-left: 2em">
@@ -181,6 +197,8 @@
 <!-- end id78 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_register_dataclass"></a>
 
 ### torch.export.register_dataclass
 
@@ -202,6 +220,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable"></a>
+
 ### <code><i>class</i></code> torch.export.decomp_utils.CustomDecompTable
 
 <div style="margin-left: 2em">
@@ -219,6 +239,8 @@
 <!-- npu="950" id81 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id81 -->
+
+<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_copy"></a>
 
 > <font size="3">copy()</font>
 
@@ -240,6 +262,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_items"></a>
+
 > <font size="3">items()</font>
 
 <div style="margin-left: 2em">
@@ -259,6 +283,8 @@
 <!-- end id33 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_keys"></a>
 
 > <font size="3">keys()</font>
 
@@ -280,6 +306,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_materialize"></a>
+
 > <font size="3">materialize()</font>
 
 <div style="margin-left: 2em">
@@ -300,6 +328,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_pop"></a>
+
 > <font size="3">pop()</font>
 
 <div style="margin-left: 2em">
@@ -319,6 +349,8 @@
 <!-- end id42 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_update"></a>
 
 > <font size="3">update()</font>
 
@@ -342,6 +374,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_passes_move_to_device_pass"></a>
+
 ### torch.export.passes.move_to_device_pass
 
 <div style="margin-left: 2em">
@@ -361,6 +395,8 @@
 <!-- end id69 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_exported_program_ModuleCallEntry"></a>
 
 ### <code><i>class</i></code> torch.export.exported_program.ModuleCallEntry
 
@@ -382,6 +418,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_exported_program_ModuleCallSignature"></a>
+
 ### <code><i>class</i></code> torch.export.exported_program.ModuleCallSignature
 
 <div style="margin-left: 2em">
@@ -401,6 +439,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_graph_signature_InputKind"></a>
 
 ### <code><i>class</i></code> torch.export.graph_signature.InputKind
 
@@ -422,6 +462,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_graph_signature_InputSpec"></a>
+
 ### <code><i>class</i></code> torch.export.graph_signature.InputSpec
 
 <div style="margin-left: 2em">
@@ -441,6 +483,8 @@
 <!-- end id51 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_graph_signature_OutputKind"></a>
 
 ### <code><i>class</i></code> torch.export.graph_signature.OutputKind
 
@@ -462,6 +506,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_graph_signature_OutputSpec"></a>
+
 ### <code><i>class</i></code> torch.export.graph_signature.OutputSpec
 
 <div style="margin-left: 2em">
@@ -481,6 +527,8 @@
 <!-- end id57 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_graph_signature_SymBoolArgument"></a>
 
 ### <code><i>class</i></code> torch.export.graph_signature.SymBoolArgument
 
@@ -502,6 +550,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_export_graph_signature_SymFloatArgument"></a>
+
 ### <code><i>class</i></code> torch.export.graph_signature.SymFloatArgument
 
 <div style="margin-left: 2em">
@@ -521,6 +571,8 @@
 <!-- end id63 -->
 
 </div>
+
+<a class="method_anchor" id="torch_export_graph_signature_SymIntArgument"></a>
 
 ### <code><i>class</i></code> torch.export.graph_signature.SymIntArgument
 

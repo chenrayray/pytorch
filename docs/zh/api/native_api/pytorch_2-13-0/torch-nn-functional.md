@@ -32,6 +32,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_parallel_data_parallel"></a>
+
 ### torch.nn.parallel.data_parallel
 
 <div style="margin-left: 2em">
@@ -53,6 +55,8 @@
 </div>
 
 ## Convolution functions
+
+<a class="method_anchor" id="torch_nn_functional_conv1d"></a>
 
 ### torch.nn.functional.conv1d
 
@@ -81,6 +85,8 @@
 <!-- end id311 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_conv2d"></a>
 
 ### torch.nn.functional.conv2d
 
@@ -111,6 +117,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_conv3d"></a>
+
 ### torch.nn.functional.conv3d
 
 <div style="margin-left: 2em">
@@ -132,6 +140,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，complex64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_conv_transpose1d"></a>
 
 ### torch.nn.functional.conv_transpose1d
 
@@ -155,6 +165,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_conv_transpose2d"></a>
+
 ### torch.nn.functional.conv_transpose2d
 
 <div style="margin-left: 2em">
@@ -176,6 +188,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_conv_transpose3d"></a>
 
 ### torch.nn.functional.conv_transpose3d
 
@@ -199,6 +213,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_unfold"></a>
+
 ### torch.nn.functional.unfold
 
 <div style="margin-left: 2em">
@@ -220,6 +236,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_fold"></a>
 
 ### torch.nn.functional.fold
 
@@ -245,6 +263,8 @@
 
 ## Pooling functions
 
+<a class="method_anchor" id="torch_nn_functional_avg_pool1d"></a>
+
 ### torch.nn.functional.avg_pool1d
 
 <div style="margin-left: 2em">
@@ -266,6 +286,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_avg_pool2d"></a>
 
 ### torch.nn.functional.avg_pool2d
 
@@ -289,6 +311,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_avg_pool3d"></a>
+
 ### torch.nn.functional.avg_pool3d
 
 <div style="margin-left: 2em">
@@ -308,6 +332,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_max_pool1d"></a>
 
 ### torch.nn.functional.max_pool1d
 
@@ -341,6 +367,8 @@
 - `return_indices`为True时，返回的`argmax`的数据类型为int32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_max_pool2d"></a>
 
 ### torch.nn.functional.max_pool2d
 
@@ -379,6 +407,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_max_pool3d"></a>
+
 ### torch.nn.functional.max_pool3d
 
 <div style="margin-left: 2em">
@@ -405,6 +435,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_max_unpool1d"></a>
+
 ### torch.nn.functional.max_unpool1d
 
 <div style="margin-left: 2em">
@@ -426,6 +458,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，fp64，uint8，int8，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_max_unpool2d"></a>
 
 ### torch.nn.functional.max_unpool2d
 
@@ -452,6 +486,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_max_unpool3d"></a>
+
 ### torch.nn.functional.max_unpool3d
 
 <div style="margin-left: 2em">
@@ -471,6 +507,8 @@
 <!-- end id54 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_lp_pool1d"></a>
 
 ### torch.nn.functional.lp_pool1d
 
@@ -494,6 +532,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_lp_pool2d"></a>
+
 ### torch.nn.functional.lp_pool2d
 
 <div style="margin-left: 2em">
@@ -516,6 +556,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_lp_pool3d"></a>
+
 ### torch.nn.functional.lp\_pool3d
 
 <div style="margin-left: 2em">
@@ -535,6 +577,8 @@
 <!-- end id362 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool1d"></a>
 
 ### torch.nn.functional.adaptive_max_pool1d
 
@@ -556,6 +600,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool2d"></a>
+
 ### torch.nn.functional.adaptive_max_pool2d
 
 <div style="margin-left: 2em">
@@ -575,6 +621,8 @@
 <!-- end id66 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool3d"></a>
 
 ### torch.nn.functional.adaptive_max_pool3d
 
@@ -598,6 +646,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool1d"></a>
+
 ### torch.nn.functional.adaptive_avg_pool1d
 
 <div style="margin-left: 2em">
@@ -619,6 +669,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool2d"></a>
 
 ### torch.nn.functional.adaptive_avg_pool2d
 
@@ -642,6 +694,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool3d"></a>
+
 ### torch.nn.functional.adaptive_avg_pool3d
 
 <div style="margin-left: 2em">
@@ -663,6 +717,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_fractional_max_pool2d"></a>
 
 ### torch.nn.functional.fractional_max_pool2d
 
@@ -686,6 +742,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_fractional_max_pool3d"></a>
+
 ### torch.nn.functional.fractional_max_pool3d
 
 <div style="margin-left: 2em">
@@ -707,6 +765,8 @@
 </div>
 
 ## Attention Mechanisms
+
+<a class="method_anchor" id="torch_nn_functional_scaled_dot_product_attention"></a>
 
 ### torch.nn.functional.scaled_dot_product_attention
 
@@ -756,6 +816,8 @@
 
 ## Non-linear activation functions
 
+<a class="method_anchor" id="torch_nn_functional_threshold"></a>
+
 ### torch.nn.functional.threshold
 
 <div style="margin-left: 2em">
@@ -780,6 +842,8 @@
 - 当`input`为超过16,777,216（即2<sup>24</sup>）的int32类型时，精度会有损失
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_threshold_"></a>
 
 ### torch.nn.functional.threshold_
 
@@ -806,6 +870,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_relu"></a>
+
 ### torch.nn.functional.relu
 
 <div style="margin-left: 2em">
@@ -827,6 +893,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_relu_"></a>
 
 ### torch.nn.functional.relu_
 
@@ -850,6 +918,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_hardtanh"></a>
+
 ### torch.nn.functional.hardtanh
 
 <div style="margin-left: 2em">
@@ -872,6 +942,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_hardtanh_"></a>
+
 ### torch.nn.functional.hardtanh_
 
 <div style="margin-left: 2em">
@@ -893,6 +965,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_hardswish"></a>
 
 ### torch.nn.functional.hardswish
 
@@ -919,6 +993,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_relu6"></a>
+
 ### torch.nn.functional.relu6
 
 <div style="margin-left: 2em">
@@ -940,6 +1016,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_elu"></a>
 
 ### torch.nn.functional.elu
 
@@ -963,6 +1041,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_elu_"></a>
+
 ### torch.nn.functional.elu_
 
 <div style="margin-left: 2em">
@@ -984,6 +1064,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_selu"></a>
 
 ### torch.nn.functional.selu
 
@@ -1011,6 +1093,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_celu"></a>
+
 ### torch.nn.functional.celu
 
 <div style="margin-left: 2em">
@@ -1032,6 +1116,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_leaky_relu"></a>
 
 ### torch.nn.functional.leaky_relu
 
@@ -1055,6 +1141,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_leaky_relu_"></a>
+
 ### torch.nn.functional.leaky_relu_
 
 <div style="margin-left: 2em">
@@ -1076,6 +1164,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，fp64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_prelu"></a>
 
 ### torch.nn.functional.prelu
 
@@ -1102,6 +1192,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_rrelu"></a>
+
 ### torch.nn.functional.rrelu
 
 <div style="margin-left: 2em">
@@ -1124,6 +1216,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_rrelu_"></a>
+
 ### torch.nn.functional.rrelu\_
 
 <div style="margin-left: 2em">
@@ -1143,6 +1237,8 @@
 <!-- end id365 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_glu"></a>
 
 ### torch.nn.functional.glu
 
@@ -1165,6 +1261,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_gelu"></a>
 
 ### torch.nn.functional.gelu
 
@@ -1195,6 +1293,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_logsigmoid"></a>
+
 ### torch.nn.functional.logsigmoid
 
 <div style="margin-left: 2em">
@@ -1216,6 +1316,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_hardshrink"></a>
 
 ### torch.nn.functional.hardshrink
 
@@ -1239,6 +1341,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_tanhshrink"></a>
+
 ### torch.nn.functional.tanhshrink
 
 <div style="margin-left: 2em">
@@ -1258,6 +1362,8 @@
 <!-- end id359 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_softsign"></a>
 
 ### torch.nn.functional.softsign
 
@@ -1281,6 +1387,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_softplus"></a>
+
 ### torch.nn.functional.softplus
 
 <div style="margin-left: 2em">
@@ -1303,6 +1411,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_softmin"></a>
+
 ### torch.nn.functional.softmin
 
 <div style="margin-left: 2em">
@@ -1322,6 +1432,8 @@
 <!-- end id335 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_softmax"></a>
 
 ### torch.nn.functional.softmax
 
@@ -1345,6 +1457,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_softshrink"></a>
+
 ### torch.nn.functional.softshrink
 
 <div style="margin-left: 2em">
@@ -1367,6 +1481,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_gumbel_softmax"></a>
+
 ### torch.nn.functional.gumbel_softmax
 
 <div style="margin-left: 2em">
@@ -1386,6 +1502,8 @@
 <!-- end id162 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_log_softmax"></a>
 
 ### torch.nn.functional.log_softmax
 
@@ -1409,6 +1527,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_tanh"></a>
+
 ### torch.nn.functional.tanh
 
 <div style="margin-left: 2em">
@@ -1430,6 +1550,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_sigmoid"></a>
 
 ### torch.nn.functional.sigmoid
 
@@ -1453,6 +1575,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_hardsigmoid"></a>
+
 ### torch.nn.functional.hardsigmoid
 
 <div style="margin-left: 2em">
@@ -1474,6 +1598,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_silu"></a>
 
 ### torch.nn.functional.silu
 
@@ -1497,6 +1623,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_mish"></a>
+
 ### torch.nn.functional.mish
 
 <div style="margin-left: 2em">
@@ -1518,6 +1646,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_batch_norm"></a>
 
 ### torch.nn.functional.batch_norm
 
@@ -1545,6 +1675,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_group_norm"></a>
+
 ### torch.nn.functional.group_norm
 
 <div style="margin-left: 2em">
@@ -1571,6 +1703,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_instance_norm"></a>
+
 ### torch.nn.functional.instance_norm
 
 <div style="margin-left: 2em">
@@ -1590,6 +1724,8 @@
 <!-- end id350 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_layer_norm"></a>
 
 ### torch.nn.functional.layer_norm
 
@@ -1613,6 +1749,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_local_response_norm"></a>
+
 ### torch.nn.functional.local\_response\_norm
 
 <div style="margin-left: 2em">
@@ -1633,6 +1771,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_rms_norm"></a>
+
 ### torch.nn.functional.rms_norm
 
 <div style="margin-left: 2em">
@@ -1652,6 +1792,8 @@
 <!-- end id356 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_normalize"></a>
 
 ### torch.nn.functional.normalize
 
@@ -1676,6 +1818,8 @@
 </div>
 
 ## Linear functions
+
+<a class="method_anchor" id="torch_nn_functional_linear"></a>
 
 ### torch.nn.functional.linear
 
@@ -1704,6 +1848,8 @@
 <!-- end id319 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_bilinear"></a>
 
 ### torch.nn.functional.bilinear
 
@@ -1735,6 +1881,8 @@
 
 ## Dropout functions
 
+<a class="method_anchor" id="torch_nn_functional_dropout"></a>
+
 ### torch.nn.functional.dropout
 
 <div style="margin-left: 2em">
@@ -1756,6 +1904,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_alpha_dropout"></a>
 
 ### torch.nn.functional.alpha_dropout
 
@@ -1779,6 +1929,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_feature_alpha_dropout"></a>
+
 ### torch.nn.functional.feature_alpha_dropout
 
 <div style="margin-left: 2em">
@@ -1800,6 +1952,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_dropout1d"></a>
 
 ### torch.nn.functional.dropout1d
 
@@ -1824,6 +1978,8 @@
 <!-- end id323 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_dropout2d"></a>
 
 ### torch.nn.functional.dropout2d
 
@@ -1853,6 +2009,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_dropout3d"></a>
+
 ### torch.nn.functional.dropout3d
 
 <div style="margin-left: 2em">
@@ -1874,6 +2032,8 @@
 </div>
 
 ## Sparse functions
+
+<a class="method_anchor" id="torch_nn_functional_embedding"></a>
 
 ### torch.nn.functional.embedding
 
@@ -1900,6 +2060,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_embedding_bag"></a>
+
 ### torch.nn.functional.embedding_bag
 
 <div style="margin-left: 2em">
@@ -1919,6 +2081,8 @@
 <!-- end id217 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_one_hot"></a>
 
 ### torch.nn.functional.one_hot
 
@@ -1944,6 +2108,8 @@
 
 ## Distance functions
 
+<a class="method_anchor" id="torch_nn_functional_pairwise_distance"></a>
+
 ### torch.nn.functional.pairwise_distance
 
 <div style="margin-left: 2em">
@@ -1963,6 +2129,8 @@
 <!-- end id353 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_cosine_similarity"></a>
 
 ### torch.nn.functional.cosine_similarity
 
@@ -1986,6 +2154,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_pdist"></a>
+
 ### torch.nn.functional.pdist
 
 <div style="margin-left: 2em">
@@ -2007,6 +2177,8 @@
 </div>
 
 ## Loss functions
+
+<a class="method_anchor" id="torch_nn_functional_binary_cross_entropy"></a>
 
 ### torch.nn.functional.binary_cross_entropy
 
@@ -2030,6 +2202,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_binary_cross_entropy_with_logits"></a>
+
 ### torch.nn.functional.binary_cross_entropy_with_logits
 
 <div style="margin-left: 2em">
@@ -2051,6 +2225,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_poisson_nll_loss"></a>
 
 ### torch.nn.functional.poisson_nll_loss
 
@@ -2077,6 +2253,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_cosine_embedding_loss"></a>
+
 ### torch.nn.functional.cosine_embedding_loss
 
 <div style="margin-left: 2em">
@@ -2096,6 +2274,8 @@
 <!-- end id338 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_cross_entropy"></a>
 
 ### torch.nn.functional.cross_entropy
 
@@ -2118,6 +2298,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_ctc_loss"></a>
 
 ### torch.nn.functional.ctc_loss
 
@@ -2144,6 +2326,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_gaussian_nll_loss"></a>
+
 ### torch.nn.functional.gaussian_nll_loss
 
 <div style="margin-left: 2em">
@@ -2166,6 +2350,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_hinge_embedding_loss"></a>
+
 ### torch.nn.functional.hinge_embedding_loss
 
 <div style="margin-left: 2em">
@@ -2185,6 +2371,8 @@
 <!-- end id344 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_kl_div"></a>
 
 ### torch.nn.functional.kl_div
 
@@ -2212,6 +2400,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_l1_loss"></a>
+
 ### torch.nn.functional.l1_loss
 
 <div style="margin-left: 2em">
@@ -2233,6 +2423,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_mse_loss"></a>
 
 ### torch.nn.functional.mse_loss
 
@@ -2256,6 +2448,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_margin_ranking_loss"></a>
+
 ### torch.nn.functional.margin_ranking_loss
 
 <div style="margin-left: 2em">
@@ -2277,6 +2471,8 @@
 **限制与说明**： `input1`、`input2`、`target`仅支持bf16，fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_multilabel_margin_loss"></a>
 
 ### torch.nn.functional.multilabel_margin_loss
 
@@ -2303,6 +2499,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_multilabel_soft_margin_loss"></a>
+
 ### torch.nn.functional.multilabel_soft_margin_loss
 
 <div style="margin-left: 2em">
@@ -2325,6 +2523,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_multi_margin_loss"></a>
+
 ### torch.nn.functional.multi\_margin\_loss
 
 <div style="margin-left: 2em">
@@ -2344,6 +2544,8 @@
 <!-- end id371 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_nll_loss"></a>
 
 ### torch.nn.functional.nll_loss
 
@@ -2370,6 +2572,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_huber_loss"></a>
+
 ### torch.nn.functional.huber_loss
 
 <div style="margin-left: 2em">
@@ -2389,6 +2593,8 @@
 <!-- end id347 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_smooth_l1_loss"></a>
 
 ### torch.nn.functional.smooth_l1_loss
 
@@ -2412,6 +2618,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_soft_margin_loss"></a>
+
 ### torch.nn.functional.soft_margin_loss
 
 <div style="margin-left: 2em">
@@ -2434,6 +2642,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_triplet_margin_loss"></a>
+
 ### torch.nn.functional.triplet_margin_loss
 
 <div style="margin-left: 2em">
@@ -2453,6 +2663,8 @@
 <!-- end id274 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_triplet_margin_with_distance_loss"></a>
 
 ### torch.nn.functional.triplet_margin_with_distance_loss
 
@@ -2476,6 +2688,8 @@
 
 ## Vision functions
 
+<a class="method_anchor" id="torch_nn_functional_pixel_shuffle"></a>
+
 ### torch.nn.functional.pixel_shuffle
 
 <div style="margin-left: 2em">
@@ -2498,6 +2712,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_pixel_unshuffle"></a>
+
 ### torch.nn.functional.pixel_unshuffle
 
 <div style="margin-left: 2em">
@@ -2519,6 +2735,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_pad"></a>
 
 ### torch.nn.functional.pad
 
@@ -2545,6 +2763,8 @@
 - 在输入`x`为六维以上时可能会出现性能下降
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_interpolate"></a>
 
 ### torch.nn.functional.interpolate
 
@@ -2576,6 +2796,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_upsample"></a>
+
 ### torch.nn.functional.upsample
 
 <div style="margin-left: 2em">
@@ -2605,6 +2827,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_upsample_nearest"></a>
+
 ### torch.nn.functional.upsample_nearest
 
 <div style="margin-left: 2em">
@@ -2630,6 +2854,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_upsample_bilinear"></a>
+
 ### torch.nn.functional.upsample_bilinear
 
 <div style="margin-left: 2em">
@@ -2652,6 +2878,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_functional_grid_sample"></a>
+
 ### torch.nn.functional.grid_sample
 
 <div style="margin-left: 2em">
@@ -2673,6 +2901,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，fp64
 
 </div>
+
+<a class="method_anchor" id="torch_nn_functional_affine_grid"></a>
 
 ### torch.nn.functional.affine_grid
 
@@ -2700,6 +2930,8 @@
 ## Low-Precision functions
 
 <!-- npu="910b,A3" id327 -->
+<a class="method_anchor" id="torch_nn_functional_scaled_mm"></a>
+
 ### torch.nn.functional.scaled_mm
 
 <div style="margin-left: 2em">
@@ -2723,6 +2955,8 @@
 <!-- end id328 -->
 
 <!-- npu="910b,A3" id329 -->
+<a class="method_anchor" id="torch_nn_functional_scaled_grouped_mm"></a>
+
 ### torch.nn.functional.scaled_grouped_mm
 
 <div style="margin-left: 2em">

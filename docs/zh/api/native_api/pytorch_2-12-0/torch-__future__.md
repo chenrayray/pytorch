@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch___future___set_overwrite_module_params_on_conversion"></a>
+
 ### torch.\_\_future\_\_.set_overwrite_module_params_on_conversion
 
 <div style="margin-left: 2em">
@@ -32,6 +34,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch___future___get_overwrite_module_params_on_conversion"></a>
 
 ### torch.\_\_future\_\_.get_overwrite_module_params_on_conversion
 
@@ -53,6 +57,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch___future___set_swap_module_params_on_conversion"></a>
+
 ### torch.\_\_future\_\_.set_swap_module_params_on_conversion
 
 <div style="margin-left: 2em">
@@ -72,6 +78,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch___future___get_swap_module_params_on_conversion"></a>
 
 ### torch.\_\_future\_\_.get_swap_module_params_on_conversion
 

@@ -25,6 +25,8 @@
 
 ## What Does a Communication Hook Operate On?
 
+<a class="method_anchor" id="torch_distributed_GradBucket"></a>
+
 ### <code><i>class</i></code> torch.distributed.GradBucket
 
 <div style="margin-left: 2em">
@@ -42,6 +44,8 @@
 <!-- npu="950" id3 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
+
+<a class="method_anchor" id="torch_distributed_GradBucket_index"></a>
 
 > <font size="3">index()</font>
 
@@ -65,6 +69,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_GradBucket_buffer"></a>
+
 > <font size="3">buffer()</font>
 
 <div style="margin-left: 2em">
@@ -87,6 +93,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_GradBucket_gradients"></a>
+
 > <font size="3">gradients()</font>
 
 <div style="margin-left: 2em">
@@ -106,6 +114,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_GradBucket_is_last"></a>
 
 > <font size="3">is_last()</font>
 
@@ -127,6 +137,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_GradBucket_set_buffer"></a>
+
 > <font size="3">set_buffer()</font>
 
 <div style="margin-left: 2em">
@@ -146,6 +158,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_GradBucket_parameters"></a>
 
 > <font size="3">parameters()</font>
 
@@ -171,6 +185,8 @@
 
 ## Default Communication Hooks
 
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_allreduce_hook"></a>
+
 ### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.allreduce_hook
 
 <div style="margin-left: 2em">
@@ -192,6 +208,8 @@
 **限制与说明**： `input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_fp16_compress_hook"></a>
 
 ### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_hook
 
@@ -216,6 +234,8 @@
 </div>
 
 <!-- npu="910b,A3" id56 -->
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_bf16_compress_hook"></a>
+
 ### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_hook
 
 <div style="margin-left: 2em">
@@ -237,6 +257,8 @@
 <!-- end id57 -->
 
 <!-- npu="910b,A3" id52 -->
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_fp16_compress_wrapper"></a>
+
 ### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_wrapper
 
 <div style="margin-left: 2em">
@@ -260,6 +282,8 @@
 <!-- end id53 -->
 
 <!-- npu="910b,A3" id54 -->
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_bf16_compress_wrapper"></a>
+
 ### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_wrapper
 
 <div style="margin-left: 2em">
@@ -282,6 +306,8 @@
 
 ## PowerSGD Communication Hook
 
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_PowerSGDState"></a>
+
 ### <code><i>class</i></code> torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState
 
 <div style="margin-left: 2em">
@@ -299,6 +325,8 @@
 <!-- npu="950" id42 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id42 -->
+
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_PowerSGDState___getstate__"></a>
 
 > <font size="3">\_\_getstate\_\_()</font>
 
@@ -322,6 +350,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_powerSGD_hook"></a>
+
 ### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook
 
 <div style="margin-left: 2em">
@@ -341,6 +371,8 @@
 <!-- end id48 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_batched_powerSGD_hook"></a>
 
 ### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.batched_powerSGD_hook
 
@@ -363,6 +395,8 @@
 </div>
 
 ## Debugging Communication Hooks
+
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_debugging_hooks_noop_hook"></a>
 
 ### torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook
 

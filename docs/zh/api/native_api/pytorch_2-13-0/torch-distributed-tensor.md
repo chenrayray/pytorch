@@ -25,6 +25,8 @@
 
 ## PyTorch DTensor (Distributed Tensor)
 
+<a class="method_anchor" id="torch_distributed_tensor_DTensor"></a>
+
 ### <code><i>class</i></code> torch.distributed.tensor.DTensor
 
 <div style="margin-left: 2em">
@@ -44,6 +46,8 @@
 <!-- end id3 -->
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
+
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_from_local"></a>
 
 > <font size="3">from_local()</font>
 
@@ -67,6 +71,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_full_tensor"></a>
+
 > <font size="3">full_tensor()</font>
 
 <div style="margin-left: 2em">
@@ -86,6 +92,8 @@
 <!-- end id39 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_redistribute"></a>
 
 > <font size="3">redistribute()</font>
 
@@ -109,6 +117,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_to_local"></a>
+
 > <font size="3">to_local()</font>
 
 <div style="margin-left: 2em">
@@ -130,6 +140,8 @@
 </div>
 
 <!-- npu="910b,A3" id46 -->
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_placements"></a>
+
 > <font size="3">placements</font>
 
 <div style="margin-left: 2em">
@@ -151,6 +163,8 @@
 <!-- end id47 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_tensor_placement_types_Shard"></a>
 
 ### <code><i>class</i></code> torch.distributed.tensor.placement_types.Shard
 
@@ -174,6 +188,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_tensor_placement_types__StridedShard"></a>
+
 ### torch.distributed.tensor.placement_types._StridedShard
 
 <div style="margin-left: 2em">
@@ -196,6 +212,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_tensor_placement_types_Replicate"></a>
+
 ### <code><i>class</i></code> torch.distributed.tensor.placement_types.Replicate
 
 <div style="margin-left: 2em">
@@ -216,6 +234,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement"></a>
+
 ### <code><i>class</i></code> torch.distributed.tensor.placement_types.Placement
 
 <div style="margin-left: 2em">
@@ -233,6 +253,8 @@
 <!-- npu="950" id18 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
+
+<a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement_is_replicate"></a>
 
 > <font size="3">is_replicate()</font>
 
@@ -253,6 +275,8 @@
 <!-- end id21 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement_is_shard"></a>
 
 > <font size="3">is_shard()</font>
 
@@ -278,6 +302,8 @@
 
 ## Different ways to create a DTensor
 
+<a class="method_anchor" id="torch_distributed_tensor_distribute_tensor"></a>
+
 ### torch.distributed.tensor.distribute_tensor
 
 <div style="margin-left: 2em">
@@ -299,6 +325,8 @@
 **限制与说明**： `tensor`仅支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_tensor_distribute_module"></a>
 
 ### torch.distributed.tensor.distribute_module
 
@@ -326,6 +354,8 @@
 
 ### Debugging Tools
 
+<a class="method_anchor" id="torch_distributed_tensor_debug_CommDebugMode"></a>
+
 #### <code><i>class</i></code> torch.distributed.tensor.debug.CommDebugMode
 
 <div style="margin-left: 2em">
@@ -347,6 +377,8 @@
 </div>
 
 ## Experimental Features
+
+<a class="method_anchor" id="torch_distributed_tensor_experimental_context_parallel"></a>
 
 ### torch.distributed.tensor.experimental.context_parallel
 

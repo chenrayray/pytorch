@@ -9,6 +9,8 @@
 
 ## torch.nn.modules.utils
 
+<a class="method_anchor" id="torch_nn_modules_utils_consume_prefix_in_state_dict_if_present"></a>
+
 ### torch.nn.modules.utils.consume\_prefix\_in\_state\_dict\_if\_present
 
 <div style="margin-left: 2em">

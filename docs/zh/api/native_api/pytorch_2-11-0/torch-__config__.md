@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch___config___show"></a>
+
 ### torch.\_\_config\_\_.show
 
 <div style="margin-left: 2em">
@@ -32,6 +34,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch___config___parallel_info"></a>
 
 ### torch.\_\_config\_\_.parallel_info
 

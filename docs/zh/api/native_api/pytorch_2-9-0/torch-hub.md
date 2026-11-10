@@ -22,6 +22,8 @@
 
 ## Loading models from Hub
 
+<a class="method_anchor" id="torch_hub_list"></a>
+
 ### torch.hub.list
 
 <div style="margin-left: 2em">
@@ -43,6 +45,8 @@
 </div>
 
 <!-- npu="910b,A3" id22 -->
+<a class="method_anchor" id="torch_hub_help"></a>
+
 ### torch.hub.help
 
 <div style="margin-left: 2em">
@@ -62,6 +66,8 @@
 <!-- npu="910b,A3" id23 -->
 </div>
 <!-- end id23 -->
+
+<a class="method_anchor" id="torch_hub_load"></a>
 
 ### torch.hub.load
 
@@ -83,6 +89,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_hub_download_url_to_file"></a>
+
 ### torch.hub.download_url_to_file
 
 <div style="margin-left: 2em">
@@ -102,6 +110,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_hub_load_state_dict_from_url"></a>
 
 ### torch.hub.load_state_dict_from_url
 
@@ -123,6 +133,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_hub_get_dir"></a>
+
 ### torch.hub.get_dir
 
 <div style="margin-left: 2em">
@@ -142,6 +154,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_hub_set_dir"></a>
 
 ### torch.hub.set_dir
 

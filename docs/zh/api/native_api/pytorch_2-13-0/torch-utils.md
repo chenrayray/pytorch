@@ -22,6 +22,8 @@
 
 ## torch.utils.backend_registration
 
+<a class="method_anchor" id="torch_utils_swap_tensors"></a>
+
 ### torch.utils.swap_tensors
 
 <div style="margin-left: 2em">
@@ -42,6 +44,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_backend_registration_rename_privateuse1_backend"></a>
+
 ### torch.utils.rename_privateuse1_backend
 
 <div style="margin-left: 2em">
@@ -61,6 +65,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_set_module"></a>
 
 ### torch.utils.set\_module
 

@@ -22,6 +22,8 @@
 
 ## Functions
 
+<a class="method_anchor" id="torch_overrides_get_ignored_functions"></a>
+
 ### torch.overrides.get_ignored_functions
 
 <div style="margin-left: 2em">
@@ -41,6 +43,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_overrides_get_overridable_functions"></a>
 
 ### torch.overrides.get_overridable_functions
 
@@ -62,6 +66,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_overrides_resolve_name"></a>
+
 ### torch.overrides.resolve_name
 
 <div style="margin-left: 2em">
@@ -81,6 +87,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_overrides_get_testing_overrides"></a>
 
 ### torch.overrides.get_testing_overrides
 
@@ -102,6 +110,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_overrides_handle_torch_function"></a>
+
 ### torch.overrides.handle_torch_function
 
 <div style="margin-left: 2em">
@@ -121,6 +131,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_overrides_has_torch_function"></a>
 
 ### torch.overrides.has_torch_function
 
@@ -142,6 +154,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_overrides_is_tensor_like"></a>
+
 ### torch.overrides.is_tensor_like
 
 <div style="margin-left: 2em">
@@ -162,6 +176,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_overrides_is_tensor_method_or_property"></a>
+
 ### torch.overrides.is_tensor_method_or_property
 
 <div style="margin-left: 2em">
@@ -181,6 +197,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_overrides_wrap_torch_function"></a>
 
 ### torch.overrides.wrap_torch_function
 
