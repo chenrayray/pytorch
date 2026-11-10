@@ -14,6 +14,8 @@
 </div>
 
 <!-- npu="910b,A3" id31 -->
+<a class="method_anchor" id="torch_accelerator_device_count"></a>
+
 ### torch.accelerator.device_count
 
 <div style="margin-left: 2em">
@@ -34,6 +36,8 @@
 </div>
 <!-- end id32 -->
 
+<a class="method_anchor" id="torch_accelerator_is_available"></a>
+
 ### torch.accelerator.is_available
 
 <div style="margin-left: 2em">
@@ -53,6 +57,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_accelerator_current_accelerator"></a>
 
 ### torch.accelerator.current_accelerator
 
@@ -75,6 +81,8 @@
 </div>
 
 <!-- npu="910b,A3" id33 -->
+<a class="method_anchor" id="torch_accelerator_set_device_index"></a>
+
 ### torch.accelerator.set_device_index
 
 <div style="margin-left: 2em">
@@ -96,6 +104,8 @@
 <!-- end id34 -->
 
 <!-- npu="910b,A3" id35 -->
+<a class="method_anchor" id="torch_accelerator_set_device_idx"></a>
+
 ### torch.accelerator.set_device_idx
 
 <div style="margin-left: 2em">
@@ -115,6 +125,8 @@
 <!-- npu="910b,A3" id36 -->
 </div>
 <!-- end id36 -->
+
+<a class="method_anchor" id="torch_accelerator_current_device_index"></a>
 
 ### torch.accelerator.current_device_index
 
@@ -137,6 +149,8 @@
 </div>
 
 <!-- npu="910b,A3" id37 -->
+<a class="method_anchor" id="torch_accelerator_current_device_idx"></a>
+
 ### torch.accelerator.current_device_idx
 
 <div style="margin-left: 2em">
@@ -156,6 +170,8 @@
 <!-- npu="910b,A3" id38 -->
 </div>
 <!-- end id38 -->
+
+<a class="method_anchor" id="torch_accelerator_set_stream"></a>
 
 ### torch.accelerator.set_stream
 
@@ -177,6 +193,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_accelerator_current_stream"></a>
+
 ### torch.accelerator.current_stream
 
 <div style="margin-left: 2em">
@@ -196,6 +214,8 @@
 <!-- end id27 -->
 
 </div>
+
+<a class="method_anchor" id="torch_accelerator_synchronize"></a>
 
 ### torch.accelerator.synchronize
 

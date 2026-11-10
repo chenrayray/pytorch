@@ -14,6 +14,8 @@
 </div>
 
 <!-- npu="910b,A3" id37 -->
+<a class="method_anchor" id="torch_accelerator_device_count"></a>
+
 ### torch.accelerator.device_count
 
 <div style="margin-left: 2em">
@@ -34,6 +36,8 @@
 </div>
 <!-- end id38 -->
 
+<a class="method_anchor" id="torch_accelerator_is_available"></a>
+
 ### torch.accelerator.is_available
 
 <div style="margin-left: 2em">
@@ -53,6 +57,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_accelerator_current_accelerator"></a>
 
 ### torch.accelerator.current_accelerator
 
@@ -75,6 +81,8 @@
 </div>
 
 <!-- npu="910b,A3" id39 -->
+<a class="method_anchor" id="torch_accelerator_set_device_index"></a>
+
 ### torch.accelerator.set_device_index
 
 <div style="margin-left: 2em">
@@ -96,6 +104,8 @@
 <!-- end id40 -->
 
 <!-- npu="910b,A3" id41 -->
+<a class="method_anchor" id="torch_accelerator_set_device_idx"></a>
+
 ### torch.accelerator.set_device_idx
 
 <div style="margin-left: 2em">
@@ -115,6 +125,8 @@
 <!-- npu="910b,A3" id42 -->
 </div>
 <!-- end id42 -->
+
+<a class="method_anchor" id="torch_accelerator_current_device_index"></a>
 
 ### torch.accelerator.current_device_index
 
@@ -137,6 +149,8 @@
 </div>
 
 <!-- npu="910b,A3" id43 -->
+<a class="method_anchor" id="torch_accelerator_current_device_idx"></a>
+
 ### torch.accelerator.current_device_idx
 
 <div style="margin-left: 2em">
@@ -156,6 +170,8 @@
 <!-- npu="910b,A3" id44 -->
 </div>
 <!-- end id44 -->
+
+<a class="method_anchor" id="torch_accelerator_set_stream"></a>
 
 ### torch.accelerator.set_stream
 
@@ -177,6 +193,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_accelerator_current_stream"></a>
+
 ### torch.accelerator.current_stream
 
 <div style="margin-left: 2em">
@@ -197,6 +215,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_accelerator_synchronize"></a>
+
 ### torch.accelerator.synchronize
 
 <div style="margin-left: 2em">
@@ -216,6 +236,8 @@
 <!-- end id33 -->
 
 </div>
+
+<a class="method_anchor" id="torch_accelerator_device_index"></a>
 
 ### torch.accelerator.device_index
 

@@ -31,6 +31,8 @@
 
 ## Elastic Agent
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_ElasticAgent"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.ElasticAgent
 
 <div style="margin-left: 2em">
@@ -48,6 +50,8 @@
 <!-- npu="950" id3 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_ElasticAgent_get_worker_group"></a>
 
 > <font size="3">get_worker_group()</font>
 
@@ -68,6 +72,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_ElasticAgent_run"></a>
 
 > <font size="3">run()</font>
 
@@ -91,6 +97,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_WorkerSpec"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.WorkerSpec
 
 <div style="margin-left: 2em">
@@ -108,6 +116,8 @@
 <!-- npu="950" id12 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id12 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_WorkerSpec_get_entrypoint_name"></a>
 
 > <font size="3">get_entrypoint_name()</font>
 
@@ -131,6 +141,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_WorkerState"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.WorkerState
 
 <div style="margin-left: 2em">
@@ -148,6 +160,8 @@
 <!-- npu="950" id18 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_WorkerState_is_running"></a>
 
 > <font size="3">is_running()</font>
 
@@ -171,6 +185,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_Worker"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.Worker
 
 <div style="margin-left: 2em">
@@ -190,6 +206,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_WorkerGroup"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.WorkerGroup
 
@@ -211,6 +229,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_local_elastic_agent_LocalElasticAgent"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.local_elastic_agent.LocalElasticAgent
 
 <div style="margin-left: 2em">
@@ -231,6 +251,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.SimpleElasticAgent
 
 <div style="margin-left: 2em">
@@ -248,6 +270,8 @@
 <!-- npu="950" id33 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id33 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__assign_worker_ranks"></a>
 
 > <font size="3">_assign_worker_ranks()</font>
 
@@ -269,6 +293,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__exit_barrier"></a>
+
 > <font size="3">_exit_barrier()</font>
 
 <div style="margin-left: 2em">
@@ -288,6 +314,8 @@
 <!-- end id39 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__initialize_workers"></a>
 
 > <font size="3">_initialize_workers()</font>
 
@@ -309,6 +337,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__monitor_workers"></a>
+
 > <font size="3">_monitor_workers()</font>
 
 <div style="margin-left: 2em">
@@ -328,6 +358,8 @@
 <!-- end id45 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__rendezvous"></a>
 
 > <font size="3">_rendezvous()</font>
 
@@ -349,6 +381,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__restart_workers"></a>
+
 > <font size="3">_restart_workers()</font>
 
 <div style="margin-left: 2em">
@@ -368,6 +402,8 @@
 <!-- end id51 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__shutdown"></a>
 
 > <font size="3">_shutdown()</font>
 
@@ -389,6 +425,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__start_workers"></a>
+
 > <font size="3">_start_workers()</font>
 
 <div style="margin-left: 2em">
@@ -408,6 +446,8 @@
 <!-- end id57 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_SimpleElasticAgent__stop_workers"></a>
 
 > <font size="3">_stop_workers()</font>
 
@@ -431,6 +471,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_api_RunResult"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.api.RunResult
 
 <div style="margin-left: 2em">
@@ -452,6 +494,8 @@
 </div>
 
 <!-- npu="910b,A3" id363 -->
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_health_check_server_create_healthcheck_server"></a>
+
 ### torch.distributed.elastic.agent.server.health_check_server.create_healthcheck_server
 
 <div style="margin-left: 2em">
@@ -474,6 +518,8 @@
 
 <!-- npu="910b,A3" id433 -->
 <!-- npu="910b,A3" id365 -->
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_health_check_server_HealthCheckServer"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.agent.server.health_check_server.HealthCheckServer
 <!-- end id365 -->
 
@@ -493,6 +539,8 @@
 <!-- end id68 -->
 
 <!-- npu="910b,A3" id367 -->
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_health_check_server_HealthCheckServer_start"></a>
+
 > <font size="3">start()</font>
 
 <div style="margin-left: 2em">
@@ -514,6 +562,8 @@
 <!-- end id368 -->
 
 <!-- npu="910b,A3" id369 -->
+<a class="method_anchor" id="torch_distributed_elastic_agent_server_health_check_server_HealthCheckServer_stop"></a>
+
 > <font size="3">stop()</font>
 
 <div style="margin-left: 2em">
@@ -539,6 +589,8 @@
 
 ## Multiprocessing
 
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_start_processes"></a>
+
 ### torch.distributed.elastic.multiprocessing.start_processes
 
 <div style="margin-left: 2em">
@@ -558,6 +610,8 @@
 <!-- end id78 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_PContext"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.api.PContext
 
@@ -579,6 +633,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_MultiprocessContext"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.api.MultiprocessContext
 
 <div style="margin-left: 2em">
@@ -599,6 +655,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_SubprocessContext"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.api.SubprocessContext
 
 <div style="margin-left: 2em">
@@ -618,6 +676,8 @@
 <!-- end id87 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_RunProcsResult"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.api.RunProcsResult
 
@@ -641,6 +701,8 @@
 
 <!-- npu="910b,A3" id434 -->
 <!-- npu="910b,A3" id371 -->
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_DefaultLogsSpecs"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.api.DefaultLogsSpecs
 <!-- end id371 -->
 
@@ -660,6 +722,8 @@
 <!-- end id92 -->
 
 <!-- npu="910b,A3" id373 -->
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_DefaultLogsSpecs_reify"></a>
+
 > <font size="3">reify()</font>
 
 <div style="margin-left: 2em">
@@ -684,6 +748,8 @@
 <!-- end id434 -->
 
 <!-- npu="910b,A3" id375 -->
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_LogsDest"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.api.LogsDest
 
 <div style="margin-left: 2em">
@@ -706,6 +772,8 @@
 
 <!-- npu="910b,A3" id435 -->
 <!-- npu="910b,A3" id377 -->
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_LogsSpecs"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.api.LogsSpecs
 <!-- end id377 -->
 
@@ -725,6 +793,8 @@
 <!-- end id101 -->
 
 <!-- npu="910b,A3" id379 -->
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_api_LogsSpecs_reify"></a>
+
 > <font size="3">reify()</font>
 
 <div style="margin-left: 2em">
@@ -750,6 +820,8 @@
 
 ## Error Propagation
 
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_errors_record"></a>
+
 ### torch.distributed.elastic.multiprocessing.errors.record
 
 <div style="margin-left: 2em">
@@ -769,6 +841,8 @@
 <!-- end id108 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_errors_ChildFailedError"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.errors.ChildFailedError
 
@@ -790,6 +864,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_errors_ErrorHandler"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.errors.ErrorHandler
 
 <div style="margin-left: 2em">
@@ -809,6 +885,8 @@
 <!-- end id114 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_multiprocessing_errors_ProcessFailure"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.multiprocessing.errors.ProcessFailure
 
@@ -832,6 +910,8 @@
 
 ## Rendezvous
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousParameters"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.RendezvousParameters
 
 <div style="margin-left: 2em">
@@ -849,6 +929,8 @@
 <!-- npu="950" id120 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id120 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousParameters_get"></a>
 
 > <font size="3">get()</font>
 
@@ -870,6 +952,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousParameters_get_as_bool"></a>
+
 > <font size="3">get_as_bool()</font>
 
 <div style="margin-left: 2em">
@@ -889,6 +973,8 @@
 <!-- end id126 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousParameters_get_as_int"></a>
 
 > <font size="3">get_as_int()</font>
 
@@ -912,6 +998,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandlerRegistry"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.RendezvousHandlerRegistry
 
 <div style="margin-left: 2em">
@@ -931,6 +1019,8 @@
 <!-- end id132 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_registry_get_rendezvous_handler"></a>
 
 ### torch.distributed.elastic.rendezvous.registry.get_rendezvous_handler
 
@@ -953,6 +1043,8 @@
 </div>
 
 <!-- npu="910b,A3" id381 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousError"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.api.RendezvousError
 
 <div style="margin-left: 2em">
@@ -974,6 +1066,8 @@
 <!-- end id382 -->
 
 <!-- npu="910b,A3" id383 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousGracefulExitError"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.api.RendezvousGracefulExitError
 
 <div style="margin-left: 2em">
@@ -994,6 +1088,8 @@
 </div>
 <!-- end id384 -->
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_create_handler"></a>
+
 ### torch.distributed.elastic.rendezvous.dynamic_rendezvous.create_handler
 
 <div style="margin-left: 2em">
@@ -1013,6 +1109,8 @@
 <!-- end id144 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_c10d_rendezvous_backend_create_backend"></a>
 
 ### torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.create_backend
 
@@ -1035,6 +1133,8 @@
 </div>
 
 <!-- npu="910b,A3" id385 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_rendezvous_backend_create_backend"></a>
+
 ### torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.create_backend
 
 <div style="margin-left: 2em">
@@ -1056,6 +1156,8 @@
 <!-- end id386 -->
 
 <!-- npu="910b,A3" id387 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_rendezvous_EtcdRendezvousHandler"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_rendezvous.EtcdRendezvousHandler
 
 <div style="margin-left: 2em">
@@ -1078,6 +1180,8 @@
 
 <!-- npu="910b,A3" id436 -->
 <!-- npu="910b,A3" id389 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_store_EtcdStore"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_store.EtcdStore
 <!-- end id389 -->
 
@@ -1097,6 +1201,8 @@
 <!-- end id155 -->
 
 <!-- npu="910b,A3" id391 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_store_EtcdStore_add"></a>
+
 > <font size="3">add()</font>
 
 <div style="margin-left: 2em">
@@ -1118,6 +1224,8 @@
 <!-- end id392 -->
 
 <!-- npu="910b,A3" id393 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_store_EtcdStore_check"></a>
+
 > <font size="3">check()</font>
 
 <div style="margin-left: 2em">
@@ -1139,6 +1247,8 @@
 <!-- end id394 -->
 
 <!-- npu="910b,A3" id395 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_store_EtcdStore_get"></a>
+
 > <font size="3">get()</font>
 
 <div style="margin-left: 2em">
@@ -1160,6 +1270,8 @@
 <!-- end id396 -->
 
 <!-- npu="910b,A3" id397 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_store_EtcdStore_set"></a>
+
 > <font size="3">set()</font>
 
 <div style="margin-left: 2em">
@@ -1181,6 +1293,8 @@
 <!-- end id398 -->
 
 <!-- npu="910b,A3" id399 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_store_EtcdStore_wait"></a>
+
 > <font size="3">wait()</font>
 
 <div style="margin-left: 2em">
@@ -1204,6 +1318,8 @@
 </div>
 <!-- end id436 -->
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.RendezvousHandler
 
 <div style="margin-left: 2em">
@@ -1221,6 +1337,8 @@
 <!-- npu="950" id177 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id177 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_get_backend"></a>
 
 > <font size="3">get_backend()</font>
 
@@ -1242,6 +1360,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_get_run_id"></a>
+
 > <font size="3">get_run_id()</font>
 
 <div style="margin-left: 2em">
@@ -1261,6 +1381,8 @@
 <!-- end id183 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_is_closed"></a>
 
 > <font size="3">is_closed()</font>
 
@@ -1282,6 +1404,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_next_rendezvous"></a>
+
 > <font size="3">next_rendezvous()</font>
 
 <div style="margin-left: 2em">
@@ -1301,6 +1425,8 @@
 <!-- end id189 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_num_nodes_waiting"></a>
 
 > <font size="3">num_nodes_waiting()</font>
 
@@ -1322,6 +1448,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_set_closed"></a>
+
 > <font size="3">set_closed()</font>
 
 <div style="margin-left: 2em">
@@ -1341,6 +1469,8 @@
 <!-- end id195 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_shutdown"></a>
 
 > <font size="3">shutdown()</font>
 
@@ -1363,6 +1493,8 @@
 </div>
 
 <!-- npu="910b,A3" id401 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousHandler_use_agent_store"></a>
+
 > <font size="3">use_agent_store()</font>
 
 <div style="margin-left: 2em">
@@ -1386,6 +1518,8 @@
 </div>
 
 <!-- npu="910b,A3" id403 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_RendezvousInfo"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.RendezvousInfo
 
 <div style="margin-left: 2em">
@@ -1407,6 +1541,8 @@
 <!-- end id404 -->
 
 <!-- npu="910b,A3" id405 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousClosedError"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.api.RendezvousClosedError
 
 <div style="margin-left: 2em">
@@ -1428,6 +1564,8 @@
 <!-- end id406 -->
 
 <!-- npu="910b,A3" id407 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousTimeoutError"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.api.RendezvousTimeoutError
 
 <div style="margin-left: 2em">
@@ -1449,6 +1587,8 @@
 <!-- end id408 -->
 
 <!-- npu="910b,A3" id409 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousConnectionError"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.api.RendezvousConnectionError
 
 <div style="margin-left: 2em">
@@ -1470,6 +1610,8 @@
 <!-- end id410 -->
 
 <!-- npu="910b,A3" id411 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousStateError"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.api.RendezvousStateError
 
 <div style="margin-left: 2em">
@@ -1492,6 +1634,8 @@
 
 <!-- npu="910b,A3" id437 -->
 <!-- npu="910b,A3" id413 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousStoreInfo"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.api.RendezvousStoreInfo
 <!-- end id413 -->
 
@@ -1511,6 +1655,8 @@
 <!-- end id218 -->
 
 <!-- npu="910b,A3" id415 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_api_RendezvousStoreInfo_build"></a>
+
 > <font size="3">build()</font>
 
 <div style="margin-left: 2em">
@@ -1534,6 +1680,8 @@
 </div>
 <!-- end id437 -->
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_DynamicRendezvousHandler"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic_rendezvous.DynamicRendezvousHandler
 
 <div style="margin-left: 2em">
@@ -1551,6 +1699,8 @@
 <!-- npu="950" id225 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id225 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_DynamicRendezvousHandler_from_backend"></a>
 
 > <font size="3">from_backend()</font>
 
@@ -1574,6 +1724,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousBackend"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousBackend
 
 <div style="margin-left: 2em">
@@ -1591,6 +1743,8 @@
 <!-- npu="950" id231 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id231 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousBackend_get_state"></a>
 
 > <font size="3">get_state()</font>
 
@@ -1612,6 +1766,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousBackend_name"></a>
+
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">
@@ -1631,6 +1787,8 @@
 <!-- end id237 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousBackend_set_state"></a>
 
 > <font size="3">set_state()</font>
 
@@ -1654,6 +1812,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousTimeout"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.dynamic_rendezvous.RendezvousTimeout
 
 <div style="margin-left: 2em">
@@ -1671,6 +1831,8 @@
 <!-- npu="950" id243 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id243 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousTimeout_close"></a>
 
 > <font size="3">close()</font>
 
@@ -1692,6 +1854,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousTimeout_heartbeat"></a>
+
 > <font size="3">heartbeat()</font>
 
 <div style="margin-left: 2em">
@@ -1712,6 +1876,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousTimeout_join"></a>
+
 > <font size="3">join()</font>
 
 <div style="margin-left: 2em">
@@ -1731,6 +1897,8 @@
 <!-- end id252 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_dynamic_rendezvous_RendezvousTimeout_last_call"></a>
 
 > <font size="3">last_call()</font>
 
@@ -1754,6 +1922,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_c10d_rendezvous_backend_C10dRendezvousBackend"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.c10d_rendezvous_backend.C10dRendezvousBackend
 
 <div style="margin-left: 2em">
@@ -1771,6 +1941,8 @@
 <!-- npu="950" id258 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id258 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_c10d_rendezvous_backend_C10dRendezvousBackend_get_state"></a>
 
 > <font size="3">get_state()</font>
 
@@ -1792,6 +1964,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_c10d_rendezvous_backend_C10dRendezvousBackend_name"></a>
+
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">
@@ -1811,6 +1985,8 @@
 <!-- end id264 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_c10d_rendezvous_backend_C10dRendezvousBackend_set_state"></a>
 
 > <font size="3">set_state()</font>
 
@@ -1836,6 +2012,8 @@
 
 <!-- npu="910b,A3" id438 -->
 <!-- npu="910b,A3" id417 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_rendezvous_backend_EtcdRendezvousBackend"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.rendezvous.etcd_rendezvous_backend.EtcdRendezvousBackend
 <!-- end id417 -->
 
@@ -1855,6 +2033,8 @@
 <!-- end id269 -->
 
 <!-- npu="910b,A3" id419 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_rendezvous_backend_EtcdRendezvousBackend_get_state"></a>
+
 > <font size="3">get_state()</font>
 
 <div style="margin-left: 2em">
@@ -1876,6 +2056,8 @@
 <!-- end id420 -->
 
 <!-- npu="910b,A3" id421 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_rendezvous_backend_EtcdRendezvousBackend_name"></a>
+
 > <font size="3">name()</font>
 
 <div style="margin-left: 2em">
@@ -1897,6 +2079,8 @@
 <!-- end id422 -->
 
 <!-- npu="910b,A3" id423 -->
+<a class="method_anchor" id="torch_distributed_elastic_rendezvous_etcd_rendezvous_backend_EtcdRendezvousBackend_set_state"></a>
+
 > <font size="3">set_state()</font>
 
 <div style="margin-left: 2em">
@@ -1922,6 +2106,8 @@
 
 ## Expiration Timers
 
+<a class="method_anchor" id="torch_distributed_elastic_timer_configure"></a>
+
 ### torch.distributed.elastic.timer.configure
 
 <div style="margin-left: 2em">
@@ -1941,6 +2127,8 @@
 <!-- end id282 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_debug_info_logging_log_debug_info_for_expired_timers"></a>
 
 ### torch.distributed.elastic.timer.debug_info_logging.log_debug_info_for_expired_timers
 
@@ -1962,6 +2150,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_timer_expires"></a>
+
 ### torch.distributed.elastic.timer.expires
 
 <div style="margin-left: 2em">
@@ -1981,6 +2171,8 @@
 <!-- end id288 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_LocalTimerServer"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.timer.LocalTimerServer
 
@@ -2002,6 +2194,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_timer_LocalTimerClient"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.timer.LocalTimerClient
 
 <div style="margin-left: 2em">
@@ -2021,6 +2215,8 @@
 <!-- end id294 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_FileTimerServer"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.timer.FileTimerServer
 
@@ -2042,6 +2238,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_timer_FileTimerClient"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.timer.FileTimerClient
 
 <div style="margin-left: 2em">
@@ -2061,6 +2259,8 @@
 <!-- end id300 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerRequest"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.timer.TimerRequest
 
@@ -2082,6 +2282,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerServer"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.timer.TimerServer
 
 <div style="margin-left: 2em">
@@ -2099,6 +2301,8 @@
 <!-- npu="950" id306 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id306 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerServer_clear_timers"></a>
 
 > <font size="3">clear_timers()</font>
 
@@ -2120,6 +2324,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerServer_get_expired_timers"></a>
+
 > <font size="3">get_expired_timers()</font>
 
 <div style="margin-left: 2em">
@@ -2139,6 +2345,8 @@
 <!-- end id312 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerServer_register_timers"></a>
 
 > <font size="3">register_timers()</font>
 
@@ -2162,6 +2370,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerClient"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.timer.TimerClient
 
 <div style="margin-left: 2em">
@@ -2179,6 +2389,8 @@
 <!-- npu="950" id318 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id318 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerClient_acquire"></a>
 
 > <font size="3">acquire()</font>
 
@@ -2199,6 +2411,8 @@
 <!-- end id321 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_timer_TimerClient_release"></a>
 
 > <font size="3">release()</font>
 
@@ -2225,6 +2439,8 @@
 ## Metrics
 
 <!-- npu="910b,A3" id425 -->
+<a class="method_anchor" id="torch_distributed_elastic_metrics_api_MetricHandler"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.metrics.api.MetricHandler
 
 <div style="margin-left: 2em">
@@ -2244,6 +2460,8 @@
 <!-- npu="910b,A3" id426 -->
 </div>
 <!-- end id426 -->
+
+<a class="method_anchor" id="torch_distributed_elastic_metrics_api_ConsoleMetricHandler"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.metrics.api.ConsoleMetricHandler
 
@@ -2265,6 +2483,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_metrics_api_NullMetricHandler"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.metrics.api.NullMetricHandler
 
 <div style="margin-left: 2em">
@@ -2284,6 +2504,8 @@
 <!-- end id333 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_metrics_configure"></a>
 
 ### torch.distributed.elastic.metrics.configure
 
@@ -2305,6 +2527,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_metrics_prof"></a>
+
 ### torch.distributed.elastic.metrics.prof
 
 <div style="margin-left: 2em">
@@ -2324,6 +2548,8 @@
 <!-- end id339 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_metrics_put_metric"></a>
 
 ### torch.distributed.elastic.metrics.put_metric
 
@@ -2347,6 +2573,8 @@
 
 ## Events
 
+<a class="method_anchor" id="torch_distributed_elastic_events_record"></a>
+
 ### torch.distributed.elastic.events.record
 
 <div style="margin-left: 2em">
@@ -2366,6 +2594,8 @@
 <!-- end id345 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_events_get_logging_handler"></a>
 
 ### torch.distributed.elastic.events.get_logging_handler
 
@@ -2387,6 +2617,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_events_api_Event"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.events.api.Event
 
 <div style="margin-left: 2em">
@@ -2407,6 +2639,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_elastic_events_api_EventSource"></a>
+
 ### <code><i>class</i></code> torch.distributed.elastic.events.api.EventSource
 
 <div style="margin-left: 2em">
@@ -2426,6 +2660,8 @@
 <!-- end id354 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_elastic_events_api_EventMetadataValue"></a>
 
 ### <code><i>class</i></code> torch.distributed.elastic.events.api.EventMetadataValue
 
@@ -2448,6 +2684,8 @@
 </div>
 
 <!-- npu="910b,A3" id427 -->
+<a class="method_anchor" id="torch_distributed_elastic_events_construct_and_record_rdzv_event"></a>
+
 ### torch.distributed.elastic.events.construct_and_record_rdzv_event
 
 <div style="margin-left: 2em">
@@ -2472,6 +2710,8 @@
 ## Control Plane
 
 <!-- npu="910b,A3" id429 -->
+<a class="method_anchor" id="torch_distributed_elastic_control_plane_worker_main"></a>
+
 ### torch.distributed.elastic.control_plane.worker_main
 
 <div style="margin-left: 2em">

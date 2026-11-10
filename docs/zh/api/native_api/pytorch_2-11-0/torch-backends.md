@@ -33,6 +33,8 @@
 ## torch.backends.cpu
 
 <!-- npu="910b,A3" id98 -->
+<a class="method_anchor" id="torch_backends_cpu_get_cpu_capability"></a>
+
 ### torch.backends.cpu.get_cpu_capability
 
 <div style="margin-left: 2em">
@@ -56,6 +58,8 @@
 <!-- end id109 -->
 ## torch.backends.cuda
 
+<a class="method_anchor" id="torch_backends_cuda_is_built"></a>
+
 ### torch.backends.cuda.is_built
 
 <div style="margin-left: 2em">
@@ -75,6 +79,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cuda_matmul_allow_tf32"></a>
 
 ### torch.backends.cuda.matmul.allow_tf32
 
@@ -97,6 +103,8 @@
 **限制与说明**：`input`仅支持fp32；此API虽然可以在NPU上调用，但实际功能不生效，如需实现类似功能，可使用[torch_npu.npu.matmul.allow_hf32](https://gitcode.com/Ascend/op-plugin/blob/master/docs/zh/custom_APIs/torch_npu-npu/torch_npu-npu-matmul-allow_hf32.md)。
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache"></a>
 
 ### torch.backends.cuda.cufft_plan_cache
 
@@ -121,6 +129,8 @@
 </div>
 
 <!-- npu="910b,A3" id100 -->
+<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_size"></a>
+
 ### torch.backends.cuda.cufft_plan_cache.size
 
 <div style="margin-left: 2em">
@@ -144,6 +154,8 @@
 <!-- end id101 -->
 
 <!-- npu="910b,A3" id102 -->
+<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_max_size"></a>
+
 ### torch.backends.cuda.cufft_plan_cache.max_size
 
 <div style="margin-left: 2em">
@@ -169,6 +181,8 @@
 <!-- end id103 -->
 
 <!-- npu="910b,A3" id104 -->
+<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_clear"></a>
+
 ### torch.backends.cuda.cufft_plan_cache.clear
 
 <div style="margin-left: 2em">
@@ -191,6 +205,8 @@
 </div>
 <!-- end id105 -->
 
+<a class="method_anchor" id="torch_backends_cuda_preferred_linalg_library"></a>
+
 ### torch.backends.cuda.preferred_linalg_library
 
 <div style="margin-left: 2em">
@@ -210,6 +226,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cuda_flash_sdp_enabled"></a>
 
 ### torch.backends.cuda.flash_sdp_enabled
 
@@ -231,6 +249,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_backends_cuda_enable_mem_efficient_sdp"></a>
+
 ### torch.backends.cuda.enable_mem_efficient_sdp
 
 <div style="margin-left: 2em">
@@ -250,6 +270,8 @@
 <!-- end id30 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cuda_mem_efficient_sdp_enabled"></a>
 
 ### torch.backends.cuda.mem_efficient_sdp_enabled
 
@@ -271,6 +293,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_backends_cuda_enable_flash_sdp"></a>
+
 ### torch.backends.cuda.enable_flash_sdp
 
 <div style="margin-left: 2em">
@@ -290,6 +314,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cuda_math_sdp_enabled"></a>
 
 ### torch.backends.cuda.math_sdp_enabled
 
@@ -311,6 +337,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_backends_cuda_enable_math_sdp"></a>
+
 ### torch.backends.cuda.enable_math_sdp
 
 <div style="margin-left: 2em">
@@ -330,6 +358,8 @@
 <!-- end id42 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cuda_sdp_kernel"></a>
 
 ### torch.backends.cuda.sdp_kernel
 
@@ -353,6 +383,8 @@
 
 ## torch.backends.cudnn
 
+<a class="method_anchor" id="torch_backends_cudnn_is_available"></a>
+
 ### torch.backends.cudnn.is_available
 
 <div style="margin-left: 2em">
@@ -374,6 +406,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cudnn_enabled"></a>
 
 ### torch.backends.cudnn.enabled
 
@@ -397,6 +431,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_backends_cudnn_allow_tf32"></a>
+
 ### torch.backends.cudnn.allow_tf32
 
 <div style="margin-left: 2em">
@@ -419,6 +455,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_backends_cudnn_deterministic"></a>
+
 ### torch.backends.cudnn.deterministic
 
 <div style="margin-left: 2em">
@@ -438,6 +476,8 @@
 <!-- end id57 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_cudnn_benchmark"></a>
 
 ### torch.backends.cudnn.benchmark
 
@@ -463,6 +503,8 @@
 
 ## torch.backends.mps
 
+<a class="method_anchor" id="torch_backends_mps_is_available"></a>
+
 ### torch.backends.mps.is_available
 
 <div style="margin-left: 2em">
@@ -482,6 +524,8 @@
 <!-- end id66 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_mps_is_built"></a>
 
 ### torch.backends.mps.is_built
 
@@ -506,6 +550,8 @@
 ## torch.backends.mkl
 
 <!-- npu="910b,A3" id106 -->
+<a class="method_anchor" id="torch_backends_mkl_is_available"></a>
+
 ### torch.backends.mkl.is_available
 
 <div style="margin-left: 2em">
@@ -525,6 +571,8 @@
 <!-- npu="910b,A3" id107 -->
 </div>
 <!-- end id107 -->
+
+<a class="method_anchor" id="torch_backends_mkl_verbose"></a>
 
 ### torch.backends.mkl.verbose
 
@@ -548,6 +596,8 @@
 
 ## torch.backends.mkldnn
 
+<a class="method_anchor" id="torch_backends_mkldnn_is_available"></a>
+
 ### torch.backends.mkldnn.is_available
 
 <div style="margin-left: 2em">
@@ -567,6 +617,8 @@
 <!-- end id79 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_mkldnn_verbose"></a>
 
 ### torch.backends.mkldnn.verbose
 
@@ -589,6 +641,8 @@
 </div>
 
 ## torch.backends.openmp
+
+<a class="method_anchor" id="torch_backends_openmp_is_available"></a>
 
 ### torch.backends.openmp.is_available
 
@@ -614,6 +668,8 @@
 
 ## torch.backends.opt_einsum
 
+<a class="method_anchor" id="torch_backends_opt_einsum_is_available"></a>
+
 ### torch.backends.opt_einsum.is_available
 
 <div style="margin-left: 2em">
@@ -635,6 +691,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_backends_opt_einsum_get_opt_einsum"></a>
 
 ### torch.backends.opt_einsum.get_opt_einsum
 
@@ -658,6 +716,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_backends_opt_einsum_enabled"></a>
+
 ### torch.backends.opt_einsum.enabled
 
 <div style="margin-left: 2em">
@@ -677,6 +737,8 @@
 <!-- end id94 -->
 
 </div>
+
+<a class="method_anchor" id="torch_backends_opt_einsum_strategy"></a>
 
 ### torch.backends.opt_einsum.strategy
 

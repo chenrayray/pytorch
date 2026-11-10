@@ -22,6 +22,8 @@
 
 ## API Reference
 
+<a class="method_anchor" id="torch_export_export"></a>
+
 ### torch.export.export
 
 <div style="margin-left: 2em">

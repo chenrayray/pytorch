@@ -32,6 +32,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns_fx_utils_compute_cosine_similarity"></a>
+
 ### torch.ao.ns.fx.utils.compute_cosine_similarity
 
 <div style="margin-left: 2em">
@@ -51,6 +53,8 @@
 <!-- end id1174 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns_fx_utils_compute_normalized_l2_error"></a>
 
 ### torch.ao.ns.fx.utils.compute_normalized_l2_error
 
@@ -74,6 +78,8 @@
 
 ## Tensors
 
+<a class="method_anchor" id="torch_is_tensor"></a>
+
 ### torch.is_tensor
 
 <div style="margin-left: 2em">
@@ -94,6 +100,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_is_storage"></a>
+
 ### torch.is_storage
 
 <div style="margin-left: 2em">
@@ -113,6 +121,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_is_complex"></a>
 
 ### torch.is_complex
 
@@ -136,6 +146,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_is_conj"></a>
+
 ### torch.is_conj
 
 <div style="margin-left: 2em">
@@ -155,6 +167,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_is_floating_point"></a>
 
 ### torch.is_floating_point
 
@@ -176,6 +190,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_is_nonzero"></a>
+
 ### torch.is_nonzero
 
 <div style="margin-left: 2em">
@@ -195,6 +211,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_set_default_dtype"></a>
 
 ### torch.set_default_dtype
 
@@ -216,6 +234,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_get_default_dtype"></a>
+
 ### torch.get_default_dtype
 
 <div style="margin-left: 2em">
@@ -236,6 +256,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_set_default_device"></a>
+
 ### torch.set_default_device
 
 <div style="margin-left: 2em">
@@ -255,6 +277,8 @@
 <!-- end id27 -->
 
 </div>
+
+<a class="method_anchor" id="torch_get_default_device"></a>
 
 ### torch.get_default_device
 
@@ -277,6 +301,8 @@
 </div>
 
 <!-- npu="910b,A3" id1141 -->
+<a class="method_anchor" id="torch_set_default_tensor_type"></a>
+
 ### torch.set_default_tensor_type
 
 <div style="margin-left: 2em">
@@ -299,6 +325,8 @@
 </div>
 <!-- end id1142 -->
 
+<a class="method_anchor" id="torch_numel"></a>
+
 ### torch.numel
 
 <div style="margin-left: 2em">
@@ -319,6 +347,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_set_printoptions"></a>
+
 ### torch.set_printoptions
 
 <div style="margin-left: 2em">
@@ -338,6 +368,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_set_flush_denormal"></a>
 
 ### torch.set_flush_denormal
 
@@ -360,6 +392,8 @@
 </div>
 
 <!-- npu="910b,A3" id1143 -->
+<a class="method_anchor" id="torch_tensor"></a>
+
 ### torch.tensor
 
 <div style="margin-left: 2em">
@@ -379,6 +413,8 @@
 <!-- npu="910b,A3" id1144 -->
 </div>
 <!-- end id1144 -->
+
+<a class="method_anchor" id="torch_sparse_coo_tensor"></a>
 
 ### torch.sparse_coo_tensor
 
@@ -406,6 +442,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sparse_csr_tensor"></a>
+
 ### torch.sparse_csr_tensor
 
 <div style="margin-left: 2em">
@@ -425,6 +463,8 @@
 <!-- end id48 -->
 
 </div>
+
+<a class="method_anchor" id="torch_sparse_csc_tensor"></a>
 
 ### torch.sparse_csc_tensor
 
@@ -446,6 +486,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sparse_bsr_tensor"></a>
+
 ### torch.sparse_bsr_tensor
 
 <div style="margin-left: 2em">
@@ -466,6 +508,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sparse_bsc_tensor"></a>
+
 ### torch.sparse_bsc_tensor
 
 <div style="margin-left: 2em">
@@ -485,6 +529,8 @@
 <!-- end id57 -->
 
 </div>
+
+<a class="method_anchor" id="torch_asarray"></a>
 
 ### torch.asarray
 
@@ -508,6 +554,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_as_tensor"></a>
+
 ### torch.as_tensor
 
 <div style="margin-left: 2em">
@@ -529,6 +577,8 @@
 **限制与说明**： `data`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_as_strided"></a>
 
 ### torch.as_strided
 
@@ -552,6 +602,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_from_numpy"></a>
+
 ### torch.from_numpy
 
 <div style="margin-left: 2em">
@@ -573,6 +625,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_frombuffer"></a>
 
 ### torch.frombuffer
 
@@ -596,6 +650,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_zeros"></a>
+
 ### torch.zeros
 
 <div style="margin-left: 2em">
@@ -615,6 +671,8 @@
 <!-- end id78 -->
 
 </div>
+
+<a class="method_anchor" id="torch_zeros_like"></a>
 
 ### torch.zeros_like
 
@@ -638,6 +696,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ones"></a>
+
 ### torch.ones
 
 <div style="margin-left: 2em">
@@ -659,6 +719,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_ones_like"></a>
 
 ### torch.ones_like
 
@@ -682,6 +744,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arange"></a>
+
 ### torch.arange
 
 <div style="margin-left: 2em">
@@ -704,6 +768,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_range"></a>
+
 ### torch.range
 
 <div style="margin-left: 2em">
@@ -723,6 +789,8 @@
 <!-- end id93 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linspace"></a>
 
 ### torch.linspace
 
@@ -749,6 +817,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_logspace"></a>
+
 ### torch.logspace
 
 <div style="margin-left: 2em">
@@ -768,6 +838,8 @@
 <!-- end id1264 -->
 
 </div>
+
+<a class="method_anchor" id="torch_eye"></a>
 
 ### torch.eye
 
@@ -791,6 +863,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_empty"></a>
+
 ### torch.empty
 
 <div style="margin-left: 2em">
@@ -812,6 +886,8 @@
 **限制与说明**： `dtype`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_empty_like"></a>
 
 ### torch.empty_like
 
@@ -835,6 +911,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_empty_strided"></a>
+
 ### torch.empty_strided
 
 <div style="margin-left: 2em">
@@ -854,6 +932,8 @@
 <!-- end id108 -->
 
 </div>
+
+<a class="method_anchor" id="torch_full"></a>
 
 ### torch.full
 
@@ -877,6 +957,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_full_like"></a>
+
 ### torch.full_like
 
 <div style="margin-left: 2em">
@@ -899,6 +981,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_quantize_per_tensor"></a>
+
 ### torch.quantize_per_tensor
 
 <div style="margin-left: 2em">
@@ -919,6 +1003,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_quantize_per_channel"></a>
+
 ### torch.quantize_per_channel
 
 <div style="margin-left: 2em">
@@ -938,6 +1024,8 @@
 <!-- end id120 -->
 
 </div>
+
+<a class="method_anchor" id="torch_dequantize"></a>
 
 ### torch.dequantize
 
@@ -961,6 +1049,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_complex"></a>
+
 ### torch.complex
 
 <div style="margin-left: 2em">
@@ -980,6 +1070,8 @@
 <!-- end id126 -->
 
 </div>
+
+<a class="method_anchor" id="torch_polar"></a>
 
 ### torch.polar
 
@@ -1006,6 +1098,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_scalar_tensor"></a>
+
 ### torch.scalar_tensor
 
 <div style="margin-left: 2em">
@@ -1025,6 +1119,8 @@
 <!-- end id1291 -->
 
 </div>
+
+<a class="method_anchor" id="torch_heaviside"></a>
 
 ### torch.heaviside
 
@@ -1046,6 +1142,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_adjoint"></a>
+
 ### torch.adjoint
 
 <div style="margin-left: 2em">
@@ -1065,6 +1163,8 @@
 <!-- end id1171 -->
 
 </div>
+
+<a class="method_anchor" id="torch_argwhere"></a>
 
 ### torch.argwhere
 
@@ -1088,6 +1188,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cat"></a>
+
 ### torch.cat
 
 <div style="margin-left: 2em">
@@ -1109,6 +1211,8 @@
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_concat"></a>
 
 ### torch.concat
 
@@ -1138,6 +1242,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_concatenate"></a>
+
 ### torch.concatenate
 
 <div style="margin-left: 2em">
@@ -1166,6 +1272,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_conj"></a>
+
 ### torch.conj
 
 <div style="margin-left: 2em">
@@ -1187,6 +1295,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_chunk"></a>
 
 ### torch.chunk
 
@@ -1210,6 +1320,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_detach"></a>
+
 ### torch.detach
 
 <div style="margin-left: 2em">
@@ -1229,6 +1341,8 @@
 <!-- end id1201 -->
 
 </div>
+
+<a class="method_anchor" id="torch_dsplit"></a>
 
 ### torch.dsplit
 
@@ -1252,6 +1366,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_column_stack"></a>
+
 ### torch.column_stack
 
 <div style="margin-left: 2em">
@@ -1271,6 +1387,8 @@
 <!-- end id1192 -->
 
 </div>
+
+<a class="method_anchor" id="torch_dstack"></a>
 
 ### torch.dstack
 
@@ -1294,6 +1412,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_fill"></a>
+
 ### torch.fill
 
 <div style="margin-left: 2em">
@@ -1313,6 +1433,8 @@
 <!-- end id1213 -->
 
 </div>
+
+<a class="method_anchor" id="torch_gather"></a>
 
 ### torch.gather
 
@@ -1350,6 +1472,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_hsplit"></a>
+
 ### torch.hsplit
 
 <div style="margin-left: 2em">
@@ -1371,6 +1495,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_hstack"></a>
 
 ### torch.hstack
 
@@ -1394,6 +1520,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_index_add"></a>
+
 ### torch.index_add
 
 <div style="margin-left: 2em">
@@ -1415,6 +1543,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_index_copy"></a>
 
 ### torch.index_copy
 
@@ -1438,6 +1568,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_index_reduce"></a>
+
 ### torch.index_reduce
 
 <div style="margin-left: 2em">
@@ -1459,6 +1591,8 @@
 **限制与说明**： 可能回退至CPU执行
 
 </div>
+
+<a class="method_anchor" id="torch_index_select"></a>
 
 ### torch.index_select
 
@@ -1495,6 +1629,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_masked_fill"></a>
+
 ### torch.masked\_fill
 
 <div style="margin-left: 2em">
@@ -1514,6 +1650,8 @@
 <!-- end id1321 -->
 
 </div>
+
+<a class="method_anchor" id="torch_masked_select"></a>
 
 ### torch.masked_select
 
@@ -1537,6 +1675,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_movedim"></a>
+
 ### torch.movedim
 
 <div style="margin-left: 2em">
@@ -1558,6 +1698,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_moveaxis"></a>
 
 ### torch.moveaxis
 
@@ -1581,6 +1723,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_narrow"></a>
+
 ### torch.narrow
 
 <div style="margin-left: 2em">
@@ -1602,6 +1746,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_narrow_copy"></a>
 
 ### torch.narrow_copy
 
@@ -1628,6 +1774,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nonzero"></a>
+
 ### torch.nonzero
 
 <div style="margin-left: 2em">
@@ -1649,6 +1797,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_permute"></a>
 
 ### torch.permute
 
@@ -1672,6 +1822,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_reshape"></a>
+
 ### torch.reshape
 
 <div style="margin-left: 2em">
@@ -1693,6 +1845,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_row_stack"></a>
 
 ### torch.row_stack
 
@@ -1716,6 +1870,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_select"></a>
+
 ### torch.select
 
 <div style="margin-left: 2em">
@@ -1735,6 +1891,8 @@
 <!-- end id1294 -->
 
 </div>
+
+<a class="method_anchor" id="torch_scatter"></a>
 
 ### torch.scatter
 
@@ -1773,6 +1931,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_diagonal_scatter"></a>
+
 ### torch.diagonal_scatter
 
 <div style="margin-left: 2em">
@@ -1794,6 +1954,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_select_scatter"></a>
 
 ### torch.select_scatter
 
@@ -1817,6 +1979,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_slice_scatter"></a>
+
 ### torch.slice_scatter
 
 <div style="margin-left: 2em">
@@ -1838,6 +2002,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_scatter_add"></a>
 
 ### torch.scatter_add
 
@@ -1863,6 +2029,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_scatter_reduce"></a>
+
 ### torch.scatter_reduce
 
 <div style="margin-left: 2em">
@@ -1882,6 +2050,8 @@
 <!-- end id224 -->
 
 </div>
+
+<a class="method_anchor" id="torch_split"></a>
 
 ### torch.split
 
@@ -1905,6 +2075,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_squeeze"></a>
+
 ### torch.squeeze
 
 <div style="margin-left: 2em">
@@ -1926,6 +2098,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_stack"></a>
 
 ### torch.stack
 
@@ -1949,6 +2123,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_swapaxes"></a>
+
 ### torch.swapaxes
 
 <div style="margin-left: 2em">
@@ -1970,6 +2146,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_swapdims"></a>
 
 ### torch.swapdims
 
@@ -1993,6 +2171,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_t"></a>
+
 ### torch.t
 
 <div style="margin-left: 2em">
@@ -2014,6 +2194,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_take"></a>
 
 ### torch.take
 
@@ -2037,6 +2219,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_take_along_dim"></a>
+
 ### torch.take_along_dim
 
 <div style="margin-left: 2em">
@@ -2059,6 +2243,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_tensor_split"></a>
+
 ### torch.tensor_split
 
 <div style="margin-left: 2em">
@@ -2080,6 +2266,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_tile"></a>
 
 ### torch.tile
 
@@ -2109,6 +2297,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_transpose"></a>
+
 ### torch.transpose
 
 <div style="margin-left: 2em">
@@ -2131,6 +2321,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_unbind"></a>
+
 ### torch.unbind
 
 <div style="margin-left: 2em">
@@ -2151,6 +2343,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_unravel_index"></a>
+
 ### torch.unravel\_index
 
 <div style="margin-left: 2em">
@@ -2170,6 +2364,8 @@
 <!-- end id1333 -->
 
 </div>
+
+<a class="method_anchor" id="torch_unsqueeze"></a>
 
 ### torch.unsqueeze
 
@@ -2193,6 +2389,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_vsplit"></a>
+
 ### torch.vsplit
 
 <div style="margin-left: 2em">
@@ -2215,6 +2413,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_vstack"></a>
+
 ### torch.vstack
 
 <div style="margin-left: 2em">
@@ -2236,6 +2436,8 @@
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64
 
 </div>
+
+<a class="method_anchor" id="torch_where"></a>
 
 ### torch.where
 
@@ -2262,6 +2464,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_imag"></a>
+
 ### torch.imag
 
 <div style="margin-left: 2em">
@@ -2284,6 +2488,8 @@
 
 ## Accelerators
 
+<a class="method_anchor" id="torch_Stream"></a>
+
 ### <code><i>class</i></code> torch.Stream
 
 <div style="margin-left: 2em">
@@ -2303,6 +2509,8 @@
 <!-- end id1297 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Event"></a>
 
 ### <code><i>class</i></code> torch.Event
 
@@ -2326,6 +2534,8 @@
 
 ## Generators
 
+<a class="method_anchor" id="torch_Generator"></a>
+
 ### <code><i>class</i></code> torch.Generator
 
 <div style="margin-left: 2em">
@@ -2343,6 +2553,8 @@
 <!-- npu="950" id272 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id272 -->
+
+<a class="method_anchor" id="torch_Generator_device"></a>
 
 > <font size="3">device()</font>
 
@@ -2364,6 +2576,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_Generator_get_state"></a>
+
 > <font size="3">get_state()</font>
 
 <div style="margin-left: 2em">
@@ -2383,6 +2597,8 @@
 <!-- end id278 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Generator_initial_seed"></a>
 
 > <font size="3">initial_seed()</font>
 
@@ -2404,6 +2620,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_Generator_manual_seed"></a>
+
 > <font size="3">manual_seed()</font>
 
 <div style="margin-left: 2em">
@@ -2423,6 +2641,8 @@
 <!-- end id284 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Generator_seed"></a>
 
 > <font size="3">seed()</font>
 
@@ -2444,6 +2664,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_Generator_set_state"></a>
+
 > <font size="3">set_state()</font>
 
 <div style="margin-left: 2em">
@@ -2463,6 +2685,8 @@
 <!-- end id290 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Generator_clone_state"></a>
 
 > <font size="3">clone_state()</font>
 
@@ -2488,6 +2712,8 @@
 
 ## Random sampling
 
+<a class="method_anchor" id="torch_seed"></a>
+
 ### torch.seed
 
 <div style="margin-left: 2em">
@@ -2507,6 +2733,8 @@
 <!-- end id320 -->
 
 </div>
+
+<a class="method_anchor" id="torch_manual_seed"></a>
 
 ### torch.manual_seed
 
@@ -2528,6 +2756,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_initial_seed"></a>
+
 ### torch.initial_seed
 
 <div style="margin-left: 2em">
@@ -2547,6 +2777,8 @@
 <!-- end id326 -->
 
 </div>
+
+<a class="method_anchor" id="torch_get_rng_state"></a>
 
 ### torch.get_rng_state
 
@@ -2568,6 +2800,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_set_rng_state"></a>
+
 ### torch.set_rng_state
 
 <div style="margin-left: 2em">
@@ -2588,6 +2822,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_default_generator"></a>
+
 ### torch.default_generator
 
 <div style="margin-left: 2em">
@@ -2607,6 +2843,8 @@
 <!-- end id296 -->
 
 </div>
+
+<a class="method_anchor" id="torch_bernoulli"></a>
 
 ### torch.bernoulli
 
@@ -2636,6 +2874,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_multinomial"></a>
+
 ### torch.multinomial
 
 <div style="margin-left: 2em">
@@ -2663,6 +2903,8 @@
 <!-- end id1117 -->
 
 </div>
+
+<a class="method_anchor" id="torch_normal"></a>
 
 ### torch.normal
 
@@ -2692,6 +2934,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_poisson"></a>
+
 ### torch.poisson
 
 <div style="margin-left: 2em">
@@ -2711,6 +2955,8 @@
 <!-- end id344 -->
 
 </div>
+
+<a class="method_anchor" id="torch_rand"></a>
 
 ### torch.rand
 
@@ -2735,6 +2981,8 @@
 <!-- end id1109 -->
 
 </div>
+
+<a class="method_anchor" id="torch_rand_like"></a>
 
 ### torch.rand_like
 
@@ -2765,6 +3013,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_randint"></a>
+
 ### torch.randint
 
 <div style="margin-left: 2em">
@@ -2788,6 +3038,8 @@
 <!-- end id1111 -->
 
 </div>
+
+<a class="method_anchor" id="torch_randint_like"></a>
 
 ### torch.randint_like
 
@@ -2817,6 +3069,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_randn"></a>
+
 ### torch.randn
 
 <div style="margin-left: 2em">
@@ -2840,6 +3094,8 @@
 <!-- end id1113 -->
 
 </div>
+
+<a class="method_anchor" id="torch_randn_like"></a>
 
 ### torch.randn_like
 
@@ -2869,6 +3125,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_randperm"></a>
+
 ### torch.randperm
 
 <div style="margin-left: 2em">
@@ -2893,6 +3151,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_quasirandom_SobolEngine"></a>
+
 ### <code><i>class</i></code> torch.quasirandom.SobolEngine
 
 <div style="margin-left: 2em">
@@ -2910,6 +3170,8 @@
 <!-- npu="950" id1330 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1330 -->
+
+<a class="method_anchor" id="torch_quasirandom_SobolEngine_draw"></a>
 
 > <font size="3">draw()</font>
 
@@ -2937,6 +3199,8 @@
 
 ## Serialization
 
+<a class="method_anchor" id="torch_save"></a>
+
 ### torch.save
 
 <div style="margin-left: 2em">
@@ -2956,6 +3220,8 @@
 <!-- end id350 -->
 
 </div>
+
+<a class="method_anchor" id="torch_load"></a>
 
 ### torch.load
 
@@ -2977,6 +3243,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_serialization_get_safe_globals"></a>
+
 ### torch.serialization.get_safe_globals
 
 <div style="margin-left: 2em">
@@ -2997,6 +3265,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_serialization_default_restore_location"></a>
+
 ### torch.serialization.default_restore_location
 
 <div style="margin-left: 2em">
@@ -3016,6 +3286,8 @@
 <!-- end id1103 -->
 
 </div>
+
+<a class="method_anchor" id="torch_serialization_safe_globals"></a>
 
 ### <code><i>class</i></code> torch.serialization.safe_globals
 
@@ -3039,6 +3311,8 @@
 
 ## Parallelism
 
+<a class="method_anchor" id="torch_get_num_threads"></a>
+
 ### torch.get_num_threads
 
 <div style="margin-left: 2em">
@@ -3060,6 +3334,8 @@
 </div>
 
 <!-- npu="910b,A3" id1145 -->
+<a class="method_anchor" id="torch_set_num_threads"></a>
+
 ### torch.set_num_threads
 
 <div style="margin-left: 2em">
@@ -3079,6 +3355,8 @@
 <!-- npu="910b,A3" id1146 -->
 </div>
 <!-- end id1146 -->
+
+<a class="method_anchor" id="torch_get_num_interop_threads"></a>
 
 ### torch.get_num_interop_threads
 
@@ -3101,6 +3379,8 @@
 </div>
 
 <!-- npu="910b,A3" id1147 -->
+<a class="method_anchor" id="torch_set_num_interop_threads"></a>
+
 ### torch.set_num_interop_threads
 
 <div style="margin-left: 2em">
@@ -3123,6 +3403,8 @@
 
 ## Locally disabling gradient computation
 
+<a class="method_anchor" id="torch_no_grad"></a>
+
 ### torch.no_grad
 
 <div style="margin-left: 2em">
@@ -3142,6 +3424,8 @@
 <!-- end id374 -->
 
 </div>
+
+<a class="method_anchor" id="torch_enable_grad"></a>
 
 ### torch.enable_grad
 
@@ -3165,6 +3449,8 @@
 
 <!-- npu="910b,A3" id1165 -->
 <!-- npu="910b,A3" id1149 -->
+<a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled"></a>
+
 ### <code><i>class</i></code> torch.autograd.grad_mode.set_grad_enabled
 <!-- end id1149 -->
 
@@ -3184,6 +3470,8 @@
 <!-- end id379 -->
 
 <!-- npu="910b,A3" id1151 -->
+<a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled_clone"></a>
+
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -3207,6 +3495,8 @@
 </div>
 <!-- end id1165 -->
 
+<a class="method_anchor" id="torch_is_grad_enabled"></a>
+
 ### <code><i>class</i></code> torch.is_grad_enabled
 
 <div style="margin-left: 2em">
@@ -3226,6 +3516,8 @@
 <!-- end id389 -->
 
 </div>
+
+<a class="method_anchor" id="torch_is_inference_mode_enabled"></a>
 
 ### torch.is_inference_mode_enabled
 
@@ -3248,6 +3540,8 @@
 </div>
 
 <!-- npu="910b,A3" id1155 -->
+<a class="method_anchor" id="torch_autograd_grad_mode_inference_mode"></a>
+
 ### torch.autograd.grad_mode.inference_mode
 <!-- end id1155 -->
 
@@ -3267,6 +3561,8 @@
 <!-- end id391 -->
 
 <!-- npu="910b,A3" id1157 -->
+<a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
+
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -3290,6 +3586,8 @@
 </div>
 
 <!-- npu="910b,A3" id1153 -->
+<a class="method_anchor" id="torch_is_autocast_cpu_enabled"></a>
+
 ### torch.is_autocast_cpu_enabled
 
 <div style="margin-left: 2em">
@@ -3311,6 +3609,8 @@
 <!-- end id1154 -->
 
 ## Math operations
+
+<a class="method_anchor" id="torch_abs"></a>
 
 ### torch.abs
 
@@ -3334,6 +3634,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_absolute"></a>
+
 ### torch.absolute
 
 <div style="margin-left: 2em">
@@ -3355,6 +3657,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_acos"></a>
 
 ### torch.acos
 
@@ -3378,6 +3682,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arccos"></a>
+
 ### torch.arccos
 
 <div style="margin-left: 2em">
@@ -3399,6 +3705,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_acosh"></a>
 
 ### torch.acosh
 
@@ -3425,6 +3733,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arccosh"></a>
+
 ### torch.arccosh
 
 <div style="margin-left: 2em">
@@ -3446,6 +3756,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_add"></a>
 
 ### torch.add
 
@@ -3469,6 +3781,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_addcdiv"></a>
+
 ### torch.addcdiv
 
 <div style="margin-left: 2em">
@@ -3490,6 +3804,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_addcmul"></a>
 
 ### torch.addcmul
 
@@ -3516,6 +3832,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_angle"></a>
+
 ### torch.angle
 
 <div style="margin-left: 2em">
@@ -3537,6 +3855,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64
 
 </div>
+
+<a class="method_anchor" id="torch_asin"></a>
 
 ### torch.asin
 
@@ -3560,6 +3880,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arcsin"></a>
+
 ### torch.arcsin
 
 <div style="margin-left: 2em">
@@ -3581,6 +3903,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_asinh"></a>
 
 ### torch.asinh
 
@@ -3604,6 +3928,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arcsinh"></a>
+
 ### torch.arcsinh
 
 <div style="margin-left: 2em">
@@ -3625,6 +3951,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_atan"></a>
 
 ### torch.atan
 
@@ -3648,6 +3976,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arctan"></a>
+
 ### torch.arctan
 
 <div style="margin-left: 2em">
@@ -3669,6 +3999,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_atanh"></a>
 
 ### torch.atanh
 
@@ -3692,6 +4024,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arctanh"></a>
+
 ### torch.arctanh
 
 <div style="margin-left: 2em">
@@ -3713,6 +4047,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_atan2"></a>
 
 ### torch.atan2
 
@@ -3736,6 +4072,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_arctan2"></a>
+
 ### torch.arctan2
 
 <div style="margin-left: 2em">
@@ -3757,6 +4095,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_bitwise_not"></a>
 
 ### torch.bitwise_not
 
@@ -3780,6 +4120,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_bitwise_and"></a>
+
 ### torch.bitwise_and
 
 <div style="margin-left: 2em">
@@ -3801,6 +4143,8 @@
 **限制与说明**： `input`仅支持uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_bitwise_or"></a>
 
 ### torch.bitwise_or
 
@@ -3824,6 +4168,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_bitwise_xor"></a>
+
 ### torch.bitwise_xor
 
 <div style="margin-left: 2em">
@@ -3845,6 +4191,8 @@
 **限制与说明**： `input`仅支持uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_bitwise_left_shift"></a>
 
 ### torch.bitwise_left_shift
 
@@ -3872,6 +4220,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_bitwise_right_shift"></a>
+
 ### torch.bitwise_right_shift
 
 <div style="margin-left: 2em">
@@ -3898,6 +4248,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ceil"></a>
+
 ### torch.ceil
 
 <div style="margin-left: 2em">
@@ -3919,6 +4271,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_clamp"></a>
 
 ### torch.clamp
 
@@ -3942,6 +4296,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_clip"></a>
+
 ### torch.clip
 
 <div style="margin-left: 2em">
@@ -3964,6 +4320,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_conj_physical"></a>
+
 ### torch.conj_physical
 
 <div style="margin-left: 2em">
@@ -3983,6 +4341,8 @@
 <!-- end id1198 -->
 
 </div>
+
+<a class="method_anchor" id="torch_copysign"></a>
 
 ### torch.copysign
 
@@ -4009,6 +4369,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cos"></a>
+
 ### torch.cos
 
 <div style="margin-left: 2em">
@@ -4030,6 +4392,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_cosh"></a>
 
 ### torch.cosh
 
@@ -4053,6 +4417,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_deg2rad"></a>
+
 ### torch.deg2rad
 
 <div style="margin-left: 2em">
@@ -4074,6 +4440,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_div"></a>
 
 ### torch.div
 
@@ -4097,6 +4465,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_divide"></a>
+
 ### torch.divide
 
 <div style="margin-left: 2em">
@@ -4118,6 +4488,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_erf"></a>
 
 ### torch.erf
 
@@ -4141,6 +4513,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_erfc"></a>
+
 ### torch.erfc
 
 <div style="margin-left: 2em">
@@ -4162,6 +4536,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_erfinv"></a>
 
 ### torch.erfinv
 
@@ -4185,6 +4561,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_exp"></a>
+
 ### torch.exp
 
 <div style="margin-left: 2em">
@@ -4206,6 +4584,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_exp2"></a>
 
 ### torch.exp2
 
@@ -4229,6 +4609,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_expm1"></a>
+
 ### torch.expm1
 
 <div style="margin-left: 2em">
@@ -4251,6 +4633,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_fake_quantize_per_channel_affine"></a>
+
 ### torch.fake_quantize_per_channel_affine
 
 <div style="margin-left: 2em">
@@ -4270,6 +4654,8 @@
 <!-- end id1207 -->
 
 </div>
+
+<a class="method_anchor" id="torch_fake_quantize_per_tensor_affine"></a>
 
 ### torch.fake_quantize_per_tensor_affine
 
@@ -4291,6 +4677,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_fill_"></a>
+
 ### torch.fill\_
 
 <div style="margin-left: 2em">
@@ -4310,6 +4698,8 @@
 <!-- end id1318 -->
 
 </div>
+
+<a class="method_anchor" id="torch_fix"></a>
 
 ### torch.fix
 
@@ -4333,6 +4723,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_float_power"></a>
+
 ### torch.float_power
 
 <div style="margin-left: 2em">
@@ -4354,6 +4746,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_floor"></a>
 
 ### torch.floor
 
@@ -4377,6 +4771,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_floor_divide"></a>
+
 ### torch.floor_divide
 
 <div style="margin-left: 2em">
@@ -4398,6 +4794,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_fmod"></a>
 
 ### torch.fmod
 
@@ -4421,6 +4819,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_frac"></a>
+
 ### torch.frac
 
 <div style="margin-left: 2em">
@@ -4441,6 +4841,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_frexp"></a>
+
 ### torch.frexp
 
 <div style="margin-left: 2em">
@@ -4460,6 +4862,8 @@
 <!-- end id1222 -->
 
 </div>
+
+<a class="method_anchor" id="torch_gradient"></a>
 
 ### torch.gradient
 
@@ -4483,6 +4887,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ldexp"></a>
+
 ### torch.ldexp
 
 <div style="margin-left: 2em">
@@ -4504,6 +4910,8 @@
 **限制与说明**： `input`仅支持fp16，fp64，complex64
 
 </div>
+
+<a class="method_anchor" id="torch_lerp"></a>
 
 ### torch.lerp
 
@@ -4527,6 +4935,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_lgamma"></a>
+
 ### torch.lgamma
 
 <div style="margin-left: 2em">
@@ -4546,6 +4956,8 @@
 <!-- end id1255 -->
 
 </div>
+
+<a class="method_anchor" id="torch_log"></a>
 
 ### torch.log
 
@@ -4568,6 +4980,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_log10"></a>
 
 ### torch.log10
 
@@ -4595,6 +5009,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_log1p"></a>
+
 ### torch.log1p
 
 <div style="margin-left: 2em">
@@ -4616,6 +5032,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_log2"></a>
 
 ### torch.log2
 
@@ -4639,6 +5057,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_logaddexp"></a>
+
 ### torch.logaddexp
 
 <div style="margin-left: 2em">
@@ -4660,6 +5080,8 @@
 **限制与说明**： 不支持double数据类型
 
 </div>
+
+<a class="method_anchor" id="torch_logaddexp2"></a>
 
 ### torch.logaddexp2
 
@@ -4683,6 +5105,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_logical_and"></a>
+
 ### torch.logical_and
 
 <div style="margin-left: 2em">
@@ -4704,6 +5128,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_logical_not"></a>
 
 ### torch.logical_not
 
@@ -4727,6 +5153,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_logical_or"></a>
+
 ### torch.logical_or
 
 <div style="margin-left: 2em">
@@ -4749,6 +5177,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_logical_xor"></a>
+
 ### torch.logical_xor
 
 <div style="margin-left: 2em">
@@ -4770,6 +5200,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_logit"></a>
 
 ### torch.logit
 
@@ -4796,6 +5228,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_hypot"></a>
+
 ### torch.hypot
 
 <div style="margin-left: 2em">
@@ -4815,6 +5249,8 @@
 <!-- end id1243 -->
 
 </div>
+
+<a class="method_anchor" id="torch_mul"></a>
 
 ### torch.mul
 
@@ -4838,6 +5274,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_multiply"></a>
+
 ### torch.multiply
 
 <div style="margin-left: 2em">
@@ -4859,6 +5297,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_nan_to_num"></a>
 
 ### torch.nan_to_num
 
@@ -4882,6 +5322,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nan_to_num_"></a>
+
 ### torch.nan_to_num_
 
 <div style="margin-left: 2em">
@@ -4901,6 +5343,8 @@
 <!-- end id1276 -->
 
 </div>
+
+<a class="method_anchor" id="torch_neg"></a>
 
 ### torch.neg
 
@@ -4924,6 +5368,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_negative"></a>
+
 ### torch.negative
 
 <div style="margin-left: 2em">
@@ -4946,6 +5392,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nextafter"></a>
+
 ### torch.nextafter
 
 <div style="margin-left: 2em">
@@ -4965,6 +5413,8 @@
 <!-- end id1273 -->
 
 </div>
+
+<a class="method_anchor" id="torch_positive"></a>
 
 ### torch.positive
 
@@ -4988,6 +5438,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_pow"></a>
+
 ### torch.pow
 
 <div style="margin-left: 2em">
@@ -5009,6 +5461,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，int16，int64
 
 </div>
+
+<a class="method_anchor" id="torch_rad2deg"></a>
 
 ### torch.rad2deg
 
@@ -5032,6 +5486,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_real"></a>
+
 ### torch.real
 
 <div style="margin-left: 2em">
@@ -5053,6 +5509,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_reciprocal"></a>
 
 ### torch.reciprocal
 
@@ -5076,6 +5534,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_remainder"></a>
+
 ### torch.remainder
 
 <div style="margin-left: 2em">
@@ -5097,6 +5557,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_round"></a>
 
 ### torch.round
 
@@ -5120,6 +5582,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_rsqrt"></a>
+
 ### torch.rsqrt
 
 <div style="margin-left: 2em">
@@ -5141,6 +5605,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_sigmoid"></a>
 
 ### torch.sigmoid
 
@@ -5164,6 +5630,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sign"></a>
+
 ### torch.sign
 
 <div style="margin-left: 2em">
@@ -5185,6 +5653,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_sgn"></a>
 
 ### torch.sgn
 
@@ -5208,6 +5678,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_signbit"></a>
+
 ### torch.signbit
 
 <div style="margin-left: 2em">
@@ -5227,6 +5699,8 @@
 <!-- end id1168 -->
 
 </div>
+
+<a class="method_anchor" id="torch_sin"></a>
 
 ### torch.sin
 
@@ -5250,6 +5724,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sinh"></a>
+
 ### torch.sinh
 
 <div style="margin-left: 2em">
@@ -5271,6 +5747,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，fp64
 
 </div>
+
+<a class="method_anchor" id="torch_softmax"></a>
 
 ### torch.softmax
 
@@ -5297,6 +5775,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sqrt"></a>
+
 ### torch.sqrt
 
 <div style="margin-left: 2em">
@@ -5318,6 +5798,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_square"></a>
 
 ### torch.square
 
@@ -5341,6 +5823,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sub"></a>
+
 ### torch.sub
 
 <div style="margin-left: 2em">
@@ -5362,6 +5846,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_tan"></a>
 
 ### torch.tan
 
@@ -5388,6 +5874,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_tanh"></a>
+
 ### torch.tanh
 
 <div style="margin-left: 2em">
@@ -5410,6 +5898,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_true_divide"></a>
+
 ### torch.true_divide
 
 <div style="margin-left: 2em">
@@ -5431,6 +5921,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_trunc"></a>
 
 ### torch.trunc
 
@@ -5457,6 +5949,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_xlogy"></a>
+
 ### torch.xlogy
 
 <div style="margin-left: 2em">
@@ -5478,6 +5972,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_argmax"></a>
 
 ### torch.argmax
 
@@ -5501,6 +5997,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_argmin"></a>
+
 ### torch.argmin
 
 <div style="margin-left: 2em">
@@ -5522,6 +6020,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_amax"></a>
 
 ### torch.amax
 
@@ -5545,6 +6045,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_amin"></a>
+
 ### torch.amin
 
 <div style="margin-left: 2em">
@@ -5566,6 +6068,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_aminmax"></a>
 
 ### torch.aminmax
 
@@ -5589,6 +6093,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_all"></a>
+
 ### torch.all
 
 <div style="margin-left: 2em">
@@ -5610,6 +6116,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_any"></a>
 
 ### torch.any
 
@@ -5633,6 +6141,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_max"></a>
+
 ### torch.max
 
 <div style="margin-left: 2em">
@@ -5654,6 +6164,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_min"></a>
 
 ### torch.min
 
@@ -5677,6 +6189,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_dist"></a>
+
 ### torch.dist
 
 <div style="margin-left: 2em">
@@ -5698,6 +6212,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_logsumexp"></a>
 
 ### torch.logsumexp
 
@@ -5721,6 +6237,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_mean"></a>
+
 ### torch.mean
 
 <div style="margin-left: 2em">
@@ -5742,6 +6260,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_nanmean"></a>
 
 ### torch.nanmean
 
@@ -5765,6 +6285,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_median"></a>
+
 ### torch.median
 
 <div style="margin-left: 2em">
@@ -5787,6 +6309,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nanmedian"></a>
+
 ### torch.nanmedian
 
 <div style="margin-left: 2em">
@@ -5807,6 +6331,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_mode"></a>
+
 ### torch.mode
 
 <div style="margin-left: 2em">
@@ -5826,6 +6352,8 @@
 <!-- end id1270 -->
 
 </div>
+
+<a class="method_anchor" id="torch_norm"></a>
 
 ### torch.norm
 
@@ -5852,6 +6380,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nansum"></a>
+
 ### torch.nansum
 
 <div style="margin-left: 2em">
@@ -5873,6 +6403,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_prod"></a>
 
 ### torch.prod
 
@@ -5896,6 +6428,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_quantile"></a>
+
 ### torch.quantile
 
 <div style="margin-left: 2em">
@@ -5916,6 +6450,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nanquantile"></a>
+
 ### torch.nanquantile
 
 <div style="margin-left: 2em">
@@ -5935,6 +6471,8 @@
 <!-- end id713 -->
 
 </div>
+
+<a class="method_anchor" id="torch_std"></a>
 
 ### torch.std
 
@@ -5964,6 +6502,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_std_mean"></a>
+
 ### torch.std_mean
 
 <div style="margin-left: 2em">
@@ -5983,6 +6523,8 @@
 <!-- end id719 -->
 
 </div>
+
+<a class="method_anchor" id="torch_sum"></a>
 
 ### torch.sum
 
@@ -6008,6 +6550,8 @@
 - 不支持`dtype`参数
 
 </div>
+
+<a class="method_anchor" id="torch_unique"></a>
 
 ### torch.unique
 
@@ -6035,6 +6579,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_unique_consecutive"></a>
+
 ### torch.unique_consecutive
 
 <div style="margin-left: 2em">
@@ -6054,6 +6600,8 @@
 <!-- end id728 -->
 
 </div>
+
+<a class="method_anchor" id="torch_var"></a>
 
 ### torch.var
 
@@ -6077,6 +6625,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_var_mean"></a>
+
 ### torch.var_mean
 
 <div style="margin-left: 2em">
@@ -6096,6 +6646,8 @@
 <!-- end id734 -->
 
 </div>
+
+<a class="method_anchor" id="torch_count_nonzero"></a>
 
 ### torch.count_nonzero
 
@@ -6119,6 +6671,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_allclose"></a>
+
 ### torch.allclose
 
 <div style="margin-left: 2em">
@@ -6140,6 +6694,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_argsort"></a>
 
 ### torch.argsort
 
@@ -6169,6 +6725,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_eq"></a>
+
 ### torch.eq
 
 <div style="margin-left: 2em">
@@ -6190,6 +6748,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_equal"></a>
 
 ### torch.equal
 
@@ -6213,6 +6773,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ge"></a>
+
 ### torch.ge
 
 <div style="margin-left: 2em">
@@ -6234,6 +6796,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_greater_equal"></a>
 
 ### torch.greater_equal
 
@@ -6257,6 +6821,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_gt"></a>
+
 ### torch.gt
 
 <div style="margin-left: 2em">
@@ -6278,6 +6844,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_greater"></a>
 
 ### torch.greater
 
@@ -6301,6 +6869,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_isclose"></a>
+
 ### torch.isclose
 
 <div style="margin-left: 2em">
@@ -6323,6 +6893,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_isfinite"></a>
+
 ### torch.isfinite
 
 <div style="margin-left: 2em">
@@ -6344,6 +6916,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_isin"></a>
 
 ### torch.isin
 
@@ -6374,6 +6948,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_isinf"></a>
+
 ### torch.isinf
 
 <div style="margin-left: 2em">
@@ -6395,6 +6971,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_isposinf"></a>
 
 ### torch.isposinf
 
@@ -6418,6 +6996,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_isneginf"></a>
+
 ### torch.isneginf
 
 <div style="margin-left: 2em">
@@ -6439,6 +7019,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_isnan"></a>
 
 ### torch.isnan
 
@@ -6462,6 +7044,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_isreal"></a>
+
 ### torch.isreal
 
 <div style="margin-left: 2em">
@@ -6481,6 +7065,8 @@
 <!-- end id1342 -->
 
 </div>
+
+<a class="method_anchor" id="torch_kthvalue"></a>
 
 ### torch.kthvalue
 
@@ -6504,6 +7090,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_le"></a>
+
 ### torch.le
 
 <div style="margin-left: 2em">
@@ -6525,6 +7113,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_less_equal"></a>
 
 ### torch.less_equal
 
@@ -6548,6 +7138,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_lt"></a>
+
 ### torch.lt
 
 <div style="margin-left: 2em">
@@ -6569,6 +7161,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_less"></a>
 
 ### torch.less
 
@@ -6592,6 +7186,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_maximum"></a>
+
 ### torch.maximum
 
 <div style="margin-left: 2em">
@@ -6613,6 +7209,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_minimum"></a>
 
 ### torch.minimum
 
@@ -6636,6 +7234,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_fmax"></a>
+
 ### torch.fmax
 
 <div style="margin-left: 2em">
@@ -6656,6 +7256,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_fmin"></a>
+
 ### torch.fmin
 
 <div style="margin-left: 2em">
@@ -6675,6 +7277,8 @@
 <!-- end id1219 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ne"></a>
 
 ### torch.ne
 
@@ -6698,6 +7302,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_not_equal"></a>
+
 ### torch.not_equal
 
 <div style="margin-left: 2em">
@@ -6719,6 +7325,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_sort"></a>
 
 ### torch.sort
 
@@ -6748,6 +7356,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_topk"></a>
+
 ### torch.topk
 
 <div style="margin-left: 2em">
@@ -6773,6 +7383,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_msort"></a>
+
 ### torch.msort
 
 <div style="margin-left: 2em">
@@ -6794,6 +7406,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_stft"></a>
 
 ### torch.stft
 
@@ -6820,6 +7434,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_bartlett_window"></a>
+
 ### torch.bartlett_window
 
 <div style="margin-left: 2em">
@@ -6839,6 +7455,8 @@
 <!-- end id1180 -->
 
 </div>
+
+<a class="method_anchor" id="torch_blackman_window"></a>
 
 ### torch.blackman_window
 
@@ -6860,6 +7478,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_hamming_window"></a>
+
 ### torch.hamming_window
 
 <div style="margin-left: 2em">
@@ -6879,6 +7499,8 @@
 <!-- end id1240 -->
 
 </div>
+
+<a class="method_anchor" id="torch_hann_window"></a>
 
 ### torch.hann_window
 
@@ -6905,6 +7527,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_atleast_1d"></a>
+
 ### torch.atleast_1d
 
 <div style="margin-left: 2em">
@@ -6926,6 +7550,8 @@
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_atleast_2d"></a>
 
 ### torch.atleast_2d
 
@@ -6949,6 +7575,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_atleast_3d"></a>
+
 ### torch.atleast_3d
 
 <div style="margin-left: 2em">
@@ -6970,6 +7598,8 @@
 **限制与说明**： `tensors`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_bincount"></a>
 
 ### torch.bincount
 
@@ -6996,6 +7626,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_block_diag"></a>
+
 ### torch.block_diag
 
 <div style="margin-left: 2em">
@@ -7017,6 +7649,8 @@
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_broadcast_tensors"></a>
 
 ### torch.broadcast_tensors
 
@@ -7040,6 +7674,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_broadcast_to"></a>
+
 ### torch.broadcast_to
 
 <div style="margin-left: 2em">
@@ -7062,6 +7698,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_broadcast_shapes"></a>
+
 ### torch.broadcast_shapes
 
 <div style="margin-left: 2em">
@@ -7081,6 +7719,8 @@
 <!-- end id850 -->
 
 </div>
+
+<a class="method_anchor" id="torch_bucketize"></a>
 
 ### torch.bucketize
 
@@ -7104,6 +7744,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cartesian_prod"></a>
+
 ### torch.cartesian_prod
 
 <div style="margin-left: 2em">
@@ -7125,6 +7767,8 @@
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_cdist"></a>
 
 ### torch.cdist
 
@@ -7155,6 +7799,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_clone"></a>
+
 ### torch.clone
 
 <div style="margin-left: 2em">
@@ -7176,6 +7822,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_combinations"></a>
 
 ### torch.combinations
 
@@ -7199,6 +7847,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_convolution"></a>
+
 ### torch.convolution
 
 <div style="margin-left: 2em">
@@ -7218,6 +7868,8 @@
 <!-- end id1312 -->
 
 </div>
+
+<a class="method_anchor" id="torch_corrcoef"></a>
 
 ### torch.corrcoef
 
@@ -7241,6 +7893,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cov"></a>
+
 ### torch.cov
 
 <div style="margin-left: 2em">
@@ -7262,6 +7916,8 @@
 **限制与说明**： `input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_cross"></a>
 
 ### torch.cross
 
@@ -7288,6 +7944,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cummax"></a>
+
 ### torch.cummax
 
 <div style="margin-left: 2em">
@@ -7309,6 +7967,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_cummin"></a>
 
 ### torch.cummin
 
@@ -7335,6 +7995,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cumprod"></a>
+
 ### torch.cumprod
 
 <div style="margin-left: 2em">
@@ -7356,6 +8018,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
 
 </div>
+
+<a class="method_anchor" id="torch_cumsum"></a>
 
 ### torch.cumsum
 
@@ -7382,6 +8046,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_diag"></a>
+
 ### torch.diag
 
 <div style="margin-left: 2em">
@@ -7403,6 +8069,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64
 
 </div>
+
+<a class="method_anchor" id="torch_diag_embed"></a>
 
 ### torch.diag_embed
 
@@ -7426,6 +8094,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_diagflat"></a>
+
 ### torch.diagflat
 
 <div style="margin-left: 2em">
@@ -7445,6 +8115,8 @@
 <!-- end id1204 -->
 
 </div>
+
+<a class="method_anchor" id="torch_diagonal"></a>
 
 ### torch.diagonal
 
@@ -7468,6 +8140,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_diff"></a>
+
 ### torch.diff
 
 <div style="margin-left: 2em">
@@ -7489,6 +8163,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_einsum"></a>
 
 ### torch.einsum
 
@@ -7518,6 +8194,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_embedding"></a>
+
 ### torch.embedding
 
 <div style="margin-left: 2em">
@@ -7537,6 +8215,8 @@
 <!-- end id1315 -->
 
 </div>
+
+<a class="method_anchor" id="torch_flatten"></a>
 
 ### torch.flatten
 
@@ -7560,6 +8240,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_flip"></a>
+
 ### torch.flip
 
 <div style="margin-left: 2em">
@@ -7581,6 +8263,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
+
+<a class="method_anchor" id="torch_fliplr"></a>
 
 ### torch.fliplr
 
@@ -7604,6 +8288,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_flipud"></a>
+
 ### torch.flipud
 
 <div style="margin-left: 2em">
@@ -7626,6 +8312,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_gcd"></a>
+
 ### torch.gcd
 
 <div style="margin-left: 2em">
@@ -7645,6 +8333,8 @@
 <!-- end id1225 -->
 
 </div>
+
+<a class="method_anchor" id="torch_histc"></a>
 
 ### torch.histc
 
@@ -7671,6 +8361,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_histogram"></a>
+
 ### torch.histogram
 
 <div style="margin-left: 2em">
@@ -7690,6 +8382,8 @@
 <!-- end id1345 -->
 
 </div>
+
+<a class="method_anchor" id="torch_kron"></a>
 
 ### torch.kron
 
@@ -7713,6 +8407,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_lcm"></a>
+
 ### torch.lcm
 
 <div style="margin-left: 2em">
@@ -7733,6 +8429,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_logcumsumexp"></a>
+
 ### torch.logcumsumexp
 
 <div style="margin-left: 2em">
@@ -7752,6 +8450,8 @@
 <!-- end id1261 -->
 
 </div>
+
+<a class="method_anchor" id="torch_meshgrid"></a>
 
 ### torch.meshgrid
 
@@ -7775,6 +8475,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ravel"></a>
+
 ### torch.ravel
 
 <div style="margin-left: 2em">
@@ -7797,6 +8499,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_renorm"></a>
+
 ### torch.renorm
 
 <div style="margin-left: 2em">
@@ -7816,6 +8520,8 @@
 <!-- end id1348 -->
 
 </div>
+
+<a class="method_anchor" id="torch_repeat_interleave"></a>
 
 ### torch.repeat_interleave
 
@@ -7842,6 +8548,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_roll"></a>
+
 ### torch.roll
 
 <div style="margin-left: 2em">
@@ -7864,6 +8572,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_rot90"></a>
+
 ### torch.rot90
 
 <div style="margin-left: 2em">
@@ -7884,6 +8594,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_rsub"></a>
+
 ### torch.rsub
 
 <div style="margin-left: 2em">
@@ -7903,6 +8615,8 @@
 <!-- end id1324 -->
 
 </div>
+
+<a class="method_anchor" id="torch_searchsorted"></a>
 
 ### torch.searchsorted
 
@@ -7926,6 +8640,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_tensordot"></a>
+
 ### torch.tensordot
 
 <div style="margin-left: 2em">
@@ -7948,6 +8664,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_threshold"></a>
+
 ### torch.threshold
 
 <div style="margin-left: 2em">
@@ -7968,6 +8686,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_trace"></a>
+
 ### torch.trace
 
 <div style="margin-left: 2em">
@@ -7987,6 +8707,8 @@
 <!-- end id1351 -->
 
 </div>
+
+<a class="method_anchor" id="torch_tril"></a>
 
 ### torch.tril
 
@@ -8010,6 +8732,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_tril_indices"></a>
+
 ### torch.tril_indices
 
 <div style="margin-left: 2em">
@@ -8029,6 +8753,8 @@
 <!-- end id935 -->
 
 </div>
+
+<a class="method_anchor" id="torch_triu"></a>
 
 ### torch.triu
 
@@ -8052,6 +8778,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_triu_indices"></a>
+
 ### torch.triu_indices
 
 <div style="margin-left: 2em">
@@ -8071,6 +8799,8 @@
 <!-- end id941 -->
 
 </div>
+
+<a class="method_anchor" id="torch_unflatten"></a>
 
 ### torch.unflatten
 
@@ -8092,6 +8822,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_vander"></a>
+
 ### torch.vander
 
 <div style="margin-left: 2em">
@@ -8111,6 +8843,8 @@
 <!-- end id1306 -->
 
 </div>
+
+<a class="method_anchor" id="torch_view_as_real"></a>
 
 ### torch.view_as_real
 
@@ -8134,6 +8868,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_view_as_complex"></a>
+
 ### torch.view_as_complex
 
 <div style="margin-left: 2em">
@@ -8155,6 +8891,8 @@
 **限制与说明**： `input`仅支持fp32，fp64
 
 </div>
+
+<a class="method_anchor" id="torch_resolve_conj"></a>
 
 ### torch.resolve_conj
 
@@ -8178,6 +8916,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_resolve_neg"></a>
+
 ### torch.resolve_neg
 
 <div style="margin-left: 2em">
@@ -8200,6 +8940,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_addbmm"></a>
+
 ### torch.addbmm
 
 <div style="margin-left: 2em">
@@ -8221,6 +8963,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch_addmm"></a>
 
 ### torch.addmm
 
@@ -8250,6 +8994,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_addmv"></a>
+
 ### torch.addmv
 
 <div style="margin-left: 2em">
@@ -8272,6 +9018,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_addr"></a>
+
 ### torch.addr
 
 <div style="margin-left: 2em">
@@ -8293,6 +9041,8 @@
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_baddbmm"></a>
 
 ### torch.baddbmm
 
@@ -8322,6 +9072,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_bmm"></a>
+
 ### torch.bmm
 
 <div style="margin-left: 2em">
@@ -8350,6 +9102,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cholesky_inverse"></a>
+
 ### torch.cholesky_inverse
 
 <div style="margin-left: 2em">
@@ -8370,6 +9124,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cholesky_solve"></a>
+
 ### torch.cholesky_solve
 
 <div style="margin-left: 2em">
@@ -8389,6 +9145,8 @@
 <!-- end id1189 -->
 
 </div>
+
+<a class="method_anchor" id="torch_dot"></a>
 
 ### torch.dot
 
@@ -8412,6 +9170,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_geqrf"></a>
+
 ### torch.geqrf
 
 <div style="margin-left: 2em">
@@ -8431,6 +9191,8 @@
 <!-- end id1354 -->
 
 </div>
+
+<a class="method_anchor" id="torch_inner"></a>
 
 ### torch.inner
 
@@ -8452,6 +9214,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_logdet"></a>
+
 ### torch.logdet
 
 <div style="margin-left: 2em">
@@ -8471,6 +9235,8 @@
 <!-- end id1360 -->
 
 </div>
+
+<a class="method_anchor" id="torch_slogdet"></a>
 
 ### torch.slogdet
 
@@ -8497,6 +9263,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_lu_unpack"></a>
+
 ### torch.lu_unpack
 
 <div style="margin-left: 2em">
@@ -8516,6 +9284,8 @@
 <!-- end id1267 -->
 
 </div>
+
+<a class="method_anchor" id="torch_matmul"></a>
 
 ### torch.matmul
 
@@ -8547,6 +9317,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_mm"></a>
+
 ### torch.mm
 
 <div style="margin-left: 2em">
@@ -8575,6 +9347,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_mv"></a>
+
 ### torch.mv
 
 <div style="margin-left: 2em">
@@ -8597,6 +9371,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ormqr"></a>
+
 ### torch.ormqr
 
 <div style="margin-left: 2em">
@@ -8616,6 +9392,8 @@
 <!-- end id1279 -->
 
 </div>
+
+<a class="method_anchor" id="torch_outer"></a>
 
 ### torch.outer
 
@@ -8639,6 +9417,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_svd_lowrank"></a>
+
 ### torch.svd_lowrank
 
 <div style="margin-left: 2em">
@@ -8658,6 +9438,8 @@
 <!-- end id1300 -->
 
 </div>
+
+<a class="method_anchor" id="torch_pca_lowrank"></a>
 
 ### torch.pca_lowrank
 
@@ -8679,6 +9461,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_lobpcg"></a>
+
 ### torch.lobpcg
 
 <div style="margin-left: 2em">
@@ -8698,6 +9482,8 @@
 <!-- end id1258 -->
 
 </div>
+
+<a class="method_anchor" id="torch_trapezoid"></a>
 
 ### torch.trapezoid
 
@@ -8721,6 +9507,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_cumulative_trapezoid"></a>
+
 ### torch.cumulative_trapezoid
 
 <div style="margin-left: 2em">
@@ -8743,6 +9531,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_vdot"></a>
+
 ### torch.vdot
 
 <div style="margin-left: 2em">
@@ -8764,6 +9554,8 @@
 **限制与说明**： `input`仅支持fp16，fp32
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_abs"></a>
 
 ### torch._foreach_abs
 
@@ -8789,6 +9581,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_abs_"></a>
+
 ### torch.\_foreach\_abs\_
 
 <div style="margin-left: 2em">
@@ -8808,6 +9602,8 @@
 <!-- end id1363 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_acos"></a>
 
 ### torch.\_foreach\_acos
 
@@ -8829,6 +9625,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_acos_"></a>
+
 ### torch.\_foreach\_acos\_
 
 <div style="margin-left: 2em">
@@ -8848,6 +9646,8 @@
 <!-- end id1369 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_asin"></a>
 
 ### torch._foreach_asin
 
@@ -8871,6 +9671,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_asin_"></a>
+
 ### torch.\_foreach\_asin\_
 
 <div style="margin-left: 2em">
@@ -8890,6 +9692,8 @@
 <!-- end id1372 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_atan"></a>
 
 ### torch.\_foreach\_atan
 
@@ -8911,6 +9715,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_atan_"></a>
+
 ### torch.\_foreach\_atan\_
 
 <div style="margin-left: 2em">
@@ -8930,6 +9736,8 @@
 <!-- end id1378 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_ceil"></a>
 
 ### torch.\_foreach\_ceil
 
@@ -8951,6 +9759,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_ceil_"></a>
+
 ### torch.\_foreach\_ceil\_
 
 <div style="margin-left: 2em">
@@ -8970,6 +9780,8 @@
 <!-- end id1384 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_cos"></a>
 
 ### torch.\_foreach\_cos
 
@@ -8991,6 +9803,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_cos_"></a>
+
 ### torch.\_foreach\_cos\_
 
 <div style="margin-left: 2em">
@@ -9010,6 +9824,8 @@
 <!-- end id1390 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_cosh"></a>
 
 ### torch.\_foreach\_cosh
 
@@ -9031,6 +9847,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_cosh_"></a>
+
 ### torch.\_foreach\_cosh\_
 
 <div style="margin-left: 2em">
@@ -9050,6 +9868,8 @@
 <!-- end id1396 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_erf"></a>
 
 ### torch.\_foreach\_erf
 
@@ -9071,6 +9891,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_erf_"></a>
+
 ### torch.\_foreach\_erf\_
 
 <div style="margin-left: 2em">
@@ -9090,6 +9912,8 @@
 <!-- end id1402 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_erfc"></a>
 
 ### torch.\_foreach\_erfc
 
@@ -9111,6 +9935,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_erfc_"></a>
+
 ### torch.\_foreach\_erfc\_
 
 <div style="margin-left: 2em">
@@ -9130,6 +9956,8 @@
 <!-- end id1408 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_exp"></a>
 
 ### torch.\_foreach\_exp
 
@@ -9151,6 +9979,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_exp_"></a>
+
 ### torch.\_foreach\_exp\_
 
 <div style="margin-left: 2em">
@@ -9170,6 +10000,8 @@
 <!-- end id1414 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_expm1"></a>
 
 ### torch.\_foreach\_expm1
 
@@ -9191,6 +10023,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_expm1_"></a>
+
 ### torch.\_foreach\_expm1\_
 
 <div style="margin-left: 2em">
@@ -9210,6 +10044,8 @@
 <!-- end id1420 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_floor"></a>
 
 ### torch.\_foreach\_floor
 
@@ -9231,6 +10067,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_floor_"></a>
+
 ### torch.\_foreach\_floor\_
 
 <div style="margin-left: 2em">
@@ -9250,6 +10088,8 @@
 <!-- end id1426 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_log"></a>
 
 ### torch.\_foreach\_log
 
@@ -9271,6 +10111,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_log_"></a>
+
 ### torch.\_foreach\_log\_
 
 <div style="margin-left: 2em">
@@ -9290,6 +10132,8 @@
 <!-- end id1432 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_log10"></a>
 
 ### torch.\_foreach\_log10
 
@@ -9311,6 +10155,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_log10_"></a>
+
 ### torch.\_foreach\_log10\_
 
 <div style="margin-left: 2em">
@@ -9330,6 +10176,8 @@
 <!-- end id1438 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_log1p"></a>
 
 ### torch.\_foreach\_log1p
 
@@ -9351,6 +10199,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_log1p_"></a>
+
 ### torch.\_foreach\_log1p\_
 
 <div style="margin-left: 2em">
@@ -9370,6 +10220,8 @@
 <!-- end id1444 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_log2"></a>
 
 ### torch.\_foreach\_log2
 
@@ -9391,6 +10243,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_log2_"></a>
+
 ### torch.\_foreach\_log2\_
 
 <div style="margin-left: 2em">
@@ -9411,6 +10265,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_neg"></a>
+
 ### torch.\_foreach\_neg
 
 <div style="margin-left: 2em">
@@ -9430,6 +10286,8 @@
 <!-- end id1453 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_neg_"></a>
 
 ### torch.\_foreach_neg\_
 
@@ -9453,6 +10311,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_tan"></a>
+
 ### torch.\_foreach\_tan
 
 <div style="margin-left: 2em">
@@ -9472,6 +10332,8 @@
 <!-- end id1456 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_tan_"></a>
 
 ### torch.\_foreach\_tan\_
 
@@ -9493,6 +10355,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_sin"></a>
+
 ### torch.\_foreach\_sin
 
 <div style="margin-left: 2em">
@@ -9512,6 +10376,8 @@
 <!-- end id1462 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_sin_"></a>
 
 ### torch.\_foreach\_sin\_
 
@@ -9533,6 +10399,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_sinh"></a>
+
 ### torch.\_foreach\_sinh
 
 <div style="margin-left: 2em">
@@ -9552,6 +10420,8 @@
 <!-- end id1468 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_sinh_"></a>
 
 ### torch.\_foreach\_sinh\_
 
@@ -9573,6 +10443,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_round"></a>
+
 ### torch.\_foreach\_round
 
 <div style="margin-left: 2em">
@@ -9593,6 +10465,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_round_"></a>
+
 ### torch.\_foreach\_round\_
 
 <div style="margin-left: 2em">
@@ -9612,6 +10486,8 @@
 <!-- end id1477 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_sqrt"></a>
 
 ### torch._foreach_sqrt
 
@@ -9635,6 +10511,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_sqrt_"></a>
+
 ### torch.\_foreach\_sqrt\_
 
 <div style="margin-left: 2em">
@@ -9654,6 +10532,8 @@
 <!-- end id1480 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_lgamma"></a>
 
 ### torch.\_foreach\_lgamma
 
@@ -9675,6 +10555,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_lgamma_"></a>
+
 ### torch.\_foreach\_lgamma\_
 
 <div style="margin-left: 2em">
@@ -9694,6 +10576,8 @@
 <!-- end id1486 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_frac"></a>
 
 ### torch.\_foreach\_frac
 
@@ -9715,6 +10599,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_frac_"></a>
+
 ### torch.\_foreach\_frac\_
 
 <div style="margin-left: 2em">
@@ -9734,6 +10620,8 @@
 <!-- end id1492 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_reciprocal"></a>
 
 ### torch.\_foreach\_reciprocal
 
@@ -9755,6 +10643,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_reciprocal_"></a>
+
 ### torch.\_foreach\_reciprocal\_
 
 <div style="margin-left: 2em">
@@ -9774,6 +10664,8 @@
 <!-- end id1498 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_sigmoid"></a>
 
 ### torch.\_foreach\_sigmoid
 
@@ -9795,6 +10687,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_sigmoid_"></a>
+
 ### torch.\_foreach\_sigmoid\_
 
 <div style="margin-left: 2em">
@@ -9814,6 +10708,8 @@
 <!-- end id1504 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_trunc"></a>
 
 ### torch.\_foreach\_trunc
 
@@ -9835,6 +10731,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch__foreach_trunc_"></a>
+
 ### torch.\_foreach\_trunc\_
 
 <div style="margin-left: 2em">
@@ -9854,6 +10752,8 @@
 <!-- end id1510 -->
 
 </div>
+
+<a class="method_anchor" id="torch__foreach_zero_"></a>
 
 ### torch.\_foreach\_zero\_
 
@@ -9877,6 +10777,8 @@
 
 ## Utilities
 
+<a class="method_anchor" id="torch_compiled_with_cxx11_abi"></a>
+
 ### torch.compiled_with_cxx11_abi
 
 <div style="margin-left: 2em">
@@ -9896,6 +10798,8 @@
 <!-- end id1022 -->
 
 </div>
+
+<a class="method_anchor" id="torch_get_autocast_dtype"></a>
 
 ### torch.get_autocast_dtype
 
@@ -9917,6 +10821,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_get_autocast_gpu_dtype"></a>
+
 ### torch.get_autocast_gpu_dtype
 
 <div style="margin-left: 2em">
@@ -9936,6 +10842,8 @@
 <!-- end id1231 -->
 
 </div>
+
+<a class="method_anchor" id="torch_get_device_module"></a>
 
 ### torch.get_device_module
 
@@ -9957,6 +10865,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_is_autocast_enabled"></a>
+
 ### torch.is_autocast_enabled
 
 <div style="margin-left: 2em">
@@ -9976,6 +10886,8 @@
 <!-- end id1249 -->
 
 </div>
+
+<a class="method_anchor" id="torch_result_type"></a>
 
 ### torch.result_type
 
@@ -9999,6 +10911,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_can_cast"></a>
+
 ### torch.can_cast
 
 <div style="margin-left: 2em">
@@ -10019,6 +10933,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_promote_types"></a>
+
 ### torch.promote_types
 
 <div style="margin-left: 2em">
@@ -10038,6 +10954,8 @@
 <!-- end id1031 -->
 
 </div>
+
+<a class="method_anchor" id="torch_use_deterministic_algorithms"></a>
 
 ### torch.use_deterministic_algorithms
 
@@ -10064,6 +10982,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_are_deterministic_algorithms_enabled"></a>
+
 ### torch.are_deterministic_algorithms_enabled
 
 <div style="margin-left: 2em">
@@ -10084,6 +11004,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_set_deterministic_debug_mode"></a>
+
 ### torch.set_deterministic_debug_mode
 
 <div style="margin-left: 2em">
@@ -10103,6 +11025,8 @@
 <!-- end id1043 -->
 
 </div>
+
+<a class="method_anchor" id="torch_get_deterministic_debug_mode"></a>
 
 ### torch.get_deterministic_debug_mode
 
@@ -10125,6 +11049,8 @@
 </div>
 
 <!-- npu="910b,A3" id1159 -->
+<a class="method_anchor" id="torch_set_float32_matmul_precision"></a>
+
 ### torch.set_float32_matmul_precision
 
 <div style="margin-left: 2em">
@@ -10148,6 +11074,8 @@
 <!-- end id1160 -->
 
 <!-- npu="910b,A3" id1161 -->
+<a class="method_anchor" id="torch_get_float32_matmul_precision"></a>
+
 ### torch.get_float32_matmul_precision
 
 <div style="margin-left: 2em">
@@ -10167,6 +11095,8 @@
 <!-- npu="910b,A3" id1162 -->
 </div>
 <!-- end id1162 -->
+
+<a class="method_anchor" id="torch_set_warn_always"></a>
 
 ### torch.set_warn_always
 
@@ -10188,6 +11118,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_is_warn_always_enabled"></a>
+
 ### torch.is_warn_always_enabled
 
 <div style="margin-left: 2em">
@@ -10208,6 +11140,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_vmap"></a>
+
 ### torch.vmap
 
 <div style="margin-left: 2em">
@@ -10227,6 +11161,8 @@
 <!-- end id1061 -->
 
 </div>
+
+<a class="method_anchor" id="torch__assert"></a>
 
 ### torch._assert
 
@@ -10250,6 +11186,8 @@
 
 ## Symbolic Numbers
 
+<a class="method_anchor" id="torch_SymInt"></a>
+
 ### <code><i>class</i></code> torch.SymInt
 
 <div style="margin-left: 2em">
@@ -10272,6 +11210,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_SymFloat"></a>
+
 ### <code><i>class</i></code> torch.SymFloat
 
 <div style="margin-left: 2em">
@@ -10291,6 +11231,8 @@
 <!-- end id1073 -->
 
 </div>
+
+<a class="method_anchor" id="torch_SymBool"></a>
 
 ### <code><i>class</i></code> torch.SymBool
 
@@ -10314,6 +11256,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sym_float"></a>
+
 ### torch.sym_float
 
 <div style="margin-left: 2em">
@@ -10335,6 +11279,8 @@
 **限制与说明**： `input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_sym_int"></a>
 
 ### torch.sym_int
 
@@ -10358,6 +11304,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sym_max"></a>
+
 ### torch.sym_max
 
 <div style="margin-left: 2em">
@@ -10380,6 +11328,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_sym_min"></a>
+
 ### torch.sym_min
 
 <div style="margin-left: 2em">
@@ -10399,6 +11349,8 @@
 <!-- end id1088 -->
 
 </div>
+
+<a class="method_anchor" id="torch_sym_not"></a>
 
 ### torch.sym_not
 
@@ -10421,6 +11373,8 @@
 </div>
 
 <!-- npu="910b,A3" id1163 -->
+<a class="method_anchor" id="torch_sym_ite"></a>
+
 ### torch.sym_ite
 
 <div style="margin-left: 2em">
@@ -10443,6 +11397,8 @@
 
 ## Control Flow
 
+<a class="method_anchor" id="torch_cond"></a>
+
 ### torch.cond
 
 <div style="margin-left: 2em">
@@ -10464,6 +11420,8 @@
 </div>
 
 ## Optimizations
+
+<a class="method_anchor" id="torch_compile"></a>
 
 ### torch.compile
 
@@ -10489,6 +11447,8 @@
 
 ## Operator Tags
 
+<a class="method_anchor" id="torch_Tag"></a>
+
 ### <code><i>class</i></code> torch.Tag
 
 <div style="margin-left: 2em">
@@ -10506,6 +11466,8 @@
 <!-- npu="950" id1097 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1097 -->
+
+<a class="method_anchor" id="torch_Tag_name"></a>
 
 > <font size="3">name()</font>
 

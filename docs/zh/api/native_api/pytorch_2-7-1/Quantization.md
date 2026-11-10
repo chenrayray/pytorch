@@ -45,6 +45,8 @@
 
 ## torch.ao.quantization
 
+<a class="method_anchor" id="torch_ao_quantization_quantize_qat"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.quantize\_qat
 
 <div style="margin-left: 2em">
@@ -65,6 +67,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_prepare"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.prepare
 
 <div style="margin-left: 2em">
@@ -84,6 +88,8 @@
 <!-- end id545 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_prepare_qat"></a>
 
 ### torch.ao.quantization.prepare_qat
 
@@ -106,6 +112,8 @@
 </div>
 
 <!-- npu="910b,A3" id490 -->
+<a class="method_anchor" id="torch_ao_quantization_convert"></a>
+
 ### torch.ao.quantization.convert
 
 <div style="margin-left: 2em">
@@ -125,6 +133,8 @@
 <!-- npu="910b,A3" id491 -->
 </div>
 <!-- end id491 -->
+
+<a class="method_anchor" id="torch_ao_quantization_fuse_modules_fuse_modules"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.fuse\_modules.fuse\_modules
 
@@ -146,6 +156,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_QuantStub"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.QuantStub
 
 <div style="margin-left: 2em">
@@ -165,6 +177,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_DeQuantStub"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.DeQuantStub
 
@@ -186,6 +200,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_QuantWrapper"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.QuantWrapper
 
 <div style="margin-left: 2em">
@@ -205,6 +221,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_add_quant_dequant"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.add\_quant\_dequant
 
@@ -226,6 +244,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_swap_module"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.swap\_module
 
 <div style="margin-left: 2em">
@@ -246,6 +266,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_propagate_qconfig_"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.propagate\_qconfig\_
 
 <div style="margin-left: 2em">
@@ -265,6 +287,8 @@
 <!-- end id557 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_default_eval_fn"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.default\_eval\_fn
 
@@ -288,6 +312,8 @@
 
 ## torch.ao.quantization.quantize_fx
 
+<a class="method_anchor" id="torch_ao_quantization_quantize_fx_prepare_fx"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.quantize\_fx.prepare\_fx
 
 <div style="margin-left: 2em">
@@ -308,6 +334,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_quantize_fx_prepare_qat_fx"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.quantize\_fx.prepare\_qat\_fx
 
 <div style="margin-left: 2em">
@@ -327,6 +355,8 @@
 <!-- end id566 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_quantize_fx_convert_fx"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.quantize\_fx.convert\_fx
 
@@ -349,6 +379,8 @@
 </div>
 
 <!-- npu="910b,A3" id573 -->
+<a class="method_anchor" id="torch_ao_quantization_quantize_fx_fuse_fx"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.quantize\_fx.fuse\_fx
 
 <div style="margin-left: 2em">
@@ -370,6 +402,8 @@
 
 ## torch.ao.quantization.qconfig_mapping
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.qconfig_mapping.QConfigMapping
 
 <div style="margin-left: 2em">
@@ -387,6 +421,8 @@
 <!-- npu="950" id18 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_from_dict"></a>
 
 > <font size="3">from_dict()</font>
 
@@ -407,6 +443,8 @@
 <!-- end id21 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_global"></a>
 
 > <font size="3">set_global()</font>
 
@@ -429,6 +467,8 @@
 </div>
 
 <!-- npu="910b,A3" id27 -->
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name"></a>
+
 > <font size="3">set_module_name()</font>
 
 <div style="margin-left: 2em">
@@ -446,6 +486,8 @@
 
 </div>
 <!-- end id27 -->
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name_object_type_order"></a>
 
 > <font size="3">set_module_name_object_type_order()</font>
 
@@ -467,6 +509,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name_regex"></a>
+
 > <font size="3">set_module_name_regex()</font>
 
 <div style="margin-left: 2em">
@@ -487,6 +531,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_object_type"></a>
+
 > <font size="3">set_object_type()</font>
 
 <div style="margin-left: 2em">
@@ -506,6 +552,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_to_dict"></a>
 
 > <font size="3">to_dict()</font>
 
@@ -529,6 +577,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_get_default_qconfig_mapping"></a>
+
 ### torch.ao.quantization.qconfig_mapping.get_default_qconfig_mapping
 
 <div style="margin-left: 2em">
@@ -548,6 +598,8 @@
 <!-- end id42 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_get_default_qat_qconfig_mapping"></a>
 
 ### torch.ao.quantization.qconfig_mapping.get_default_qat_qconfig_mapping
 
@@ -571,6 +623,8 @@
 
 ## torch.ao.quantization.backend_config
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.backend_config.BackendConfig
 
 <div style="margin-left: 2em">
@@ -588,6 +642,8 @@
 <!-- npu="950" id48 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id48 -->
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_configs"></a>
 
 > <font size="3">configs()</font>
 
@@ -609,6 +665,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_from_dict"></a>
+
 > <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
@@ -628,6 +686,8 @@
 <!-- end id54 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_backend_pattern_config"></a>
 
 > <font size="3">set_backend_pattern_config()</font>
 
@@ -649,6 +709,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_backend_pattern_configs"></a>
+
 > <font size="3">set_backend_pattern_configs()</font>
 
 <div style="margin-left: 2em">
@@ -669,6 +731,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_name"></a>
+
 > <font size="3">set_name()</font>
 
 <div style="margin-left: 2em">
@@ -688,6 +752,8 @@
 <!-- end id63 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_to_dict"></a>
 
 > <font size="3">to_dict()</font>
 
@@ -711,6 +777,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.backend_config.BackendPatternConfig
 
 <div style="margin-left: 2em">
@@ -728,6 +796,8 @@
 <!-- npu="950" id69 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id69 -->
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_add_dtype_config"></a>
 
 > <font size="3">add_dtype_config()</font>
 
@@ -749,6 +819,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_from_dict"></a>
+
 > <font size="3">from_dict()</font>
 
 <div style="margin-left: 2em">
@@ -768,6 +840,8 @@
 <!-- end id75 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_dtype_configs"></a>
 
 > <font size="3">set_dtype_configs()</font>
 
@@ -789,6 +863,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_fused_module"></a>
+
 > <font size="3">set_fused_module()</font>
 
 <div style="margin-left: 2em">
@@ -808,6 +884,8 @@
 <!-- end id81 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_fuser_method"></a>
 
 > <font size="3">set_fuser_method()</font>
 
@@ -829,6 +907,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_observation_type"></a>
+
 > <font size="3">set_observation_type()</font>
 
 <div style="margin-left: 2em">
@@ -848,6 +928,8 @@
 <!-- end id87 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_pattern"></a>
 
 > <font size="3">set_pattern()</font>
 
@@ -869,6 +951,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_qat_module"></a>
+
 > <font size="3">set_qat_module()</font>
 
 <div style="margin-left: 2em">
@@ -888,6 +972,8 @@
 <!-- end id93 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_reference_quantized_module"></a>
 
 > <font size="3">set_reference_quantized_module()</font>
 
@@ -909,6 +995,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_root_module"></a>
+
 > <font size="3">set_root_module()</font>
 
 <div style="margin-left: 2em">
@@ -928,6 +1016,8 @@
 <!-- end id99 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_to_dict"></a>
 
 > <font size="3">to_dict()</font>
 
@@ -951,6 +1041,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.backend_config.DTypeConfig
 
 <div style="margin-left: 2em">
@@ -968,6 +1060,8 @@
 <!-- npu="950" id105 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id105 -->
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig_from_dict"></a>
 
 > <font size="3">from_dict()</font>
 
@@ -988,6 +1082,8 @@
 <!-- end id108 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig_to_dict"></a>
 
 > <font size="3">to_dict()</font>
 
@@ -1011,6 +1107,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeWithConstraints"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.backend_config.DTypeWithConstraints
 
 <div style="margin-left: 2em">
@@ -1031,6 +1129,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.backend_config.ObservationType
 
 <div style="margin-left: 2em">
@@ -1048,6 +1148,8 @@
 <!-- npu="950" id117 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id117 -->
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_INPUT_OUTPUT_NOT_OBSERVED"></a>
 
 > <font size="3">INPUT_OUTPUT_NOT_OBSERVED()</font>
 
@@ -1069,6 +1171,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_OUTPUT_SHARE_OBSERVER_WITH_INPUT"></a>
+
 > <font size="3">OUTPUT_SHARE_OBSERVER_WITH_INPUT()</font>
 
 <div style="margin-left: 2em">
@@ -1088,6 +1192,8 @@
 <!-- end id123 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT"></a>
 
 > <font size="3">OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT()</font>
 
@@ -1113,6 +1219,8 @@
 
 ## torch.ao.quantization.fx.custom_config
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.FuseCustomConfig
 
 <div style="margin-left: 2em">
@@ -1130,6 +1238,8 @@
 <!-- npu="950" id129 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id129 -->
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_from_dict"></a>
 
 > <font size="3">from_dict()</font>
 
@@ -1151,6 +1261,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_set_preserved_attributes"></a>
+
 > <font size="3">set_preserved_attributes()</font>
 
 <div style="margin-left: 2em">
@@ -1170,6 +1282,8 @@
 <!-- end id135 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_to_dict"></a>
 
 > <font size="3">to_dict()</font>
 
@@ -1193,6 +1307,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.PrepareCustomConfig
 
 <div style="margin-left: 2em">
@@ -1210,6 +1326,8 @@
 <!-- npu="950" id141 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id141 -->
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_from_dict"></a>
 
 > <font size="3">from_dict()</font>
 
@@ -1231,6 +1349,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_float_to_observed_mapping"></a>
+
 > <font size="3">set_float_to_observed_mapping()</font>
 
 <div style="margin-left: 2em">
@@ -1250,6 +1370,8 @@
 <!-- end id147 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_input_quantized_indexes"></a>
 
 > <font size="3">set_input_quantized_indexes()</font>
 
@@ -1271,6 +1393,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_non_traceable_module_classes"></a>
+
 > <font size="3">set_non_traceable_module_classes()</font>
 
 <div style="margin-left: 2em">
@@ -1290,6 +1414,8 @@
 <!-- end id153 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_non_traceable_module_names"></a>
 
 > <font size="3">set_non_traceable_module_names()</font>
 
@@ -1311,6 +1437,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_output_quantized_indexes"></a>
+
 > <font size="3">set_output_quantized_indexes()</font>
 
 <div style="margin-left: 2em">
@@ -1330,6 +1458,8 @@
 <!-- end id159 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_preserved_attributes"></a>
 
 > <font size="3">set_preserved_attributes()</font>
 
@@ -1351,6 +1481,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_standalone_module_class"></a>
+
 > <font size="3">set_standalone_module_class()</font>
 
 <div style="margin-left: 2em">
@@ -1371,6 +1503,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_standalone_module_name"></a>
+
 > <font size="3">set_standalone_module_name()</font>
 
 <div style="margin-left: 2em">
@@ -1390,6 +1524,8 @@
 <!-- end id168 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_to_dict"></a>
 
 > <font size="3">to_dict()</font>
 
@@ -1413,6 +1549,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.ConvertCustomConfig
 
 <div style="margin-left: 2em">
@@ -1430,6 +1568,8 @@
 <!-- npu="950" id174 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id174 -->
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_from_dict"></a>
 
 > <font size="3">from_dict()</font>
 
@@ -1451,6 +1591,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_set_observed_to_quantized_mapping"></a>
+
 > <font size="3">set_observed_to_quantized_mapping()</font>
 
 <div style="margin-left: 2em">
@@ -1471,6 +1613,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_set_preserved_attributes"></a>
+
 > <font size="3">set_preserved_attributes()</font>
 
 <div style="margin-left: 2em">
@@ -1490,6 +1634,8 @@
 <!-- end id183 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_to_dict"></a>
 
 > <font size="3">to_dict()</font>
 
@@ -1513,6 +1659,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_StandaloneModuleConfigEntry"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.fx.custom_config.StandaloneModuleConfigEntry
 
 <div style="margin-left: 2em">
@@ -1535,6 +1683,8 @@
 
 ## PT2 Export (pt2e) Numeric Debugger
 
+<a class="method_anchor" id="torch_ao_quantization_prepare_for_propagation_comparison"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.prepare\_for\_propagation\_comparison
 
 <div style="margin-left: 2em">
@@ -1556,6 +1706,8 @@
 </div>
 
 <!-- npu="910b,A3" id580 -->
+<a class="method_anchor" id="torch_ao_quantization_extract_results_from_loggers"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.extract\_results\_from\_loggers
 
 <div style="margin-left: 2em">
@@ -1574,6 +1726,8 @@
 </div>
 
 <!-- end id580 -->
+
+<a class="method_anchor" id="torch_ao_quantization_compare_results"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.compare\_results
 
@@ -1597,6 +1751,8 @@
 
 ## torch.ao.quantization.observer
 
+<a class="method_anchor" id="torch_ao_quantization_pt2e_export_utils_model_is_exported"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.pt2e.export_utils.model_is_exported
 
 <div style="margin-left: 2em">
@@ -1616,6 +1772,8 @@
 <!-- end id536 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_generate_numeric_debug_handle"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.generate_numeric_debug_handle
 
@@ -1637,6 +1795,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.ObserverBase
 
 <div style="margin-left: 2em">
@@ -1654,6 +1814,8 @@
 <!-- npu="950" id192 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id192 -->
+
+<a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase_with_args"></a>
 
 > <font size="3">with_args()</font>
 
@@ -1674,6 +1836,8 @@
 <!-- end id195 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase_with_callable_args"></a>
 
 > <font size="3">with_callable_args()</font>
 
@@ -1697,6 +1861,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.MinMaxObserver
 
 <div style="margin-left: 2em">
@@ -1714,6 +1880,8 @@
 <!-- npu="950" id201 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id201 -->
+
+<a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_calculate_qparams"></a>
 
 > <font size="3">calculate_qparams()</font>
 
@@ -1735,6 +1903,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_forward"></a>
+
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -1754,6 +1924,8 @@
 <!-- end id207 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_reset_min_max_vals"></a>
 
 > <font size="3">reset_min_max_vals()</font>
 
@@ -1777,6 +1949,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_MovingAverageMinMaxObserver"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.MovingAverageMinMaxObserver
 
 <div style="margin-left: 2em">
@@ -1797,6 +1971,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_PerChannelMinMaxObserver"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.PerChannelMinMaxObserver
 
 <div style="margin-left: 2em">
@@ -1814,6 +1990,8 @@
 <!-- npu="950" id216 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id216 -->
+
+<a class="method_anchor" id="torch_ao_quantization_observer_PerChannelMinMaxObserver_reset_min_max_vals"></a>
 
 > <font size="3">reset_min_max_vals()</font>
 
@@ -1837,6 +2015,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_MovingAveragePerChannelMinMaxObserver"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.MovingAveragePerChannelMinMaxObserver
 
 <div style="margin-left: 2em">
@@ -1856,6 +2036,8 @@
 <!-- end id222 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_HistogramObserver"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.observer.HistogramObserver
 
@@ -1877,6 +2059,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_PlaceholderObserver"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.PlaceholderObserver
 
 <div style="margin-left: 2em">
@@ -1896,6 +2080,8 @@
 <!-- end id228 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_RecordingObserver"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.observer.RecordingObserver
 
@@ -1919,6 +2105,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_NoopObserver"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.NoopObserver
 
 <div style="margin-left: 2em">
@@ -1938,6 +2126,8 @@
 <!-- end id234 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_get_observer_state_dict"></a>
 
 ### torch.ao.quantization.observer.get_observer_state_dict
 
@@ -1959,6 +2149,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_load_observer_state_dict"></a>
+
 ### torch.ao.quantization.observer.load_observer_state_dict
 
 <div style="margin-left: 2em">
@@ -1978,6 +2170,8 @@
 <!-- end id240 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_default_observer"></a>
 
 ### torch.ao.quantization.observer.default_observer
 
@@ -1999,6 +2193,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_default_placeholder_observer"></a>
+
 ### torch.ao.quantization.observer.default_placeholder_observer
 
 <div style="margin-left: 2em">
@@ -2018,6 +2214,8 @@
 <!-- end id246 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_default_debug_observer"></a>
 
 ### torch.ao.quantization.observer.default_debug_observer
 
@@ -2039,6 +2237,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_default_weight_observer"></a>
+
 ### torch.ao.quantization.observer.default_weight_observer
 
 <div style="margin-left: 2em">
@@ -2058,6 +2258,8 @@
 <!-- end id252 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_default_histogram_observer"></a>
 
 ### torch.ao.quantization.observer.default_histogram_observer
 
@@ -2079,6 +2281,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_default_per_channel_weight_observer"></a>
+
 ### torch.ao.quantization.observer.default_per_channel_weight_observer
 
 <div style="margin-left: 2em">
@@ -2098,6 +2302,8 @@
 <!-- end id258 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_default_dynamic_quant_observer"></a>
 
 ### torch.ao.quantization.observer.default_dynamic_quant_observer
 
@@ -2119,6 +2325,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_default_float_qparams_observer"></a>
+
 ### torch.ao.quantization.observer.default_float_qparams_observer
 
 <div style="margin-left: 2em">
@@ -2138,6 +2346,8 @@
 <!-- end id264 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_Granularity"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.observer.Granularity
 
@@ -2159,6 +2369,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_PerAxis"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.PerAxis
 
 <div style="margin-left: 2em">
@@ -2178,6 +2390,8 @@
 <!-- end id734 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_PerBlock"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.observer.PerBlock
 
@@ -2199,6 +2413,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_PerRow"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.PerRow
 
 <div style="margin-left: 2em">
@@ -2218,6 +2434,8 @@
 <!-- end id740 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_PerTensor"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.observer.PerTensor
 
@@ -2239,6 +2457,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_PerToken"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.PerToken
 
 <div style="margin-left: 2em">
@@ -2259,6 +2479,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_TorchAODType"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.TorchAODType
 
 <div style="margin-left: 2em">
@@ -2278,6 +2500,8 @@
 <!-- end id749 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_get_block_size"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.observer.get\_block\_size
 
@@ -2301,6 +2525,8 @@
 
 ## torch.ao.quantization.fake_quantize
 
+<a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.AffineQuantizedObserverBase
 
 <div style="margin-left: 2em">
@@ -2318,6 +2544,8 @@
 <!-- npu="950" id539 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id539 -->
+
+<a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_calculate_qparams"></a>
 
 > <font size="3">calculate_qparams()</font>
 
@@ -2339,6 +2567,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_forward"></a>
+
 > <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
@@ -2358,6 +2588,8 @@
 <!-- end id530 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_with_args"></a>
 
 > <font size="3">with_args()</font>
 
@@ -2381,6 +2613,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_observer_MappingType"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.observer.MappingType
 
 <div style="margin-left: 2em">
@@ -2401,6 +2635,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_FakeQuantizeBase"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.fake\_quantize.FakeQuantizeBase
 
 <div style="margin-left: 2em">
@@ -2420,6 +2656,8 @@
 <!-- end id728 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_FakeQuantize"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.fake_quantize.FakeQuantize
 
@@ -2443,6 +2681,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_FixedQParamsFakeQuantize"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.fake_quantize.FixedQParamsFakeQuantize
 
 <div style="margin-left: 2em">
@@ -2462,6 +2702,8 @@
 <!-- end id270 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_FusedMovingAvgObsFakeQuantize"></a>
 
 ### <code><i>class</i></code> torch.ao.quantization.fake_quantize.FusedMovingAvgObsFakeQuantize
 
@@ -2485,6 +2727,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_disable_fake_quant"></a>
+
 ### torch.ao.quantization.fake_quantize.disable_fake_quant
 
 <div style="margin-left: 2em">
@@ -2504,6 +2748,8 @@
 <!-- end id276 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_enable_fake_quant"></a>
 
 ### torch.ao.quantization.fake_quantize.enable_fake_quant
 
@@ -2525,6 +2771,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_disable_observer"></a>
+
 ### torch.ao.quantization.fake_quantize.disable_observer
 
 <div style="margin-left: 2em">
@@ -2544,6 +2792,8 @@
 <!-- end id282 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_enable_observer"></a>
 
 ### torch.ao.quantization.fake_quantize.enable_observer
 
@@ -2565,6 +2815,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_default_fake_quant"></a>
+
 ### torch.ao.quantization.fake\_quantize.default\_fake\_quant
 
 <div style="margin-left: 2em">
@@ -2584,6 +2836,8 @@
 <!-- end id768 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_default_weight_fake_quant"></a>
 
 ### torch.ao.quantization.fake\_quantize.default\_weight\_fake\_quant
 
@@ -2605,6 +2859,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_default_per_channel_weight_fake_quant"></a>
+
 ### torch.ao.quantization.fake\_quantize.default\_per\_channel\_weight\_fake\_quant
 
 <div style="margin-left: 2em">
@@ -2624,6 +2880,8 @@
 <!-- end id783 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_default_histogram_fake_quant"></a>
 
 ### torch.ao.quantization.fake\_quantize.default\_histogram\_fake\_quant
 
@@ -2645,6 +2903,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_default_fused_act_fake_quant"></a>
+
 ### torch.ao.quantization.fake\_quantize.default\_fused\_act\_fake\_quant
 
 <div style="margin-left: 2em">
@@ -2665,6 +2925,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_default_fused_wt_fake_quant"></a>
+
 ### torch.ao.quantization.fake\_quantize.default\_fused\_wt\_fake\_quant
 
 <div style="margin-left: 2em">
@@ -2684,6 +2946,8 @@
 <!-- end id777 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_fake_quantize_default_fused_per_channel_wt_fake_quant"></a>
 
 ### torch.ao.quantization.fake\_quantize.default\_fused\_per\_channel\_wt\_fake\_quant
 
@@ -2707,6 +2971,8 @@
 
 ## torch.ao.quantization.qconfig
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_QConfig"></a>
+
 ### <code><i>class</i></code> torch.ao.quantization.qconfig.QConfig
 
 <div style="margin-left: 2em">
@@ -2726,6 +2992,8 @@
 <!-- end id288 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_qconfig"></a>
 
 ### torch.ao.quantization.qconfig.default_qconfig
 
@@ -2747,6 +3015,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_debug_qconfig"></a>
+
 ### torch.ao.quantization.qconfig.default_debug_qconfig
 
 <div style="margin-left: 2em">
@@ -2766,6 +3036,8 @@
 <!-- end id294 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_per_channel_qconfig"></a>
 
 ### torch.ao.quantization.qconfig.default_per_channel_qconfig
 
@@ -2787,6 +3059,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_dynamic_qconfig"></a>
+
 ### torch.ao.quantization.qconfig.default_dynamic_qconfig
 
 <div style="margin-left: 2em">
@@ -2806,6 +3080,8 @@
 <!-- end id300 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_float16_dynamic_qconfig"></a>
 
 ### torch.ao.quantization.qconfig.float16_dynamic_qconfig
 
@@ -2827,6 +3103,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_float16_static_qconfig"></a>
+
 ### torch.ao.quantization.qconfig.float16_static_qconfig
 
 <div style="margin-left: 2em">
@@ -2846,6 +3124,8 @@
 <!-- end id306 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_per_channel_dynamic_qconfig"></a>
 
 ### torch.ao.quantization.qconfig.per_channel_dynamic_qconfig
 
@@ -2867,6 +3147,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_float_qparams_weight_only_qconfig"></a>
+
 ### torch.ao.quantization.qconfig.float_qparams_weight_only_qconfig
 
 <div style="margin-left: 2em">
@@ -2886,6 +3168,8 @@
 <!-- end id312 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_qat_qconfig"></a>
 
 ### torch.ao.quantization.qconfig.default_qat_qconfig
 
@@ -2907,6 +3191,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_weight_only_qconfig"></a>
+
 ### torch.ao.quantization.qconfig.default_weight_only_qconfig
 
 <div style="margin-left: 2em">
@@ -2927,6 +3213,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_activation_only_qconfig"></a>
+
 ### torch.ao.quantization.qconfig.default_activation_only_qconfig
 
 <div style="margin-left: 2em">
@@ -2946,6 +3234,8 @@
 <!-- end id321 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_quantization_qconfig_default_qat_qconfig_v2"></a>
 
 ### torch.ao.quantization.qconfig.default_qat_qconfig_v2
 
@@ -2969,6 +3259,8 @@
 
 ## torch.ao.nn.intrinsic
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvReLU1d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvReLU1d
 
 <div style="margin-left: 2em">
@@ -2988,6 +3280,8 @@
 <!-- end id509 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvReLU2d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvReLU2d
 
@@ -3009,6 +3303,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvReLU3d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvReLU3d
 
 <div style="margin-left: 2em">
@@ -3029,6 +3325,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_LinearReLU"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.LinearReLU
 
 <div style="margin-left: 2em">
@@ -3048,6 +3346,8 @@
 <!-- end id327 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvBn1d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvBn1d
 
@@ -3073,6 +3373,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvBn2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvBn2d
 
 <div style="margin-left: 2em">
@@ -3092,6 +3394,8 @@
 <!-- end id595 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvBn3d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvBn3d
 
@@ -3113,6 +3417,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvBnReLU1d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvBnReLU1d
 
 <div style="margin-left: 2em">
@@ -3132,6 +3438,8 @@
 <!-- end id601 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvBnReLU2d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvBnReLU2d
 
@@ -3155,6 +3463,8 @@
 
 ## torch.ao.nn.intrinsic.qat
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_ConvBnReLU3d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvBnReLU3d
 
 <div style="margin-left: 2em">
@@ -3174,6 +3484,8 @@
 <!-- end id506 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_BNReLU2d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.BNReLU2d
 
@@ -3195,6 +3507,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_BNReLU3d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.BNReLU3d
 
 <div style="margin-left: 2em">
@@ -3214,6 +3528,8 @@
 <!-- end id503 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_LinearReLU"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.LinearReLU
 
@@ -3235,6 +3551,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_ConvBn1d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.ConvBn1d
 
 <div style="margin-left: 2em">
@@ -3254,6 +3572,8 @@
 <!-- end id333 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_ConvBnReLU1d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.ConvBnReLU1d
 
@@ -3275,6 +3595,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_ConvBn2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.ConvBn2d
 
 <div style="margin-left: 2em">
@@ -3294,6 +3616,8 @@
 <!-- end id607 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_ConvBnReLU2d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.ConvBnReLU2d
 
@@ -3315,6 +3639,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_ConvReLU2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.ConvReLU2d
 
 <div style="margin-left: 2em">
@@ -3334,6 +3660,8 @@
 <!-- end id610 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_ConvBn3d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.ConvBn3d
 
@@ -3355,6 +3683,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_ConvBnReLU3d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.qat.ConvBnReLU3d
 
 <div style="margin-left: 2em">
@@ -3375,6 +3705,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_update_bn_stats"></a>
+
 ### torch.ao.nn.intrinsic.qat.update_bn_stats
 
 <div style="margin-left: 2em">
@@ -3394,6 +3726,8 @@
 <!-- end id342 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_qat_freeze_bn_stats"></a>
 
 ### torch.ao.nn.intrinsic.qat.freeze_bn_stats
 
@@ -3419,6 +3753,8 @@
 
 ## torch.ao.nn.intrinsic.quantized
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_quantized_BNReLU2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.BNReLU2d
 
 <div style="margin-left: 2em">
@@ -3438,6 +3774,8 @@
 <!-- end id619 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_quantized_BNReLU3d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.BNReLU3d
 
@@ -3459,6 +3797,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_intrinsic_quantized_ConvReLU1d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.ConvReLU1d
 
 <div style="margin-left: 2em">
@@ -3478,6 +3818,8 @@
 <!-- end id627 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_intrinsic_quantized_ConvReLU2d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.quantized.ConvReLU2d
 
@@ -3501,6 +3843,8 @@
 
 ## torch.ao.nn.qat
 
+<a class="method_anchor" id="torch_ao_nn_qat_Conv2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.qat.Conv2d
 
 <div style="margin-left: 2em">
@@ -3520,6 +3864,8 @@
 <!-- end id635 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_qat_Conv3d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.qat.Conv3d
 
@@ -3541,6 +3887,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_qat_Linear"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.qat.Linear
 
 <!-- npu="910b,A3" id793 -->
@@ -3561,6 +3909,8 @@
 <!-- end id348 -->
 
 <!-- end id793 -->
+
+<a class="method_anchor" id="torch_ao_nn_qat_Linear_from_float"></a>
 
 > <font size="3">from_float()</font>
 
@@ -3589,6 +3939,8 @@
 
 ## torch.ao.nn.quantized
 
+<a class="method_anchor" id="torch_ao_nn_quantized_ReLU6"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.ReLU6
 
 <div style="margin-left: 2em">
@@ -3608,6 +3960,8 @@
 <!-- end id643 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_ELU"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.ELU
 
@@ -3629,6 +3983,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_LeakyReLU"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.LeakyReLU
 
 <div style="margin-left: 2em">
@@ -3648,6 +4004,8 @@
 <!-- end id649 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_Sigmoid"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.Sigmoid
 
@@ -3669,6 +4027,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_BatchNorm2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.BatchNorm2d
 
 <div style="margin-left: 2em">
@@ -3689,6 +4049,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_BatchNorm3d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.BatchNorm3d
 
 <div style="margin-left: 2em">
@@ -3708,6 +4070,8 @@
 <!-- end id658 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_Conv1d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.Conv1d
 
@@ -3733,6 +4097,8 @@
 
 <div style="margin-left: 2em">
 
+<a class="method_anchor" id="torch_ao_nn_quantized_Conv2d_from_float"></a>
+
 > <font size="3">from_float()</font>
 
 <div style="margin-left: 2em">
@@ -3755,6 +4121,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_Conv3d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.Conv3d
 
 <div style="margin-left: 2em">
@@ -3774,6 +4142,8 @@
 <!-- end id664 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_ConvTranspose1d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.ConvTranspose1d
 
@@ -3795,6 +4165,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_ConvTranspose2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.ConvTranspose2d
 
 <div style="margin-left: 2em">
@@ -3815,6 +4187,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_Embedding"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.Embedding
 
 <div style="margin-left: 2em">
@@ -3832,6 +4206,8 @@
 <!-- npu="950" id673 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id673 -->
+
+<a class="method_anchor" id="torch_ao_nn_quantized_Embedding_from_float"></a>
 
 > <font size="3">from_float()</font>
 
@@ -3855,6 +4231,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_QFunctional"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.QFunctional
 
 <div style="margin-left: 2em">
@@ -3874,6 +4252,8 @@
 <!-- end id676 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_LayerNorm"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.LayerNorm
 
@@ -3895,6 +4275,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_InstanceNorm1d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.InstanceNorm1d
 
 <div style="margin-left: 2em">
@@ -3915,6 +4297,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_InstanceNorm2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.InstanceNorm2d
 
 <div style="margin-left: 2em">
@@ -3934,6 +4318,8 @@
 <!-- end id685 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_InstanceNorm3d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.InstanceNorm3d
 
@@ -3957,6 +4343,8 @@
 
 ## torch.ao.nn.quantized.functional
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_avg_pool2d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.avg\_pool2d
 
 <div style="margin-left: 2em">
@@ -3977,6 +4365,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_avg_pool3d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.avg\_pool3d
 
 <div style="margin-left: 2em">
@@ -3990,6 +4380,8 @@
 <!-- end id692 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_conv3d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.conv3d
 
@@ -4011,6 +4403,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_interpolate"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.interpolate
 
 <div style="margin-left: 2em">
@@ -4030,6 +4424,8 @@
 <!-- end id698 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_linear"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.linear
 
@@ -4051,6 +4447,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_max_pool1d"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.max\_pool1d
 
 <div style="margin-left: 2em">
@@ -4070,6 +4468,8 @@
 <!-- end id704 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_max_pool2d"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.max\_pool2d
 
@@ -4091,6 +4491,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_hardtanh"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.hardtanh
 
 <div style="margin-left: 2em">
@@ -4110,6 +4512,8 @@
 <!-- end id710 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_hardswish"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.hardswish
 
@@ -4131,6 +4535,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_threshold"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.threshold
 
 <div style="margin-left: 2em">
@@ -4150,6 +4556,8 @@
 <!-- end id716 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_elu"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.elu
 
@@ -4171,6 +4579,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_hardsigmoid"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.hardsigmoid
 
 <div style="margin-left: 2em">
@@ -4190,6 +4600,8 @@
 <!-- end id722 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_clamp"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.clamp
 
@@ -4213,6 +4625,8 @@
 
 ## torch.ao.nn.quantizable
 
+<a class="method_anchor" id="torch_ao_nn_quantized_FloatFunctional"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.FloatFunctional
 
 <div style="margin-left: 2em">
@@ -4232,6 +4646,8 @@
 <!-- end id515 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_FXFloatFunctional"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.FXFloatFunctional
 
@@ -4253,6 +4669,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_functional_leaky_relu"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.functional.leaky_relu
 
 <div style="margin-left: 2em">
@@ -4272,6 +4690,8 @@
 <!-- end id518 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantizable_LSTM"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantizable.LSTM
 
@@ -4295,6 +4715,8 @@
 
 ## torch.ao.nn.quantized.dynamic
 
+<a class="method_anchor" id="torch_ao_nn_quantizable_MultiheadAttention"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantizable.MultiheadAttention
 
 <div style="margin-left: 2em">
@@ -4312,6 +4734,8 @@
 <!-- npu="950" id512 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id512 -->
+
+<a class="method_anchor" id="torch_ao_nn_quantizable_MultiheadAttention_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -4335,6 +4759,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_dynamic_LSTM"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.LSTM
 
 <div style="margin-left: 2em">
@@ -4356,6 +4782,8 @@
 **限制与说明**： `input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_dynamic_GRU"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.GRU
 
@@ -4379,6 +4807,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_dynamic_RNNCell"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.RNNCell
 
 <div style="margin-left: 2em">
@@ -4401,6 +4831,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_nn_quantized_dynamic_LSTMCell"></a>
+
 ### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.LSTMCell
 
 <div style="margin-left: 2em">
@@ -4422,6 +4854,8 @@
 **限制与说明**： `input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_ao_nn_quantized_dynamic_GRUCell"></a>
 
 ### <code><i>class</i></code> torch.ao.nn.quantized.dynamic.GRUCell
 
@@ -4447,6 +4881,8 @@
 
 ## Numerical Debugging Tooling
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_compare_weights"></a>
+
 ### torch.ao.ns._numeric_suite.compare_weights
 
 <div style="margin-left: 2em">
@@ -4466,6 +4902,8 @@
 <!-- end id372 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_get_logger_dict"></a>
 
 ### torch.ao.ns._numeric_suite.get_logger_dict
 
@@ -4487,6 +4925,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Logger"></a>
+
 ### <code><i>class</i></code> torch.ao.ns._numeric_suite.Logger
 
 <div style="margin-left: 2em">
@@ -4504,6 +4944,8 @@
 <!-- npu="950" id378 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id378 -->
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Logger_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -4527,6 +4969,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_ShadowLogger"></a>
+
 ### <code><i>class</i></code> torch.ao.ns._numeric_suite.ShadowLogger
 
 <div style="margin-left: 2em">
@@ -4544,6 +4988,8 @@
 <!-- npu="950" id384 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id384 -->
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_ShadowLogger_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -4567,6 +5013,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_OutputLogger"></a>
+
 ### <code><i>class</i></code> torch.ao.ns._numeric_suite.OutputLogger
 
 <div style="margin-left: 2em">
@@ -4584,6 +5032,8 @@
 <!-- npu="950" id390 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id390 -->
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_OutputLogger_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -4607,6 +5057,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow"></a>
+
 ### <code><i>class</i></code> torch.ao.ns._numeric_suite.Shadow
 
 <div style="margin-left: 2em">
@@ -4624,6 +5076,8 @@
 <!-- npu="950" id396 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id396 -->
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -4644,6 +5098,8 @@
 <!-- end id399 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add"></a>
 
 > <font size="3">add()</font>
 
@@ -4666,6 +5122,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add_scalar"></a>
 
 > <font size="3">add_scalar()</font>
 
@@ -4690,6 +5148,8 @@
 </div>
 
 <!-- npu="910b,A3" id492 -->
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_mul"></a>
+
 > <font size="3">mul()</font>
 
 <div style="margin-left: 2em">
@@ -4713,6 +5173,8 @@
 <!-- end id493 -->
 
 <!-- npu="910b,A3" id494 -->
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_mul_scalar"></a>
+
 > <font size="3">mul_scalar()</font>
 
 <div style="margin-left: 2em">
@@ -4735,6 +5197,8 @@
 </div>
 <!-- end id495 -->
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_cat"></a>
+
 > <font size="3">cat()</font>
 
 <div style="margin-left: 2em">
@@ -4756,6 +5220,8 @@
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add_relu"></a>
 
 > <font size="3">add_relu()</font>
 
@@ -4781,6 +5247,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_prepare_model_with_stubs"></a>
+
 ### torch.ao.ns._numeric_suite.prepare_model_with_stubs
 
 <div style="margin-left: 2em">
@@ -4800,6 +5268,8 @@
 <!-- end id420 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_compare_model_stub"></a>
 
 ### torch.ao.ns._numeric_suite.compare_model_stub
 
@@ -4821,6 +5291,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_get_matching_activations"></a>
+
 ### torch.ao.ns._numeric_suite.get_matching_activations
 
 <div style="margin-left: 2em">
@@ -4840,6 +5312,8 @@
 <!-- end id426 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_prepare_model_outputs"></a>
 
 ### torch.ao.ns._numeric_suite.prepare_model_outputs
 
@@ -4861,6 +5335,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_compare_model_outputs"></a>
+
 ### torch.ao.ns._numeric_suite.compare_model_outputs
 
 <div style="margin-left: 2em">
@@ -4881,6 +5357,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputLogger"></a>
+
 ### <code><i>class</i></code> torch.ao.ns._numeric_suite_fx.OutputLogger
 
 <div style="margin-left: 2em">
@@ -4898,6 +5376,8 @@
 <!-- npu="950" id435 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id435 -->
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputLogger_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -4921,6 +5401,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputComparisonLogger"></a>
+
 ### <code><i>class</i></code> torch.ao.ns._numeric_suite_fx.OutputComparisonLogger
 
 <div style="margin-left: 2em">
@@ -4938,6 +5420,8 @@
 <!-- npu="950" id441 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id441 -->
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputComparisonLogger_forward"></a>
 
 > <font size="3">forward()</font>
 
@@ -4961,6 +5445,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_NSTracer"></a>
+
 ### <code><i>class</i></code> torch.ao.ns._numeric_suite_fx.NSTracer
 
 <div style="margin-left: 2em">
@@ -4978,6 +5464,8 @@
 <!-- npu="950" id447 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id447 -->
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_NSTracer_is_leaf_module"></a>
 
 > <font size="3">is_leaf_module()</font>
 
@@ -5001,6 +5489,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_extract_weights"></a>
+
 ### torch.ao.ns._numeric_suite_fx.extract_weights
 
 <div style="margin-left: 2em">
@@ -5020,6 +5510,8 @@
 <!-- end id453 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_add_loggers"></a>
 
 ### torch.ao.ns._numeric_suite_fx.add_loggers
 
@@ -5041,6 +5533,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_extract_logger_info"></a>
+
 ### torch.ao.ns._numeric_suite_fx.extract_logger_info
 
 <div style="margin-left: 2em">
@@ -5060,6 +5554,8 @@
 <!-- end id459 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_add_shadow_loggers"></a>
 
 ### torch.ao.ns._numeric_suite_fx.add_shadow_loggers
 
@@ -5081,6 +5577,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_extract_shadow_logger_info"></a>
+
 ### torch.ao.ns._numeric_suite_fx.extract_shadow_logger_info
 
 <div style="margin-left: 2em">
@@ -5100,6 +5598,8 @@
 <!-- end id465 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_extend_logger_results_with_comparison"></a>
 
 ### torch.ao.ns._numeric_suite_fx.extend_logger_results_with_comparison
 
@@ -5121,6 +5621,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_prepare_n_shadows_model"></a>
+
 ### torch.ao.ns._numeric_suite_fx.prepare_n_shadows_model
 
 <div style="margin-left: 2em">
@@ -5140,6 +5642,8 @@
 <!-- end id471 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_loggers_set_enabled"></a>
 
 ### torch.ao.ns._numeric_suite_fx.loggers_set_enabled
 
@@ -5161,6 +5665,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_loggers_set_save_activations"></a>
+
 ### torch.ao.ns._numeric_suite_fx.loggers_set_save_activations
 
 <div style="margin-left: 2em">
@@ -5180,6 +5686,8 @@
 <!-- end id477 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_convert_n_shadows_model"></a>
 
 ### torch.ao.ns._numeric_suite_fx.convert_n_shadows_model
 
@@ -5201,6 +5709,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_extract_results_n_shadows_model"></a>
+
 ### torch.ao.ns._numeric_suite_fx.extract_results_n_shadows_model
 
 <div style="margin-left: 2em">
@@ -5221,6 +5731,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_print_comparisons_n_shadows_model"></a>
+
 ### torch.ao.ns._numeric_suite_fx.print_comparisons_n_shadows_model
 
 <div style="margin-left: 2em">
@@ -5240,6 +5752,8 @@
 <!-- end id486 -->
 
 </div>
+
+<a class="method_anchor" id="torch_ao_ns_fx_utils_compute_sqnr"></a>
 
 ### torch.ao.ns.fx.utils.compute_sqnr
 

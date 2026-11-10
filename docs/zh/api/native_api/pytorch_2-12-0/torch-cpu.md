@@ -21,6 +21,8 @@
 </div>
 
 <!-- npu="910b,A3" id22 -->
+<a class="method_anchor" id="torch_cpu_current_stream"></a>
+
 ### torch.cpu.current_stream
 
 <div style="margin-left: 2em">
@@ -42,6 +44,8 @@
 <!-- end id23 -->
 
 <!-- npu="910b,A3" id24 -->
+<a class="method_anchor" id="torch_cpu_is_available"></a>
+
 ### torch.cpu.is_available
 
 <div style="margin-left: 2em">
@@ -63,6 +67,8 @@
 <!-- end id25 -->
 
 <!-- npu="910b,A3" id26 -->
+<a class="method_anchor" id="torch_cpu_synchronize"></a>
+
 ### torch.cpu.synchronize
 
 <div style="margin-left: 2em">
@@ -82,6 +88,8 @@
 <!-- npu="910b,A3" id27 -->
 </div>
 <!-- end id27 -->
+
+<a class="method_anchor" id="torch_cpu_stream"></a>
 
 ### torch.cpu.stream
 
@@ -104,6 +112,8 @@
 </div>
 
 <!-- npu="910b,A3" id28 -->
+<a class="method_anchor" id="torch_cpu_device_count"></a>
+
 ### torch.cpu.device_count
 
 <div style="margin-left: 2em">
@@ -123,6 +133,8 @@
 <!-- npu="910b,A3" id29 -->
 </div>
 <!-- end id29 -->
+
+<a class="method_anchor" id="torch_cpu_StreamContext"></a>
 
 ### <code><i>class</i></code> torch.cpu.StreamContext
 
@@ -145,6 +157,8 @@
 </div>
 
 ## Streams and events
+
+<a class="method_anchor" id="torch_cpu_Stream"></a>
 
 ### <code><i>class</i></code> torch.cpu.Stream
 

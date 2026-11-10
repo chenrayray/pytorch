@@ -22,6 +22,8 @@
 
 ## Detailed Docs for Construction and Conversion Functions
 
+<a class="method_anchor" id="torch_nested_nested_tensor"></a>
+
 ### torch.nested.nested_tensor
 
 <div style="margin-left: 2em">
@@ -44,6 +46,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nested_nested_tensor_from_jagged"></a>
+
 ### torch.nested.nested_tensor_from_jagged
 
 <div style="margin-left: 2em">
@@ -63,6 +67,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nested_as_nested_tensor"></a>
 
 ### torch.nested.as_nested_tensor
 
@@ -86,6 +92,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nested_to_padded_tensor"></a>
+
 ### torch.nested.to_padded_tensor
 
 <div style="margin-left: 2em">
@@ -106,6 +114,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nested_masked_select"></a>
+
 ### torch.nested.masked_select
 
 <div style="margin-left: 2em">
@@ -125,6 +135,8 @@
 <!-- end id15 -->
 
 </div>
+
+<a class="method_anchor" id="torch_nested_narrow"></a>
 
 ### torch.nested.narrow
 

@@ -22,6 +22,8 @@
 
 ## API Reference
 
+<a class="method_anchor" id="torch_distributed_pipelining_SplitPoint"></a>
+
 ### <code><i>class</i></code> torch.distributed.pipelining.SplitPoint
 
 <div style="margin-left: 2em">
@@ -41,6 +43,8 @@
 <!-- end id51 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_pipelining_pipeline"></a>
 
 ### torch.distributed.pipelining.pipeline
 
@@ -62,6 +66,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_Pipe"></a>
+
 ### <code><i>class</i></code> torch.distributed.pipelining.Pipe
 
 <div style="margin-left: 2em">
@@ -81,6 +87,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_pipelining_pipe_split"></a>
 
 ### torch.distributed.pipelining.pipe_split
 
@@ -102,6 +110,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_microbatch_TensorChunkSpec"></a>
+
 ### <code><i>class</i></code> torch.distributed.pipelining.microbatch.TensorChunkSpec
 
 <div style="margin-left: 2em">
@@ -121,6 +131,8 @@
 <!-- end id54 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_pipelining_microbatch_split_args_kwargs_into_chunks"></a>
 
 ### torch.distributed.pipelining.microbatch.split_args_kwargs_into_chunks
 
@@ -142,6 +154,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_microbatch_merge_chunks"></a>
+
 ### torch.distributed.pipelining.microbatch.merge_chunks
 
 <div style="margin-left: 2em">
@@ -161,6 +175,8 @@
 <!-- end id15 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_pipelining_stage_PipelineStage"></a>
 
 ### <code><i>class</i></code> torch.distributed.pipelining.stage.PipelineStage
 
@@ -182,6 +198,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_stage_build_stage"></a>
+
 ### torch.distributed.pipelining.stage.build_stage
 
 <div style="margin-left: 2em">
@@ -201,6 +219,8 @@
 <!-- end id21 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleGPipe"></a>
 
 ### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleGPipe
 
@@ -222,6 +242,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_Schedule1F1B"></a>
+
 ### <code><i>class</i></code> torch.distributed.pipelining.schedules.Schedule1F1B
 
 <div style="margin-left: 2em">
@@ -241,6 +263,8 @@
 <!-- end id27 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleInterleaved1F1B"></a>
 
 ### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleInterleaved1F1B
 
@@ -262,6 +286,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleLoopedBFS"></a>
+
 ### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleLoopedBFS
 
 <div style="margin-left: 2em">
@@ -281,6 +307,8 @@
 <!-- end id33 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleInterleavedZeroBubble"></a>
 
 ### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleInterleavedZeroBubble
 
@@ -302,6 +330,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleSingle"></a>
+
 ### <code><i>class</i></code> torch.distributed.pipelining.schedules.PipelineScheduleSingle
 
 <div style="margin-left: 2em">
@@ -319,6 +349,8 @@
 <!-- npu="950" id36 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id36 -->
+
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleSingle_step"></a>
 
 > <font size="3">step()</font>
 
@@ -342,6 +374,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleMulti"></a>
+
 ### <code><i>class</i></code> torch.distributed.pipelining.schedules.PipelineScheduleMulti
 
 <div style="margin-left: 2em">
@@ -359,6 +393,8 @@
 <!-- npu="950" id42 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id42 -->
+
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleMulti_step"></a>
 
 > <font size="3">step()</font>
 

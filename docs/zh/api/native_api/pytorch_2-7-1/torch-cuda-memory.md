@@ -9,6 +9,8 @@
 
 ## Allocator State History
 
+<a class="method_anchor" id="torch_cuda_memory__snapshot"></a>
+
 ### torch.cuda.memory.\_snapshot
 
 <div style="margin-left: 2em">
@@ -28,6 +30,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_cuda_memory__dump_snapshot"></a>
 
 ### torch.cuda.memory.\_dump\_snapshot
 

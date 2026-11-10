@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_random_fork_rng"></a>
+
 ### torch.random.fork_rng
 
 <div style="margin-left: 2em">
@@ -32,6 +34,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_random_get_rng_state"></a>
 
 ### torch.random.get_rng_state
 
@@ -53,6 +57,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_random_initial_seed"></a>
+
 ### torch.random.initial_seed
 
 <div style="margin-left: 2em">
@@ -72,6 +78,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_random_manual_seed"></a>
 
 ### torch.random.manual_seed
 
@@ -93,6 +101,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_random_seed"></a>
+
 ### torch.random.seed
 
 <div style="margin-left: 2em">
@@ -112,6 +122,8 @@
 <!-- end id15 -->
 
 </div>
+
+<a class="method_anchor" id="torch_random_set_rng_state"></a>
 
 ### torch.random.set_rng_state
 

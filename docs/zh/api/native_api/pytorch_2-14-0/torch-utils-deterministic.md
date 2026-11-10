@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_deterministic_fill_uninitialized_memory"></a>
+
 ### torch.utils.deterministic.fill_uninitialized_memory
 
 <div style="margin-left: 2em">

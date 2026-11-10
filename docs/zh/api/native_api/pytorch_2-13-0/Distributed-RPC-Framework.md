@@ -25,6 +25,8 @@
 
 ## RPC
 
+<a class="method_anchor" id="torch_distributed_rpc_init_rpc"></a>
+
 ### torch.distributed.rpc.init_rpc
 
 <div style="margin-left: 2em">
@@ -50,6 +52,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_rpc_sync"></a>
+
 ### torch.distributed.rpc.rpc_sync
 
 <div style="margin-left: 2em">
@@ -69,6 +73,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_rpc_rpc_async"></a>
 
 ### torch.distributed.rpc.rpc_async
 
@@ -90,6 +96,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_remote"></a>
+
 ### torch.distributed.rpc.remote
 
 <div style="margin-left: 2em">
@@ -109,6 +117,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_rpc_get_worker_info"></a>
 
 ### torch.distributed.rpc.get_worker_info
 
@@ -130,6 +140,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_shutdown"></a>
+
 ### torch.distributed.rpc.shutdown
 
 <div style="margin-left: 2em">
@@ -150,6 +162,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_WorkerInfo"></a>
+
 ### <code><i>class</i></code> torch.distributed.rpc.WorkerInfo
 
 <div style="margin-left: 2em">
@@ -167,6 +181,8 @@
 <!-- npu="950" id21 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
+
+<a class="method_anchor" id="torch_distributed_rpc_WorkerInfo_id"></a>
 
 > <font size="3">id</font>
 
@@ -187,6 +203,8 @@
 <!-- end id63 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_rpc_WorkerInfo_name"></a>
 
 > <font size="3">name</font>
 
@@ -210,6 +228,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_functions_async_execution"></a>
+
 ### torch.distributed.rpc.functions.async_execution
 
 <div style="margin-left: 2em">
@@ -229,6 +249,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_rpc_BackendType"></a>
 
 ### <code><i>class</i></code> torch.distributed.rpc.BackendType
 
@@ -250,6 +272,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_RpcBackendOptions"></a>
+
 ### <code><i>class</i></code> torch.distributed.rpc.RpcBackendOptions
 
 <div style="margin-left: 2em">
@@ -267,6 +291,8 @@
 <!-- npu="950" id30 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id30 -->
+
+<a class="method_anchor" id="torch_distributed_rpc_RpcBackendOptions_init_method"></a>
 
 > <font size="3">init_method</font>
 
@@ -287,6 +313,8 @@
 <!-- end id69 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_rpc_RpcBackendOptions_rpc_timeout"></a>
 
 > <font size="3">rpc_timeout</font>
 
@@ -310,6 +338,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_TensorPipeRpcBackendOptions"></a>
+
 ### <code><i>class</i></code> torch.distributed.rpc.TensorPipeRpcBackendOptions
 
 <div style="margin-left: 2em">
@@ -329,6 +359,8 @@
 <!-- end id33 -->
 
 **限制与说明**：建议使用已适配的`torch_npu.distributed.rpc.options.NPUTensorPipeRpcBackendOptions`
+
+<a class="method_anchor" id="torch_distributed_rpc_TensorPipeRpcBackendOptions_device_maps"></a>
 
 > <font size="3">device_maps</font>
 
@@ -350,6 +382,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_TensorPipeRpcBackendOptions_devices"></a>
+
 > <font size="3">devices</font>
 
 <div style="margin-left: 2em">
@@ -370,6 +404,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_rpc_TensorPipeRpcBackendOptions_num_worker_threads"></a>
+
 > <font size="3">num_worker_threads</font>
 
 <div style="margin-left: 2em">
@@ -389,6 +425,8 @@
 <!-- end id81 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_rpc_TensorPipeRpcBackendOptions_set_device_map"></a>
 
 > <font size="3">set_device_map()</font>
 
@@ -411,6 +449,8 @@
 **限制与说明**：建议使用已适配的`torch_npu.distributed.rpc.options.NPUTensorPipeRpcBackendOptions.set_device_map`
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_rpc_TensorPipeRpcBackendOptions_set_devices"></a>
 
 > <font size="3">set_devices()</font>
 
@@ -438,6 +478,8 @@
 
 ## RRef
 
+<a class="method_anchor" id="torch_distributed_rpc_PyRRef"></a>
+
 ### <code><i>class</i></code> torch.distributed.rpc.PyRRef
 
 <div style="margin-left: 2em">
@@ -460,6 +502,8 @@
 
 ## RemoteModule
 
+<a class="method_anchor" id="torch_distributed_nn_api_remote_module_RemoteModule"></a>
+
 ### <code><i>class</i></code> torch.distributed.nn.api.remote_module.RemoteModule
 
 <div style="margin-left: 2em">
@@ -477,6 +521,8 @@
 <!-- npu="950" id45 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id45 -->
+
+<a class="method_anchor" id="torch_distributed_nn_api_remote_module_RemoteModule_get_module_rref"></a>
 
 > <font size="3">get_module_rref()</font>
 
@@ -497,6 +543,8 @@
 <!-- end id48 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_nn_api_remote_module_RemoteModule_remote_parameters"></a>
 
 > <font size="3">remote_parameters()</font>
 
@@ -522,6 +570,8 @@
 
 ## Distributed Autograd Framework
 
+<a class="method_anchor" id="torch_distributed_autograd_backward"></a>
+
 ### torch.distributed.autograd.backward
 
 <div style="margin-left: 2em">
@@ -542,6 +592,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_autograd_context"></a>
+
 ### torch.distributed.autograd.context
 
 <div style="margin-left: 2em">
@@ -561,6 +613,8 @@
 <!-- end id57 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_autograd_get_gradients"></a>
 
 ### torch.distributed.autograd.get_gradients
 

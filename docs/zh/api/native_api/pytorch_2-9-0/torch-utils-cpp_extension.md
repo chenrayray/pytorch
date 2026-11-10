@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_cpp_extension_CppExtension"></a>
+
 ### <code><i>class</i></code> torch.utils.cpp_extension.CppExtension
 
 <div style="margin-left: 2em">
@@ -33,6 +35,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_cpp_extension_CUDAExtension"></a>
+
 ### <code><i>class</i></code> torch.utils.cpp_extension.CUDAExtension
 
 <div style="margin-left: 2em">
@@ -52,6 +56,8 @@
 <!-- end id6 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_cpp_extension_BuildExtension"></a>
 
 ### <code><i>class</i></code> torch.utils.cpp_extension.BuildExtension
 
@@ -74,6 +80,8 @@
 </div>
 
 <!-- npu="910b,A3" id28 -->
+<a class="method_anchor" id="torch_utils_cpp_extension_load"></a>
+
 ### torch.utils.cpp_extension.load
 
 <div style="margin-left: 2em">
@@ -93,6 +101,8 @@
 <!-- npu="910b,A3" id29 -->
 </div>
 <!-- end id29 -->
+
+<a class="method_anchor" id="torch_utils_cpp_extension_load_inline"></a>
 
 ### torch.utils.cpp_extension.load_inline
 
@@ -114,6 +124,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_cpp_extension_include_paths"></a>
+
 ### torch.utils.cpp_extension.include_paths
 
 <div style="margin-left: 2em">
@@ -133,6 +145,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_cpp_extension_get_compiler_abi_compatibility_and_version"></a>
 
 ### torch.utils.cpp_extension.get_compiler_abi_compatibility_and_version
 
@@ -154,6 +168,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_utils_cpp_extension_verify_ninja_availability"></a>
+
 ### torch.utils.cpp_extension.verify_ninja_availability
 
 <div style="margin-left: 2em">
@@ -173,6 +189,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_utils_cpp_extension_is_ninja_available"></a>
 
 ### torch.utils.cpp_extension.is_ninja_available
 

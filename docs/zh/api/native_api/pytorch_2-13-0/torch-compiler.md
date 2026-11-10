@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_compiler_compile"></a>
+
 ### torch.compiler.compile
 
 <div style="margin-left: 2em">
@@ -32,6 +34,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_compiler_reset"></a>
 
 ### torch.compiler.reset
 
@@ -53,6 +57,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_compiler_allow_in_graph"></a>
+
 ### torch.compiler.allow_in_graph
 
 <div style="margin-left: 2em">
@@ -72,6 +78,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_compiler_assume_constant_result"></a>
 
 ### torch.compiler.assume_constant_result
 
@@ -93,6 +101,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_compiler_list_backends"></a>
+
 ### torch.compiler.list_backends
 
 <div style="margin-left: 2em">
@@ -112,6 +122,8 @@
 <!-- end id18 -->
 
 </div>
+
+<a class="method_anchor" id="torch_compiler_disable"></a>
 
 ### torch.compiler.disable
 
@@ -133,6 +145,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_compiler_set_stance"></a>
+
 ### torch.compiler.set_stance
 
 <div style="margin-left: 2em">
@@ -152,6 +166,8 @@
 <!-- end id12 -->
 
 </div>
+
+<a class="method_anchor" id="torch_compiler_cudagraph_mark_step_begin"></a>
 
 ### torch.compiler.cudagraph_mark_step_begin
 
@@ -173,6 +189,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_compiler_is_compiling"></a>
+
 ### torch.compiler.is_compiling
 
 <div style="margin-left: 2em">
@@ -193,6 +211,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_compiler_is_dynamo_compiling"></a>
+
 ### torch.compiler.is_dynamo_compiling
 
 <div style="margin-left: 2em">
@@ -212,6 +232,8 @@
 <!-- end id30 -->
 
 </div>
+
+<a class="method_anchor" id="torch_compiler_is_exporting"></a>
 
 ### torch.compiler.is_exporting
 

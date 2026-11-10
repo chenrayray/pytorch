@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_testing_assert_close"></a>
+
 ### torch.testing.assert_close
 
 <div style="margin-left: 2em">
@@ -34,6 +36,8 @@
 **限制与说明**：`input`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_testing_make_tensor"></a>
 
 ### torch.testing.make_tensor
 
@@ -58,6 +62,8 @@
 </div>
 
 <!-- npu="910b,A3" id9 -->
+<a class="method_anchor" id="torch_testing_assert_allclose"></a>
+
 ### torch.testing.assert_allclose
 
 <div style="margin-left: 2em">

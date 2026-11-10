@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_Size"></a>
+
 ### <code><i>class</i></code> torch.Size
 
 <div style="margin-left: 2em">

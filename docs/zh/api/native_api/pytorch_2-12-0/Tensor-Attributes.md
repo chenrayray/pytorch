@@ -24,6 +24,8 @@
 
 ## torch.dtype
 
+<a class="method_anchor" id="torch_dtype"></a>
+
 ### torch.dtype
 
 <div style="margin-left: 2em">
@@ -46,6 +48,8 @@
 
 ## torch.device
 
+<a class="method_anchor" id="torch_device"></a>
+
 ### torch.device
 
 <div style="margin-left: 2em">
@@ -67,6 +71,8 @@
 </div>
 
 ## torch.layout
+
+<a class="method_anchor" id="torch_layout"></a>
 
 ### torch.layout
 

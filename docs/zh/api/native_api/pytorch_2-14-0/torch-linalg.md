@@ -30,6 +30,8 @@
 
 ## Matrix Properties
 
+<a class="method_anchor" id="torch_linalg_norm"></a>
+
 ### torch.linalg.norm
 
 <div style="margin-left: 2em">
@@ -52,6 +54,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_vector_norm"></a>
+
 ### torch.linalg.vector\_norm
 
 <div style="margin-left: 2em">
@@ -71,6 +75,8 @@
 <!-- end id66 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_matrix_norm"></a>
 
 ### torch.linalg.matrix_norm
 
@@ -92,6 +98,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_det"></a>
+
 ### torch.linalg.det
 
 <div style="margin-left: 2em">
@@ -111,6 +119,8 @@
 <!-- end id72 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_cond"></a>
 
 ### torch.linalg.cond
 
@@ -134,6 +144,8 @@
 
 ## Decompositions
 
+<a class="method_anchor" id="torch_linalg_cholesky"></a>
+
 ### torch.linalg.cholesky
 
 <div style="margin-left: 2em">
@@ -155,6 +167,8 @@
 **限制与说明**：`A`仅支持fp32
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_qr"></a>
 
 ### torch.linalg.qr
 
@@ -178,6 +192,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_lu"></a>
+
 ### torch.linalg.lu
 
 <div style="margin-left: 2em">
@@ -197,6 +213,8 @@
 <!-- end id39 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_lu_factor"></a>
 
 ### torch.linalg.lu\_factor
 
@@ -218,6 +236,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_eig"></a>
+
 ### torch.linalg.eig
 
 <div style="margin-left: 2em">
@@ -237,6 +257,8 @@
 <!-- end id84 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_eigvals"></a>
 
 ### torch.linalg.eigvals
 
@@ -258,6 +280,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_eigh"></a>
+
 ### torch.linalg.eigh
 
 <div style="margin-left: 2em">
@@ -277,6 +301,8 @@
 <!-- end id27 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_eigvalsh"></a>
 
 ### torch.linalg.eigvalsh
 
@@ -298,6 +324,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_svd"></a>
+
 ### torch.linalg.svd
 
 <div style="margin-left: 2em">
@@ -317,6 +345,8 @@
 <!-- end id69 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_svdvals"></a>
 
 ### torch.linalg.svdvals
 
@@ -340,6 +370,8 @@
 
 ## Solvers
 
+<a class="method_anchor" id="torch_linalg_solve"></a>
+
 ### torch.linalg.solve
 
 <div style="margin-left: 2em">
@@ -359,6 +391,8 @@
 <!-- end id93 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_solve_triangular"></a>
 
 ### torch.linalg.solve_triangular
 
@@ -382,6 +416,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_lu_solve"></a>
+
 ### torch.linalg.lu\_solve
 
 <div style="margin-left: 2em">
@@ -401,6 +437,8 @@
 <!-- end id96 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_lstsq"></a>
 
 ### torch.linalg.lstsq
 
@@ -426,6 +464,8 @@
 
 ## Inverses
 
+<a class="method_anchor" id="torch_linalg_inv"></a>
+
 ### torch.linalg.inv
 
 <div style="margin-left: 2em">
@@ -445,6 +485,8 @@
 <!-- end id30 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_pinv"></a>
 
 ### torch.linalg.pinv
 
@@ -468,6 +510,8 @@
 
 ## Matrix Functions
 
+<a class="method_anchor" id="torch_linalg_matrix_exp"></a>
+
 ### torch.linalg.matrix_exp
 
 <div style="margin-left: 2em">
@@ -487,6 +531,8 @@
 <!-- end id42 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_matrix_power"></a>
 
 ### torch.linalg.matrix\_power
 
@@ -510,6 +556,8 @@
 
 ## Matrix Products
 
+<a class="method_anchor" id="torch_linalg_cross"></a>
+
 ### torch.linalg.cross
 
 <div style="margin-left: 2em">
@@ -529,6 +577,8 @@
 <!-- end id24 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_matmul"></a>
 
 ### torch.linalg.matmul
 
@@ -555,6 +605,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_vecdot"></a>
+
 ### torch.linalg.vecdot
 
 <div style="margin-left: 2em">
@@ -575,6 +627,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_multi_dot"></a>
+
 ### torch.linalg.multi\_dot
 
 <div style="margin-left: 2em">
@@ -594,6 +648,8 @@
 <!-- end id102 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_householder_product"></a>
 
 ### torch.linalg.householder\_product
 
@@ -617,6 +673,8 @@
 
 ## Tensor Operations
 
+<a class="method_anchor" id="torch_linalg_tensorinv"></a>
+
 ### torch.linalg.tensorinv
 
 <div style="margin-left: 2em">
@@ -636,6 +694,8 @@
 <!-- end id54 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_tensorsolve"></a>
 
 ### torch.linalg.tensorsolve
 
@@ -659,6 +719,8 @@
 
 ## Misc
 
+<a class="method_anchor" id="torch_linalg_vander"></a>
+
 ### torch.linalg.vander
 
 <div style="margin-left: 2em">
@@ -681,6 +743,8 @@
 
 ## Experimental Functions
 
+<a class="method_anchor" id="torch_linalg_cholesky_ex"></a>
+
 ### torch.linalg.cholesky\_ex
 
 <div style="margin-left: 2em">
@@ -700,6 +764,8 @@
 <!-- end id108 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_inv_ex"></a>
 
 ### torch.linalg.inv_ex
 
@@ -721,6 +787,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_solve_ex"></a>
+
 ### torch.linalg.solve\_ex
 
 <div style="margin-left: 2em">
@@ -740,6 +808,8 @@
 <!-- end id111 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_lu_factor_ex"></a>
 
 ### torch.linalg.lu\_factor\_ex
 
@@ -761,6 +831,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_ldl_factor"></a>
+
 ### torch.linalg.ldl_factor
 
 <div style="margin-left: 2em">
@@ -781,6 +853,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_linalg_ldl_factor_ex"></a>
+
 ### torch.linalg.ldl\_factor\_ex
 
 <div style="margin-left: 2em">
@@ -800,6 +874,8 @@
 <!-- end id117 -->
 
 </div>
+
+<a class="method_anchor" id="torch_linalg_ldl_solve"></a>
 
 ### torch.linalg.ldl_solve
 

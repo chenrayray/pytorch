@@ -26,6 +26,8 @@
 ## Function Transforms
 
 <!-- npu="910b,A3" id38 -->
+<a class="method_anchor" id="torch_func_grad"></a>
+
 ### torch.func.grad
 
 <div style="margin-left: 2em">
@@ -45,6 +47,8 @@
 <!-- npu="910b,A3" id39 -->
 </div>
 <!-- end id39 -->
+
+<a class="method_anchor" id="torch_func_grad_and_value"></a>
 
 ### torch.func.grad_and_value
 
@@ -67,6 +71,8 @@
 </div>
 
 <!-- npu="910b,A3" id36 -->
+<a class="method_anchor" id="torch_func_linearize"></a>
+
 ### torch.func.linearize
 
 <div style="margin-left: 2em">
@@ -89,6 +95,8 @@
 
 ## Utilities for working with torch.nn.Modules
 
+<a class="method_anchor" id="torch_func_functional_call"></a>
+
 ### torch.func.functional_call
 
 <div style="margin-left: 2em">
@@ -110,6 +118,8 @@
 </div>
 
 <!-- npu="910b,A3" id40 -->
+<a class="method_anchor" id="torch_func_stack_module_state"></a>
+
 ### torch.func.stack_module_state
 
 <div style="margin-left: 2em">
@@ -131,6 +141,8 @@
 <!-- end id41 -->
 
 ## Debug utilities
+
+<a class="method_anchor" id="torch_func_debug_unwrap"></a>
 
 ### torch.func.debug\_unwrap
 

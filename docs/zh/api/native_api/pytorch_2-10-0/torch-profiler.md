@@ -23,6 +23,8 @@
 
 ## API Reference
 
+<a class="method_anchor" id="torch_profiler__KinetoProfile"></a>
+
 ### torch.profiler._KinetoProfile
 
 <div style="margin-left: 2em">
@@ -44,6 +46,8 @@
 <!-- end id3 -->
 
 </div>
+
+<a class="method_anchor" id="torch_profiler__KinetoProfile_add_metadata"></a>
 
 ### torch.profiler._KinetoProfile.add_metadata
 
@@ -67,6 +71,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_profiler__KinetoProfile_add_metadata_json"></a>
+
 ### torch.profiler._KinetoProfile.add_metadata_json
 
 <div style="margin-left: 2em">
@@ -88,6 +94,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_profiler__KinetoProfile_export_chrome_trace"></a>
 
 ### torch.profiler._KinetoProfile.export_chrome_trace
 
@@ -112,6 +120,8 @@
 </div>
 
 <!-- npu="910b,A3" id45 -->
+<a class="method_anchor" id="torch_profiler__KinetoProfile_export_memory_timeline"></a>
+
 ### torch.profiler._KinetoProfile.export_memory_timeline
 
 <div style="margin-left: 2em">
@@ -133,6 +143,8 @@
 <!-- npu="910b,A3" id46 -->
 </div>
 <!-- end id46 -->
+
+<a class="method_anchor" id="torch_profiler__KinetoProfile_export_stacks"></a>
 
 ### torch.profiler._KinetoProfile.export_stacks
 
@@ -157,6 +169,8 @@
 </div>
 
 <!-- npu="910b,A3" id47 -->
+<a class="method_anchor" id="torch_profiler_profile"></a>
+
 ### torch.profiler.profile
 
 <div style="margin-left: 2em">
@@ -180,6 +194,8 @@
 <!-- end id48 -->
 
 <!-- npu="910b,A3" id49 -->
+<a class="method_anchor" id="torch_profiler_profile_step"></a>
+
 ### torch.profiler.profile.step
 
 <div style="margin-left: 2em">
@@ -203,6 +219,8 @@
 <!-- end id50 -->
 
 <!-- npu="910b,A3" id51 -->
+<a class="method_anchor" id="torch_profiler_ProfilerAction"></a>
+
 ### <code><i>class</i></code> torch.profiler.ProfilerAction
 
 <div style="margin-left: 2em">
@@ -227,6 +245,8 @@
 
 <!-- npu="910b,A3" id59 -->
 <!-- npu="910b,A3" id53 -->
+<a class="method_anchor" id="torch_profiler_ProfilerActivity"></a>
+
 ### <code><i>class</i></code> torch.profiler.ProfilerActivity
 <!-- end id53 -->
 
@@ -251,6 +271,8 @@
 <!-- end id59 -->
 
 <!-- npu="910b,A3" id55 -->
+<a class="method_anchor" id="torch_profiler_schedule"></a>
+
 ### torch.profiler.schedule
 
 <div style="margin-left: 2em">
@@ -274,6 +296,8 @@
 <!-- end id56 -->
 
 <!-- npu="910b,A3" id57 -->
+<a class="method_anchor" id="torch_profiler_tensorboard_trace_handler"></a>
+
 ### torch.profiler.tensorboard_trace_handler
 
 <div style="margin-left: 2em">

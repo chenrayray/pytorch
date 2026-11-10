@@ -13,6 +13,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_futures_Future"></a>
+
 ### <code><i>class</i></code> torch.futures.Future
 
 <div style="margin-left: 2em">
@@ -30,6 +32,8 @@
 <!-- npu="950" id3 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
+
+<a class="method_anchor" id="torch_futures_Future_add_done_callback"></a>
 
 > <font size="3">add_done_callback()</font>
 
@@ -51,6 +55,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_futures_Future_done"></a>
+
 > <font size="3">done()</font>
 
 <div style="margin-left: 2em">
@@ -70,6 +76,8 @@
 <!-- end id9 -->
 
 </div>
+
+<a class="method_anchor" id="torch_futures_Future_set_exception"></a>
 
 > <font size="3">set_exception()</font>
 
@@ -91,6 +99,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_futures_Future_set_result"></a>
+
 > <font size="3">set_result()</font>
 
 <div style="margin-left: 2em">
@@ -110,6 +120,8 @@
 <!-- end id15 -->
 
 </div>
+
+<a class="method_anchor" id="torch_futures_Future_then"></a>
 
 > <font size="3">then()</font>
 
@@ -131,6 +143,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_futures_Future_value"></a>
+
 > <font size="3">value()</font>
 
 <div style="margin-left: 2em">
@@ -150,6 +164,8 @@
 <!-- end id21 -->
 
 </div>
+
+<a class="method_anchor" id="torch_futures_Future_wait"></a>
 
 > <font size="3">wait()</font>
 
@@ -173,6 +189,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_futures_collect_all"></a>
+
 ### torch.futures.collect_all
 
 <div style="margin-left: 2em">
@@ -192,6 +210,8 @@
 <!-- end id27 -->
 
 </div>
+
+<a class="method_anchor" id="torch_futures_wait_all"></a>
 
 ### torch.futures.wait_all
 
