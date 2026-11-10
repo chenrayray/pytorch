@@ -27,9 +27,7 @@
 <div style="margin-left: 2em">
 
 <!-- npu="910b,A3" id45 -->
-<a class="method_anchor" id="Tensor_is_sparse_csr"></a>
-
-> <font size="3">is_sparse_csr()</font>
+> <font size="3">is_sparse_csr()</font><a class="method_anchor" id="Tensor_is_sparse_csr"></a>
 
 <div style="margin-left: 2em">
 
@@ -50,9 +48,7 @@
 <!-- end id46 -->
 
 <!-- npu="910b,A3" id47 -->
-<a class="method_anchor" id="Tensor_to_sparse_coo"></a>
-
-> <font size="3">to_sparse_coo()</font>
+> <font size="3">to_sparse_coo()</font><a class="method_anchor" id="Tensor_to_sparse_coo"></a>
 
 <div style="margin-left: 2em">
 
@@ -72,9 +68,7 @@
 </div>
 <!-- end id48 -->
 
-<a class="method_anchor" id="Tensor_coalesce"></a>
-
-> <font size="3">coalesce()</font>
+> <font size="3">coalesce()</font><a class="method_anchor" id="Tensor_coalesce"></a>
 
 <div style="margin-left: 2em">
 
@@ -94,9 +88,7 @@
 
 </div>
 
-<a class="method_anchor" id="Tensor_sparse_resize_"></a>
-
-> <font size="3">sparse_resize_()</font>
+> <font size="3">sparse_resize_()</font><a class="method_anchor" id="Tensor_sparse_resize_"></a>
 
 <div style="margin-left: 2em">
 
@@ -116,9 +108,7 @@
 
 </div>
 
-<a class="method_anchor" id="Tensor_sparse_resize_and_clear_"></a>
-
-> <font size="3">sparse_resize_and_clear_()</font>
+> <font size="3">sparse_resize_and_clear_()</font><a class="method_anchor" id="Tensor_sparse_resize_and_clear_"></a>
 
 <div style="margin-left: 2em">
 
@@ -138,9 +128,7 @@
 
 </div>
 
-<a class="method_anchor" id="Tensor_is_coalesced"></a>
-
-> <font size="3">is_coalesced()</font>
+> <font size="3">is_coalesced()</font><a class="method_anchor" id="Tensor_is_coalesced"></a>
 
 <div style="margin-left: 2em">
 
@@ -161,9 +149,7 @@
 </div>
 
 <!-- npu="910b,A3" id49 -->
-<a class="method_anchor" id="Tensor_crow_indices"></a>
-
-> <font size="3">crow_indices()</font>
+> <font size="3">crow_indices()</font><a class="method_anchor" id="Tensor_crow_indices"></a>
 
 <div style="margin-left: 2em">
 
@@ -184,9 +170,7 @@
 <!-- end id50 -->
 
 <!-- npu="910b,A3" id51 -->
-<a class="method_anchor" id="Tensor_col_indices"></a>
-
-> <font size="3">col_indices()</font>
+> <font size="3">col_indices()</font><a class="method_anchor" id="Tensor_col_indices"></a>
 
 <div style="margin-left: 2em">
 
@@ -207,9 +191,7 @@
 <!-- end id52 -->
 
 <!-- npu="910b,A3" id53 -->
-<a class="method_anchor" id="Tensor_row_indices"></a>
-
-> <font size="3">row_indices()</font>
+> <font size="3">row_indices()</font><a class="method_anchor" id="Tensor_row_indices"></a>
 
 <div style="margin-left: 2em">
 
@@ -230,9 +212,7 @@
 <!-- end id54 -->
 
 <!-- npu="910b,A3" id55 -->
-<a class="method_anchor" id="Tensor_ccol_indices"></a>
-
-> <font size="3">ccol_indices()</font>
+> <font size="3">ccol_indices()</font><a class="method_anchor" id="Tensor_ccol_indices"></a>
 
 <div style="margin-left: 2em">
 

@@ -422,9 +422,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
 
-<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_from_dict"></a>
-
-> <font size="3">from_dict()</font>
+> <font size="3">from_dict()</font><a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_from_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -444,9 +442,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_global"></a>
-
-> <font size="3">set_global()</font>
+> <font size="3">set_global()</font><a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_global"></a>
 
 <div style="margin-left: 2em">
 
@@ -467,9 +463,7 @@
 </div>
 
 <!-- npu="910b,A3" id27 -->
-<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name"></a>
-
-> <font size="3">set_module_name()</font>
+> <font size="3">set_module_name()</font><a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -487,9 +481,7 @@
 </div>
 <!-- end id27 -->
 
-<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name_object_type_order"></a>
-
-> <font size="3">set_module_name_object_type_order()</font>
+> <font size="3">set_module_name_object_type_order()</font><a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name_object_type_order"></a>
 
 <div style="margin-left: 2em">
 
@@ -509,9 +501,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name_regex"></a>
-
-> <font size="3">set_module_name_regex()</font>
+> <font size="3">set_module_name_regex()</font><a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name_regex"></a>
 
 <div style="margin-left: 2em">
 
@@ -531,9 +521,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_object_type"></a>
-
-> <font size="3">set_object_type()</font>
+> <font size="3">set_object_type()</font><a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_object_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -553,9 +541,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_to_dict"></a>
-
-> <font size="3">to_dict()</font>
+> <font size="3">to_dict()</font><a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_to_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -643,9 +629,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id48 -->
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_configs"></a>
-
-> <font size="3">configs()</font>
+> <font size="3">configs()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_configs"></a>
 
 <div style="margin-left: 2em">
 
@@ -665,9 +649,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_from_dict"></a>
-
-> <font size="3">from_dict()</font>
+> <font size="3">from_dict()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_from_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -687,9 +669,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_backend_pattern_config"></a>
-
-> <font size="3">set_backend_pattern_config()</font>
+> <font size="3">set_backend_pattern_config()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_backend_pattern_config"></a>
 
 <div style="margin-left: 2em">
 
@@ -709,9 +689,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_backend_pattern_configs"></a>
-
-> <font size="3">set_backend_pattern_configs()</font>
+> <font size="3">set_backend_pattern_configs()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_backend_pattern_configs"></a>
 
 <div style="margin-left: 2em">
 
@@ -731,9 +709,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_name"></a>
-
-> <font size="3">set_name()</font>
+> <font size="3">set_name()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_set_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -753,9 +729,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_to_dict"></a>
-
-> <font size="3">to_dict()</font>
+> <font size="3">to_dict()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_to_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -797,9 +771,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id69 -->
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_add_dtype_config"></a>
-
-> <font size="3">add_dtype_config()</font>
+> <font size="3">add_dtype_config()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_add_dtype_config"></a>
 
 <div style="margin-left: 2em">
 
@@ -819,9 +791,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_from_dict"></a>
-
-> <font size="3">from_dict()</font>
+> <font size="3">from_dict()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_from_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -841,9 +811,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_dtype_configs"></a>
-
-> <font size="3">set_dtype_configs()</font>
+> <font size="3">set_dtype_configs()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_dtype_configs"></a>
 
 <div style="margin-left: 2em">
 
@@ -863,9 +831,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_fused_module"></a>
-
-> <font size="3">set_fused_module()</font>
+> <font size="3">set_fused_module()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_fused_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -885,9 +851,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_fuser_method"></a>
-
-> <font size="3">set_fuser_method()</font>
+> <font size="3">set_fuser_method()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_fuser_method"></a>
 
 <div style="margin-left: 2em">
 
@@ -907,9 +871,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_observation_type"></a>
-
-> <font size="3">set_observation_type()</font>
+> <font size="3">set_observation_type()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_observation_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -929,9 +891,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_pattern"></a>
-
-> <font size="3">set_pattern()</font>
+> <font size="3">set_pattern()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_pattern"></a>
 
 <div style="margin-left: 2em">
 
@@ -951,9 +911,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_qat_module"></a>
-
-> <font size="3">set_qat_module()</font>
+> <font size="3">set_qat_module()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_qat_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -973,9 +931,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_reference_quantized_module"></a>
-
-> <font size="3">set_reference_quantized_module()</font>
+> <font size="3">set_reference_quantized_module()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_reference_quantized_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -995,9 +951,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_root_module"></a>
-
-> <font size="3">set_root_module()</font>
+> <font size="3">set_root_module()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_set_root_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -1017,9 +971,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_to_dict"></a>
-
-> <font size="3">to_dict()</font>
+> <font size="3">to_dict()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_to_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1061,9 +1013,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id105 -->
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig_from_dict"></a>
-
-> <font size="3">from_dict()</font>
+> <font size="3">from_dict()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig_from_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1083,9 +1033,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig_to_dict"></a>
-
-> <font size="3">to_dict()</font>
+> <font size="3">to_dict()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig_to_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1149,9 +1097,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id117 -->
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_INPUT_OUTPUT_NOT_OBSERVED"></a>
-
-> <font size="3">INPUT_OUTPUT_NOT_OBSERVED()</font>
+> <font size="3">INPUT_OUTPUT_NOT_OBSERVED()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_INPUT_OUTPUT_NOT_OBSERVED"></a>
 
 <div style="margin-left: 2em">
 
@@ -1171,9 +1117,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_OUTPUT_SHARE_OBSERVER_WITH_INPUT"></a>
-
-> <font size="3">OUTPUT_SHARE_OBSERVER_WITH_INPUT()</font>
+> <font size="3">OUTPUT_SHARE_OBSERVER_WITH_INPUT()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_OUTPUT_SHARE_OBSERVER_WITH_INPUT"></a>
 
 <div style="margin-left: 2em">
 
@@ -1193,9 +1137,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT"></a>
-
-> <font size="3">OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT()</font>
+> <font size="3">OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT()</font><a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_OUTPUT_USE_DIFFERENT_OBSERVER_AS_INPUT"></a>
 
 <div style="margin-left: 2em">
 
@@ -1239,9 +1181,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id129 -->
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_from_dict"></a>
-
-> <font size="3">from_dict()</font>
+> <font size="3">from_dict()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_from_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1261,9 +1201,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_set_preserved_attributes"></a>
-
-> <font size="3">set_preserved_attributes()</font>
+> <font size="3">set_preserved_attributes()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_set_preserved_attributes"></a>
 
 <div style="margin-left: 2em">
 
@@ -1283,9 +1221,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_to_dict"></a>
-
-> <font size="3">to_dict()</font>
+> <font size="3">to_dict()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_to_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1327,9 +1263,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id141 -->
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_from_dict"></a>
-
-> <font size="3">from_dict()</font>
+> <font size="3">from_dict()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_from_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1349,9 +1283,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_float_to_observed_mapping"></a>
-
-> <font size="3">set_float_to_observed_mapping()</font>
+> <font size="3">set_float_to_observed_mapping()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_float_to_observed_mapping"></a>
 
 <div style="margin-left: 2em">
 
@@ -1371,9 +1303,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_input_quantized_indexes"></a>
-
-> <font size="3">set_input_quantized_indexes()</font>
+> <font size="3">set_input_quantized_indexes()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_input_quantized_indexes"></a>
 
 <div style="margin-left: 2em">
 
@@ -1393,9 +1323,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_non_traceable_module_classes"></a>
-
-> <font size="3">set_non_traceable_module_classes()</font>
+> <font size="3">set_non_traceable_module_classes()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_non_traceable_module_classes"></a>
 
 <div style="margin-left: 2em">
 
@@ -1415,9 +1343,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_non_traceable_module_names"></a>
-
-> <font size="3">set_non_traceable_module_names()</font>
+> <font size="3">set_non_traceable_module_names()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_non_traceable_module_names"></a>
 
 <div style="margin-left: 2em">
 
@@ -1437,9 +1363,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_output_quantized_indexes"></a>
-
-> <font size="3">set_output_quantized_indexes()</font>
+> <font size="3">set_output_quantized_indexes()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_output_quantized_indexes"></a>
 
 <div style="margin-left: 2em">
 
@@ -1459,9 +1383,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_preserved_attributes"></a>
-
-> <font size="3">set_preserved_attributes()</font>
+> <font size="3">set_preserved_attributes()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_preserved_attributes"></a>
 
 <div style="margin-left: 2em">
 
@@ -1481,9 +1403,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_standalone_module_class"></a>
-
-> <font size="3">set_standalone_module_class()</font>
+> <font size="3">set_standalone_module_class()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_standalone_module_class"></a>
 
 <div style="margin-left: 2em">
 
@@ -1503,9 +1423,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_standalone_module_name"></a>
-
-> <font size="3">set_standalone_module_name()</font>
+> <font size="3">set_standalone_module_name()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_set_standalone_module_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -1525,9 +1443,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_to_dict"></a>
-
-> <font size="3">to_dict()</font>
+> <font size="3">to_dict()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_to_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1569,9 +1485,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id174 -->
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_from_dict"></a>
-
-> <font size="3">from_dict()</font>
+> <font size="3">from_dict()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_from_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1591,9 +1505,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_set_observed_to_quantized_mapping"></a>
-
-> <font size="3">set_observed_to_quantized_mapping()</font>
+> <font size="3">set_observed_to_quantized_mapping()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_set_observed_to_quantized_mapping"></a>
 
 <div style="margin-left: 2em">
 
@@ -1613,9 +1525,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_set_preserved_attributes"></a>
-
-> <font size="3">set_preserved_attributes()</font>
+> <font size="3">set_preserved_attributes()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_set_preserved_attributes"></a>
 
 <div style="margin-left: 2em">
 
@@ -1635,9 +1545,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_to_dict"></a>
-
-> <font size="3">to_dict()</font>
+> <font size="3">to_dict()</font><a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_to_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1815,9 +1723,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id192 -->
 
-<a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase_with_args"></a>
-
-> <font size="3">with_args()</font>
+> <font size="3">with_args()</font><a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase_with_args"></a>
 
 <div style="margin-left: 2em">
 
@@ -1837,9 +1743,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase_with_callable_args"></a>
-
-> <font size="3">with_callable_args()</font>
+> <font size="3">with_callable_args()</font><a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase_with_callable_args"></a>
 
 <div style="margin-left: 2em">
 
@@ -1881,9 +1785,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id201 -->
 
-<a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_calculate_qparams"></a>
-
-> <font size="3">calculate_qparams()</font>
+> <font size="3">calculate_qparams()</font><a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_calculate_qparams"></a>
 
 <div style="margin-left: 2em">
 
@@ -1903,9 +1805,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -1925,9 +1825,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_reset_min_max_vals"></a>
-
-> <font size="3">reset_min_max_vals()</font>
+> <font size="3">reset_min_max_vals()</font><a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_reset_min_max_vals"></a>
 
 <div style="margin-left: 2em">
 
@@ -1991,9 +1889,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id216 -->
 
-<a class="method_anchor" id="torch_ao_quantization_observer_PerChannelMinMaxObserver_reset_min_max_vals"></a>
-
-> <font size="3">reset_min_max_vals()</font>
+> <font size="3">reset_min_max_vals()</font><a class="method_anchor" id="torch_ao_quantization_observer_PerChannelMinMaxObserver_reset_min_max_vals"></a>
 
 <div style="margin-left: 2em">
 
@@ -2545,9 +2441,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id539 -->
 
-<a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_calculate_qparams"></a>
-
-> <font size="3">calculate_qparams()</font>
+> <font size="3">calculate_qparams()</font><a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_calculate_qparams"></a>
 
 <div style="margin-left: 2em">
 
@@ -2567,9 +2461,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -2589,9 +2481,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_with_args"></a>
-
-> <font size="3">with_args()</font>
+> <font size="3">with_args()</font><a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_with_args"></a>
 
 <div style="margin-left: 2em">
 
@@ -3910,9 +3800,7 @@
 
 <!-- end id793 -->
 
-<a class="method_anchor" id="torch_ao_nn_qat_Linear_from_float"></a>
-
-> <font size="3">from_float()</font>
+> <font size="3">from_float()</font><a class="method_anchor" id="torch_ao_nn_qat_Linear_from_float"></a>
 
 <div style="margin-left: 2em">
 
@@ -4097,9 +3985,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_ao_nn_quantized_Conv2d_from_float"></a>
-
-> <font size="3">from_float()</font>
+> <font size="3">from_float()</font><a class="method_anchor" id="torch_ao_nn_quantized_Conv2d_from_float"></a>
 
 <div style="margin-left: 2em">
 
@@ -4207,9 +4093,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id673 -->
 
-<a class="method_anchor" id="torch_ao_nn_quantized_Embedding_from_float"></a>
-
-> <font size="3">from_float()</font>
+> <font size="3">from_float()</font><a class="method_anchor" id="torch_ao_nn_quantized_Embedding_from_float"></a>
 
 <div style="margin-left: 2em">
 
@@ -4735,9 +4619,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id512 -->
 
-<a class="method_anchor" id="torch_ao_nn_quantizable_MultiheadAttention_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_nn_quantizable_MultiheadAttention_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -4945,9 +4827,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id378 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Logger_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Logger_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -4989,9 +4869,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id384 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_ShadowLogger_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_ShadowLogger_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -5033,9 +4911,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id390 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_OutputLogger_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_OutputLogger_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -5077,9 +4953,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id396 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -5099,9 +4973,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add"></a>
-
-> <font size="3">add()</font>
+> <font size="3">add()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add"></a>
 
 <div style="margin-left: 2em">
 
@@ -5123,9 +4995,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add_scalar"></a>
-
-> <font size="3">add_scalar()</font>
+> <font size="3">add_scalar()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add_scalar"></a>
 
 <div style="margin-left: 2em">
 
@@ -5148,9 +5018,7 @@
 </div>
 
 <!-- npu="910b,A3" id492 -->
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_mul"></a>
-
-> <font size="3">mul()</font>
+> <font size="3">mul()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_mul"></a>
 
 <div style="margin-left: 2em">
 
@@ -5173,9 +5041,7 @@
 <!-- end id493 -->
 
 <!-- npu="910b,A3" id494 -->
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_mul_scalar"></a>
-
-> <font size="3">mul_scalar()</font>
+> <font size="3">mul_scalar()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_mul_scalar"></a>
 
 <div style="margin-left: 2em">
 
@@ -5197,9 +5063,7 @@
 </div>
 <!-- end id495 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_cat"></a>
-
-> <font size="3">cat()</font>
+> <font size="3">cat()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_cat"></a>
 
 <div style="margin-left: 2em">
 
@@ -5221,9 +5085,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add_relu"></a>
-
-> <font size="3">add_relu()</font>
+> <font size="3">add_relu()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_add_relu"></a>
 
 <div style="margin-left: 2em">
 
@@ -5377,9 +5239,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id435 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputLogger_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputLogger_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -5421,9 +5281,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id441 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputComparisonLogger_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputComparisonLogger_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -5465,9 +5323,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id447 -->
 
-<a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_NSTracer_is_leaf_module"></a>
-
-> <font size="3">is_leaf_module()</font>
+> <font size="3">is_leaf_module()</font><a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_NSTracer_is_leaf_module"></a>
 
 <div style="margin-left: 2em">
 

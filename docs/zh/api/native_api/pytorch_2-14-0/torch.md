@@ -2554,9 +2554,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id272 -->
 
-<a class="method_anchor" id="torch_Generator_device"></a>
-
-> <font size="3">device()</font>
+> <font size="3">device()</font><a class="method_anchor" id="torch_Generator_device"></a>
 
 <div style="margin-left: 2em">
 
@@ -2576,9 +2574,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Generator_get_state"></a>
-
-> <font size="3">get_state()</font>
+> <font size="3">get_state()</font><a class="method_anchor" id="torch_Generator_get_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -2598,9 +2594,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Generator_initial_seed"></a>
-
-> <font size="3">initial_seed()</font>
+> <font size="3">initial_seed()</font><a class="method_anchor" id="torch_Generator_initial_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -2620,9 +2614,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Generator_manual_seed"></a>
-
-> <font size="3">manual_seed()</font>
+> <font size="3">manual_seed()</font><a class="method_anchor" id="torch_Generator_manual_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -2642,9 +2634,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Generator_seed"></a>
-
-> <font size="3">seed()</font>
+> <font size="3">seed()</font><a class="method_anchor" id="torch_Generator_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -2664,9 +2654,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Generator_set_state"></a>
-
-> <font size="3">set_state()</font>
+> <font size="3">set_state()</font><a class="method_anchor" id="torch_Generator_set_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -2686,9 +2674,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Generator_clone_state"></a>
-
-> <font size="3">clone_state()</font>
+> <font size="3">clone_state()</font><a class="method_anchor" id="torch_Generator_clone_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -3171,9 +3157,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1330 -->
 
-<a class="method_anchor" id="torch_quasirandom_SobolEngine_draw"></a>
-
-> <font size="3">draw()</font>
+> <font size="3">draw()</font><a class="method_anchor" id="torch_quasirandom_SobolEngine_draw"></a>
 
 <div style="margin-left: 2em">
 
@@ -3470,9 +3454,7 @@
 <!-- end id379 -->
 
 <!-- npu="910b,A3" id1151 -->
-<a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled_clone"></a>
-
-> <font size="3">clone()</font>
+> <font size="3">clone()</font><a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled_clone"></a>
 
 <div style="margin-left: 2em">
 
@@ -3561,9 +3543,7 @@
 <!-- end id391 -->
 
 <!-- npu="910b,A3" id1157 -->
-<a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
-
-> <font size="3">clone()</font>
+> <font size="3">clone()</font><a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
 
 <div style="margin-left: 2em">
 
@@ -11467,9 +11447,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1097 -->
 
-<a class="method_anchor" id="torch_Tag_name"></a>
-
-> <font size="3">name()</font>
+> <font size="3">name()</font><a class="method_anchor" id="torch_Tag_name"></a>
 
 <div style="margin-left: 2em">
 

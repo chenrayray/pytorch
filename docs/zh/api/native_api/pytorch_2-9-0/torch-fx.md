@@ -92,9 +92,7 @@
 
 **限制与说明**： `input`仅支持fp32
 
-<a class="method_anchor" id="torch_fx_GraphModule___init__"></a>
-
-> <font size="3">\_\_init\_\_()</font>
+> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_fx_GraphModule___init__"></a>
 
 <div style="margin-left: 2em">
 
@@ -116,9 +114,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_add_submodule"></a>
-
-> <font size="3">add_submodule()</font>
+> <font size="3">add_submodule()</font><a class="method_anchor" id="torch_fx_GraphModule_add_submodule"></a>
 
 <div style="margin-left: 2em">
 
@@ -140,9 +136,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_code"></a>
-
-> <font size="3">code()</font>
+> <font size="3">code()</font><a class="method_anchor" id="torch_fx_GraphModule_code"></a>
 
 <div style="margin-left: 2em">
 
@@ -162,9 +156,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_delete_all_unused_submodules"></a>
-
-> <font size="3">delete_all_unused_submodules()</font>
+> <font size="3">delete_all_unused_submodules()</font><a class="method_anchor" id="torch_fx_GraphModule_delete_all_unused_submodules"></a>
 
 <div style="margin-left: 2em">
 
@@ -186,9 +178,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_delete_submodule"></a>
-
-> <font size="3">delete_submodule()</font>
+> <font size="3">delete_submodule()</font><a class="method_anchor" id="torch_fx_GraphModule_delete_submodule"></a>
 
 <div style="margin-left: 2em">
 
@@ -210,9 +200,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_graph"></a>
-
-> <font size="3">graph()</font>
+> <font size="3">graph()</font><a class="method_anchor" id="torch_fx_GraphModule_graph"></a>
 
 <div style="margin-left: 2em">
 
@@ -232,9 +220,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_print_readable"></a>
-
-> <font size="3">print_readable()</font>
+> <font size="3">print_readable()</font><a class="method_anchor" id="torch_fx_GraphModule_print_readable"></a>
 
 <div style="margin-left: 2em">
 
@@ -254,9 +240,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_recompile"></a>
-
-> <font size="3">recompile()</font>
+> <font size="3">recompile()</font><a class="method_anchor" id="torch_fx_GraphModule_recompile"></a>
 
 <div style="margin-left: 2em">
 
@@ -276,9 +260,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_GraphModule_to_folder"></a>
-
-> <font size="3">to_folder()</font>
+> <font size="3">to_folder()</font><a class="method_anchor" id="torch_fx_GraphModule_to_folder"></a>
 
 <div style="margin-left: 2em">
 
@@ -322,9 +304,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id36 -->
 
-<a class="method_anchor" id="torch_fx_Graph___init__"></a>
-
-> <font size="3">\_\_init\_\_()</font>
+> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_fx_Graph___init__"></a>
 
 <div style="margin-left: 2em">
 
@@ -344,9 +324,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_call_function"></a>
-
-> <font size="3">call_function()</font>
+> <font size="3">call_function()</font><a class="method_anchor" id="torch_fx_Graph_call_function"></a>
 
 <div style="margin-left: 2em">
 
@@ -366,9 +344,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_call_method"></a>
-
-> <font size="3">call_method()</font>
+> <font size="3">call_method()</font><a class="method_anchor" id="torch_fx_Graph_call_method"></a>
 
 <div style="margin-left: 2em">
 
@@ -388,9 +364,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_call_module"></a>
-
-> <font size="3">call_module()</font>
+> <font size="3">call_module()</font><a class="method_anchor" id="torch_fx_Graph_call_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -410,9 +384,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_create_node"></a>
-
-> <font size="3">create_node()</font>
+> <font size="3">create_node()</font><a class="method_anchor" id="torch_fx_Graph_create_node"></a>
 
 <div style="margin-left: 2em">
 
@@ -432,9 +404,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_eliminate_dead_code"></a>
-
-> <font size="3">eliminate_dead_code()</font>
+> <font size="3">eliminate_dead_code()</font><a class="method_anchor" id="torch_fx_Graph_eliminate_dead_code"></a>
 
 <div style="margin-left: 2em">
 
@@ -454,9 +424,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_erase_node"></a>
-
-> <font size="3">erase_node()</font>
+> <font size="3">erase_node()</font><a class="method_anchor" id="torch_fx_Graph_erase_node"></a>
 
 <div style="margin-left: 2em">
 
@@ -477,9 +445,7 @@
 </div>
 
 <!-- npu="910b,A3" id268 -->
-<a class="method_anchor" id="torch_fx_Graph_find_nodes"></a>
-
-> <font size="3">find_nodes()</font>
+> <font size="3">find_nodes()</font><a class="method_anchor" id="torch_fx_Graph_find_nodes"></a>
 
 <div style="margin-left: 2em">
 
@@ -499,9 +465,7 @@
 </div>
 <!-- end id269 -->
 
-<a class="method_anchor" id="torch_fx_Graph_get_attr"></a>
-
-> <font size="3">get_attr()</font>
+> <font size="3">get_attr()</font><a class="method_anchor" id="torch_fx_Graph_get_attr"></a>
 
 <div style="margin-left: 2em">
 
@@ -521,9 +485,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_graph_copy"></a>
-
-> <font size="3">graph_copy()</font>
+> <font size="3">graph_copy()</font><a class="method_anchor" id="torch_fx_Graph_graph_copy"></a>
 
 <div style="margin-left: 2em">
 
@@ -543,9 +505,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_inserting_after"></a>
-
-> <font size="3">inserting_after()</font>
+> <font size="3">inserting_after()</font><a class="method_anchor" id="torch_fx_Graph_inserting_after"></a>
 
 <div style="margin-left: 2em">
 
@@ -565,9 +525,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_inserting_before"></a>
-
-> <font size="3">inserting_before()</font>
+> <font size="3">inserting_before()</font><a class="method_anchor" id="torch_fx_Graph_inserting_before"></a>
 
 <div style="margin-left: 2em">
 
@@ -587,9 +545,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_lint"></a>
-
-> <font size="3">lint()</font>
+> <font size="3">lint()</font><a class="method_anchor" id="torch_fx_Graph_lint"></a>
 
 <div style="margin-left: 2em">
 
@@ -611,9 +567,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_node_copy"></a>
-
-> <font size="3">node_copy()</font>
+> <font size="3">node_copy()</font><a class="method_anchor" id="torch_fx_Graph_node_copy"></a>
 
 <div style="margin-left: 2em">
 
@@ -635,9 +589,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_nodes"></a>
-
-> <font size="3">nodes()</font>
+> <font size="3">nodes()</font><a class="method_anchor" id="torch_fx_Graph_nodes"></a>
 
 <div style="margin-left: 2em">
 
@@ -659,9 +611,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_on_generate_code"></a>
-
-> <font size="3">on_generate_code()</font>
+> <font size="3">on_generate_code()</font><a class="method_anchor" id="torch_fx_Graph_on_generate_code"></a>
 
 <div style="margin-left: 2em">
 
@@ -683,9 +633,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_output"></a>
-
-> <font size="3">output()</font>
+> <font size="3">output()</font><a class="method_anchor" id="torch_fx_Graph_output"></a>
 
 <div style="margin-left: 2em">
 
@@ -706,9 +654,7 @@
 </div>
 
 <!-- npu="910b,A3" id270 -->
-<a class="method_anchor" id="torch_fx_Graph_output_node"></a>
-
-> <font size="3">output_node()</font>
+> <font size="3">output_node()</font><a class="method_anchor" id="torch_fx_Graph_output_node"></a>
 
 <div style="margin-left: 2em">
 
@@ -728,9 +674,7 @@
 </div>
 <!-- end id271 -->
 
-<a class="method_anchor" id="torch_fx_Graph_placeholder"></a>
-
-> <font size="3">placeholder()</font>
+> <font size="3">placeholder()</font><a class="method_anchor" id="torch_fx_Graph_placeholder"></a>
 
 <div style="margin-left: 2em">
 
@@ -750,9 +694,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_print_tabular"></a>
-
-> <font size="3">print_tabular()</font>
+> <font size="3">print_tabular()</font><a class="method_anchor" id="torch_fx_Graph_print_tabular"></a>
 
 <div style="margin-left: 2em">
 
@@ -774,9 +716,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_process_inputs"></a>
-
-> <font size="3">process_inputs()</font>
+> <font size="3">process_inputs()</font><a class="method_anchor" id="torch_fx_Graph_process_inputs"></a>
 
 <div style="margin-left: 2em">
 
@@ -796,9 +736,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_process_outputs"></a>
-
-> <font size="3">process_outputs()</font>
+> <font size="3">process_outputs()</font><a class="method_anchor" id="torch_fx_Graph_process_outputs"></a>
 
 <div style="margin-left: 2em">
 
@@ -818,9 +756,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_python_code"></a>
-
-> <font size="3">python_code()</font>
+> <font size="3">python_code()</font><a class="method_anchor" id="torch_fx_Graph_python_code"></a>
 
 <div style="margin-left: 2em">
 
@@ -842,9 +778,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Graph_set_codegen"></a>
-
-> <font size="3">set_codegen()</font>
+> <font size="3">set_codegen()</font><a class="method_anchor" id="torch_fx_Graph_set_codegen"></a>
 
 <div style="margin-left: 2em">
 
@@ -888,9 +822,7 @@
 
 **限制与说明**： `input`仅支持fp32
 
-<a class="method_anchor" id="torch_fx_Node_all_input_nodes"></a>
-
-> <font size="3">all_input_nodes()</font>
+> <font size="3">all_input_nodes()</font><a class="method_anchor" id="torch_fx_Node_all_input_nodes"></a>
 
 <div style="margin-left: 2em">
 
@@ -910,9 +842,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_append"></a>
-
-> <font size="3">append()</font>
+> <font size="3">append()</font><a class="method_anchor" id="torch_fx_Node_append"></a>
 
 <div style="margin-left: 2em">
 
@@ -934,9 +864,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_args"></a>
-
-> <font size="3">args()</font>
+> <font size="3">args()</font><a class="method_anchor" id="torch_fx_Node_args"></a>
 
 <div style="margin-left: 2em">
 
@@ -956,9 +884,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_format_node"></a>
-
-> <font size="3">format_node()</font>
+> <font size="3">format_node()</font><a class="method_anchor" id="torch_fx_Node_format_node"></a>
 
 <div style="margin-left: 2em">
 
@@ -981,9 +907,7 @@
 </div>
 
 <!-- npu="910b,A3" id272 -->
-<a class="method_anchor" id="torch_fx_Node_insert_arg"></a>
-
-> <font size="3">insert_arg()</font>
+> <font size="3">insert_arg()</font><a class="method_anchor" id="torch_fx_Node_insert_arg"></a>
 
 <div style="margin-left: 2em">
 
@@ -1003,9 +927,7 @@
 </div>
 <!-- end id273 -->
 
-<a class="method_anchor" id="torch_fx_Node_is_impure"></a>
-
-> <font size="3">is_impure()</font>
+> <font size="3">is_impure()</font><a class="method_anchor" id="torch_fx_Node_is_impure"></a>
 
 <div style="margin-left: 2em">
 
@@ -1027,9 +949,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_kwargs"></a>
-
-> <font size="3">kwargs()</font>
+> <font size="3">kwargs()</font><a class="method_anchor" id="torch_fx_Node_kwargs"></a>
 
 <div style="margin-left: 2em">
 
@@ -1049,9 +969,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_next"></a>
-
-> <font size="3">next()</font>
+> <font size="3">next()</font><a class="method_anchor" id="torch_fx_Node_next"></a>
 
 <div style="margin-left: 2em">
 
@@ -1071,9 +989,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_normalized_arguments"></a>
-
-> <font size="3">normalized_arguments()</font>
+> <font size="3">normalized_arguments()</font><a class="method_anchor" id="torch_fx_Node_normalized_arguments"></a>
 
 <div style="margin-left: 2em">
 
@@ -1093,9 +1009,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_prepend"></a>
-
-> <font size="3">prepend()</font>
+> <font size="3">prepend()</font><a class="method_anchor" id="torch_fx_Node_prepend"></a>
 
 <div style="margin-left: 2em">
 
@@ -1115,9 +1029,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_prev"></a>
-
-> <font size="3">prev()</font>
+> <font size="3">prev()</font><a class="method_anchor" id="torch_fx_Node_prev"></a>
 
 <div style="margin-left: 2em">
 
@@ -1137,9 +1049,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_replace_all_uses_with"></a>
-
-> <font size="3">replace_all_uses_with()</font>
+> <font size="3">replace_all_uses_with()</font><a class="method_anchor" id="torch_fx_Node_replace_all_uses_with"></a>
 
 <div style="margin-left: 2em">
 
@@ -1159,9 +1069,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_replace_input_with"></a>
-
-> <font size="3">replace_input_with()</font>
+> <font size="3">replace_input_with()</font><a class="method_anchor" id="torch_fx_Node_replace_input_with"></a>
 
 <div style="margin-left: 2em">
 
@@ -1183,9 +1091,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_stack_trace"></a>
-
-> <font size="3">stack_trace()</font>
+> <font size="3">stack_trace()</font><a class="method_anchor" id="torch_fx_Node_stack_trace"></a>
 
 <div style="margin-left: 2em">
 
@@ -1205,9 +1111,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_update_arg"></a>
-
-> <font size="3">update_arg()</font>
+> <font size="3">update_arg()</font><a class="method_anchor" id="torch_fx_Node_update_arg"></a>
 
 <div style="margin-left: 2em">
 
@@ -1229,9 +1133,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Node_update_kwarg"></a>
-
-> <font size="3">update_kwarg()</font>
+> <font size="3">update_kwarg()</font><a class="method_anchor" id="torch_fx_Node_update_kwarg"></a>
 
 <div style="margin-left: 2em">
 
@@ -1275,9 +1177,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id111 -->
 
-<a class="method_anchor" id="torch_fx_Tracer_call_module"></a>
-
-> <font size="3">call_module()</font>
+> <font size="3">call_module()</font><a class="method_anchor" id="torch_fx_Tracer_call_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -1299,9 +1199,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_create_arg"></a>
-
-> <font size="3">create_arg()</font>
+> <font size="3">create_arg()</font><a class="method_anchor" id="torch_fx_Tracer_create_arg"></a>
 
 <div style="margin-left: 2em">
 
@@ -1321,9 +1219,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_create_args_for_root"></a>
-
-> <font size="3">create_args_for_root()</font>
+> <font size="3">create_args_for_root()</font><a class="method_anchor" id="torch_fx_Tracer_create_args_for_root"></a>
 
 <div style="margin-left: 2em">
 
@@ -1345,9 +1241,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_create_node"></a>
-
-> <font size="3">create_node()</font>
+> <font size="3">create_node()</font><a class="method_anchor" id="torch_fx_Tracer_create_node"></a>
 
 <div style="margin-left: 2em">
 
@@ -1367,9 +1261,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_create_proxy"></a>
-
-> <font size="3">create_proxy()</font>
+> <font size="3">create_proxy()</font><a class="method_anchor" id="torch_fx_Tracer_create_proxy"></a>
 
 <div style="margin-left: 2em">
 
@@ -1391,9 +1283,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_getattr"></a>
-
-> <font size="3">getattr()</font>
+> <font size="3">getattr()</font><a class="method_anchor" id="torch_fx_Tracer_getattr"></a>
 
 <div style="margin-left: 2em">
 
@@ -1413,9 +1303,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_is_leaf_module"></a>
-
-> <font size="3">is_leaf_module()</font>
+> <font size="3">is_leaf_module()</font><a class="method_anchor" id="torch_fx_Tracer_is_leaf_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -1435,9 +1323,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_iter"></a>
-
-> <font size="3">iter()</font>
+> <font size="3">iter()</font><a class="method_anchor" id="torch_fx_Tracer_iter"></a>
 
 <div style="margin-left: 2em">
 
@@ -1459,9 +1345,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_keys"></a>
-
-> <font size="3">keys()</font>
+> <font size="3">keys()</font><a class="method_anchor" id="torch_fx_Tracer_keys"></a>
 
 <div style="margin-left: 2em">
 
@@ -1483,9 +1367,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_path_of_module"></a>
-
-> <font size="3">path_of_module()</font>
+> <font size="3">path_of_module()</font><a class="method_anchor" id="torch_fx_Tracer_path_of_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -1505,9 +1387,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_proxy"></a>
-
-> <font size="3">proxy()</font>
+> <font size="3">proxy()</font><a class="method_anchor" id="torch_fx_Tracer_proxy"></a>
 
 <div style="margin-left: 2em">
 
@@ -1529,9 +1409,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_to_bool"></a>
-
-> <font size="3">to_bool()</font>
+> <font size="3">to_bool()</font><a class="method_anchor" id="torch_fx_Tracer_to_bool"></a>
 
 <div style="margin-left: 2em">
 
@@ -1553,9 +1431,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Tracer_trace"></a>
-
-> <font size="3">trace()</font>
+> <font size="3">trace()</font><a class="method_anchor" id="torch_fx_Tracer_trace"></a>
 
 <div style="margin-left: 2em">
 
@@ -1619,9 +1495,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id210 -->
 
-<a class="method_anchor" id="torch_fx_Interpreter_boxed_run"></a>
-
-> <font size="3">boxed_run()</font>
+> <font size="3">boxed_run()</font><a class="method_anchor" id="torch_fx_Interpreter_boxed_run"></a>
 
 <div style="margin-left: 2em">
 
@@ -1641,9 +1515,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_call_function"></a>
-
-> <font size="3">call_function()</font>
+> <font size="3">call_function()</font><a class="method_anchor" id="torch_fx_Interpreter_call_function"></a>
 
 <div style="margin-left: 2em">
 
@@ -1665,9 +1537,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_call_method"></a>
-
-> <font size="3">call_method()</font>
+> <font size="3">call_method()</font><a class="method_anchor" id="torch_fx_Interpreter_call_method"></a>
 
 <div style="margin-left: 2em">
 
@@ -1689,9 +1559,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_call_module"></a>
-
-> <font size="3">call_module()</font>
+> <font size="3">call_module()</font><a class="method_anchor" id="torch_fx_Interpreter_call_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -1713,9 +1581,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_fetch_args_kwargs_from_env"></a>
-
-> <font size="3">fetch_args_kwargs_from_env()</font>
+> <font size="3">fetch_args_kwargs_from_env()</font><a class="method_anchor" id="torch_fx_Interpreter_fetch_args_kwargs_from_env"></a>
 
 <div style="margin-left: 2em">
 
@@ -1737,9 +1603,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_fetch_attr"></a>
-
-> <font size="3">fetch_attr()</font>
+> <font size="3">fetch_attr()</font><a class="method_anchor" id="torch_fx_Interpreter_fetch_attr"></a>
 
 <div style="margin-left: 2em">
 
@@ -1761,9 +1625,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_get_attr"></a>
-
-> <font size="3">get_attr()</font>
+> <font size="3">get_attr()</font><a class="method_anchor" id="torch_fx_Interpreter_get_attr"></a>
 
 <div style="margin-left: 2em">
 
@@ -1785,9 +1647,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_map_nodes_to_values"></a>
-
-> <font size="3">map_nodes_to_values()</font>
+> <font size="3">map_nodes_to_values()</font><a class="method_anchor" id="torch_fx_Interpreter_map_nodes_to_values"></a>
 
 <div style="margin-left: 2em">
 
@@ -1809,9 +1669,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_output"></a>
-
-> <font size="3">output()</font>
+> <font size="3">output()</font><a class="method_anchor" id="torch_fx_Interpreter_output"></a>
 
 <div style="margin-left: 2em">
 
@@ -1833,9 +1691,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_placeholder"></a>
-
-> <font size="3">placeholder()</font>
+> <font size="3">placeholder()</font><a class="method_anchor" id="torch_fx_Interpreter_placeholder"></a>
 
 <div style="margin-left: 2em">
 
@@ -1857,9 +1713,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_run"></a>
-
-> <font size="3">run()</font>
+> <font size="3">run()</font><a class="method_anchor" id="torch_fx_Interpreter_run"></a>
 
 <div style="margin-left: 2em">
 
@@ -1879,9 +1733,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Interpreter_run_node"></a>
-
-> <font size="3">run_node()</font>
+> <font size="3">run_node()</font><a class="method_anchor" id="torch_fx_Interpreter_run_node"></a>
 
 <div style="margin-left: 2em">
 
@@ -1925,9 +1777,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id249 -->
 
-<a class="method_anchor" id="torch_fx_Transformer_call_function"></a>
-
-> <font size="3">call_function()</font>
+> <font size="3">call_function()</font><a class="method_anchor" id="torch_fx_Transformer_call_function"></a>
 
 <div style="margin-left: 2em">
 
@@ -1949,9 +1799,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Transformer_call_module"></a>
-
-> <font size="3">call_module()</font>
+> <font size="3">call_module()</font><a class="method_anchor" id="torch_fx_Transformer_call_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -1973,9 +1821,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Transformer_get_attr"></a>
-
-> <font size="3">get_attr()</font>
+> <font size="3">get_attr()</font><a class="method_anchor" id="torch_fx_Transformer_get_attr"></a>
 
 <div style="margin-left: 2em">
 
@@ -1997,9 +1843,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Transformer_placeholder"></a>
-
-> <font size="3">placeholder()</font>
+> <font size="3">placeholder()</font><a class="method_anchor" id="torch_fx_Transformer_placeholder"></a>
 
 <div style="margin-left: 2em">
 
@@ -2021,9 +1865,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fx_Transformer_transform"></a>
-
-> <font size="3">transform()</font>
+> <font size="3">transform()</font><a class="method_anchor" id="torch_fx_Transformer_transform"></a>
 
 <div style="margin-left: 2em">
 

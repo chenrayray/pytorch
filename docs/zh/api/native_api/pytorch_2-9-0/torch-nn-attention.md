@@ -46,9 +46,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_kv_indices"></a>
-
-> <font size="3">kv_indices</font>
+> <font size="3">kv_indices</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_kv_indices"></a>
 
 <div style="margin-left: 2em">
 
@@ -68,9 +66,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_shape"></a>
-
-> <font size="3"><code><i>property</i></code> shape</font>
+> <font size="3"><code><i>property</i></code> shape</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -96,9 +92,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_from_kv_blocks"></a>
-
-> <font size="3">from_kv_blocks()</font>
+> <font size="3">from_kv_blocks()</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_from_kv_blocks"></a>
 
 <div style="margin-left: 2em">
 
