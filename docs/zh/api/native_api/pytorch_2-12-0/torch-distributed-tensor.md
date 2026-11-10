@@ -44,6 +44,8 @@
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_from_local"></a>
+
 > <font size="3">from_local()</font>
 
 <div style="margin-left: 2em">
@@ -66,6 +68,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_full_tensor"></a>
+
 > <font size="3">full_tensor()</font>
 
 <div style="margin-left: 2em">
@@ -85,6 +89,8 @@
 <!-- end id36 -->
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_redistribute"></a>
 
 > <font size="3">redistribute()</font>
 
@@ -107,6 +113,8 @@
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int32，int64，bool
 
 </div>
+
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_to_local"></a>
 
 > <font size="3">to_local()</font>
 
@@ -211,6 +219,8 @@
 <!-- npu="950" id18 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
+
+<a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement_is_replicate"></a>
 
 > <font size="3">is_replicate()</font>
 
