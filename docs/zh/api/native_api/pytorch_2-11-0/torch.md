@@ -32,9 +32,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_ns_fx_utils_compute_cosine_similarity"></a>
-
-### torch.ao.ns.fx.utils.compute_cosine_similarity
+### torch.ao.ns.fx.utils.compute_cosine_similarity<a class="method_anchor" id="torch_ao_ns_fx_utils_compute_cosine_similarity"></a>
 
 <div style="margin-left: 2em">
 
@@ -54,9 +52,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ao_ns_fx_utils_compute_normalized_l2_error"></a>
-
-### torch.ao.ns.fx.utils.compute_normalized_l2_error
+### torch.ao.ns.fx.utils.compute_normalized_l2_error<a class="method_anchor" id="torch_ao_ns_fx_utils_compute_normalized_l2_error"></a>
 
 <div style="margin-left: 2em">
 
@@ -76,9 +72,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_bartlett"></a>
-
-### torch.signal.windows.bartlett
+### torch.signal.windows.bartlett<a class="method_anchor" id="torch_signal_windows_bartlett"></a>
 
 <div style="margin-left: 2em">
 
@@ -98,9 +92,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_blackman"></a>
-
-### torch.signal.windows.blackman
+### torch.signal.windows.blackman<a class="method_anchor" id="torch_signal_windows_blackman"></a>
 
 <div style="margin-left: 2em">
 
@@ -120,9 +112,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_cosine"></a>
-
-### torch.signal.windows.cosine
+### torch.signal.windows.cosine<a class="method_anchor" id="torch_signal_windows_cosine"></a>
 
 <div style="margin-left: 2em">
 
@@ -142,9 +132,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_gaussian"></a>
-
-### torch.signal.windows.gaussian
+### torch.signal.windows.gaussian<a class="method_anchor" id="torch_signal_windows_gaussian"></a>
 
 <div style="margin-left: 2em">
 
@@ -164,9 +152,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_general_hamming"></a>
-
-### torch.signal.windows.general_hamming
+### torch.signal.windows.general_hamming<a class="method_anchor" id="torch_signal_windows_general_hamming"></a>
 
 <div style="margin-left: 2em">
 
@@ -186,9 +172,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_hamming"></a>
-
-### torch.signal.windows.hamming
+### torch.signal.windows.hamming<a class="method_anchor" id="torch_signal_windows_hamming"></a>
 
 <div style="margin-left: 2em">
 
@@ -208,9 +192,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_hann"></a>
-
-### torch.signal.windows.hann
+### torch.signal.windows.hann<a class="method_anchor" id="torch_signal_windows_hann"></a>
 
 <div style="margin-left: 2em">
 
@@ -230,9 +212,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_kaiser"></a>
-
-### torch.signal.windows.kaiser
+### torch.signal.windows.kaiser<a class="method_anchor" id="torch_signal_windows_kaiser"></a>
 
 <div style="margin-left: 2em">
 
@@ -252,9 +232,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signal_windows_nuttall"></a>
-
-### torch.signal.windows.nuttall
+### torch.signal.windows.nuttall<a class="method_anchor" id="torch_signal_windows_nuttall"></a>
 
 <div style="margin-left: 2em">
 
@@ -276,9 +254,7 @@
 
 ## Tensors
 
-<a class="method_anchor" id="torch_is_tensor"></a>
-
-### torch.is_tensor
+### torch.is_tensor<a class="method_anchor" id="torch_is_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -298,9 +274,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_is_storage"></a>
-
-### torch.is_storage
+### torch.is_storage<a class="method_anchor" id="torch_is_storage"></a>
 
 <div style="margin-left: 2em">
 
@@ -320,9 +294,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_is_complex"></a>
-
-### torch.is_complex
+### torch.is_complex<a class="method_anchor" id="torch_is_complex"></a>
 
 <div style="margin-left: 2em">
 
@@ -344,9 +316,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_is_conj"></a>
-
-### torch.is_conj
+### torch.is_conj<a class="method_anchor" id="torch_is_conj"></a>
 
 <div style="margin-left: 2em">
 
@@ -366,9 +336,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_is_floating_point"></a>
-
-### torch.is_floating_point
+### torch.is_floating_point<a class="method_anchor" id="torch_is_floating_point"></a>
 
 <div style="margin-left: 2em">
 
@@ -388,9 +356,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_is_nonzero"></a>
-
-### torch.is_nonzero
+### torch.is_nonzero<a class="method_anchor" id="torch_is_nonzero"></a>
 
 <div style="margin-left: 2em">
 
@@ -410,9 +376,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_set_default_dtype"></a>
-
-### torch.set_default_dtype
+### torch.set_default_dtype<a class="method_anchor" id="torch_set_default_dtype"></a>
 
 <div style="margin-left: 2em">
 
@@ -432,9 +396,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_get_default_dtype"></a>
-
-### torch.get_default_dtype
+### torch.get_default_dtype<a class="method_anchor" id="torch_get_default_dtype"></a>
 
 <div style="margin-left: 2em">
 
@@ -454,9 +416,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_set_default_device"></a>
-
-### torch.set_default_device
+### torch.set_default_device<a class="method_anchor" id="torch_set_default_device"></a>
 
 <div style="margin-left: 2em">
 
@@ -476,9 +436,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_get_default_device"></a>
-
-### torch.get_default_device
+### torch.get_default_device<a class="method_anchor" id="torch_get_default_device"></a>
 
 <div style="margin-left: 2em">
 
@@ -499,9 +457,7 @@
 </div>
 
 <!-- npu="910b,A3" id1141 -->
-<a class="method_anchor" id="torch_set_default_tensor_type"></a>
-
-### torch.set_default_tensor_type
+### torch.set_default_tensor_type<a class="method_anchor" id="torch_set_default_tensor_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -523,9 +479,7 @@
 </div>
 <!-- end id1142 -->
 
-<a class="method_anchor" id="torch_numel"></a>
-
-### torch.numel
+### torch.numel<a class="method_anchor" id="torch_numel"></a>
 
 <div style="margin-left: 2em">
 
@@ -545,9 +499,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_set_printoptions"></a>
-
-### torch.set_printoptions
+### torch.set_printoptions<a class="method_anchor" id="torch_set_printoptions"></a>
 
 <div style="margin-left: 2em">
 
@@ -567,9 +519,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_set_flush_denormal"></a>
-
-### torch.set_flush_denormal
+### torch.set_flush_denormal<a class="method_anchor" id="torch_set_flush_denormal"></a>
 
 <div style="margin-left: 2em">
 
@@ -590,9 +540,7 @@
 </div>
 
 <!-- npu="910b,A3" id1143 -->
-<a class="method_anchor" id="torch_tensor"></a>
-
-### torch.tensor
+### torch.tensor<a class="method_anchor" id="torch_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -612,9 +560,7 @@
 </div>
 <!-- end id1144 -->
 
-<a class="method_anchor" id="torch_sparse_coo_tensor"></a>
-
-### torch.sparse_coo_tensor
+### torch.sparse_coo_tensor<a class="method_anchor" id="torch_sparse_coo_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -640,9 +586,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sparse_csr_tensor"></a>
-
-### torch.sparse_csr_tensor
+### torch.sparse_csr_tensor<a class="method_anchor" id="torch_sparse_csr_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -662,9 +606,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sparse_csc_tensor"></a>
-
-### torch.sparse_csc_tensor
+### torch.sparse_csc_tensor<a class="method_anchor" id="torch_sparse_csc_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -684,9 +626,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sparse_bsr_tensor"></a>
-
-### torch.sparse_bsr_tensor
+### torch.sparse_bsr_tensor<a class="method_anchor" id="torch_sparse_bsr_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -706,9 +646,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sparse_bsc_tensor"></a>
-
-### torch.sparse_bsc_tensor
+### torch.sparse_bsc_tensor<a class="method_anchor" id="torch_sparse_bsc_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -728,9 +666,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_asarray"></a>
-
-### torch.asarray
+### torch.asarray<a class="method_anchor" id="torch_asarray"></a>
 
 <div style="margin-left: 2em">
 
@@ -752,9 +688,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_as_tensor"></a>
-
-### torch.as_tensor
+### torch.as_tensor<a class="method_anchor" id="torch_as_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -776,9 +710,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_as_strided"></a>
-
-### torch.as_strided
+### torch.as_strided<a class="method_anchor" id="torch_as_strided"></a>
 
 <div style="margin-left: 2em">
 
@@ -800,9 +732,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_from_numpy"></a>
-
-### torch.from_numpy
+### torch.from_numpy<a class="method_anchor" id="torch_from_numpy"></a>
 
 <div style="margin-left: 2em">
 
@@ -824,9 +754,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_frombuffer"></a>
-
-### torch.frombuffer
+### torch.frombuffer<a class="method_anchor" id="torch_frombuffer"></a>
 
 <div style="margin-left: 2em">
 
@@ -848,9 +776,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_zeros"></a>
-
-### torch.zeros
+### torch.zeros<a class="method_anchor" id="torch_zeros"></a>
 
 <div style="margin-left: 2em">
 
@@ -870,9 +796,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_zeros_like"></a>
-
-### torch.zeros_like
+### torch.zeros_like<a class="method_anchor" id="torch_zeros_like"></a>
 
 <div style="margin-left: 2em">
 
@@ -894,9 +818,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ones"></a>
-
-### torch.ones
+### torch.ones<a class="method_anchor" id="torch_ones"></a>
 
 <div style="margin-left: 2em">
 
@@ -918,9 +840,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ones_like"></a>
-
-### torch.ones_like
+### torch.ones_like<a class="method_anchor" id="torch_ones_like"></a>
 
 <div style="margin-left: 2em">
 
@@ -942,9 +862,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arange"></a>
-
-### torch.arange
+### torch.arange<a class="method_anchor" id="torch_arange"></a>
 
 <div style="margin-left: 2em">
 
@@ -966,9 +884,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_range"></a>
-
-### torch.range
+### torch.range<a class="method_anchor" id="torch_range"></a>
 
 <div style="margin-left: 2em">
 
@@ -988,9 +904,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_linspace"></a>
-
-### torch.linspace
+### torch.linspace<a class="method_anchor" id="torch_linspace"></a>
 
 <div style="margin-left: 2em">
 
@@ -1015,9 +929,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logspace"></a>
-
-### torch.logspace
+### torch.logspace<a class="method_anchor" id="torch_logspace"></a>
 
 <div style="margin-left: 2em">
 
@@ -1037,9 +949,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_eye"></a>
-
-### torch.eye
+### torch.eye<a class="method_anchor" id="torch_eye"></a>
 
 <div style="margin-left: 2em">
 
@@ -1061,9 +971,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_empty"></a>
-
-### torch.empty
+### torch.empty<a class="method_anchor" id="torch_empty"></a>
 
 <div style="margin-left: 2em">
 
@@ -1085,9 +993,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_empty_like"></a>
-
-### torch.empty_like
+### torch.empty_like<a class="method_anchor" id="torch_empty_like"></a>
 
 <div style="margin-left: 2em">
 
@@ -1109,9 +1015,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_empty_strided"></a>
-
-### torch.empty_strided
+### torch.empty_strided<a class="method_anchor" id="torch_empty_strided"></a>
 
 <div style="margin-left: 2em">
 
@@ -1131,9 +1035,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_full"></a>
-
-### torch.full
+### torch.full<a class="method_anchor" id="torch_full"></a>
 
 <div style="margin-left: 2em">
 
@@ -1155,9 +1057,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_full_like"></a>
-
-### torch.full_like
+### torch.full_like<a class="method_anchor" id="torch_full_like"></a>
 
 <div style="margin-left: 2em">
 
@@ -1179,9 +1079,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_quantize_per_tensor"></a>
-
-### torch.quantize_per_tensor
+### torch.quantize_per_tensor<a class="method_anchor" id="torch_quantize_per_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -1201,9 +1099,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_quantize_per_channel"></a>
-
-### torch.quantize_per_channel
+### torch.quantize_per_channel<a class="method_anchor" id="torch_quantize_per_channel"></a>
 
 <div style="margin-left: 2em">
 
@@ -1223,9 +1119,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_dequantize"></a>
-
-### torch.dequantize
+### torch.dequantize<a class="method_anchor" id="torch_dequantize"></a>
 
 <div style="margin-left: 2em">
 
@@ -1247,9 +1141,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_complex"></a>
-
-### torch.complex
+### torch.complex<a class="method_anchor" id="torch_complex"></a>
 
 <div style="margin-left: 2em">
 
@@ -1269,9 +1161,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_polar"></a>
-
-### torch.polar
+### torch.polar<a class="method_anchor" id="torch_polar"></a>
 
 <div style="margin-left: 2em">
 
@@ -1296,9 +1186,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_heaviside"></a>
-
-### torch.heaviside
+### torch.heaviside<a class="method_anchor" id="torch_heaviside"></a>
 
 <div style="margin-left: 2em">
 
@@ -1318,9 +1206,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_adjoint"></a>
-
-### torch.adjoint
+### torch.adjoint<a class="method_anchor" id="torch_adjoint"></a>
 
 <div style="margin-left: 2em">
 
@@ -1340,9 +1226,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_argwhere"></a>
-
-### torch.argwhere
+### torch.argwhere<a class="method_anchor" id="torch_argwhere"></a>
 
 <div style="margin-left: 2em">
 
@@ -1364,9 +1248,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cat"></a>
-
-### torch.cat
+### torch.cat<a class="method_anchor" id="torch_cat"></a>
 
 <div style="margin-left: 2em">
 
@@ -1388,9 +1270,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_concat"></a>
-
-### torch.concat
+### torch.concat<a class="method_anchor" id="torch_concat"></a>
 
 <div style="margin-left: 2em">
 
@@ -1418,9 +1298,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_concatenate"></a>
-
-### torch.concatenate
+### torch.concatenate<a class="method_anchor" id="torch_concatenate"></a>
 
 <div style="margin-left: 2em">
 
@@ -1448,9 +1326,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_conj"></a>
-
-### torch.conj
+### torch.conj<a class="method_anchor" id="torch_conj"></a>
 
 <div style="margin-left: 2em">
 
@@ -1472,9 +1348,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_chunk"></a>
-
-### torch.chunk
+### torch.chunk<a class="method_anchor" id="torch_chunk"></a>
 
 <div style="margin-left: 2em">
 
@@ -1496,9 +1370,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_dsplit"></a>
-
-### torch.dsplit
+### torch.dsplit<a class="method_anchor" id="torch_dsplit"></a>
 
 <div style="margin-left: 2em">
 
@@ -1520,9 +1392,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_column_stack"></a>
-
-### torch.column_stack
+### torch.column_stack<a class="method_anchor" id="torch_column_stack"></a>
 
 <div style="margin-left: 2em">
 
@@ -1542,9 +1412,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_dstack"></a>
-
-### torch.dstack
+### torch.dstack<a class="method_anchor" id="torch_dstack"></a>
 
 <div style="margin-left: 2em">
 
@@ -1566,9 +1434,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_gather"></a>
-
-### torch.gather
+### torch.gather<a class="method_anchor" id="torch_gather"></a>
 
 <div style="margin-left: 2em">
 
@@ -1604,9 +1470,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hsplit"></a>
-
-### torch.hsplit
+### torch.hsplit<a class="method_anchor" id="torch_hsplit"></a>
 
 <div style="margin-left: 2em">
 
@@ -1628,9 +1492,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hstack"></a>
-
-### torch.hstack
+### torch.hstack<a class="method_anchor" id="torch_hstack"></a>
 
 <div style="margin-left: 2em">
 
@@ -1652,9 +1514,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_index_add"></a>
-
-### torch.index_add
+### torch.index_add<a class="method_anchor" id="torch_index_add"></a>
 
 <div style="margin-left: 2em">
 
@@ -1676,9 +1536,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_index_copy"></a>
-
-### torch.index_copy
+### torch.index_copy<a class="method_anchor" id="torch_index_copy"></a>
 
 <div style="margin-left: 2em">
 
@@ -1700,9 +1558,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_index_reduce"></a>
-
-### torch.index_reduce
+### torch.index_reduce<a class="method_anchor" id="torch_index_reduce"></a>
 
 <div style="margin-left: 2em">
 
@@ -1724,9 +1580,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_index_select"></a>
-
-### torch.index_select
+### torch.index_select<a class="method_anchor" id="torch_index_select"></a>
 
 <div style="margin-left: 2em">
 
@@ -1761,9 +1615,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_masked_select"></a>
-
-### torch.masked_select
+### torch.masked_select<a class="method_anchor" id="torch_masked_select"></a>
 
 <div style="margin-left: 2em">
 
@@ -1785,9 +1637,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_movedim"></a>
-
-### torch.movedim
+### torch.movedim<a class="method_anchor" id="torch_movedim"></a>
 
 <div style="margin-left: 2em">
 
@@ -1809,9 +1659,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_moveaxis"></a>
-
-### torch.moveaxis
+### torch.moveaxis<a class="method_anchor" id="torch_moveaxis"></a>
 
 <div style="margin-left: 2em">
 
@@ -1833,9 +1681,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_narrow"></a>
-
-### torch.narrow
+### torch.narrow<a class="method_anchor" id="torch_narrow"></a>
 
 <div style="margin-left: 2em">
 
@@ -1857,9 +1703,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_narrow_copy"></a>
-
-### torch.narrow_copy
+### torch.narrow_copy<a class="method_anchor" id="torch_narrow_copy"></a>
 
 <div style="margin-left: 2em">
 
@@ -1884,9 +1728,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nonzero"></a>
-
-### torch.nonzero
+### torch.nonzero<a class="method_anchor" id="torch_nonzero"></a>
 
 <div style="margin-left: 2em">
 
@@ -1908,9 +1750,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_permute"></a>
-
-### torch.permute
+### torch.permute<a class="method_anchor" id="torch_permute"></a>
 
 <div style="margin-left: 2em">
 
@@ -1932,9 +1772,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_reshape"></a>
-
-### torch.reshape
+### torch.reshape<a class="method_anchor" id="torch_reshape"></a>
 
 <div style="margin-left: 2em">
 
@@ -1956,9 +1794,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_row_stack"></a>
-
-### torch.row_stack
+### torch.row_stack<a class="method_anchor" id="torch_row_stack"></a>
 
 <div style="margin-left: 2em">
 
@@ -1980,9 +1816,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_select"></a>
-
-### torch.select
+### torch.select<a class="method_anchor" id="torch_select"></a>
 
 <div style="margin-left: 2em">
 
@@ -2002,9 +1836,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_scatter"></a>
-
-### torch.scatter
+### torch.scatter<a class="method_anchor" id="torch_scatter"></a>
 
 <div style="margin-left: 2em">
 
@@ -2041,9 +1873,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_diagonal_scatter"></a>
-
-### torch.diagonal_scatter
+### torch.diagonal_scatter<a class="method_anchor" id="torch_diagonal_scatter"></a>
 
 <div style="margin-left: 2em">
 
@@ -2065,9 +1895,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_select_scatter"></a>
-
-### torch.select_scatter
+### torch.select_scatter<a class="method_anchor" id="torch_select_scatter"></a>
 
 <div style="margin-left: 2em">
 
@@ -2089,9 +1917,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_slice_scatter"></a>
-
-### torch.slice_scatter
+### torch.slice_scatter<a class="method_anchor" id="torch_slice_scatter"></a>
 
 <div style="margin-left: 2em">
 
@@ -2113,9 +1939,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_scatter_add"></a>
-
-### torch.scatter_add
+### torch.scatter_add<a class="method_anchor" id="torch_scatter_add"></a>
 
 <div style="margin-left: 2em">
 
@@ -2139,9 +1963,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_scatter_reduce"></a>
-
-### torch.scatter_reduce
+### torch.scatter_reduce<a class="method_anchor" id="torch_scatter_reduce"></a>
 
 <div style="margin-left: 2em">
 
@@ -2161,9 +1983,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_split"></a>
-
-### torch.split
+### torch.split<a class="method_anchor" id="torch_split"></a>
 
 <div style="margin-left: 2em">
 
@@ -2185,9 +2005,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_squeeze"></a>
-
-### torch.squeeze
+### torch.squeeze<a class="method_anchor" id="torch_squeeze"></a>
 
 <div style="margin-left: 2em">
 
@@ -2209,9 +2027,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_stack"></a>
-
-### torch.stack
+### torch.stack<a class="method_anchor" id="torch_stack"></a>
 
 <div style="margin-left: 2em">
 
@@ -2233,9 +2049,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_swapaxes"></a>
-
-### torch.swapaxes
+### torch.swapaxes<a class="method_anchor" id="torch_swapaxes"></a>
 
 <div style="margin-left: 2em">
 
@@ -2257,9 +2071,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_swapdims"></a>
-
-### torch.swapdims
+### torch.swapdims<a class="method_anchor" id="torch_swapdims"></a>
 
 <div style="margin-left: 2em">
 
@@ -2281,9 +2093,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_t"></a>
-
-### torch.t
+### torch.t<a class="method_anchor" id="torch_t"></a>
 
 <div style="margin-left: 2em">
 
@@ -2305,9 +2115,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_take"></a>
-
-### torch.take
+### torch.take<a class="method_anchor" id="torch_take"></a>
 
 <div style="margin-left: 2em">
 
@@ -2329,9 +2137,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_take_along_dim"></a>
-
-### torch.take_along_dim
+### torch.take_along_dim<a class="method_anchor" id="torch_take_along_dim"></a>
 
 <div style="margin-left: 2em">
 
@@ -2353,9 +2159,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_tensor_split"></a>
-
-### torch.tensor_split
+### torch.tensor_split<a class="method_anchor" id="torch_tensor_split"></a>
 
 <div style="margin-left: 2em">
 
@@ -2377,9 +2181,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_tile"></a>
-
-### torch.tile
+### torch.tile<a class="method_anchor" id="torch_tile"></a>
 
 <div style="margin-left: 2em">
 
@@ -2407,9 +2209,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_transpose"></a>
-
-### torch.transpose
+### torch.transpose<a class="method_anchor" id="torch_transpose"></a>
 
 <div style="margin-left: 2em">
 
@@ -2431,9 +2231,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_unbind"></a>
-
-### torch.unbind
+### torch.unbind<a class="method_anchor" id="torch_unbind"></a>
 
 <div style="margin-left: 2em">
 
@@ -2453,9 +2251,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_unravel_index"></a>
-
-### torch.unravel\_index
+### torch.unravel\_index<a class="method_anchor" id="torch_unravel_index"></a>
 
 <div style="margin-left: 2em">
 
@@ -2475,9 +2271,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_unsqueeze"></a>
-
-### torch.unsqueeze
+### torch.unsqueeze<a class="method_anchor" id="torch_unsqueeze"></a>
 
 <div style="margin-left: 2em">
 
@@ -2499,9 +2293,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_vsplit"></a>
-
-### torch.vsplit
+### torch.vsplit<a class="method_anchor" id="torch_vsplit"></a>
 
 <div style="margin-left: 2em">
 
@@ -2523,9 +2315,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_vstack"></a>
-
-### torch.vstack
+### torch.vstack<a class="method_anchor" id="torch_vstack"></a>
 
 <div style="margin-left: 2em">
 
@@ -2547,9 +2337,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_where"></a>
-
-### torch.where
+### torch.where<a class="method_anchor" id="torch_where"></a>
 
 <div style="margin-left: 2em">
 
@@ -2574,9 +2362,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_imag"></a>
-
-### torch.imag
+### torch.imag<a class="method_anchor" id="torch_imag"></a>
 
 <div style="margin-left: 2em">
 
@@ -2598,9 +2384,7 @@
 
 ## Accelerators
 
-<a class="method_anchor" id="torch_Stream"></a>
-
-### <code><i>class</i></code> torch.Stream
+### <code><i>class</i></code> torch.Stream<a class="method_anchor" id="torch_Stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -2620,9 +2404,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Event"></a>
-
-### <code><i>class</i></code> torch.Event
+### <code><i>class</i></code> torch.Event<a class="method_anchor" id="torch_Event"></a>
 
 <div style="margin-left: 2em">
 
@@ -2644,9 +2426,7 @@
 
 ## Generators
 
-<a class="method_anchor" id="torch_Generator"></a>
-
-### <code><i>class</i></code> torch.Generator
+### <code><i>class</i></code> torch.Generator<a class="method_anchor" id="torch_Generator"></a>
 
 <div style="margin-left: 2em">
 
@@ -2664,7 +2444,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id272 -->
 
-> <font size="3">device()</font><a class="method_anchor" id="torch_Generator_device"></a>
+<a class="method_anchor" id="torch_Generator_device"></a>
+
+> <font size="3">device()</font>
 
 <div style="margin-left: 2em">
 
@@ -2684,7 +2466,9 @@
 
 </div>
 
-> <font size="3">get_state()</font><a class="method_anchor" id="torch_Generator_get_state"></a>
+<a class="method_anchor" id="torch_Generator_get_state"></a>
+
+> <font size="3">get_state()</font>
 
 <div style="margin-left: 2em">
 
@@ -2704,7 +2488,9 @@
 
 </div>
 
-> <font size="3">initial_seed()</font><a class="method_anchor" id="torch_Generator_initial_seed"></a>
+<a class="method_anchor" id="torch_Generator_initial_seed"></a>
+
+> <font size="3">initial_seed()</font>
 
 <div style="margin-left: 2em">
 
@@ -2724,7 +2510,9 @@
 
 </div>
 
-> <font size="3">manual_seed()</font><a class="method_anchor" id="torch_Generator_manual_seed"></a>
+<a class="method_anchor" id="torch_Generator_manual_seed"></a>
+
+> <font size="3">manual_seed()</font>
 
 <div style="margin-left: 2em">
 
@@ -2744,7 +2532,9 @@
 
 </div>
 
-> <font size="3">seed()</font><a class="method_anchor" id="torch_Generator_seed"></a>
+<a class="method_anchor" id="torch_Generator_seed"></a>
+
+> <font size="3">seed()</font>
 
 <div style="margin-left: 2em">
 
@@ -2764,7 +2554,9 @@
 
 </div>
 
-> <font size="3">set_state()</font><a class="method_anchor" id="torch_Generator_set_state"></a>
+<a class="method_anchor" id="torch_Generator_set_state"></a>
+
+> <font size="3">set_state()</font>
 
 <div style="margin-left: 2em">
 
@@ -2784,7 +2576,9 @@
 
 </div>
 
-> <font size="3">clone_state()</font><a class="method_anchor" id="torch_Generator_clone_state"></a>
+<a class="method_anchor" id="torch_Generator_clone_state"></a>
+
+> <font size="3">clone_state()</font>
 
 <div style="margin-left: 2em">
 
@@ -2804,7 +2598,9 @@
 
 </div>
 
-> <font size="3">graphsafe_set_state()</font><a class="method_anchor" id="torch_Generator_graphsafe_set_state"></a>
+<a class="method_anchor" id="torch_Generator_graphsafe_set_state"></a>
+
+> <font size="3">graphsafe_set_state()</font>
 
 <div style="margin-left: 2em">
 
@@ -2828,9 +2624,7 @@
 
 ## Random sampling
 
-<a class="method_anchor" id="torch_seed"></a>
-
-### torch.seed
+### torch.seed<a class="method_anchor" id="torch_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -2850,9 +2644,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_manual_seed"></a>
-
-### torch.manual_seed
+### torch.manual_seed<a class="method_anchor" id="torch_manual_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -2872,9 +2664,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_initial_seed"></a>
-
-### torch.initial_seed
+### torch.initial_seed<a class="method_anchor" id="torch_initial_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -2894,9 +2684,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_get_rng_state"></a>
-
-### torch.get_rng_state
+### torch.get_rng_state<a class="method_anchor" id="torch_get_rng_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -2916,9 +2704,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_set_rng_state"></a>
-
-### torch.set_rng_state
+### torch.set_rng_state<a class="method_anchor" id="torch_set_rng_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -2938,9 +2724,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_default_generator"></a>
-
-### torch.default_generator
+### torch.default_generator<a class="method_anchor" id="torch_default_generator"></a>
 
 <div style="margin-left: 2em">
 
@@ -2960,9 +2744,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bernoulli"></a>
-
-### torch.bernoulli
+### torch.bernoulli<a class="method_anchor" id="torch_bernoulli"></a>
 
 <div style="margin-left: 2em">
 
@@ -2990,9 +2772,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_multinomial"></a>
-
-### torch.multinomial
+### torch.multinomial<a class="method_anchor" id="torch_multinomial"></a>
 
 <div style="margin-left: 2em">
 
@@ -3020,9 +2800,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_normal"></a>
-
-### torch.normal
+### torch.normal<a class="method_anchor" id="torch_normal"></a>
 
 <div style="margin-left: 2em">
 
@@ -3050,9 +2828,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_poisson"></a>
-
-### torch.poisson
+### torch.poisson<a class="method_anchor" id="torch_poisson"></a>
 
 <div style="margin-left: 2em">
 
@@ -3072,9 +2848,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_rand"></a>
-
-### torch.rand
+### torch.rand<a class="method_anchor" id="torch_rand"></a>
 
 <div style="margin-left: 2em">
 
@@ -3098,9 +2872,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_rand_like"></a>
-
-### torch.rand_like
+### torch.rand_like<a class="method_anchor" id="torch_rand_like"></a>
 
 <div style="margin-left: 2em">
 
@@ -3129,9 +2901,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_randint"></a>
-
-### torch.randint
+### torch.randint<a class="method_anchor" id="torch_randint"></a>
 
 <div style="margin-left: 2em">
 
@@ -3155,9 +2925,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_randint_like"></a>
-
-### torch.randint_like
+### torch.randint_like<a class="method_anchor" id="torch_randint_like"></a>
 
 <div style="margin-left: 2em">
 
@@ -3185,9 +2953,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_randn"></a>
-
-### torch.randn
+### torch.randn<a class="method_anchor" id="torch_randn"></a>
 
 <div style="margin-left: 2em">
 
@@ -3211,9 +2977,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_randn_like"></a>
-
-### torch.randn_like
+### torch.randn_like<a class="method_anchor" id="torch_randn_like"></a>
 
 <div style="margin-left: 2em">
 
@@ -3241,9 +3005,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_randperm"></a>
-
-### torch.randperm
+### torch.randperm<a class="method_anchor" id="torch_randperm"></a>
 
 <div style="margin-left: 2em">
 
@@ -3267,9 +3029,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_quasirandom_SobolEngine"></a>
-
-### <code><i>class</i></code> torch.quasirandom.SobolEngine
+### <code><i>class</i></code> torch.quasirandom.SobolEngine<a class="method_anchor" id="torch_quasirandom_SobolEngine"></a>
 
 <div style="margin-left: 2em">
 
@@ -3287,7 +3047,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1317 -->
 
-> <font size="3">draw()</font><a class="method_anchor" id="torch_quasirandom_SobolEngine_draw"></a>
+<a class="method_anchor" id="torch_quasirandom_SobolEngine_draw"></a>
+
+> <font size="3">draw()</font>
 
 <div style="margin-left: 2em">
 
@@ -3313,9 +3075,7 @@
 
 ## Serialization
 
-<a class="method_anchor" id="torch_save"></a>
-
-### torch.save
+### torch.save<a class="method_anchor" id="torch_save"></a>
 
 <div style="margin-left: 2em">
 
@@ -3335,9 +3095,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_load"></a>
-
-### torch.load
+### torch.load<a class="method_anchor" id="torch_load"></a>
 
 <div style="margin-left: 2em">
 
@@ -3357,9 +3115,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_serialization_get_safe_globals"></a>
-
-### torch.serialization.get_safe_globals
+### torch.serialization.get_safe_globals<a class="method_anchor" id="torch_serialization_get_safe_globals"></a>
 
 <div style="margin-left: 2em">
 
@@ -3379,9 +3135,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_serialization_safe_globals"></a>
-
-### <code><i>class</i></code> torch.serialization.safe_globals
+### <code><i>class</i></code> torch.serialization.safe_globals<a class="method_anchor" id="torch_serialization_safe_globals"></a>
 
 <div style="margin-left: 2em">
 
@@ -3403,9 +3157,7 @@
 
 ## Parallelism
 
-<a class="method_anchor" id="torch_get_num_threads"></a>
-
-### torch.get_num_threads
+### torch.get_num_threads<a class="method_anchor" id="torch_get_num_threads"></a>
 
 <div style="margin-left: 2em">
 
@@ -3426,9 +3178,7 @@
 </div>
 
 <!-- npu="910b,A3" id1145 -->
-<a class="method_anchor" id="torch_set_num_threads"></a>
-
-### torch.set_num_threads
+### torch.set_num_threads<a class="method_anchor" id="torch_set_num_threads"></a>
 
 <div style="margin-left: 2em">
 
@@ -3448,9 +3198,7 @@
 </div>
 <!-- end id1146 -->
 
-<a class="method_anchor" id="torch_get_num_interop_threads"></a>
-
-### torch.get_num_interop_threads
+### torch.get_num_interop_threads<a class="method_anchor" id="torch_get_num_interop_threads"></a>
 
 <div style="margin-left: 2em">
 
@@ -3471,9 +3219,7 @@
 </div>
 
 <!-- npu="910b,A3" id1147 -->
-<a class="method_anchor" id="torch_set_num_interop_threads"></a>
-
-### torch.set_num_interop_threads
+### torch.set_num_interop_threads<a class="method_anchor" id="torch_set_num_interop_threads"></a>
 
 <div style="margin-left: 2em">
 
@@ -3495,9 +3241,7 @@
 
 ## Locally disabling gradient computation
 
-<a class="method_anchor" id="torch_no_grad"></a>
-
-### torch.no_grad
+### torch.no_grad<a class="method_anchor" id="torch_no_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -3517,9 +3261,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_enable_grad"></a>
-
-### torch.enable_grad
+### torch.enable_grad<a class="method_anchor" id="torch_enable_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -3541,9 +3283,7 @@
 
 <!-- npu="910b,A3" id1163 -->
 <!-- npu="910b,A3" id1149 -->
-<a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled"></a>
-
-### <code><i>class</i></code> torch.autograd.grad_mode.set_grad_enabled
+### <code><i>class</i></code> torch.autograd.grad_mode.set_grad_enabled<a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled"></a>
 <!-- end id1149 -->
 
 <div style="margin-left: 2em">
@@ -3562,7 +3302,9 @@
 <!-- end id382 -->
 
 <!-- npu="910b,A3" id1151 -->
-> <font size="3">clone()</font><a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled_clone"></a>
+<a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled_clone"></a>
+
+> <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
 
@@ -3585,9 +3327,7 @@
 </div>
 <!-- end id1163 -->
 
-<a class="method_anchor" id="torch_is_grad_enabled"></a>
-
-### torch.is_grad_enabled
+### torch.is_grad_enabled<a class="method_anchor" id="torch_is_grad_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -3609,9 +3349,7 @@
 
 <!-- npu="910b,A3" id1164 -->
 <!-- npu="910b,A3" id1153 -->
-<a class="method_anchor" id="torch_autograd_grad_mode_inference_mode"></a>
-
-### <code><i>class</i></code> torch.autograd.grad_mode.inference_mode
+### <code><i>class</i></code> torch.autograd.grad_mode.inference_mode<a class="method_anchor" id="torch_autograd_grad_mode_inference_mode"></a>
 <!-- end id1153 -->
 
 <div style="margin-left: 2em">
@@ -3630,7 +3368,9 @@
 <!-- end id391 -->
 
 <!-- npu="910b,A3" id1155 -->
-> <font size="3">clone()</font><a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
+<a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
+
+> <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
 
@@ -3653,9 +3393,7 @@
 </div>
 <!-- end id1164 -->
 
-<a class="method_anchor" id="torch_is_inference_mode_enabled"></a>
-
-### torch.is_inference_mode_enabled
+### torch.is_inference_mode_enabled<a class="method_anchor" id="torch_is_inference_mode_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -3677,9 +3415,7 @@
 
 ## Math operations
 
-<a class="method_anchor" id="torch_abs"></a>
-
-### torch.abs
+### torch.abs<a class="method_anchor" id="torch_abs"></a>
 
 <div style="margin-left: 2em">
 
@@ -3701,9 +3437,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_absolute"></a>
-
-### torch.absolute
+### torch.absolute<a class="method_anchor" id="torch_absolute"></a>
 
 <div style="margin-left: 2em">
 
@@ -3725,9 +3459,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_acos"></a>
-
-### torch.acos
+### torch.acos<a class="method_anchor" id="torch_acos"></a>
 
 <div style="margin-left: 2em">
 
@@ -3749,9 +3481,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arccos"></a>
-
-### torch.arccos
+### torch.arccos<a class="method_anchor" id="torch_arccos"></a>
 
 <div style="margin-left: 2em">
 
@@ -3773,9 +3503,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_acosh"></a>
-
-### torch.acosh
+### torch.acosh<a class="method_anchor" id="torch_acosh"></a>
 
 <div style="margin-left: 2em">
 
@@ -3800,9 +3528,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arccosh"></a>
-
-### torch.arccosh
+### torch.arccosh<a class="method_anchor" id="torch_arccosh"></a>
 
 <div style="margin-left: 2em">
 
@@ -3824,9 +3550,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_add"></a>
-
-### torch.add
+### torch.add<a class="method_anchor" id="torch_add"></a>
 
 <div style="margin-left: 2em">
 
@@ -3848,9 +3572,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_addcdiv"></a>
-
-### torch.addcdiv
+### torch.addcdiv<a class="method_anchor" id="torch_addcdiv"></a>
 
 <div style="margin-left: 2em">
 
@@ -3872,9 +3594,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_addcmul"></a>
-
-### torch.addcmul
+### torch.addcmul<a class="method_anchor" id="torch_addcmul"></a>
 
 <div style="margin-left: 2em">
 
@@ -3899,9 +3619,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_angle"></a>
-
-### torch.angle
+### torch.angle<a class="method_anchor" id="torch_angle"></a>
 
 <div style="margin-left: 2em">
 
@@ -3923,9 +3641,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_asin"></a>
-
-### torch.asin
+### torch.asin<a class="method_anchor" id="torch_asin"></a>
 
 <div style="margin-left: 2em">
 
@@ -3947,9 +3663,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arcsin"></a>
-
-### torch.arcsin
+### torch.arcsin<a class="method_anchor" id="torch_arcsin"></a>
 
 <div style="margin-left: 2em">
 
@@ -3971,9 +3685,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_asinh"></a>
-
-### torch.asinh
+### torch.asinh<a class="method_anchor" id="torch_asinh"></a>
 
 <div style="margin-left: 2em">
 
@@ -3995,9 +3707,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arcsinh"></a>
-
-### torch.arcsinh
+### torch.arcsinh<a class="method_anchor" id="torch_arcsinh"></a>
 
 <div style="margin-left: 2em">
 
@@ -4019,9 +3729,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_atan"></a>
-
-### torch.atan
+### torch.atan<a class="method_anchor" id="torch_atan"></a>
 
 <div style="margin-left: 2em">
 
@@ -4043,9 +3751,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arctan"></a>
-
-### torch.arctan
+### torch.arctan<a class="method_anchor" id="torch_arctan"></a>
 
 <div style="margin-left: 2em">
 
@@ -4067,9 +3773,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_atanh"></a>
-
-### torch.atanh
+### torch.atanh<a class="method_anchor" id="torch_atanh"></a>
 
 <div style="margin-left: 2em">
 
@@ -4091,9 +3795,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arctanh"></a>
-
-### torch.arctanh
+### torch.arctanh<a class="method_anchor" id="torch_arctanh"></a>
 
 <div style="margin-left: 2em">
 
@@ -4115,9 +3817,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_atan2"></a>
-
-### torch.atan2
+### torch.atan2<a class="method_anchor" id="torch_atan2"></a>
 
 <div style="margin-left: 2em">
 
@@ -4139,9 +3839,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_arctan2"></a>
-
-### torch.arctan2
+### torch.arctan2<a class="method_anchor" id="torch_arctan2"></a>
 
 <div style="margin-left: 2em">
 
@@ -4163,9 +3861,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bitwise_not"></a>
-
-### torch.bitwise_not
+### torch.bitwise_not<a class="method_anchor" id="torch_bitwise_not"></a>
 
 <div style="margin-left: 2em">
 
@@ -4187,9 +3883,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bitwise_and"></a>
-
-### torch.bitwise_and
+### torch.bitwise_and<a class="method_anchor" id="torch_bitwise_and"></a>
 
 <div style="margin-left: 2em">
 
@@ -4211,9 +3905,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bitwise_or"></a>
-
-### torch.bitwise_or
+### torch.bitwise_or<a class="method_anchor" id="torch_bitwise_or"></a>
 
 <div style="margin-left: 2em">
 
@@ -4235,9 +3927,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bitwise_xor"></a>
-
-### torch.bitwise_xor
+### torch.bitwise_xor<a class="method_anchor" id="torch_bitwise_xor"></a>
 
 <div style="margin-left: 2em">
 
@@ -4259,9 +3949,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bitwise_left_shift"></a>
-
-### torch.bitwise_left_shift
+### torch.bitwise_left_shift<a class="method_anchor" id="torch_bitwise_left_shift"></a>
 
 <div style="margin-left: 2em">
 
@@ -4287,9 +3975,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bitwise_right_shift"></a>
-
-### torch.bitwise_right_shift
+### torch.bitwise_right_shift<a class="method_anchor" id="torch_bitwise_right_shift"></a>
 
 <div style="margin-left: 2em">
 
@@ -4315,9 +4001,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ceil"></a>
-
-### torch.ceil
+### torch.ceil<a class="method_anchor" id="torch_ceil"></a>
 
 <div style="margin-left: 2em">
 
@@ -4339,9 +4023,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_clamp"></a>
-
-### torch.clamp
+### torch.clamp<a class="method_anchor" id="torch_clamp"></a>
 
 <div style="margin-left: 2em">
 
@@ -4363,9 +4045,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_clip"></a>
-
-### torch.clip
+### torch.clip<a class="method_anchor" id="torch_clip"></a>
 
 <div style="margin-left: 2em">
 
@@ -4387,9 +4067,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_conj_physical"></a>
-
-### torch.conj_physical
+### torch.conj_physical<a class="method_anchor" id="torch_conj_physical"></a>
 
 <div style="margin-left: 2em">
 
@@ -4409,9 +4087,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_copysign"></a>
-
-### torch.copysign
+### torch.copysign<a class="method_anchor" id="torch_copysign"></a>
 
 <div style="margin-left: 2em">
 
@@ -4436,9 +4112,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cos"></a>
-
-### torch.cos
+### torch.cos<a class="method_anchor" id="torch_cos"></a>
 
 <div style="margin-left: 2em">
 
@@ -4460,9 +4134,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cosh"></a>
-
-### torch.cosh
+### torch.cosh<a class="method_anchor" id="torch_cosh"></a>
 
 <div style="margin-left: 2em">
 
@@ -4484,9 +4156,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_deg2rad"></a>
-
-### torch.deg2rad
+### torch.deg2rad<a class="method_anchor" id="torch_deg2rad"></a>
 
 <div style="margin-left: 2em">
 
@@ -4508,9 +4178,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_div"></a>
-
-### torch.div
+### torch.div<a class="method_anchor" id="torch_div"></a>
 
 <div style="margin-left: 2em">
 
@@ -4532,9 +4200,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_divide"></a>
-
-### torch.divide
+### torch.divide<a class="method_anchor" id="torch_divide"></a>
 
 <div style="margin-left: 2em">
 
@@ -4556,9 +4222,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_erf"></a>
-
-### torch.erf
+### torch.erf<a class="method_anchor" id="torch_erf"></a>
 
 <div style="margin-left: 2em">
 
@@ -4580,9 +4244,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_erfc"></a>
-
-### torch.erfc
+### torch.erfc<a class="method_anchor" id="torch_erfc"></a>
 
 <div style="margin-left: 2em">
 
@@ -4604,9 +4266,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_erfinv"></a>
-
-### torch.erfinv
+### torch.erfinv<a class="method_anchor" id="torch_erfinv"></a>
 
 <div style="margin-left: 2em">
 
@@ -4628,9 +4288,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_exp"></a>
-
-### torch.exp
+### torch.exp<a class="method_anchor" id="torch_exp"></a>
 
 <div style="margin-left: 2em">
 
@@ -4652,9 +4310,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_exp2"></a>
-
-### torch.exp2
+### torch.exp2<a class="method_anchor" id="torch_exp2"></a>
 
 <div style="margin-left: 2em">
 
@@ -4676,9 +4332,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_expm1"></a>
-
-### torch.expm1
+### torch.expm1<a class="method_anchor" id="torch_expm1"></a>
 
 <div style="margin-left: 2em">
 
@@ -4700,9 +4354,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fake_quantize_per_channel_affine"></a>
-
-### torch.fake_quantize_per_channel_affine
+### torch.fake_quantize_per_channel_affine<a class="method_anchor" id="torch_fake_quantize_per_channel_affine"></a>
 
 <div style="margin-left: 2em">
 
@@ -4722,9 +4374,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fake_quantize_per_tensor_affine"></a>
-
-### torch.fake_quantize_per_tensor_affine
+### torch.fake_quantize_per_tensor_affine<a class="method_anchor" id="torch_fake_quantize_per_tensor_affine"></a>
 
 <div style="margin-left: 2em">
 
@@ -4744,9 +4394,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fix"></a>
-
-### torch.fix
+### torch.fix<a class="method_anchor" id="torch_fix"></a>
 
 <div style="margin-left: 2em">
 
@@ -4768,9 +4416,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_float_power"></a>
-
-### torch.float_power
+### torch.float_power<a class="method_anchor" id="torch_float_power"></a>
 
 <div style="margin-left: 2em">
 
@@ -4792,9 +4438,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_floor"></a>
-
-### torch.floor
+### torch.floor<a class="method_anchor" id="torch_floor"></a>
 
 <div style="margin-left: 2em">
 
@@ -4816,9 +4460,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_floor_divide"></a>
-
-### torch.floor_divide
+### torch.floor_divide<a class="method_anchor" id="torch_floor_divide"></a>
 
 <div style="margin-left: 2em">
 
@@ -4840,9 +4482,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fmod"></a>
-
-### torch.fmod
+### torch.fmod<a class="method_anchor" id="torch_fmod"></a>
 
 <div style="margin-left: 2em">
 
@@ -4864,9 +4504,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_frac"></a>
-
-### torch.frac
+### torch.frac<a class="method_anchor" id="torch_frac"></a>
 
 <div style="margin-left: 2em">
 
@@ -4886,9 +4524,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_frexp"></a>
-
-### torch.frexp
+### torch.frexp<a class="method_anchor" id="torch_frexp"></a>
 
 <div style="margin-left: 2em">
 
@@ -4908,9 +4544,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_gradient"></a>
-
-### torch.gradient
+### torch.gradient<a class="method_anchor" id="torch_gradient"></a>
 
 <div style="margin-left: 2em">
 
@@ -4932,9 +4566,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ldexp"></a>
-
-### torch.ldexp
+### torch.ldexp<a class="method_anchor" id="torch_ldexp"></a>
 
 <div style="margin-left: 2em">
 
@@ -4956,9 +4588,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_lerp"></a>
-
-### torch.lerp
+### torch.lerp<a class="method_anchor" id="torch_lerp"></a>
 
 <div style="margin-left: 2em">
 
@@ -4980,9 +4610,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_lgamma"></a>
-
-### torch.lgamma
+### torch.lgamma<a class="method_anchor" id="torch_lgamma"></a>
 
 <div style="margin-left: 2em">
 
@@ -5002,9 +4630,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_log"></a>
-
-### torch.log
+### torch.log<a class="method_anchor" id="torch_log"></a>
 
 <div style="margin-left: 2em">
 
@@ -5026,9 +4652,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_log10"></a>
-
-### torch.log10
+### torch.log10<a class="method_anchor" id="torch_log10"></a>
 
 <div style="margin-left: 2em">
 
@@ -5054,9 +4678,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_log1p"></a>
-
-### torch.log1p
+### torch.log1p<a class="method_anchor" id="torch_log1p"></a>
 
 <div style="margin-left: 2em">
 
@@ -5078,9 +4700,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_log2"></a>
-
-### torch.log2
+### torch.log2<a class="method_anchor" id="torch_log2"></a>
 
 <div style="margin-left: 2em">
 
@@ -5102,9 +4722,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logaddexp"></a>
-
-### torch.logaddexp
+### torch.logaddexp<a class="method_anchor" id="torch_logaddexp"></a>
 
 <div style="margin-left: 2em">
 
@@ -5126,9 +4744,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logaddexp2"></a>
-
-### torch.logaddexp2
+### torch.logaddexp2<a class="method_anchor" id="torch_logaddexp2"></a>
 
 <div style="margin-left: 2em">
 
@@ -5150,9 +4766,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logical_and"></a>
-
-### torch.logical_and
+### torch.logical_and<a class="method_anchor" id="torch_logical_and"></a>
 
 <div style="margin-left: 2em">
 
@@ -5174,9 +4788,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logical_not"></a>
-
-### torch.logical_not
+### torch.logical_not<a class="method_anchor" id="torch_logical_not"></a>
 
 <div style="margin-left: 2em">
 
@@ -5198,9 +4810,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logical_or"></a>
-
-### torch.logical_or
+### torch.logical_or<a class="method_anchor" id="torch_logical_or"></a>
 
 <div style="margin-left: 2em">
 
@@ -5222,9 +4832,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logical_xor"></a>
-
-### torch.logical_xor
+### torch.logical_xor<a class="method_anchor" id="torch_logical_xor"></a>
 
 <div style="margin-left: 2em">
 
@@ -5246,9 +4854,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logit"></a>
-
-### torch.logit
+### torch.logit<a class="method_anchor" id="torch_logit"></a>
 
 <div style="margin-left: 2em">
 
@@ -5273,9 +4879,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hypot"></a>
-
-### torch.hypot
+### torch.hypot<a class="method_anchor" id="torch_hypot"></a>
 
 <div style="margin-left: 2em">
 
@@ -5295,9 +4899,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_mul"></a>
-
-### torch.mul
+### torch.mul<a class="method_anchor" id="torch_mul"></a>
 
 <div style="margin-left: 2em">
 
@@ -5319,9 +4921,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_multiply"></a>
-
-### torch.multiply
+### torch.multiply<a class="method_anchor" id="torch_multiply"></a>
 
 <div style="margin-left: 2em">
 
@@ -5343,9 +4943,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nan_to_num"></a>
-
-### torch.nan_to_num
+### torch.nan_to_num<a class="method_anchor" id="torch_nan_to_num"></a>
 
 <div style="margin-left: 2em">
 
@@ -5367,9 +4965,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_neg"></a>
-
-### torch.neg
+### torch.neg<a class="method_anchor" id="torch_neg"></a>
 
 <div style="margin-left: 2em">
 
@@ -5391,9 +4987,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_negative"></a>
-
-### torch.negative
+### torch.negative<a class="method_anchor" id="torch_negative"></a>
 
 <div style="margin-left: 2em">
 
@@ -5415,9 +5009,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nextafter"></a>
-
-### torch.nextafter
+### torch.nextafter<a class="method_anchor" id="torch_nextafter"></a>
 
 <div style="margin-left: 2em">
 
@@ -5437,9 +5029,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_positive"></a>
-
-### torch.positive
+### torch.positive<a class="method_anchor" id="torch_positive"></a>
 
 <div style="margin-left: 2em">
 
@@ -5461,9 +5051,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_pow"></a>
-
-### torch.pow
+### torch.pow<a class="method_anchor" id="torch_pow"></a>
 
 <div style="margin-left: 2em">
 
@@ -5485,9 +5073,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_rad2deg"></a>
-
-### torch.rad2deg
+### torch.rad2deg<a class="method_anchor" id="torch_rad2deg"></a>
 
 <div style="margin-left: 2em">
 
@@ -5509,9 +5095,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_real"></a>
-
-### torch.real
+### torch.real<a class="method_anchor" id="torch_real"></a>
 
 <div style="margin-left: 2em">
 
@@ -5533,9 +5117,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_reciprocal"></a>
-
-### torch.reciprocal
+### torch.reciprocal<a class="method_anchor" id="torch_reciprocal"></a>
 
 <div style="margin-left: 2em">
 
@@ -5557,9 +5139,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_remainder"></a>
-
-### torch.remainder
+### torch.remainder<a class="method_anchor" id="torch_remainder"></a>
 
 <div style="margin-left: 2em">
 
@@ -5581,9 +5161,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_round"></a>
-
-### torch.round
+### torch.round<a class="method_anchor" id="torch_round"></a>
 
 <div style="margin-left: 2em">
 
@@ -5605,9 +5183,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_rsqrt"></a>
-
-### torch.rsqrt
+### torch.rsqrt<a class="method_anchor" id="torch_rsqrt"></a>
 
 <div style="margin-left: 2em">
 
@@ -5629,9 +5205,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sigmoid"></a>
-
-### torch.sigmoid
+### torch.sigmoid<a class="method_anchor" id="torch_sigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -5653,9 +5227,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sign"></a>
-
-### torch.sign
+### torch.sign<a class="method_anchor" id="torch_sign"></a>
 
 <div style="margin-left: 2em">
 
@@ -5677,9 +5249,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sgn"></a>
-
-### torch.sgn
+### torch.sgn<a class="method_anchor" id="torch_sgn"></a>
 
 <div style="margin-left: 2em">
 
@@ -5701,9 +5271,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_signbit"></a>
-
-### torch.signbit
+### torch.signbit<a class="method_anchor" id="torch_signbit"></a>
 
 <div style="margin-left: 2em">
 
@@ -5723,9 +5291,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sin"></a>
-
-### torch.sin
+### torch.sin<a class="method_anchor" id="torch_sin"></a>
 
 <div style="margin-left: 2em">
 
@@ -5747,9 +5313,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sinh"></a>
-
-### torch.sinh
+### torch.sinh<a class="method_anchor" id="torch_sinh"></a>
 
 <div style="margin-left: 2em">
 
@@ -5771,9 +5335,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_softmax"></a>
-
-### torch.softmax
+### torch.softmax<a class="method_anchor" id="torch_softmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -5798,9 +5360,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sqrt"></a>
-
-### torch.sqrt
+### torch.sqrt<a class="method_anchor" id="torch_sqrt"></a>
 
 <div style="margin-left: 2em">
 
@@ -5822,9 +5382,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_square"></a>
-
-### torch.square
+### torch.square<a class="method_anchor" id="torch_square"></a>
 
 <div style="margin-left: 2em">
 
@@ -5846,9 +5404,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sub"></a>
-
-### torch.sub
+### torch.sub<a class="method_anchor" id="torch_sub"></a>
 
 <div style="margin-left: 2em">
 
@@ -5870,9 +5426,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_tan"></a>
-
-### torch.tan
+### torch.tan<a class="method_anchor" id="torch_tan"></a>
 
 <div style="margin-left: 2em">
 
@@ -5897,9 +5451,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_tanh"></a>
-
-### torch.tanh
+### torch.tanh<a class="method_anchor" id="torch_tanh"></a>
 
 <div style="margin-left: 2em">
 
@@ -5921,9 +5473,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_true_divide"></a>
-
-### torch.true_divide
+### torch.true_divide<a class="method_anchor" id="torch_true_divide"></a>
 
 <div style="margin-left: 2em">
 
@@ -5945,9 +5495,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_trunc"></a>
-
-### torch.trunc
+### torch.trunc<a class="method_anchor" id="torch_trunc"></a>
 
 <div style="margin-left: 2em">
 
@@ -5972,9 +5520,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_xlogy"></a>
-
-### torch.xlogy
+### torch.xlogy<a class="method_anchor" id="torch_xlogy"></a>
 
 <div style="margin-left: 2em">
 
@@ -5996,9 +5542,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_argmax"></a>
-
-### torch.argmax
+### torch.argmax<a class="method_anchor" id="torch_argmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -6020,9 +5564,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_argmin"></a>
-
-### torch.argmin
+### torch.argmin<a class="method_anchor" id="torch_argmin"></a>
 
 <div style="margin-left: 2em">
 
@@ -6044,9 +5586,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_amax"></a>
-
-### torch.amax
+### torch.amax<a class="method_anchor" id="torch_amax"></a>
 
 <div style="margin-left: 2em">
 
@@ -6068,9 +5608,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_amin"></a>
-
-### torch.amin
+### torch.amin<a class="method_anchor" id="torch_amin"></a>
 
 <div style="margin-left: 2em">
 
@@ -6092,9 +5630,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_aminmax"></a>
-
-### torch.aminmax
+### torch.aminmax<a class="method_anchor" id="torch_aminmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -6116,9 +5652,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_all"></a>
-
-### torch.all
+### torch.all<a class="method_anchor" id="torch_all"></a>
 
 <div style="margin-left: 2em">
 
@@ -6140,9 +5674,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_any"></a>
-
-### torch.any
+### torch.any<a class="method_anchor" id="torch_any"></a>
 
 <div style="margin-left: 2em">
 
@@ -6164,9 +5696,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_max"></a>
-
-### torch.max
+### torch.max<a class="method_anchor" id="torch_max"></a>
 
 <div style="margin-left: 2em">
 
@@ -6188,9 +5718,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_min"></a>
-
-### torch.min
+### torch.min<a class="method_anchor" id="torch_min"></a>
 
 <div style="margin-left: 2em">
 
@@ -6212,9 +5740,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_dist"></a>
-
-### torch.dist
+### torch.dist<a class="method_anchor" id="torch_dist"></a>
 
 <div style="margin-left: 2em">
 
@@ -6236,9 +5762,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logsumexp"></a>
-
-### torch.logsumexp
+### torch.logsumexp<a class="method_anchor" id="torch_logsumexp"></a>
 
 <div style="margin-left: 2em">
 
@@ -6260,9 +5784,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_mean"></a>
-
-### torch.mean
+### torch.mean<a class="method_anchor" id="torch_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6284,9 +5806,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nanmean"></a>
-
-### torch.nanmean
+### torch.nanmean<a class="method_anchor" id="torch_nanmean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6308,9 +5828,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_median"></a>
-
-### torch.median
+### torch.median<a class="method_anchor" id="torch_median"></a>
 
 <div style="margin-left: 2em">
 
@@ -6332,9 +5850,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nanmedian"></a>
-
-### torch.nanmedian
+### torch.nanmedian<a class="method_anchor" id="torch_nanmedian"></a>
 
 <div style="margin-left: 2em">
 
@@ -6354,9 +5870,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_mode"></a>
-
-### torch.mode
+### torch.mode<a class="method_anchor" id="torch_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -6376,9 +5890,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_norm"></a>
-
-### torch.norm
+### torch.norm<a class="method_anchor" id="torch_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -6403,9 +5915,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nansum"></a>
-
-### torch.nansum
+### torch.nansum<a class="method_anchor" id="torch_nansum"></a>
 
 <div style="margin-left: 2em">
 
@@ -6427,9 +5937,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_prod"></a>
-
-### torch.prod
+### torch.prod<a class="method_anchor" id="torch_prod"></a>
 
 <div style="margin-left: 2em">
 
@@ -6451,9 +5959,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_quantile"></a>
-
-### torch.quantile
+### torch.quantile<a class="method_anchor" id="torch_quantile"></a>
 
 <div style="margin-left: 2em">
 
@@ -6473,9 +5979,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nanquantile"></a>
-
-### torch.nanquantile
+### torch.nanquantile<a class="method_anchor" id="torch_nanquantile"></a>
 
 <div style="margin-left: 2em">
 
@@ -6495,9 +5999,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_std"></a>
-
-### torch.std
+### torch.std<a class="method_anchor" id="torch_std"></a>
 
 <div style="margin-left: 2em">
 
@@ -6525,9 +6027,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_std_mean"></a>
-
-### torch.std_mean
+### torch.std_mean<a class="method_anchor" id="torch_std_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6547,9 +6047,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sum"></a>
-
-### torch.sum
+### torch.sum<a class="method_anchor" id="torch_sum"></a>
 
 <div style="margin-left: 2em">
 
@@ -6574,9 +6072,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_unique"></a>
-
-### torch.unique
+### torch.unique<a class="method_anchor" id="torch_unique"></a>
 
 <div style="margin-left: 2em">
 
@@ -6602,9 +6098,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_unique_consecutive"></a>
-
-### torch.unique_consecutive
+### torch.unique_consecutive<a class="method_anchor" id="torch_unique_consecutive"></a>
 
 <div style="margin-left: 2em">
 
@@ -6624,9 +6118,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_var"></a>
-
-### torch.var
+### torch.var<a class="method_anchor" id="torch_var"></a>
 
 <div style="margin-left: 2em">
 
@@ -6648,9 +6140,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_var_mean"></a>
-
-### torch.var_mean
+### torch.var_mean<a class="method_anchor" id="torch_var_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6670,9 +6160,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_count_nonzero"></a>
-
-### torch.count_nonzero
+### torch.count_nonzero<a class="method_anchor" id="torch_count_nonzero"></a>
 
 <div style="margin-left: 2em">
 
@@ -6694,9 +6182,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_allclose"></a>
-
-### torch.allclose
+### torch.allclose<a class="method_anchor" id="torch_allclose"></a>
 
 <div style="margin-left: 2em">
 
@@ -6718,9 +6204,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_argsort"></a>
-
-### torch.argsort
+### torch.argsort<a class="method_anchor" id="torch_argsort"></a>
 
 <div style="margin-left: 2em">
 
@@ -6748,9 +6232,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_eq"></a>
-
-### torch.eq
+### torch.eq<a class="method_anchor" id="torch_eq"></a>
 
 <div style="margin-left: 2em">
 
@@ -6772,9 +6254,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_equal"></a>
-
-### torch.equal
+### torch.equal<a class="method_anchor" id="torch_equal"></a>
 
 <div style="margin-left: 2em">
 
@@ -6796,9 +6276,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ge"></a>
-
-### torch.ge
+### torch.ge<a class="method_anchor" id="torch_ge"></a>
 
 <div style="margin-left: 2em">
 
@@ -6820,9 +6298,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_greater_equal"></a>
-
-### torch.greater_equal
+### torch.greater_equal<a class="method_anchor" id="torch_greater_equal"></a>
 
 <div style="margin-left: 2em">
 
@@ -6844,9 +6320,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_gt"></a>
-
-### torch.gt
+### torch.gt<a class="method_anchor" id="torch_gt"></a>
 
 <div style="margin-left: 2em">
 
@@ -6868,9 +6342,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_greater"></a>
-
-### torch.greater
+### torch.greater<a class="method_anchor" id="torch_greater"></a>
 
 <div style="margin-left: 2em">
 
@@ -6892,9 +6364,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isclose"></a>
-
-### torch.isclose
+### torch.isclose<a class="method_anchor" id="torch_isclose"></a>
 
 <div style="margin-left: 2em">
 
@@ -6916,9 +6386,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isfinite"></a>
-
-### torch.isfinite
+### torch.isfinite<a class="method_anchor" id="torch_isfinite"></a>
 
 <div style="margin-left: 2em">
 
@@ -6940,9 +6408,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isin"></a>
-
-### torch.isin
+### torch.isin<a class="method_anchor" id="torch_isin"></a>
 
 <div style="margin-left: 2em">
 
@@ -6971,9 +6437,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isinf"></a>
-
-### torch.isinf
+### torch.isinf<a class="method_anchor" id="torch_isinf"></a>
 
 <div style="margin-left: 2em">
 
@@ -6995,9 +6459,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isposinf"></a>
-
-### torch.isposinf
+### torch.isposinf<a class="method_anchor" id="torch_isposinf"></a>
 
 <div style="margin-left: 2em">
 
@@ -7019,9 +6481,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isneginf"></a>
-
-### torch.isneginf
+### torch.isneginf<a class="method_anchor" id="torch_isneginf"></a>
 
 <div style="margin-left: 2em">
 
@@ -7043,9 +6503,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isnan"></a>
-
-### torch.isnan
+### torch.isnan<a class="method_anchor" id="torch_isnan"></a>
 
 <div style="margin-left: 2em">
 
@@ -7067,9 +6525,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_isreal"></a>
-
-### torch.isreal
+### torch.isreal<a class="method_anchor" id="torch_isreal"></a>
 
 <div style="margin-left: 2em">
 
@@ -7089,9 +6545,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_kthvalue"></a>
-
-### torch.kthvalue
+### torch.kthvalue<a class="method_anchor" id="torch_kthvalue"></a>
 
 <div style="margin-left: 2em">
 
@@ -7113,9 +6567,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_le"></a>
-
-### torch.le
+### torch.le<a class="method_anchor" id="torch_le"></a>
 
 <div style="margin-left: 2em">
 
@@ -7137,9 +6589,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_less_equal"></a>
-
-### torch.less_equal
+### torch.less_equal<a class="method_anchor" id="torch_less_equal"></a>
 
 <div style="margin-left: 2em">
 
@@ -7161,9 +6611,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_lt"></a>
-
-### torch.lt
+### torch.lt<a class="method_anchor" id="torch_lt"></a>
 
 <div style="margin-left: 2em">
 
@@ -7185,9 +6633,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_less"></a>
-
-### torch.less
+### torch.less<a class="method_anchor" id="torch_less"></a>
 
 <div style="margin-left: 2em">
 
@@ -7209,9 +6655,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_maximum"></a>
-
-### torch.maximum
+### torch.maximum<a class="method_anchor" id="torch_maximum"></a>
 
 <div style="margin-left: 2em">
 
@@ -7233,9 +6677,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_minimum"></a>
-
-### torch.minimum
+### torch.minimum<a class="method_anchor" id="torch_minimum"></a>
 
 <div style="margin-left: 2em">
 
@@ -7257,9 +6699,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fmax"></a>
-
-### torch.fmax
+### torch.fmax<a class="method_anchor" id="torch_fmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -7279,9 +6719,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fmin"></a>
-
-### torch.fmin
+### torch.fmin<a class="method_anchor" id="torch_fmin"></a>
 
 <div style="margin-left: 2em">
 
@@ -7301,9 +6739,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ne"></a>
-
-### torch.ne
+### torch.ne<a class="method_anchor" id="torch_ne"></a>
 
 <div style="margin-left: 2em">
 
@@ -7325,9 +6761,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_not_equal"></a>
-
-### torch.not_equal
+### torch.not_equal<a class="method_anchor" id="torch_not_equal"></a>
 
 <div style="margin-left: 2em">
 
@@ -7349,9 +6783,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sort"></a>
-
-### torch.sort
+### torch.sort<a class="method_anchor" id="torch_sort"></a>
 
 <div style="margin-left: 2em">
 
@@ -7379,9 +6811,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_topk"></a>
-
-### torch.topk
+### torch.topk<a class="method_anchor" id="torch_topk"></a>
 
 <div style="margin-left: 2em">
 
@@ -7406,9 +6836,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_msort"></a>
-
-### torch.msort
+### torch.msort<a class="method_anchor" id="torch_msort"></a>
 
 <div style="margin-left: 2em">
 
@@ -7430,9 +6858,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_stft"></a>
-
-### torch.stft
+### torch.stft<a class="method_anchor" id="torch_stft"></a>
 
 <div style="margin-left: 2em">
 
@@ -7457,9 +6883,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bartlett_window"></a>
-
-### torch.bartlett_window
+### torch.bartlett_window<a class="method_anchor" id="torch_bartlett_window"></a>
 
 <div style="margin-left: 2em">
 
@@ -7479,9 +6903,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_blackman_window"></a>
-
-### torch.blackman_window
+### torch.blackman_window<a class="method_anchor" id="torch_blackman_window"></a>
 
 <div style="margin-left: 2em">
 
@@ -7501,9 +6923,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hamming_window"></a>
-
-### torch.hamming_window
+### torch.hamming_window<a class="method_anchor" id="torch_hamming_window"></a>
 
 <div style="margin-left: 2em">
 
@@ -7523,9 +6943,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hann_window"></a>
-
-### torch.hann_window
+### torch.hann_window<a class="method_anchor" id="torch_hann_window"></a>
 
 <div style="margin-left: 2em">
 
@@ -7550,9 +6968,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_atleast_1d"></a>
-
-### torch.atleast_1d
+### torch.atleast_1d<a class="method_anchor" id="torch_atleast_1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -7574,9 +6990,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_atleast_2d"></a>
-
-### torch.atleast_2d
+### torch.atleast_2d<a class="method_anchor" id="torch_atleast_2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -7598,9 +7012,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_atleast_3d"></a>
-
-### torch.atleast_3d
+### torch.atleast_3d<a class="method_anchor" id="torch_atleast_3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -7622,9 +7034,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bincount"></a>
-
-### torch.bincount
+### torch.bincount<a class="method_anchor" id="torch_bincount"></a>
 
 <div style="margin-left: 2em">
 
@@ -7649,9 +7059,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_block_diag"></a>
-
-### torch.block_diag
+### torch.block_diag<a class="method_anchor" id="torch_block_diag"></a>
 
 <div style="margin-left: 2em">
 
@@ -7673,9 +7081,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_broadcast_tensors"></a>
-
-### torch.broadcast_tensors
+### torch.broadcast_tensors<a class="method_anchor" id="torch_broadcast_tensors"></a>
 
 <div style="margin-left: 2em">
 
@@ -7697,9 +7103,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_broadcast_to"></a>
-
-### torch.broadcast_to
+### torch.broadcast_to<a class="method_anchor" id="torch_broadcast_to"></a>
 
 <div style="margin-left: 2em">
 
@@ -7721,9 +7125,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_broadcast_shapes"></a>
-
-### torch.broadcast_shapes
+### torch.broadcast_shapes<a class="method_anchor" id="torch_broadcast_shapes"></a>
 
 <div style="margin-left: 2em">
 
@@ -7743,9 +7145,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bucketize"></a>
-
-### torch.bucketize
+### torch.bucketize<a class="method_anchor" id="torch_bucketize"></a>
 
 <div style="margin-left: 2em">
 
@@ -7767,9 +7167,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cartesian_prod"></a>
-
-### torch.cartesian_prod
+### torch.cartesian_prod<a class="method_anchor" id="torch_cartesian_prod"></a>
 
 <div style="margin-left: 2em">
 
@@ -7791,9 +7189,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cdist"></a>
-
-### torch.cdist
+### torch.cdist<a class="method_anchor" id="torch_cdist"></a>
 
 <div style="margin-left: 2em">
 
@@ -7822,9 +7218,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_clone"></a>
-
-### torch.clone
+### torch.clone<a class="method_anchor" id="torch_clone"></a>
 
 <div style="margin-left: 2em">
 
@@ -7846,9 +7240,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_combinations"></a>
-
-### torch.combinations
+### torch.combinations<a class="method_anchor" id="torch_combinations"></a>
 
 <div style="margin-left: 2em">
 
@@ -7870,9 +7262,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_corrcoef"></a>
-
-### torch.corrcoef
+### torch.corrcoef<a class="method_anchor" id="torch_corrcoef"></a>
 
 <div style="margin-left: 2em">
 
@@ -7894,9 +7284,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cov"></a>
-
-### torch.cov
+### torch.cov<a class="method_anchor" id="torch_cov"></a>
 
 <div style="margin-left: 2em">
 
@@ -7918,9 +7306,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cross"></a>
-
-### torch.cross
+### torch.cross<a class="method_anchor" id="torch_cross"></a>
 
 <div style="margin-left: 2em">
 
@@ -7945,9 +7331,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cummax"></a>
-
-### torch.cummax
+### torch.cummax<a class="method_anchor" id="torch_cummax"></a>
 
 <div style="margin-left: 2em">
 
@@ -7969,9 +7353,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cummin"></a>
-
-### torch.cummin
+### torch.cummin<a class="method_anchor" id="torch_cummin"></a>
 
 <div style="margin-left: 2em">
 
@@ -7996,9 +7378,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cumprod"></a>
-
-### torch.cumprod
+### torch.cumprod<a class="method_anchor" id="torch_cumprod"></a>
 
 <div style="margin-left: 2em">
 
@@ -8020,9 +7400,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cumsum"></a>
-
-### torch.cumsum
+### torch.cumsum<a class="method_anchor" id="torch_cumsum"></a>
 
 <div style="margin-left: 2em">
 
@@ -8047,9 +7425,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_diag"></a>
-
-### torch.diag
+### torch.diag<a class="method_anchor" id="torch_diag"></a>
 
 <div style="margin-left: 2em">
 
@@ -8071,9 +7447,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_diag_embed"></a>
-
-### torch.diag_embed
+### torch.diag_embed<a class="method_anchor" id="torch_diag_embed"></a>
 
 <div style="margin-left: 2em">
 
@@ -8095,9 +7469,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_diagflat"></a>
-
-### torch.diagflat
+### torch.diagflat<a class="method_anchor" id="torch_diagflat"></a>
 
 <div style="margin-left: 2em">
 
@@ -8117,9 +7489,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_diagonal"></a>
-
-### torch.diagonal
+### torch.diagonal<a class="method_anchor" id="torch_diagonal"></a>
 
 <div style="margin-left: 2em">
 
@@ -8141,9 +7511,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_diff"></a>
-
-### torch.diff
+### torch.diff<a class="method_anchor" id="torch_diff"></a>
 
 <div style="margin-left: 2em">
 
@@ -8165,9 +7533,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_einsum"></a>
-
-### torch.einsum
+### torch.einsum<a class="method_anchor" id="torch_einsum"></a>
 
 <div style="margin-left: 2em">
 
@@ -8195,9 +7561,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_flatten"></a>
-
-### torch.flatten
+### torch.flatten<a class="method_anchor" id="torch_flatten"></a>
 
 <div style="margin-left: 2em">
 
@@ -8219,9 +7583,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_flip"></a>
-
-### torch.flip
+### torch.flip<a class="method_anchor" id="torch_flip"></a>
 
 <div style="margin-left: 2em">
 
@@ -8243,9 +7605,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fliplr"></a>
-
-### torch.fliplr
+### torch.fliplr<a class="method_anchor" id="torch_fliplr"></a>
 
 <div style="margin-left: 2em">
 
@@ -8267,9 +7627,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_flipud"></a>
-
-### torch.flipud
+### torch.flipud<a class="method_anchor" id="torch_flipud"></a>
 
 <div style="margin-left: 2em">
 
@@ -8291,9 +7649,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_kron"></a>
-
-### torch.kron
+### torch.kron<a class="method_anchor" id="torch_kron"></a>
 
 <div style="margin-left: 2em">
 
@@ -8315,9 +7671,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_rot90"></a>
-
-### torch.rot90
+### torch.rot90<a class="method_anchor" id="torch_rot90"></a>
 
 <div style="margin-left: 2em">
 
@@ -8337,9 +7691,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_gcd"></a>
-
-### torch.gcd
+### torch.gcd<a class="method_anchor" id="torch_gcd"></a>
 
 <div style="margin-left: 2em">
 
@@ -8359,9 +7711,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_histc"></a>
-
-### torch.histc
+### torch.histc<a class="method_anchor" id="torch_histc"></a>
 
 <div style="margin-left: 2em">
 
@@ -8386,9 +7736,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_histogram"></a>
-
-### torch.histogram
+### torch.histogram<a class="method_anchor" id="torch_histogram"></a>
 
 <div style="margin-left: 2em">
 
@@ -8408,9 +7756,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_meshgrid"></a>
-
-### torch.meshgrid
+### torch.meshgrid<a class="method_anchor" id="torch_meshgrid"></a>
 
 <div style="margin-left: 2em">
 
@@ -8432,9 +7778,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_lcm"></a>
-
-### torch.lcm
+### torch.lcm<a class="method_anchor" id="torch_lcm"></a>
 
 <div style="margin-left: 2em">
 
@@ -8454,9 +7798,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logcumsumexp"></a>
-
-### torch.logcumsumexp
+### torch.logcumsumexp<a class="method_anchor" id="torch_logcumsumexp"></a>
 
 <div style="margin-left: 2em">
 
@@ -8476,9 +7818,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ravel"></a>
-
-### torch.ravel
+### torch.ravel<a class="method_anchor" id="torch_ravel"></a>
 
 <div style="margin-left: 2em">
 
@@ -8500,9 +7840,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_renorm"></a>
-
-### torch.renorm
+### torch.renorm<a class="method_anchor" id="torch_renorm"></a>
 
 <div style="margin-left: 2em">
 
@@ -8522,9 +7860,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_repeat_interleave"></a>
-
-### torch.repeat_interleave
+### torch.repeat_interleave<a class="method_anchor" id="torch_repeat_interleave"></a>
 
 <div style="margin-left: 2em">
 
@@ -8549,9 +7885,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_roll"></a>
-
-### torch.roll
+### torch.roll<a class="method_anchor" id="torch_roll"></a>
 
 <div style="margin-left: 2em">
 
@@ -8573,9 +7907,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_searchsorted"></a>
-
-### torch.searchsorted
+### torch.searchsorted<a class="method_anchor" id="torch_searchsorted"></a>
 
 <div style="margin-left: 2em">
 
@@ -8597,9 +7929,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_tensordot"></a>
-
-### torch.tensordot
+### torch.tensordot<a class="method_anchor" id="torch_tensordot"></a>
 
 <div style="margin-left: 2em">
 
@@ -8621,9 +7951,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_trace"></a>
-
-### torch.trace
+### torch.trace<a class="method_anchor" id="torch_trace"></a>
 
 <div style="margin-left: 2em">
 
@@ -8643,9 +7971,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_tril"></a>
-
-### torch.tril
+### torch.tril<a class="method_anchor" id="torch_tril"></a>
 
 <div style="margin-left: 2em">
 
@@ -8667,9 +7993,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_tril_indices"></a>
-
-### torch.tril_indices
+### torch.tril_indices<a class="method_anchor" id="torch_tril_indices"></a>
 
 <div style="margin-left: 2em">
 
@@ -8689,9 +8013,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_triu"></a>
-
-### torch.triu
+### torch.triu<a class="method_anchor" id="torch_triu"></a>
 
 <div style="margin-left: 2em">
 
@@ -8713,9 +8035,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_triu_indices"></a>
-
-### torch.triu_indices
+### torch.triu_indices<a class="method_anchor" id="torch_triu_indices"></a>
 
 <div style="margin-left: 2em">
 
@@ -8735,9 +8055,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_unflatten"></a>
-
-### torch.unflatten
+### torch.unflatten<a class="method_anchor" id="torch_unflatten"></a>
 
 <div style="margin-left: 2em">
 
@@ -8757,9 +8075,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_vander"></a>
-
-### torch.vander
+### torch.vander<a class="method_anchor" id="torch_vander"></a>
 
 <div style="margin-left: 2em">
 
@@ -8779,9 +8095,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_view_as_real"></a>
-
-### torch.view_as_real
+### torch.view_as_real<a class="method_anchor" id="torch_view_as_real"></a>
 
 <div style="margin-left: 2em">
 
@@ -8803,9 +8117,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_view_as_complex"></a>
-
-### torch.view_as_complex
+### torch.view_as_complex<a class="method_anchor" id="torch_view_as_complex"></a>
 
 <div style="margin-left: 2em">
 
@@ -8827,9 +8139,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_resolve_conj"></a>
-
-### torch.resolve_conj
+### torch.resolve_conj<a class="method_anchor" id="torch_resolve_conj"></a>
 
 <div style="margin-left: 2em">
 
@@ -8851,9 +8161,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_resolve_neg"></a>
-
-### torch.resolve_neg
+### torch.resolve_neg<a class="method_anchor" id="torch_resolve_neg"></a>
 
 <div style="margin-left: 2em">
 
@@ -8875,9 +8183,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_addbmm"></a>
-
-### torch.addbmm
+### torch.addbmm<a class="method_anchor" id="torch_addbmm"></a>
 
 <div style="margin-left: 2em">
 
@@ -8899,9 +8205,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_addmm"></a>
-
-### torch.addmm
+### torch.addmm<a class="method_anchor" id="torch_addmm"></a>
 
 <div style="margin-left: 2em">
 
@@ -8929,9 +8233,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_addmv"></a>
-
-### torch.addmv
+### torch.addmv<a class="method_anchor" id="torch_addmv"></a>
 
 <div style="margin-left: 2em">
 
@@ -8953,9 +8255,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_addr"></a>
-
-### torch.addr
+### torch.addr<a class="method_anchor" id="torch_addr"></a>
 
 <div style="margin-left: 2em">
 
@@ -8977,9 +8277,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_baddbmm"></a>
-
-### torch.baddbmm
+### torch.baddbmm<a class="method_anchor" id="torch_baddbmm"></a>
 
 <div style="margin-left: 2em">
 
@@ -9007,9 +8305,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_bmm"></a>
-
-### torch.bmm
+### torch.bmm<a class="method_anchor" id="torch_bmm"></a>
 
 <div style="margin-left: 2em">
 
@@ -9037,9 +8333,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cholesky_inverse"></a>
-
-### torch.cholesky_inverse
+### torch.cholesky_inverse<a class="method_anchor" id="torch_cholesky_inverse"></a>
 
 <div style="margin-left: 2em">
 
@@ -9059,9 +8353,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cholesky_solve"></a>
-
-### torch.cholesky_solve
+### torch.cholesky_solve<a class="method_anchor" id="torch_cholesky_solve"></a>
 
 <div style="margin-left: 2em">
 
@@ -9081,9 +8373,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_dot"></a>
-
-### torch.dot
+### torch.dot<a class="method_anchor" id="torch_dot"></a>
 
 <div style="margin-left: 2em">
 
@@ -9105,9 +8395,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_geqrf"></a>
-
-### torch.geqrf
+### torch.geqrf<a class="method_anchor" id="torch_geqrf"></a>
 
 <div style="margin-left: 2em">
 
@@ -9127,9 +8415,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_inner"></a>
-
-### torch.inner
+### torch.inner<a class="method_anchor" id="torch_inner"></a>
 
 <div style="margin-left: 2em">
 
@@ -9149,9 +8435,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_logdet"></a>
-
-### torch.logdet
+### torch.logdet<a class="method_anchor" id="torch_logdet"></a>
 
 <div style="margin-left: 2em">
 
@@ -9171,9 +8455,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_slogdet"></a>
-
-### torch.slogdet
+### torch.slogdet<a class="method_anchor" id="torch_slogdet"></a>
 
 <div style="margin-left: 2em">
 
@@ -9198,9 +8480,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_lu_unpack"></a>
-
-### torch.lu_unpack
+### torch.lu_unpack<a class="method_anchor" id="torch_lu_unpack"></a>
 
 <div style="margin-left: 2em">
 
@@ -9220,9 +8500,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_matmul"></a>
-
-### torch.matmul
+### torch.matmul<a class="method_anchor" id="torch_matmul"></a>
 
 <div style="margin-left: 2em">
 
@@ -9252,9 +8530,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_mm"></a>
-
-### torch.mm
+### torch.mm<a class="method_anchor" id="torch_mm"></a>
 
 <div style="margin-left: 2em">
 
@@ -9282,9 +8558,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_mv"></a>
-
-### torch.mv
+### torch.mv<a class="method_anchor" id="torch_mv"></a>
 
 <div style="margin-left: 2em">
 
@@ -9306,9 +8580,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ormqr"></a>
-
-### torch.ormqr
+### torch.ormqr<a class="method_anchor" id="torch_ormqr"></a>
 
 <div style="margin-left: 2em">
 
@@ -9328,9 +8600,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_outer"></a>
-
-### torch.outer
+### torch.outer<a class="method_anchor" id="torch_outer"></a>
 
 <div style="margin-left: 2em">
 
@@ -9352,9 +8622,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_qr"></a>
-
-### torch.qr
+### torch.qr<a class="method_anchor" id="torch_qr"></a>
 
 <div style="margin-left: 2em">
 
@@ -9374,9 +8642,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_svd_lowrank"></a>
-
-### torch.svd_lowrank
+### torch.svd_lowrank<a class="method_anchor" id="torch_svd_lowrank"></a>
 
 <div style="margin-left: 2em">
 
@@ -9396,9 +8662,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_pca_lowrank"></a>
-
-### torch.pca_lowrank
+### torch.pca_lowrank<a class="method_anchor" id="torch_pca_lowrank"></a>
 
 <div style="margin-left: 2em">
 
@@ -9418,9 +8682,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_lobpcg"></a>
-
-### torch.lobpcg
+### torch.lobpcg<a class="method_anchor" id="torch_lobpcg"></a>
 
 <div style="margin-left: 2em">
 
@@ -9440,9 +8702,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_trapezoid"></a>
-
-### torch.trapezoid
+### torch.trapezoid<a class="method_anchor" id="torch_trapezoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -9464,9 +8724,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cumulative_trapezoid"></a>
-
-### torch.cumulative_trapezoid
+### torch.cumulative_trapezoid<a class="method_anchor" id="torch_cumulative_trapezoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -9488,9 +8746,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_vdot"></a>
-
-### torch.vdot
+### torch.vdot<a class="method_anchor" id="torch_vdot"></a>
 
 <div style="margin-left: 2em">
 
@@ -9512,9 +8768,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_abs"></a>
-
-### torch._foreach_abs
+### torch._foreach_abs<a class="method_anchor" id="torch__foreach_abs"></a>
 
 <div style="margin-left: 2em">
 
@@ -9538,9 +8792,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_abs_"></a>
-
-### torch.\_foreach\_abs\_
+### torch.\_foreach\_abs\_<a class="method_anchor" id="torch__foreach_abs_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9560,9 +8812,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_acos"></a>
-
-### torch.\_foreach\_acos
+### torch.\_foreach\_acos<a class="method_anchor" id="torch__foreach_acos"></a>
 
 <div style="margin-left: 2em">
 
@@ -9582,9 +8832,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_acos_"></a>
-
-### torch.\_foreach\_acos\_
+### torch.\_foreach\_acos\_<a class="method_anchor" id="torch__foreach_acos_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9604,9 +8852,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_asin"></a>
-
-### torch._foreach_asin
+### torch._foreach_asin<a class="method_anchor" id="torch__foreach_asin"></a>
 
 <div style="margin-left: 2em">
 
@@ -9628,9 +8874,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_asin_"></a>
-
-### torch.\_foreach\_asin\_
+### torch.\_foreach\_asin\_<a class="method_anchor" id="torch__foreach_asin_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9650,9 +8894,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_atan"></a>
-
-### torch.\_foreach\_atan
+### torch.\_foreach\_atan<a class="method_anchor" id="torch__foreach_atan"></a>
 
 <div style="margin-left: 2em">
 
@@ -9672,9 +8914,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_atan_"></a>
-
-### torch.\_foreach\_atan\_
+### torch.\_foreach\_atan\_<a class="method_anchor" id="torch__foreach_atan_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9694,9 +8934,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_ceil"></a>
-
-### torch.\_foreach\_ceil
+### torch.\_foreach\_ceil<a class="method_anchor" id="torch__foreach_ceil"></a>
 
 <div style="margin-left: 2em">
 
@@ -9716,9 +8954,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_ceil_"></a>
-
-### torch.\_foreach\_ceil\_
+### torch.\_foreach\_ceil\_<a class="method_anchor" id="torch__foreach_ceil_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9738,9 +8974,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_cos"></a>
-
-### torch.\_foreach\_cos
+### torch.\_foreach\_cos<a class="method_anchor" id="torch__foreach_cos"></a>
 
 <div style="margin-left: 2em">
 
@@ -9760,9 +8994,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_cos_"></a>
-
-### torch.\_foreach\_cos\_
+### torch.\_foreach\_cos\_<a class="method_anchor" id="torch__foreach_cos_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9782,9 +9014,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_cosh"></a>
-
-### torch.\_foreach\_cosh
+### torch.\_foreach\_cosh<a class="method_anchor" id="torch__foreach_cosh"></a>
 
 <div style="margin-left: 2em">
 
@@ -9804,9 +9034,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_cosh_"></a>
-
-### torch.\_foreach\_cosh\_
+### torch.\_foreach\_cosh\_<a class="method_anchor" id="torch__foreach_cosh_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9826,9 +9054,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_erf"></a>
-
-### torch.\_foreach\_erf
+### torch.\_foreach\_erf<a class="method_anchor" id="torch__foreach_erf"></a>
 
 <div style="margin-left: 2em">
 
@@ -9848,9 +9074,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_erf_"></a>
-
-### torch.\_foreach\_erf\_
+### torch.\_foreach\_erf\_<a class="method_anchor" id="torch__foreach_erf_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9870,9 +9094,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_erfc"></a>
-
-### torch.\_foreach\_erfc
+### torch.\_foreach\_erfc<a class="method_anchor" id="torch__foreach_erfc"></a>
 
 <div style="margin-left: 2em">
 
@@ -9892,9 +9114,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_erfc_"></a>
-
-### torch.\_foreach\_erfc\_
+### torch.\_foreach\_erfc\_<a class="method_anchor" id="torch__foreach_erfc_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9914,9 +9134,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_exp"></a>
-
-### torch.\_foreach\_exp
+### torch.\_foreach\_exp<a class="method_anchor" id="torch__foreach_exp"></a>
 
 <div style="margin-left: 2em">
 
@@ -9936,9 +9154,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_exp_"></a>
-
-### torch.\_foreach\_exp\_
+### torch.\_foreach\_exp\_<a class="method_anchor" id="torch__foreach_exp_"></a>
 
 <div style="margin-left: 2em">
 
@@ -9958,9 +9174,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_expm1"></a>
-
-### torch.\_foreach\_expm1
+### torch.\_foreach\_expm1<a class="method_anchor" id="torch__foreach_expm1"></a>
 
 <div style="margin-left: 2em">
 
@@ -9980,9 +9194,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_expm1_"></a>
-
-### torch.\_foreach\_expm1\_
+### torch.\_foreach\_expm1\_<a class="method_anchor" id="torch__foreach_expm1_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10002,9 +9214,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_floor"></a>
-
-### torch.\_foreach\_floor
+### torch.\_foreach\_floor<a class="method_anchor" id="torch__foreach_floor"></a>
 
 <div style="margin-left: 2em">
 
@@ -10024,9 +9234,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_floor_"></a>
-
-### torch.\_foreach\_floor\_
+### torch.\_foreach\_floor\_<a class="method_anchor" id="torch__foreach_floor_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10046,9 +9254,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log"></a>
-
-### torch.\_foreach\_log
+### torch.\_foreach\_log<a class="method_anchor" id="torch__foreach_log"></a>
 
 <div style="margin-left: 2em">
 
@@ -10068,9 +9274,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log_"></a>
-
-### torch.\_foreach\_log\_
+### torch.\_foreach\_log\_<a class="method_anchor" id="torch__foreach_log_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10090,9 +9294,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log10"></a>
-
-### torch.\_foreach\_log10
+### torch.\_foreach\_log10<a class="method_anchor" id="torch__foreach_log10"></a>
 
 <div style="margin-left: 2em">
 
@@ -10112,9 +9314,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log10_"></a>
-
-### torch.\_foreach\_log10\_
+### torch.\_foreach\_log10\_<a class="method_anchor" id="torch__foreach_log10_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10134,9 +9334,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log1p"></a>
-
-### torch.\_foreach\_log1p
+### torch.\_foreach\_log1p<a class="method_anchor" id="torch__foreach_log1p"></a>
 
 <div style="margin-left: 2em">
 
@@ -10156,9 +9354,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log1p_"></a>
-
-### torch.\_foreach\_log1p\_
+### torch.\_foreach\_log1p\_<a class="method_anchor" id="torch__foreach_log1p_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10178,9 +9374,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log2"></a>
-
-### torch.\_foreach\_log2
+### torch.\_foreach\_log2<a class="method_anchor" id="torch__foreach_log2"></a>
 
 <div style="margin-left: 2em">
 
@@ -10200,9 +9394,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_log2_"></a>
-
-### torch.\_foreach\_log2\_
+### torch.\_foreach\_log2\_<a class="method_anchor" id="torch__foreach_log2_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10222,9 +9414,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_neg"></a>
-
-### torch.\_foreach\_neg
+### torch.\_foreach\_neg<a class="method_anchor" id="torch__foreach_neg"></a>
 
 <div style="margin-left: 2em">
 
@@ -10244,9 +9434,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_neg_"></a>
-
-### torch.\_foreach_neg\_
+### torch.\_foreach_neg\_<a class="method_anchor" id="torch__foreach_neg_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10268,9 +9456,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_tan"></a>
-
-### torch.\_foreach\_tan
+### torch.\_foreach\_tan<a class="method_anchor" id="torch__foreach_tan"></a>
 
 <div style="margin-left: 2em">
 
@@ -10290,9 +9476,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_tan_"></a>
-
-### torch.\_foreach\_tan\_
+### torch.\_foreach\_tan\_<a class="method_anchor" id="torch__foreach_tan_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10312,9 +9496,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sin"></a>
-
-### torch.\_foreach\_sin
+### torch.\_foreach\_sin<a class="method_anchor" id="torch__foreach_sin"></a>
 
 <div style="margin-left: 2em">
 
@@ -10334,9 +9516,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sin_"></a>
-
-### torch.\_foreach\_sin\_
+### torch.\_foreach\_sin\_<a class="method_anchor" id="torch__foreach_sin_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10356,9 +9536,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sinh"></a>
-
-### torch.\_foreach\_sinh
+### torch.\_foreach\_sinh<a class="method_anchor" id="torch__foreach_sinh"></a>
 
 <div style="margin-left: 2em">
 
@@ -10378,9 +9556,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sinh_"></a>
-
-### torch.\_foreach\_sinh\_
+### torch.\_foreach\_sinh\_<a class="method_anchor" id="torch__foreach_sinh_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10400,9 +9576,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_round"></a>
-
-### torch.\_foreach\_round
+### torch.\_foreach\_round<a class="method_anchor" id="torch__foreach_round"></a>
 
 <div style="margin-left: 2em">
 
@@ -10422,9 +9596,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_round_"></a>
-
-### torch.\_foreach\_round\_
+### torch.\_foreach\_round\_<a class="method_anchor" id="torch__foreach_round_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10444,9 +9616,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sqrt"></a>
-
-### torch._foreach_sqrt
+### torch._foreach_sqrt<a class="method_anchor" id="torch__foreach_sqrt"></a>
 
 <div style="margin-left: 2em">
 
@@ -10468,9 +9638,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sqrt_"></a>
-
-### torch.\_foreach\_sqrt\_
+### torch.\_foreach\_sqrt\_<a class="method_anchor" id="torch__foreach_sqrt_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10490,9 +9658,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_lgamma"></a>
-
-### torch.\_foreach\_lgamma
+### torch.\_foreach\_lgamma<a class="method_anchor" id="torch__foreach_lgamma"></a>
 
 <div style="margin-left: 2em">
 
@@ -10512,9 +9678,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_lgamma_"></a>
-
-### torch.\_foreach\_lgamma\_
+### torch.\_foreach\_lgamma\_<a class="method_anchor" id="torch__foreach_lgamma_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10534,9 +9698,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_frac"></a>
-
-### torch.\_foreach\_frac
+### torch.\_foreach\_frac<a class="method_anchor" id="torch__foreach_frac"></a>
 
 <div style="margin-left: 2em">
 
@@ -10556,9 +9718,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_frac_"></a>
-
-### torch.\_foreach\_frac\_
+### torch.\_foreach\_frac\_<a class="method_anchor" id="torch__foreach_frac_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10578,9 +9738,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_reciprocal"></a>
-
-### torch.\_foreach\_reciprocal
+### torch.\_foreach\_reciprocal<a class="method_anchor" id="torch__foreach_reciprocal"></a>
 
 <div style="margin-left: 2em">
 
@@ -10600,9 +9758,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_reciprocal_"></a>
-
-### torch.\_foreach\_reciprocal\_
+### torch.\_foreach\_reciprocal\_<a class="method_anchor" id="torch__foreach_reciprocal_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10622,9 +9778,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sigmoid"></a>
-
-### torch.\_foreach\_sigmoid
+### torch.\_foreach\_sigmoid<a class="method_anchor" id="torch__foreach_sigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -10644,9 +9798,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_sigmoid_"></a>
-
-### torch.\_foreach\_sigmoid\_
+### torch.\_foreach\_sigmoid\_<a class="method_anchor" id="torch__foreach_sigmoid_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10666,9 +9818,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_trunc"></a>
-
-### torch.\_foreach\_trunc
+### torch.\_foreach\_trunc<a class="method_anchor" id="torch__foreach_trunc"></a>
 
 <div style="margin-left: 2em">
 
@@ -10688,9 +9838,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_trunc_"></a>
-
-### torch.\_foreach\_trunc\_
+### torch.\_foreach\_trunc\_<a class="method_anchor" id="torch__foreach_trunc_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10710,9 +9858,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__foreach_zero_"></a>
-
-### torch.\_foreach\_zero\_
+### torch.\_foreach\_zero\_<a class="method_anchor" id="torch__foreach_zero_"></a>
 
 <div style="margin-left: 2em">
 
@@ -10734,9 +9880,7 @@
 
 ## Utilities
 
-<a class="method_anchor" id="torch_compiled_with_cxx11_abi"></a>
-
-### torch.compiled_with_cxx11_abi
+### torch.compiled_with_cxx11_abi<a class="method_anchor" id="torch_compiled_with_cxx11_abi"></a>
 
 <div style="margin-left: 2em">
 
@@ -10756,9 +9900,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_result_type"></a>
-
-### torch.result_type
+### torch.result_type<a class="method_anchor" id="torch_result_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -10780,9 +9922,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_can_cast"></a>
-
-### torch.can_cast
+### torch.can_cast<a class="method_anchor" id="torch_can_cast"></a>
 
 <div style="margin-left: 2em">
 
@@ -10802,9 +9942,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_promote_types"></a>
-
-### torch.promote_types
+### torch.promote_types<a class="method_anchor" id="torch_promote_types"></a>
 
 <div style="margin-left: 2em">
 
@@ -10824,9 +9962,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_use_deterministic_algorithms"></a>
-
-### torch.use_deterministic_algorithms
+### torch.use_deterministic_algorithms<a class="method_anchor" id="torch_use_deterministic_algorithms"></a>
 
 <div style="margin-left: 2em">
 
@@ -10851,9 +9987,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_are_deterministic_algorithms_enabled"></a>
-
-### torch.are_deterministic_algorithms_enabled
+### torch.are_deterministic_algorithms_enabled<a class="method_anchor" id="torch_are_deterministic_algorithms_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -10873,9 +10007,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_set_deterministic_debug_mode"></a>
-
-### torch.set_deterministic_debug_mode
+### torch.set_deterministic_debug_mode<a class="method_anchor" id="torch_set_deterministic_debug_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -10895,9 +10027,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_get_deterministic_debug_mode"></a>
-
-### torch.get_deterministic_debug_mode
+### torch.get_deterministic_debug_mode<a class="method_anchor" id="torch_get_deterministic_debug_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -10918,9 +10048,7 @@
 </div>
 
 <!-- npu="910b,A3" id1157 -->
-<a class="method_anchor" id="torch_set_float32_matmul_precision"></a>
-
-### torch.set_float32_matmul_precision
+### torch.set_float32_matmul_precision<a class="method_anchor" id="torch_set_float32_matmul_precision"></a>
 
 <div style="margin-left: 2em">
 
@@ -10943,9 +10071,7 @@
 <!-- end id1158 -->
 
 <!-- npu="910b,A3" id1159 -->
-<a class="method_anchor" id="torch_get_float32_matmul_precision"></a>
-
-### torch.get_float32_matmul_precision
+### torch.get_float32_matmul_precision<a class="method_anchor" id="torch_get_float32_matmul_precision"></a>
 
 <div style="margin-left: 2em">
 
@@ -10965,9 +10091,7 @@
 </div>
 <!-- end id1160 -->
 
-<a class="method_anchor" id="torch_set_warn_always"></a>
-
-### torch.set_warn_always
+### torch.set_warn_always<a class="method_anchor" id="torch_set_warn_always"></a>
 
 <div style="margin-left: 2em">
 
@@ -10987,9 +10111,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_get_device_module"></a>
-
-### torch.get_device_module
+### torch.get_device_module<a class="method_anchor" id="torch_get_device_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -11009,9 +10131,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_is_warn_always_enabled"></a>
-
-### torch.is_warn_always_enabled
+### torch.is_warn_always_enabled<a class="method_anchor" id="torch_is_warn_always_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -11031,9 +10151,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_vmap"></a>
-
-### torch.vmap
+### torch.vmap<a class="method_anchor" id="torch_vmap"></a>
 
 <div style="margin-left: 2em">
 
@@ -11053,9 +10171,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch__assert"></a>
-
-### torch._assert
+### torch._assert<a class="method_anchor" id="torch__assert"></a>
 
 <div style="margin-left: 2em">
 
@@ -11077,9 +10193,7 @@
 
 ## Symbolic Numbers
 
-<a class="method_anchor" id="torch_SymInt"></a>
-
-### <code><i>class</i></code> torch.SymInt
+### <code><i>class</i></code> torch.SymInt<a class="method_anchor" id="torch_SymInt"></a>
 
 <div style="margin-left: 2em">
 
@@ -11101,9 +10215,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_SymFloat"></a>
-
-### <code><i>class</i></code> torch.SymFloat
+### <code><i>class</i></code> torch.SymFloat<a class="method_anchor" id="torch_SymFloat"></a>
 
 <div style="margin-left: 2em">
 
@@ -11123,9 +10235,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_SymBool"></a>
-
-### <code><i>class</i></code> torch.SymBool
+### <code><i>class</i></code> torch.SymBool<a class="method_anchor" id="torch_SymBool"></a>
 
 <div style="margin-left: 2em">
 
@@ -11147,9 +10257,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sym_float"></a>
-
-### torch.sym_float
+### torch.sym_float<a class="method_anchor" id="torch_sym_float"></a>
 
 <div style="margin-left: 2em">
 
@@ -11171,9 +10279,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sym_int"></a>
-
-### torch.sym_int
+### torch.sym_int<a class="method_anchor" id="torch_sym_int"></a>
 
 <div style="margin-left: 2em">
 
@@ -11195,9 +10301,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sym_max"></a>
-
-### torch.sym_max
+### torch.sym_max<a class="method_anchor" id="torch_sym_max"></a>
 
 <div style="margin-left: 2em">
 
@@ -11219,9 +10323,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sym_min"></a>
-
-### torch.sym_min
+### torch.sym_min<a class="method_anchor" id="torch_sym_min"></a>
 
 <div style="margin-left: 2em">
 
@@ -11241,9 +10343,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sym_not"></a>
-
-### torch.sym_not
+### torch.sym_not<a class="method_anchor" id="torch_sym_not"></a>
 
 <div style="margin-left: 2em">
 
@@ -11264,9 +10364,7 @@
 </div>
 
 <!-- npu="910b,A3" id1161 -->
-<a class="method_anchor" id="torch_sym_ite"></a>
-
-### torch.sym_ite
+### torch.sym_ite<a class="method_anchor" id="torch_sym_ite"></a>
 
 <div style="margin-left: 2em">
 
@@ -11288,9 +10386,7 @@
 
 ## Control Flow
 
-<a class="method_anchor" id="torch_cond"></a>
-
-### torch.cond
+### torch.cond<a class="method_anchor" id="torch_cond"></a>
 
 <div style="margin-left: 2em">
 
@@ -11312,9 +10408,7 @@
 
 ## Optimizations
 
-<a class="method_anchor" id="torch_compile"></a>
-
-### torch.compile
+### torch.compile<a class="method_anchor" id="torch_compile"></a>
 
 <div style="margin-left: 2em">
 
@@ -11338,9 +10432,7 @@
 
 ## Operator Tags
 
-<a class="method_anchor" id="torch_Tag"></a>
-
-### <code><i>class</i></code> torch.Tag
+### <code><i>class</i></code> torch.Tag<a class="method_anchor" id="torch_Tag"></a>
 
 <div style="margin-left: 2em">
 
@@ -11358,7 +10450,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1100 -->
 
-> <font size="3">name()</font><a class="method_anchor" id="torch_Tag_name"></a>
+<a class="method_anchor" id="torch_Tag_name"></a>
+
+> <font size="3">name()</font>
 
 <div style="margin-left: 2em">
 

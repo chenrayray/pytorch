@@ -23,9 +23,7 @@
 
 ## PyTorch FSDP2 (fully_shard)
 
-<a class="method_anchor" id="torch_distributed_fsdp_fully_shard"></a>
-
-### torch.distributed.fsdp.fully_shard
+### torch.distributed.fsdp.fully_shard<a class="method_anchor" id="torch_distributed_fsdp_fully_shard"></a>
 
 <div style="margin-left: 2em">
 
@@ -53,7 +51,9 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">unshard()</font><a class="method_anchor" id="torch_distributed_fsdp_FSDPModule_unshard"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FSDPModule_unshard"></a>
+
+> <font size="3">unshard()</font>
 
 <div style="margin-left: 2em">
 

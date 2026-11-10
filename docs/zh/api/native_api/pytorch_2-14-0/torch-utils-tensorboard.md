@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter"></a>
-
-### <code><i>class</i></code> torch.utils.tensorboard.writer.SummaryWriter
+### <code><i>class</i></code> torch.utils.tensorboard.writer.SummaryWriter<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter"></a>
 
 <div style="margin-left: 2em">
 
@@ -33,7 +31,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter___init__"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter___init__"></a>
+
+> <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
 
@@ -53,7 +53,9 @@
 
 </div>
 
-> <font size="3">add_scalar()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_scalar"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_scalar"></a>
+
+> <font size="3">add_scalar()</font>
 
 <div style="margin-left: 2em">
 
@@ -73,7 +75,9 @@
 
 </div>
 
-> <font size="3">add_scalars()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_scalars"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_scalars"></a>
+
+> <font size="3">add_scalars()</font>
 
 <div style="margin-left: 2em">
 
@@ -93,7 +97,9 @@
 
 </div>
 
-> <font size="3">add_histogram()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_histogram"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_histogram"></a>
+
+> <font size="3">add_histogram()</font>
 
 <div style="margin-left: 2em">
 
@@ -113,7 +119,9 @@
 
 </div>
 
-> <font size="3">add_image()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_image"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_image"></a>
+
+> <font size="3">add_image()</font>
 
 <div style="margin-left: 2em">
 
@@ -135,7 +143,9 @@
 
 </div>
 
-> <font size="3">add_images()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_images"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_images"></a>
+
+> <font size="3">add_images()</font>
 
 <div style="margin-left: 2em">
 
@@ -157,7 +167,9 @@
 
 </div>
 
-> <font size="3">add_figure()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_figure"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_figure"></a>
+
+> <font size="3">add_figure()</font>
 
 <div style="margin-left: 2em">
 
@@ -177,7 +189,9 @@
 
 </div>
 
-> <font size="3">add_video()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_video"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_video"></a>
+
+> <font size="3">add_video()</font>
 
 <div style="margin-left: 2em">
 
@@ -199,7 +213,9 @@
 
 </div>
 
-> <font size="3">add_audio()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_audio"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_audio"></a>
+
+> <font size="3">add_audio()</font>
 
 <div style="margin-left: 2em">
 
@@ -221,7 +237,9 @@
 
 </div>
 
-> <font size="3">add_text()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_text"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_text"></a>
+
+> <font size="3">add_text()</font>
 
 <div style="margin-left: 2em">
 
@@ -241,7 +259,9 @@
 
 </div>
 
-> <font size="3">add_graph()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_graph"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_graph"></a>
+
+> <font size="3">add_graph()</font>
 
 <div style="margin-left: 2em">
 
@@ -263,7 +283,9 @@
 
 </div>
 
-> <font size="3">add_embedding()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_embedding"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_embedding"></a>
+
+> <font size="3">add_embedding()</font>
 
 <div style="margin-left: 2em">
 
@@ -285,7 +307,9 @@
 
 </div>
 
-> <font size="3">add_pr_curve()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_pr_curve"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_pr_curve"></a>
+
+> <font size="3">add_pr_curve()</font>
 
 <div style="margin-left: 2em">
 
@@ -307,7 +331,9 @@
 
 </div>
 
-> <font size="3">add_custom_scalars()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_custom_scalars"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_custom_scalars"></a>
+
+> <font size="3">add_custom_scalars()</font>
 
 <div style="margin-left: 2em">
 
@@ -327,7 +353,9 @@
 
 </div>
 
-> <font size="3">add_mesh()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_mesh"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_mesh"></a>
+
+> <font size="3">add_mesh()</font>
 
 <div style="margin-left: 2em">
 
@@ -349,7 +377,9 @@
 
 </div>
 
-> <font size="3">add_hparams()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_hparams"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_add_hparams"></a>
+
+> <font size="3">add_hparams()</font>
 
 <div style="margin-left: 2em">
 
@@ -369,7 +399,9 @@
 
 </div>
 
-> <font size="3">flush()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_flush"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_flush"></a>
+
+> <font size="3">flush()</font>
 
 <div style="margin-left: 2em">
 
@@ -389,7 +421,9 @@
 
 </div>
 
-> <font size="3">close()</font><a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_close"></a>
+<a class="method_anchor" id="torch_utils_tensorboard_writer_SummaryWriter_close"></a>
+
+> <font size="3">close()</font>
 
 <div style="margin-left: 2em">
 

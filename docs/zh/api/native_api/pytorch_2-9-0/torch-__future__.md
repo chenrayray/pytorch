@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch___future___get_swap_module_params_on_conversion"></a>
-
-### torch.\_\_future\_\_.get\_swap\_module\_params\_on\_conversion
+### torch.\_\_future\_\_.get\_swap\_module\_params\_on\_conversion<a class="method_anchor" id="torch___future___get_swap_module_params_on_conversion"></a>
 
 <div style="margin-left: 2em">
 

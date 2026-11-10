@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_checkpoint_checkpoint"></a>
-
-### torch.utils.checkpoint.checkpoint
+### torch.utils.checkpoint.checkpoint<a class="method_anchor" id="torch_utils_checkpoint_checkpoint"></a>
 
 <div style="margin-left: 2em">
 
@@ -35,9 +33,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_checkpoint_checkpoint_sequential"></a>
-
-### torch.utils.checkpoint.checkpoint_sequential
+### torch.utils.checkpoint.checkpoint_sequential<a class="method_anchor" id="torch_utils_checkpoint_checkpoint_sequential"></a>
 
 <div style="margin-left: 2em">
 
@@ -60,9 +56,7 @@
 </div>
 
 <!-- npu="910b,A3" id23 -->
-<a class="method_anchor" id="torch_utils_checkpoint_set_checkpoint_debug_enabled"></a>
-
-### torch.utils.checkpoint.set_checkpoint_debug_enabled
+### torch.utils.checkpoint.set_checkpoint_debug_enabled<a class="method_anchor" id="torch_utils_checkpoint_set_checkpoint_debug_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -82,9 +76,7 @@
 </div>
 <!-- end id24 -->
 
-<a class="method_anchor" id="torch_utils_checkpoint_CheckpointPolicy"></a>
-
-### <code><i>class</i></code> torch.utils.checkpoint.CheckpointPolicy
+### <code><i>class</i></code> torch.utils.checkpoint.CheckpointPolicy<a class="method_anchor" id="torch_utils_checkpoint_CheckpointPolicy"></a>
 
 <div style="margin-left: 2em">
 
@@ -105,9 +97,7 @@
 </div>
 
 <!-- npu="910b,A3" id19 -->
-<a class="method_anchor" id="torch_utils_checkpoint_SelectiveCheckpointContext"></a>
-
-### <code><i>class</i></code> torch.utils.checkpoint.SelectiveCheckpointContext
+### <code><i>class</i></code> torch.utils.checkpoint.SelectiveCheckpointContext<a class="method_anchor" id="torch_utils_checkpoint_SelectiveCheckpointContext"></a>
 
 <div style="margin-left: 2em">
 
@@ -128,9 +118,7 @@
 <!-- end id20 -->
 
 <!-- npu="910b,A3" id21 -->
-<a class="method_anchor" id="torch_utils_checkpoint_create_selective_checkpoint_contexts"></a>
-
-### torch.utils.checkpoint.create_selective_checkpoint_contexts
+### torch.utils.checkpoint.create_selective_checkpoint_contexts<a class="method_anchor" id="torch_utils_checkpoint_create_selective_checkpoint_contexts"></a>
 
 <div style="margin-left: 2em">
 

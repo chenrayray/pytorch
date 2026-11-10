@@ -23,9 +23,7 @@
 ## Tensor class reference
 
 <!-- npu="910b,A3,950" id1416 -->
-<a class="method_anchor" id="torch_Tensor"></a>
-
-### <code><i>class</i></code> torch.Tensor
+### <code><i>class</i></code> torch.Tensor<a class="method_anchor" id="torch_Tensor"></a>
 <!-- end id1416 -->
 
 <div style="margin-left: 2em">
@@ -44,7 +42,9 @@
 <!-- end id2 -->
 
 <!-- npu="910b,A3" id1418 -->
-> <font size="3">T</font><a class="method_anchor" id="Tensor_T"></a>
+<a class="method_anchor" id="Tensor_T"></a>
+
+> <font size="3">T</font>
 
 <div style="margin-left: 2em">
 
@@ -66,7 +66,9 @@
 </div>
 <!-- end id1419 -->
 
-> <font size="3">H</font><a class="method_anchor" id="Tensor_H"></a>
+<a class="method_anchor" id="Tensor_H"></a>
+
+> <font size="3">H</font>
 
 <div style="margin-left: 2em">
 
@@ -86,7 +88,9 @@
 
 </div>
 
-> <font size="3">bitwise_left_shift_()</font><a class="method_anchor" id="torch_Tensor_bitwise_left_shift_"></a>
+<a class="method_anchor" id="torch_Tensor_bitwise_left_shift_"></a>
+
+> <font size="3">bitwise_left_shift_()</font>
 
 <div style="margin-left: 2em">
 
@@ -106,7 +110,9 @@
 
 </div>
 
-> <font size="3">bitwise_right_shift()</font><a class="method_anchor" id="torch_Tensor_bitwise_right_shift"></a>
+<a class="method_anchor" id="torch_Tensor_bitwise_right_shift"></a>
+
+> <font size="3">bitwise_right_shift()</font>
 
 <div style="margin-left: 2em">
 
@@ -126,7 +132,9 @@
 
 </div>
 
-> <font size="3">bitwise_right_shift_()</font><a class="method_anchor" id="torch_Tensor_bitwise_right_shift_"></a>
+<a class="method_anchor" id="torch_Tensor_bitwise_right_shift_"></a>
+
+> <font size="3">bitwise_right_shift_()</font>
 
 <div style="margin-left: 2em">
 
@@ -146,7 +154,9 @@
 
 </div>
 
-> <font size="3">cholesky_solve()</font><a class="method_anchor" id="torch_Tensor_cholesky_solve"></a>
+<a class="method_anchor" id="torch_Tensor_cholesky_solve"></a>
+
+> <font size="3">cholesky_solve()</font>
 
 <div style="margin-left: 2em">
 
@@ -166,7 +176,9 @@
 
 </div>
 
-> <font size="3">conj_physical()</font><a class="method_anchor" id="torch_Tensor_conj_physical"></a>
+<a class="method_anchor" id="torch_Tensor_conj_physical"></a>
+
+> <font size="3">conj_physical()</font>
 
 <div style="margin-left: 2em">
 
@@ -186,7 +198,9 @@
 
 </div>
 
-> <font size="3">conj_physical_()</font><a class="method_anchor" id="torch_Tensor_conj_physical_"></a>
+<a class="method_anchor" id="torch_Tensor_conj_physical_"></a>
+
+> <font size="3">conj_physical_()</font>
 
 <div style="margin-left: 2em">
 
@@ -206,7 +220,9 @@
 
 </div>
 
-> <font size="3">det()</font><a class="method_anchor" id="torch_Tensor_det"></a>
+<a class="method_anchor" id="torch_Tensor_det"></a>
+
+> <font size="3">det()</font>
 
 <div style="margin-left: 2em">
 
@@ -226,7 +242,9 @@
 
 </div>
 
-> <font size="3">digamma()</font><a class="method_anchor" id="torch_Tensor_digamma"></a>
+<a class="method_anchor" id="torch_Tensor_digamma"></a>
+
+> <font size="3">digamma()</font>
 
 <div style="margin-left: 2em">
 
@@ -246,7 +264,9 @@
 
 </div>
 
-> <font size="3">frexp()</font><a class="method_anchor" id="torch_Tensor_frexp"></a>
+<a class="method_anchor" id="torch_Tensor_frexp"></a>
+
+> <font size="3">frexp()</font>
 
 <div style="margin-left: 2em">
 
@@ -266,7 +286,9 @@
 
 </div>
 
-> <font size="3">gcd()</font><a class="method_anchor" id="torch_Tensor_gcd"></a>
+<a class="method_anchor" id="torch_Tensor_gcd"></a>
+
+> <font size="3">gcd()</font>
 
 <div style="margin-left: 2em">
 
@@ -286,7 +308,9 @@
 
 </div>
 
-> <font size="3">gcd_()</font><a class="method_anchor" id="torch_Tensor_gcd_"></a>
+<a class="method_anchor" id="torch_Tensor_gcd_"></a>
+
+> <font size="3">gcd_()</font>
 
 <div style="margin-left: 2em">
 
@@ -306,7 +330,9 @@
 
 </div>
 
-> <font size="3">geqrf()</font><a class="method_anchor" id="torch_Tensor_geqrf"></a>
+<a class="method_anchor" id="torch_Tensor_geqrf"></a>
+
+> <font size="3">geqrf()</font>
 
 <div style="margin-left: 2em">
 
@@ -326,7 +352,9 @@
 
 </div>
 
-> <font size="3">histogram()</font><a class="method_anchor" id="torch_Tensor_histogram"></a>
+<a class="method_anchor" id="torch_Tensor_histogram"></a>
+
+> <font size="3">histogram()</font>
 
 <div style="margin-left: 2em">
 
@@ -346,7 +374,9 @@
 
 </div>
 
-> <font size="3">hypot()</font><a class="method_anchor" id="torch_Tensor_hypot"></a>
+<a class="method_anchor" id="torch_Tensor_hypot"></a>
+
+> <font size="3">hypot()</font>
 
 <div style="margin-left: 2em">
 
@@ -366,7 +396,9 @@
 
 </div>
 
-> <font size="3">lcm_()</font><a class="method_anchor" id="torch_Tensor_lcm_"></a>
+<a class="method_anchor" id="torch_Tensor_lcm_"></a>
+
+> <font size="3">lcm_()</font>
 
 <div style="margin-left: 2em">
 
@@ -386,7 +418,9 @@
 
 </div>
 
-> <font size="3">log_normal_()</font><a class="method_anchor" id="torch_Tensor_log_normal_"></a>
+<a class="method_anchor" id="torch_Tensor_log_normal_"></a>
+
+> <font size="3">log_normal_()</font>
 
 <div style="margin-left: 2em">
 
@@ -406,7 +440,9 @@
 
 </div>
 
-> <font size="3">logdet()</font><a class="method_anchor" id="torch_Tensor_logdet"></a>
+<a class="method_anchor" id="torch_Tensor_logdet"></a>
+
+> <font size="3">logdet()</font>
 
 <div style="margin-left: 2em">
 
@@ -426,7 +462,9 @@
 
 </div>
 
-> <font size="3">mT</font><a class="method_anchor" id="Tensor_mT"></a>
+<a class="method_anchor" id="Tensor_mT"></a>
+
+> <font size="3">mT</font>
 
 <div style="margin-left: 2em">
 
@@ -446,7 +484,9 @@
 
 </div>
 
-> <font size="3">mH</font><a class="method_anchor" id="Tensor_mH"></a>
+<a class="method_anchor" id="Tensor_mH"></a>
+
+> <font size="3">mH</font>
 
 <div style="margin-left: 2em">
 
@@ -466,7 +506,9 @@
 
 </div>
 
-> <font size="3">matrix_exp()</font><a class="method_anchor" id="torch_Tensor_matrix_exp"></a>
+<a class="method_anchor" id="torch_Tensor_matrix_exp"></a>
+
+> <font size="3">matrix_exp()</font>
 
 <div style="margin-left: 2em">
 
@@ -486,7 +528,9 @@
 
 </div>
 
-> <font size="3">module_load()</font><a class="method_anchor" id="torch_Tensor_module_load"></a>
+<a class="method_anchor" id="torch_Tensor_module_load"></a>
+
+> <font size="3">module_load()</font>
 
 <div style="margin-left: 2em">
 
@@ -506,7 +550,9 @@
 
 </div>
 
-> <font size="3">mvlgamma()</font><a class="method_anchor" id="torch_Tensor_mvlgamma"></a>
+<a class="method_anchor" id="torch_Tensor_mvlgamma"></a>
+
+> <font size="3">mvlgamma()</font>
 
 <div style="margin-left: 2em">
 
@@ -526,7 +572,9 @@
 
 </div>
 
-> <font size="3">nanmedian()</font><a class="method_anchor" id="torch_Tensor_nanmedian"></a>
+<a class="method_anchor" id="torch_Tensor_nanmedian"></a>
+
+> <font size="3">nanmedian()</font>
 
 <div style="margin-left: 2em">
 
@@ -546,7 +594,9 @@
 
 </div>
 
-> <font size="3">new_tensor()</font><a class="method_anchor" id="Tensor_new_tensor"></a>
+<a class="method_anchor" id="Tensor_new_tensor"></a>
+
+> <font size="3">new_tensor()</font>
 
 <div style="margin-left: 2em">
 
@@ -566,7 +616,9 @@
 
 </div>
 
-> <font size="3">new_full()</font><a class="method_anchor" id="Tensor_new_full"></a>
+<a class="method_anchor" id="Tensor_new_full"></a>
+
+> <font size="3">new_full()</font>
 
 <div style="margin-left: 2em">
 
@@ -588,7 +640,9 @@
 
 </div>
 
-> <font size="3">new_empty()</font><a class="method_anchor" id="Tensor_new_empty"></a>
+<a class="method_anchor" id="Tensor_new_empty"></a>
+
+> <font size="3">new_empty()</font>
 
 <div style="margin-left: 2em">
 
@@ -610,7 +664,9 @@
 
 </div>
 
-> <font size="3">new_ones()</font><a class="method_anchor" id="Tensor_new_ones"></a>
+<a class="method_anchor" id="Tensor_new_ones"></a>
+
+> <font size="3">new_ones()</font>
 
 <div style="margin-left: 2em">
 
@@ -632,7 +688,9 @@
 
 </div>
 
-> <font size="3">new_zeros()</font><a class="method_anchor" id="Tensor_new_zeros"></a>
+<a class="method_anchor" id="Tensor_new_zeros"></a>
+
+> <font size="3">new_zeros()</font>
 
 <div style="margin-left: 2em">
 
@@ -654,7 +712,9 @@
 
 </div>
 
-> <font size="3">is_cuda()</font><a class="method_anchor" id="Tensor_is_cuda"></a>
+<a class="method_anchor" id="Tensor_is_cuda"></a>
+
+> <font size="3">is_cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -675,7 +735,9 @@
 </div>
 
 <!-- npu="910b,A3" id1420 -->
-> <font size="3">is_quantized()</font><a class="method_anchor" id="Tensor_is_quantized"></a>
+<a class="method_anchor" id="Tensor_is_quantized"></a>
+
+> <font size="3">is_quantized()</font>
 
 <div style="margin-left: 2em">
 
@@ -695,7 +757,9 @@
 </div>
 <!-- end id1421 -->
 
-> <font size="3">is_meta()</font><a class="method_anchor" id="Tensor_is_meta"></a>
+<a class="method_anchor" id="Tensor_is_meta"></a>
+
+> <font size="3">is_meta()</font>
 
 <div style="margin-left: 2em">
 
@@ -715,7 +779,9 @@
 
 </div>
 
-> <font size="3">device()</font><a class="method_anchor" id="Tensor_device"></a>
+<a class="method_anchor" id="Tensor_device"></a>
+
+> <font size="3">device()</font>
 
 <div style="margin-left: 2em">
 
@@ -735,7 +801,9 @@
 
 </div>
 
-> <font size="3">grad()</font><a class="method_anchor" id="Tensor_grad"></a>
+<a class="method_anchor" id="Tensor_grad"></a>
+
+> <font size="3">grad()</font>
 
 <div style="margin-left: 2em">
 
@@ -757,7 +825,9 @@
 
 </div>
 
-> <font size="3">ndim()</font><a class="method_anchor" id="Tensor_ndim"></a>
+<a class="method_anchor" id="Tensor_ndim"></a>
+
+> <font size="3">ndim()</font>
 
 <div style="margin-left: 2em">
 
@@ -779,7 +849,9 @@
 
 </div>
 
-> <font size="3">nextafter()</font><a class="method_anchor" id="torch_Tensor_nextafter"></a>
+<a class="method_anchor" id="torch_Tensor_nextafter"></a>
+
+> <font size="3">nextafter()</font>
 
 <div style="margin-left: 2em">
 
@@ -799,7 +871,9 @@
 
 </div>
 
-> <font size="3">orgqr()</font><a class="method_anchor" id="torch_Tensor_orgqr"></a>
+<a class="method_anchor" id="torch_Tensor_orgqr"></a>
+
+> <font size="3">orgqr()</font>
 
 <div style="margin-left: 2em">
 
@@ -819,7 +893,9 @@
 
 </div>
 
-> <font size="3">ormqr()</font><a class="method_anchor" id="torch_Tensor_ormqr"></a>
+<a class="method_anchor" id="torch_Tensor_ormqr"></a>
+
+> <font size="3">ormqr()</font>
 
 <div style="margin-left: 2em">
 
@@ -839,7 +915,9 @@
 
 </div>
 
-> <font size="3">q_per_channel_axis()</font><a class="method_anchor" id="torch_Tensor_q_per_channel_axis"></a>
+<a class="method_anchor" id="torch_Tensor_q_per_channel_axis"></a>
+
+> <font size="3">q_per_channel_axis()</font>
 
 <div style="margin-left: 2em">
 
@@ -859,7 +937,9 @@
 
 </div>
 
-> <font size="3">q_per_channel_scales()</font><a class="method_anchor" id="torch_Tensor_q_per_channel_scales"></a>
+<a class="method_anchor" id="torch_Tensor_q_per_channel_scales"></a>
+
+> <font size="3">q_per_channel_scales()</font>
 
 <div style="margin-left: 2em">
 
@@ -879,7 +959,9 @@
 
 </div>
 
-> <font size="3">q_per_channel_zero_points()</font><a class="method_anchor" id="torch_Tensor_q_per_channel_zero_points"></a>
+<a class="method_anchor" id="torch_Tensor_q_per_channel_zero_points"></a>
+
+> <font size="3">q_per_channel_zero_points()</font>
 
 <div style="margin-left: 2em">
 
@@ -899,7 +981,9 @@
 
 </div>
 
-> <font size="3">q_scale()</font><a class="method_anchor" id="torch_Tensor_q_scale"></a>
+<a class="method_anchor" id="torch_Tensor_q_scale"></a>
+
+> <font size="3">q_scale()</font>
 
 <div style="margin-left: 2em">
 
@@ -919,7 +1003,9 @@
 
 </div>
 
-> <font size="3">q_zero_point()</font><a class="method_anchor" id="torch_Tensor_q_zero_point"></a>
+<a class="method_anchor" id="torch_Tensor_q_zero_point"></a>
+
+> <font size="3">q_zero_point()</font>
 
 <div style="margin-left: 2em">
 
@@ -939,7 +1025,9 @@
 
 </div>
 
-> <font size="3">real()</font><a class="method_anchor" id="Tensor_real"></a>
+<a class="method_anchor" id="Tensor_real"></a>
+
+> <font size="3">real()</font>
 
 <div style="margin-left: 2em">
 
@@ -959,7 +1047,9 @@
 
 </div>
 
-> <font size="3">imag()</font><a class="method_anchor" id="Tensor_imag"></a>
+<a class="method_anchor" id="Tensor_imag"></a>
+
+> <font size="3">imag()</font>
 
 <div style="margin-left: 2em">
 
@@ -979,7 +1069,9 @@
 
 </div>
 
-> <font size="3">nbytes()</font><a class="method_anchor" id="Tensor_nbytes"></a>
+<a class="method_anchor" id="Tensor_nbytes"></a>
+
+> <font size="3">nbytes()</font>
 
 <div style="margin-left: 2em">
 
@@ -999,7 +1091,9 @@
 
 </div>
 
-> <font size="3">itemsize()</font><a class="method_anchor" id="Tensor_itemsize"></a>
+<a class="method_anchor" id="Tensor_itemsize"></a>
+
+> <font size="3">itemsize()</font>
 
 <div style="margin-left: 2em">
 
@@ -1019,7 +1113,9 @@
 
 </div>
 
-> <font size="3">abs()</font><a class="method_anchor" id="Tensor_abs"></a>
+<a class="method_anchor" id="Tensor_abs"></a>
+
+> <font size="3">abs()</font>
 
 <div style="margin-left: 2em">
 
@@ -1041,7 +1137,9 @@
 
 </div>
 
-> <font size="3">abs_()</font><a class="method_anchor" id="Tensor_abs_"></a>
+<a class="method_anchor" id="Tensor_abs_"></a>
+
+> <font size="3">abs_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1063,7 +1161,9 @@
 
 </div>
 
-> <font size="3">absolute()</font><a class="method_anchor" id="Tensor_absolute"></a>
+<a class="method_anchor" id="Tensor_absolute"></a>
+
+> <font size="3">absolute()</font>
 
 <div style="margin-left: 2em">
 
@@ -1085,7 +1185,9 @@
 
 </div>
 
-> <font size="3">absolute_()</font><a class="method_anchor" id="Tensor_absolute_"></a>
+<a class="method_anchor" id="Tensor_absolute_"></a>
+
+> <font size="3">absolute_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1107,7 +1209,9 @@
 
 </div>
 
-> <font size="3">acos()</font><a class="method_anchor" id="Tensor_acos"></a>
+<a class="method_anchor" id="Tensor_acos"></a>
+
+> <font size="3">acos()</font>
 
 <div style="margin-left: 2em">
 
@@ -1132,7 +1236,9 @@
 
 </div>
 
-> <font size="3">acos_()</font><a class="method_anchor" id="Tensor_acos_"></a>
+<a class="method_anchor" id="Tensor_acos_"></a>
+
+> <font size="3">acos_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1160,7 +1266,9 @@
 
 </div>
 
-> <font size="3">arccos()</font><a class="method_anchor" id="Tensor_arccos"></a>
+<a class="method_anchor" id="Tensor_arccos"></a>
+
+> <font size="3">arccos()</font>
 
 <div style="margin-left: 2em">
 
@@ -1182,7 +1290,9 @@
 
 </div>
 
-> <font size="3">arccos_()</font><a class="method_anchor" id="Tensor_arccos_"></a>
+<a class="method_anchor" id="Tensor_arccos_"></a>
+
+> <font size="3">arccos_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1210,7 +1320,9 @@
 
 </div>
 
-> <font size="3">add()</font><a class="method_anchor" id="Tensor_add"></a>
+<a class="method_anchor" id="Tensor_add"></a>
+
+> <font size="3">add()</font>
 
 <div style="margin-left: 2em">
 
@@ -1232,7 +1344,9 @@
 
 </div>
 
-> <font size="3">add_()</font><a class="method_anchor" id="Tensor_add_"></a>
+<a class="method_anchor" id="Tensor_add_"></a>
+
+> <font size="3">add_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1254,7 +1368,9 @@
 
 </div>
 
-> <font size="3">addbmm()</font><a class="method_anchor" id="Tensor_addbmm"></a>
+<a class="method_anchor" id="Tensor_addbmm"></a>
+
+> <font size="3">addbmm()</font>
 
 <div style="margin-left: 2em">
 
@@ -1276,7 +1392,9 @@
 
 </div>
 
-> <font size="3">addbmm_()</font><a class="method_anchor" id="Tensor_addbmm_"></a>
+<a class="method_anchor" id="Tensor_addbmm_"></a>
+
+> <font size="3">addbmm_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1298,7 +1416,9 @@
 
 </div>
 
-> <font size="3">addcdiv()</font><a class="method_anchor" id="Tensor_addcdiv"></a>
+<a class="method_anchor" id="Tensor_addcdiv"></a>
+
+> <font size="3">addcdiv()</font>
 
 <div style="margin-left: 2em">
 
@@ -1323,7 +1443,9 @@
 
 </div>
 
-> <font size="3">addcdiv_()</font><a class="method_anchor" id="Tensor_addcdiv_"></a>
+<a class="method_anchor" id="Tensor_addcdiv_"></a>
+
+> <font size="3">addcdiv_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1350,7 +1472,9 @@
 
 </div>
 
-> <font size="3">addcmul()</font><a class="method_anchor" id="Tensor_addcmul"></a>
+<a class="method_anchor" id="Tensor_addcmul"></a>
+
+> <font size="3">addcmul()</font>
 
 <div style="margin-left: 2em">
 
@@ -1375,7 +1499,9 @@
 
 </div>
 
-> <font size="3">addcmul_()</font><a class="method_anchor" id="Tensor_addcmul_"></a>
+<a class="method_anchor" id="Tensor_addcmul_"></a>
+
+> <font size="3">addcmul_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1402,7 +1528,9 @@
 
 </div>
 
-> <font size="3">addmm()</font><a class="method_anchor" id="Tensor_addmm"></a>
+<a class="method_anchor" id="Tensor_addmm"></a>
+
+> <font size="3">addmm()</font>
 
 <div style="margin-left: 2em">
 
@@ -1430,7 +1558,9 @@
 
 </div>
 
-> <font size="3">addmm_()</font><a class="method_anchor" id="Tensor_addmm_"></a>
+<a class="method_anchor" id="Tensor_addmm_"></a>
+
+> <font size="3">addmm_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1452,7 +1582,9 @@
 
 </div>
 
-> <font size="3">addmv()</font><a class="method_anchor" id="Tensor_addmv"></a>
+<a class="method_anchor" id="Tensor_addmv"></a>
+
+> <font size="3">addmv()</font>
 
 <div style="margin-left: 2em">
 
@@ -1474,7 +1606,9 @@
 
 </div>
 
-> <font size="3">addmv_()</font><a class="method_anchor" id="Tensor_addmv_"></a>
+<a class="method_anchor" id="Tensor_addmv_"></a>
+
+> <font size="3">addmv_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1496,7 +1630,9 @@
 
 </div>
 
-> <font size="3">addr()</font><a class="method_anchor" id="Tensor_addr"></a>
+<a class="method_anchor" id="Tensor_addr"></a>
+
+> <font size="3">addr()</font>
 
 <div style="margin-left: 2em">
 
@@ -1518,7 +1654,9 @@
 
 </div>
 
-> <font size="3">addr_()</font><a class="method_anchor" id="Tensor_addr_"></a>
+<a class="method_anchor" id="Tensor_addr_"></a>
+
+> <font size="3">addr_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1540,7 +1678,9 @@
 
 </div>
 
-> <font size="3">adjoint()</font><a class="method_anchor" id="Tensor_adjoint"></a>
+<a class="method_anchor" id="Tensor_adjoint"></a>
+
+> <font size="3">adjoint()</font>
 
 <div style="margin-left: 2em">
 
@@ -1560,7 +1700,9 @@
 
 </div>
 
-> <font size="3">allclose()</font><a class="method_anchor" id="Tensor_allclose"></a>
+<a class="method_anchor" id="Tensor_allclose"></a>
+
+> <font size="3">allclose()</font>
 
 <div style="margin-left: 2em">
 
@@ -1582,7 +1724,9 @@
 
 </div>
 
-> <font size="3">amax()</font><a class="method_anchor" id="Tensor_amax"></a>
+<a class="method_anchor" id="Tensor_amax"></a>
+
+> <font size="3">amax()</font>
 
 <div style="margin-left: 2em">
 
@@ -1604,7 +1748,9 @@
 
 </div>
 
-> <font size="3">amin()</font><a class="method_anchor" id="Tensor_amin"></a>
+<a class="method_anchor" id="Tensor_amin"></a>
+
+> <font size="3">amin()</font>
 
 <div style="margin-left: 2em">
 
@@ -1626,7 +1772,9 @@
 
 </div>
 
-> <font size="3">aminmax()</font><a class="method_anchor" id="Tensor_aminmax"></a>
+<a class="method_anchor" id="Tensor_aminmax"></a>
+
+> <font size="3">aminmax()</font>
 
 <div style="margin-left: 2em">
 
@@ -1648,7 +1796,9 @@
 
 </div>
 
-> <font size="3">angle()</font><a class="method_anchor" id="Tensor_angle"></a>
+<a class="method_anchor" id="Tensor_angle"></a>
+
+> <font size="3">angle()</font>
 
 <div style="margin-left: 2em">
 
@@ -1670,7 +1820,9 @@
 
 </div>
 
-> <font size="3">apply_()</font><a class="method_anchor" id="Tensor_apply_"></a>
+<a class="method_anchor" id="Tensor_apply_"></a>
+
+> <font size="3">apply_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1692,7 +1844,9 @@
 
 </div>
 
-> <font size="3">argmax()</font><a class="method_anchor" id="Tensor_argmax"></a>
+<a class="method_anchor" id="Tensor_argmax"></a>
+
+> <font size="3">argmax()</font>
 
 <div style="margin-left: 2em">
 
@@ -1714,7 +1868,9 @@
 
 </div>
 
-> <font size="3">argmin()</font><a class="method_anchor" id="Tensor_argmin"></a>
+<a class="method_anchor" id="Tensor_argmin"></a>
+
+> <font size="3">argmin()</font>
 
 <div style="margin-left: 2em">
 
@@ -1736,7 +1892,9 @@
 
 </div>
 
-> <font size="3">argsort()</font><a class="method_anchor" id="Tensor_argsort"></a>
+<a class="method_anchor" id="Tensor_argsort"></a>
+
+> <font size="3">argsort()</font>
 
 <div style="margin-left: 2em">
 
@@ -1764,7 +1922,9 @@
 
 </div>
 
-> <font size="3">argwhere()</font><a class="method_anchor" id="Tensor_argwhere"></a>
+<a class="method_anchor" id="Tensor_argwhere"></a>
+
+> <font size="3">argwhere()</font>
 
 <div style="margin-left: 2em">
 
@@ -1786,7 +1946,9 @@
 
 </div>
 
-> <font size="3">asin()</font><a class="method_anchor" id="Tensor_asin"></a>
+<a class="method_anchor" id="Tensor_asin"></a>
+
+> <font size="3">asin()</font>
 
 <div style="margin-left: 2em">
 
@@ -1808,7 +1970,9 @@
 
 </div>
 
-> <font size="3">asin_()</font><a class="method_anchor" id="Tensor_asin_"></a>
+<a class="method_anchor" id="Tensor_asin_"></a>
+
+> <font size="3">asin_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1830,7 +1994,9 @@
 
 </div>
 
-> <font size="3">arcsin()</font><a class="method_anchor" id="Tensor_arcsin"></a>
+<a class="method_anchor" id="Tensor_arcsin"></a>
+
+> <font size="3">arcsin()</font>
 
 <div style="margin-left: 2em">
 
@@ -1852,7 +2018,9 @@
 
 </div>
 
-> <font size="3">arcsin_()</font><a class="method_anchor" id="Tensor_arcsin_"></a>
+<a class="method_anchor" id="Tensor_arcsin_"></a>
+
+> <font size="3">arcsin_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1874,7 +2042,9 @@
 
 </div>
 
-> <font size="3">as_strided()</font><a class="method_anchor" id="Tensor_as_strided"></a>
+<a class="method_anchor" id="Tensor_as_strided"></a>
+
+> <font size="3">as_strided()</font>
 
 <div style="margin-left: 2em">
 
@@ -1896,7 +2066,9 @@
 
 </div>
 
-> <font size="3">atan()</font><a class="method_anchor" id="Tensor_atan"></a>
+<a class="method_anchor" id="Tensor_atan"></a>
+
+> <font size="3">atan()</font>
 
 <div style="margin-left: 2em">
 
@@ -1918,7 +2090,9 @@
 
 </div>
 
-> <font size="3">atan_()</font><a class="method_anchor" id="Tensor_atan_"></a>
+<a class="method_anchor" id="Tensor_atan_"></a>
+
+> <font size="3">atan_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1940,7 +2114,9 @@
 
 </div>
 
-> <font size="3">arctan()</font><a class="method_anchor" id="Tensor_arctan"></a>
+<a class="method_anchor" id="Tensor_arctan"></a>
+
+> <font size="3">arctan()</font>
 
 <div style="margin-left: 2em">
 
@@ -1962,7 +2138,9 @@
 
 </div>
 
-> <font size="3">arctan_()</font><a class="method_anchor" id="Tensor_arctan_"></a>
+<a class="method_anchor" id="Tensor_arctan_"></a>
+
+> <font size="3">arctan_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1984,7 +2162,9 @@
 
 </div>
 
-> <font size="3">atan2()</font><a class="method_anchor" id="Tensor_atan2"></a>
+<a class="method_anchor" id="Tensor_atan2"></a>
+
+> <font size="3">atan2()</font>
 
 <div style="margin-left: 2em">
 
@@ -2006,7 +2186,9 @@
 
 </div>
 
-> <font size="3">atan2_()</font><a class="method_anchor" id="Tensor_atan2_"></a>
+<a class="method_anchor" id="Tensor_atan2_"></a>
+
+> <font size="3">atan2_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2031,7 +2213,9 @@
 
 </div>
 
-> <font size="3">arctan2()</font><a class="method_anchor" id="Tensor_arctan2"></a>
+<a class="method_anchor" id="Tensor_arctan2"></a>
+
+> <font size="3">arctan2()</font>
 
 <div style="margin-left: 2em">
 
@@ -2053,7 +2237,9 @@
 
 </div>
 
-> <font size="3">arctan2_()</font><a class="method_anchor" id="Tensor_arctan2_"></a>
+<a class="method_anchor" id="Tensor_arctan2_"></a>
+
+> <font size="3">arctan2_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2075,7 +2261,9 @@
 
 </div>
 
-> <font size="3">all()</font><a class="method_anchor" id="Tensor_all"></a>
+<a class="method_anchor" id="Tensor_all"></a>
+
+> <font size="3">all()</font>
 
 <div style="margin-left: 2em">
 
@@ -2097,7 +2285,9 @@
 
 </div>
 
-> <font size="3">any()</font><a class="method_anchor" id="Tensor_any"></a>
+<a class="method_anchor" id="Tensor_any"></a>
+
+> <font size="3">any()</font>
 
 <div style="margin-left: 2em">
 
@@ -2119,7 +2309,9 @@
 
 </div>
 
-> <font size="3">backward()</font><a class="method_anchor" id="Tensor_backward"></a>
+<a class="method_anchor" id="Tensor_backward"></a>
+
+> <font size="3">backward()</font>
 
 <div style="margin-left: 2em">
 
@@ -2141,7 +2333,9 @@
 
 </div>
 
-> <font size="3">baddbmm()</font><a class="method_anchor" id="Tensor_baddbmm"></a>
+<a class="method_anchor" id="Tensor_baddbmm"></a>
+
+> <font size="3">baddbmm()</font>
 
 <div style="margin-left: 2em">
 
@@ -2163,7 +2357,9 @@
 
 </div>
 
-> <font size="3">baddbmm_()</font><a class="method_anchor" id="Tensor_baddbmm_"></a>
+<a class="method_anchor" id="Tensor_baddbmm_"></a>
+
+> <font size="3">baddbmm_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2185,7 +2381,9 @@
 
 </div>
 
-> <font size="3">bernoulli()</font><a class="method_anchor" id="Tensor_bernoulli"></a>
+<a class="method_anchor" id="Tensor_bernoulli"></a>
+
+> <font size="3">bernoulli()</font>
 
 <div style="margin-left: 2em">
 
@@ -2210,7 +2408,9 @@
 
 </div>
 
-> <font size="3">bernoulli_()</font><a class="method_anchor" id="Tensor_bernoulli_"></a>
+<a class="method_anchor" id="Tensor_bernoulli_"></a>
+
+> <font size="3">bernoulli_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2238,7 +2438,9 @@
 
 </div>
 
-> <font size="3">bfloat16()</font><a class="method_anchor" id="Tensor_bfloat16"></a>
+<a class="method_anchor" id="Tensor_bfloat16"></a>
+
+> <font size="3">bfloat16()</font>
 
 <div style="margin-left: 2em">
 
@@ -2260,7 +2462,9 @@
 
 </div>
 
-> <font size="3">bincount()</font><a class="method_anchor" id="Tensor_bincount"></a>
+<a class="method_anchor" id="Tensor_bincount"></a>
+
+> <font size="3">bincount()</font>
 
 <div style="margin-left: 2em">
 
@@ -2285,7 +2489,9 @@
 
 </div>
 
-> <font size="3">bitwise_not()</font><a class="method_anchor" id="Tensor_bitwise_not"></a>
+<a class="method_anchor" id="Tensor_bitwise_not"></a>
+
+> <font size="3">bitwise_not()</font>
 
 <div style="margin-left: 2em">
 
@@ -2307,7 +2513,9 @@
 
 </div>
 
-> <font size="3">bitwise_not_()</font><a class="method_anchor" id="Tensor_bitwise_not_"></a>
+<a class="method_anchor" id="Tensor_bitwise_not_"></a>
+
+> <font size="3">bitwise_not_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2329,7 +2537,9 @@
 
 </div>
 
-> <font size="3">bitwise_and()</font><a class="method_anchor" id="Tensor_bitwise_and"></a>
+<a class="method_anchor" id="Tensor_bitwise_and"></a>
+
+> <font size="3">bitwise_and()</font>
 
 <div style="margin-left: 2em">
 
@@ -2351,7 +2561,9 @@
 
 </div>
 
-> <font size="3">bitwise_and_()</font><a class="method_anchor" id="Tensor_bitwise_and_"></a>
+<a class="method_anchor" id="Tensor_bitwise_and_"></a>
+
+> <font size="3">bitwise_and_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2373,7 +2585,9 @@
 
 </div>
 
-> <font size="3">bitwise_or()</font><a class="method_anchor" id="Tensor_bitwise_or"></a>
+<a class="method_anchor" id="Tensor_bitwise_or"></a>
+
+> <font size="3">bitwise_or()</font>
 
 <div style="margin-left: 2em">
 
@@ -2395,7 +2609,9 @@
 
 </div>
 
-> <font size="3">bitwise_or_()</font><a class="method_anchor" id="Tensor_bitwise_or_"></a>
+<a class="method_anchor" id="Tensor_bitwise_or_"></a>
+
+> <font size="3">bitwise_or_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2417,7 +2633,9 @@
 
 </div>
 
-> <font size="3">bitwise_xor()</font><a class="method_anchor" id="Tensor_bitwise_xor"></a>
+<a class="method_anchor" id="Tensor_bitwise_xor"></a>
+
+> <font size="3">bitwise_xor()</font>
 
 <div style="margin-left: 2em">
 
@@ -2439,7 +2657,9 @@
 
 </div>
 
-> <font size="3">bitwise_xor_()</font><a class="method_anchor" id="Tensor_bitwise_xor_"></a>
+<a class="method_anchor" id="Tensor_bitwise_xor_"></a>
+
+> <font size="3">bitwise_xor_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2461,7 +2681,9 @@
 
 </div>
 
-> <font size="3">bitwise_left_shift()</font><a class="method_anchor" id="Tensor_bitwise_left_shift"></a>
+<a class="method_anchor" id="Tensor_bitwise_left_shift"></a>
+
+> <font size="3">bitwise_left_shift()</font>
 
 <div style="margin-left: 2em">
 
@@ -2481,7 +2703,9 @@
 
 </div>
 
-> <font size="3">bmm()</font><a class="method_anchor" id="Tensor_bmm"></a>
+<a class="method_anchor" id="Tensor_bmm"></a>
+
+> <font size="3">bmm()</font>
 
 <div style="margin-left: 2em">
 
@@ -2509,7 +2733,9 @@
 
 </div>
 
-> <font size="3">bool()</font><a class="method_anchor" id="Tensor_bool"></a>
+<a class="method_anchor" id="Tensor_bool"></a>
+
+> <font size="3">bool()</font>
 
 <div style="margin-left: 2em">
 
@@ -2531,7 +2757,9 @@
 
 </div>
 
-> <font size="3">byte()</font><a class="method_anchor" id="Tensor_byte"></a>
+<a class="method_anchor" id="Tensor_byte"></a>
+
+> <font size="3">byte()</font>
 
 <div style="margin-left: 2em">
 
@@ -2553,7 +2781,9 @@
 
 </div>
 
-> <font size="3">broadcast_to()</font><a class="method_anchor" id="Tensor_broadcast_to"></a>
+<a class="method_anchor" id="Tensor_broadcast_to"></a>
+
+> <font size="3">broadcast_to()</font>
 
 <div style="margin-left: 2em">
 
@@ -2575,7 +2805,9 @@
 
 </div>
 
-> <font size="3">cauchy_()</font><a class="method_anchor" id="Tensor_cauchy_"></a>
+<a class="method_anchor" id="Tensor_cauchy_"></a>
+
+> <font size="3">cauchy_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2595,7 +2827,9 @@
 
 </div>
 
-> <font size="3">ceil()</font><a class="method_anchor" id="Tensor_ceil"></a>
+<a class="method_anchor" id="Tensor_ceil"></a>
+
+> <font size="3">ceil()</font>
 
 <div style="margin-left: 2em">
 
@@ -2617,7 +2851,9 @@
 
 </div>
 
-> <font size="3">ceil_()</font><a class="method_anchor" id="Tensor_ceil_"></a>
+<a class="method_anchor" id="Tensor_ceil_"></a>
+
+> <font size="3">ceil_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2639,7 +2875,9 @@
 
 </div>
 
-> <font size="3">char()</font><a class="method_anchor" id="Tensor_char"></a>
+<a class="method_anchor" id="Tensor_char"></a>
+
+> <font size="3">char()</font>
 
 <div style="margin-left: 2em">
 
@@ -2661,7 +2899,9 @@
 
 </div>
 
-> <font size="3">cholesky_inverse()</font><a class="method_anchor" id="Tensor_cholesky_inverse"></a>
+<a class="method_anchor" id="Tensor_cholesky_inverse"></a>
+
+> <font size="3">cholesky_inverse()</font>
 
 <div style="margin-left: 2em">
 
@@ -2681,7 +2921,9 @@
 
 </div>
 
-> <font size="3">chunk()</font><a class="method_anchor" id="Tensor_chunk"></a>
+<a class="method_anchor" id="Tensor_chunk"></a>
+
+> <font size="3">chunk()</font>
 
 <div style="margin-left: 2em">
 
@@ -2703,7 +2945,9 @@
 
 </div>
 
-> <font size="3">clamp()</font><a class="method_anchor" id="Tensor_clamp"></a>
+<a class="method_anchor" id="Tensor_clamp"></a>
+
+> <font size="3">clamp()</font>
 
 <div style="margin-left: 2em">
 
@@ -2725,7 +2969,9 @@
 
 </div>
 
-> <font size="3">clamp_()</font><a class="method_anchor" id="Tensor_clamp_"></a>
+<a class="method_anchor" id="Tensor_clamp_"></a>
+
+> <font size="3">clamp_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2747,7 +2993,9 @@
 
 </div>
 
-> <font size="3">clip()</font><a class="method_anchor" id="Tensor_clip"></a>
+<a class="method_anchor" id="Tensor_clip"></a>
+
+> <font size="3">clip()</font>
 
 <div style="margin-left: 2em">
 
@@ -2769,7 +3017,9 @@
 
 </div>
 
-> <font size="3">clip_()</font><a class="method_anchor" id="Tensor_clip_"></a>
+<a class="method_anchor" id="Tensor_clip_"></a>
+
+> <font size="3">clip_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2791,7 +3041,9 @@
 
 </div>
 
-> <font size="3">clone()</font><a class="method_anchor" id="Tensor_clone"></a>
+<a class="method_anchor" id="Tensor_clone"></a>
+
+> <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
 
@@ -2813,7 +3065,9 @@
 
 </div>
 
-> <font size="3">contiguous()</font><a class="method_anchor" id="Tensor_contiguous"></a>
+<a class="method_anchor" id="Tensor_contiguous"></a>
+
+> <font size="3">contiguous()</font>
 
 <div style="margin-left: 2em">
 
@@ -2835,7 +3089,9 @@
 
 </div>
 
-> <font size="3">copy_()</font><a class="method_anchor" id="Tensor_copy_"></a>
+<a class="method_anchor" id="Tensor_copy_"></a>
+
+> <font size="3">copy_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2860,7 +3116,9 @@
 
 </div>
 
-> <font size="3">conj()</font><a class="method_anchor" id="Tensor_conj"></a>
+<a class="method_anchor" id="Tensor_conj"></a>
+
+> <font size="3">conj()</font>
 
 <div style="margin-left: 2em">
 
@@ -2882,7 +3140,9 @@
 
 </div>
 
-> <font size="3">renorm_()</font><a class="method_anchor" id="torch_Tensor_renorm_"></a>
+<a class="method_anchor" id="torch_Tensor_renorm_"></a>
+
+> <font size="3">renorm_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2902,7 +3162,9 @@
 
 </div>
 
-> <font size="3">resolve_conj()</font><a class="method_anchor" id="Tensor_resolve_conj"></a>
+<a class="method_anchor" id="Tensor_resolve_conj"></a>
+
+> <font size="3">resolve_conj()</font>
 
 <div style="margin-left: 2em">
 
@@ -2924,7 +3186,9 @@
 
 </div>
 
-> <font size="3">resolve_neg()</font><a class="method_anchor" id="Tensor_resolve_neg"></a>
+<a class="method_anchor" id="Tensor_resolve_neg"></a>
+
+> <font size="3">resolve_neg()</font>
 
 <div style="margin-left: 2em">
 
@@ -2946,7 +3210,9 @@
 
 </div>
 
-> <font size="3">copysign()</font><a class="method_anchor" id="Tensor_copysign"></a>
+<a class="method_anchor" id="Tensor_copysign"></a>
+
+> <font size="3">copysign()</font>
 
 <div style="margin-left: 2em">
 
@@ -2971,7 +3237,9 @@
 
 </div>
 
-> <font size="3">copysign_()</font><a class="method_anchor" id="Tensor_copysign_"></a>
+<a class="method_anchor" id="Tensor_copysign_"></a>
+
+> <font size="3">copysign_()</font>
 
 <div style="margin-left: 2em">
 
@@ -2991,7 +3259,9 @@
 
 </div>
 
-> <font size="3">cos()</font><a class="method_anchor" id="Tensor_cos"></a>
+<a class="method_anchor" id="Tensor_cos"></a>
+
+> <font size="3">cos()</font>
 
 <div style="margin-left: 2em">
 
@@ -3013,7 +3283,9 @@
 
 </div>
 
-> <font size="3">cos_()</font><a class="method_anchor" id="Tensor_cos_"></a>
+<a class="method_anchor" id="Tensor_cos_"></a>
+
+> <font size="3">cos_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3035,7 +3307,9 @@
 
 </div>
 
-> <font size="3">cosh()</font><a class="method_anchor" id="Tensor_cosh"></a>
+<a class="method_anchor" id="Tensor_cosh"></a>
+
+> <font size="3">cosh()</font>
 
 <div style="margin-left: 2em">
 
@@ -3057,7 +3331,9 @@
 
 </div>
 
-> <font size="3">cosh_()</font><a class="method_anchor" id="Tensor_cosh_"></a>
+<a class="method_anchor" id="Tensor_cosh_"></a>
+
+> <font size="3">cosh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3079,7 +3355,9 @@
 
 </div>
 
-> <font size="3">corrcoef()</font><a class="method_anchor" id="Tensor_corrcoef"></a>
+<a class="method_anchor" id="Tensor_corrcoef"></a>
+
+> <font size="3">corrcoef()</font>
 
 <div style="margin-left: 2em">
 
@@ -3099,7 +3377,9 @@
 
 </div>
 
-> <font size="3">count_nonzero()</font><a class="method_anchor" id="Tensor_count_nonzero"></a>
+<a class="method_anchor" id="Tensor_count_nonzero"></a>
+
+> <font size="3">count_nonzero()</font>
 
 <div style="margin-left: 2em">
 
@@ -3121,7 +3401,9 @@
 
 </div>
 
-> <font size="3">cov()</font><a class="method_anchor" id="Tensor_cov"></a>
+<a class="method_anchor" id="Tensor_cov"></a>
+
+> <font size="3">cov()</font>
 
 <div style="margin-left: 2em">
 
@@ -3143,7 +3425,9 @@
 
 </div>
 
-> <font size="3">acosh()</font><a class="method_anchor" id="Tensor_acosh"></a>
+<a class="method_anchor" id="Tensor_acosh"></a>
+
+> <font size="3">acosh()</font>
 
 <div style="margin-left: 2em">
 
@@ -3168,7 +3452,9 @@
 
 </div>
 
-> <font size="3">acosh_()</font><a class="method_anchor" id="Tensor_acosh_"></a>
+<a class="method_anchor" id="Tensor_acosh_"></a>
+
+> <font size="3">acosh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3190,7 +3476,9 @@
 
 </div>
 
-> <font size="3">arccosh()</font><a class="method_anchor" id="Tensor_arccosh"></a>
+<a class="method_anchor" id="Tensor_arccosh"></a>
+
+> <font size="3">arccosh()</font>
 
 <div style="margin-left: 2em">
 
@@ -3212,7 +3500,9 @@
 
 </div>
 
-> <font size="3">arccosh_()</font><a class="method_anchor" id="Tensor_arccosh_"></a>
+<a class="method_anchor" id="Tensor_arccosh_"></a>
+
+> <font size="3">arccosh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3234,7 +3524,9 @@
 
 </div>
 
-> <font size="3">cpu()</font><a class="method_anchor" id="Tensor_cpu"></a>
+<a class="method_anchor" id="Tensor_cpu"></a>
+
+> <font size="3">cpu()</font>
 
 <div style="margin-left: 2em">
 
@@ -3254,7 +3546,9 @@
 
 </div>
 
-> <font size="3">cross()</font><a class="method_anchor" id="Tensor_cross"></a>
+<a class="method_anchor" id="Tensor_cross"></a>
+
+> <font size="3">cross()</font>
 
 <div style="margin-left: 2em">
 
@@ -3279,7 +3573,9 @@
 
 </div>
 
-> <font size="3">cuda()</font><a class="method_anchor" id="Tensor_cuda"></a>
+<a class="method_anchor" id="Tensor_cuda"></a>
+
+> <font size="3">cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -3301,7 +3597,9 @@
 
 </div>
 
-> <font size="3">logcumsumexp()</font><a class="method_anchor" id="Tensor_logcumsumexp"></a>
+<a class="method_anchor" id="Tensor_logcumsumexp"></a>
+
+> <font size="3">logcumsumexp()</font>
 
 <div style="margin-left: 2em">
 
@@ -3321,7 +3619,9 @@
 
 </div>
 
-> <font size="3">cummax()</font><a class="method_anchor" id="Tensor_cummax"></a>
+<a class="method_anchor" id="Tensor_cummax"></a>
+
+> <font size="3">cummax()</font>
 
 <div style="margin-left: 2em">
 
@@ -3346,7 +3646,9 @@
 
 </div>
 
-> <font size="3">cummin()</font><a class="method_anchor" id="Tensor_cummin"></a>
+<a class="method_anchor" id="Tensor_cummin"></a>
+
+> <font size="3">cummin()</font>
 
 <div style="margin-left: 2em">
 
@@ -3368,7 +3670,9 @@
 
 </div>
 
-> <font size="3">cumprod()</font><a class="method_anchor" id="Tensor_cumprod"></a>
+<a class="method_anchor" id="Tensor_cumprod"></a>
+
+> <font size="3">cumprod()</font>
 
 <div style="margin-left: 2em">
 
@@ -3388,7 +3692,9 @@
 
 </div>
 
-> <font size="3">cumprod_()</font><a class="method_anchor" id="Tensor_cumprod_"></a>
+<a class="method_anchor" id="Tensor_cumprod_"></a>
+
+> <font size="3">cumprod_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3408,7 +3714,9 @@
 
 </div>
 
-> <font size="3">cumsum()</font><a class="method_anchor" id="Tensor_cumsum"></a>
+<a class="method_anchor" id="Tensor_cumsum"></a>
+
+> <font size="3">cumsum()</font>
 
 <div style="margin-left: 2em">
 
@@ -3433,7 +3741,9 @@
 
 </div>
 
-> <font size="3">cumsum_()</font><a class="method_anchor" id="Tensor_cumsum_"></a>
+<a class="method_anchor" id="Tensor_cumsum_"></a>
+
+> <font size="3">cumsum_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3455,7 +3765,9 @@
 
 </div>
 
-> <font size="3">cfloat()</font><a class="method_anchor" id="Tensor_cfloat"></a>
+<a class="method_anchor" id="Tensor_cfloat"></a>
+
+> <font size="3">cfloat()</font>
 
 <div style="margin-left: 2em">
 
@@ -3475,7 +3787,9 @@
 
 </div>
 
-> <font size="3">cdouble()</font><a class="method_anchor" id="Tensor_cdouble"></a>
+<a class="method_anchor" id="Tensor_cdouble"></a>
+
+> <font size="3">cdouble()</font>
 
 <div style="margin-left: 2em">
 
@@ -3495,7 +3809,9 @@
 
 </div>
 
-> <font size="3">data_ptr()</font><a class="method_anchor" id="Tensor_data_ptr"></a>
+<a class="method_anchor" id="Tensor_data_ptr"></a>
+
+> <font size="3">data_ptr()</font>
 
 <div style="margin-left: 2em">
 
@@ -3517,7 +3833,9 @@
 
 </div>
 
-> <font size="3">deg2rad()</font><a class="method_anchor" id="Tensor_deg2rad"></a>
+<a class="method_anchor" id="Tensor_deg2rad"></a>
+
+> <font size="3">deg2rad()</font>
 
 <div style="margin-left: 2em">
 
@@ -3539,7 +3857,9 @@
 
 </div>
 
-> <font size="3">dequantize()</font><a class="method_anchor" id="Tensor_dequantize"></a>
+<a class="method_anchor" id="Tensor_dequantize"></a>
+
+> <font size="3">dequantize()</font>
 
 <div style="margin-left: 2em">
 
@@ -3561,7 +3881,9 @@
 
 </div>
 
-> <font size="3">dense_dim()</font><a class="method_anchor" id="Tensor_dense_dim"></a>
+<a class="method_anchor" id="Tensor_dense_dim"></a>
+
+> <font size="3">dense_dim()</font>
 
 <div style="margin-left: 2em">
 
@@ -3581,7 +3903,9 @@
 
 </div>
 
-> <font size="3">detach()</font><a class="method_anchor" id="Tensor_detach"></a>
+<a class="method_anchor" id="Tensor_detach"></a>
+
+> <font size="3">detach()</font>
 
 <div style="margin-left: 2em">
 
@@ -3603,7 +3927,9 @@
 
 </div>
 
-> <font size="3">detach_()</font><a class="method_anchor" id="Tensor_detach_"></a>
+<a class="method_anchor" id="Tensor_detach_"></a>
+
+> <font size="3">detach_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3625,7 +3951,9 @@
 
 </div>
 
-> <font size="3">diag()</font><a class="method_anchor" id="Tensor_diag"></a>
+<a class="method_anchor" id="Tensor_diag"></a>
+
+> <font size="3">diag()</font>
 
 <div style="margin-left: 2em">
 
@@ -3647,7 +3975,9 @@
 
 </div>
 
-> <font size="3">diag_embed()</font><a class="method_anchor" id="Tensor_diag_embed"></a>
+<a class="method_anchor" id="Tensor_diag_embed"></a>
+
+> <font size="3">diag_embed()</font>
 
 <div style="margin-left: 2em">
 
@@ -3669,7 +3999,9 @@
 
 </div>
 
-> <font size="3">diagflat()</font><a class="method_anchor" id="Tensor_diagflat"></a>
+<a class="method_anchor" id="Tensor_diagflat"></a>
+
+> <font size="3">diagflat()</font>
 
 <div style="margin-left: 2em">
 
@@ -3691,7 +4023,9 @@
 
 </div>
 
-> <font size="3">diagonal()</font><a class="method_anchor" id="Tensor_diagonal"></a>
+<a class="method_anchor" id="Tensor_diagonal"></a>
+
+> <font size="3">diagonal()</font>
 
 <div style="margin-left: 2em">
 
@@ -3713,7 +4047,9 @@
 
 </div>
 
-> <font size="3">diagonal_scatter()</font><a class="method_anchor" id="Tensor_diagonal_scatter"></a>
+<a class="method_anchor" id="Tensor_diagonal_scatter"></a>
+
+> <font size="3">diagonal_scatter()</font>
 
 <div style="margin-left: 2em">
 
@@ -3735,7 +4071,9 @@
 
 </div>
 
-> <font size="3">fill_diagonal_()</font><a class="method_anchor" id="Tensor_fill_diagonal_"></a>
+<a class="method_anchor" id="Tensor_fill_diagonal_"></a>
+
+> <font size="3">fill_diagonal_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3757,7 +4095,9 @@
 
 </div>
 
-> <font size="3">fmax()</font><a class="method_anchor" id="Tensor_fmax"></a>
+<a class="method_anchor" id="Tensor_fmax"></a>
+
+> <font size="3">fmax()</font>
 
 <div style="margin-left: 2em">
 
@@ -3777,7 +4117,9 @@
 
 </div>
 
-> <font size="3">fmin()</font><a class="method_anchor" id="Tensor_fmin"></a>
+<a class="method_anchor" id="Tensor_fmin"></a>
+
+> <font size="3">fmin()</font>
 
 <div style="margin-left: 2em">
 
@@ -3797,7 +4139,9 @@
 
 </div>
 
-> <font size="3">diff()</font><a class="method_anchor" id="Tensor_diff"></a>
+<a class="method_anchor" id="Tensor_diff"></a>
+
+> <font size="3">diff()</font>
 
 <div style="margin-left: 2em">
 
@@ -3819,7 +4163,9 @@
 
 </div>
 
-> <font size="3">dim()</font><a class="method_anchor" id="Tensor_dim"></a>
+<a class="method_anchor" id="Tensor_dim"></a>
+
+> <font size="3">dim()</font>
 
 <div style="margin-left: 2em">
 
@@ -3841,7 +4187,9 @@
 
 </div>
 
-> <font size="3">digamma_()</font><a class="method_anchor" id="Tensor_digamma_"></a>
+<a class="method_anchor" id="Tensor_digamma_"></a>
+
+> <font size="3">digamma_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3861,7 +4209,9 @@
 
 </div>
 
-> <font size="3">dim_order()</font><a class="method_anchor" id="Tensor_dim_order"></a>
+<a class="method_anchor" id="Tensor_dim_order"></a>
+
+> <font size="3">dim_order()</font>
 
 <div style="margin-left: 2em">
 
@@ -3881,7 +4231,9 @@
 
 </div>
 
-> <font size="3">dist()</font><a class="method_anchor" id="Tensor_dist"></a>
+<a class="method_anchor" id="Tensor_dist"></a>
+
+> <font size="3">dist()</font>
 
 <div style="margin-left: 2em">
 
@@ -3905,7 +4257,9 @@
 
 </div>
 
-> <font size="3">div()</font><a class="method_anchor" id="Tensor_div"></a>
+<a class="method_anchor" id="Tensor_div"></a>
+
+> <font size="3">div()</font>
 
 <div style="margin-left: 2em">
 
@@ -3927,7 +4281,9 @@
 
 </div>
 
-> <font size="3">div_()</font><a class="method_anchor" id="Tensor_div_"></a>
+<a class="method_anchor" id="Tensor_div_"></a>
+
+> <font size="3">div_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3949,7 +4305,9 @@
 
 </div>
 
-> <font size="3">divide()</font><a class="method_anchor" id="Tensor_divide"></a>
+<a class="method_anchor" id="Tensor_divide"></a>
+
+> <font size="3">divide()</font>
 
 <div style="margin-left: 2em">
 
@@ -3971,7 +4329,9 @@
 
 </div>
 
-> <font size="3">divide_()</font><a class="method_anchor" id="Tensor_divide_"></a>
+<a class="method_anchor" id="Tensor_divide_"></a>
+
+> <font size="3">divide_()</font>
 
 <div style="margin-left: 2em">
 
@@ -3993,7 +4353,9 @@
 
 </div>
 
-> <font size="3">dot()</font><a class="method_anchor" id="Tensor_dot"></a>
+<a class="method_anchor" id="Tensor_dot"></a>
+
+> <font size="3">dot()</font>
 
 <div style="margin-left: 2em">
 
@@ -4015,7 +4377,9 @@
 
 </div>
 
-> <font size="3">double()</font><a class="method_anchor" id="Tensor_double"></a>
+<a class="method_anchor" id="Tensor_double"></a>
+
+> <font size="3">double()</font>
 
 <div style="margin-left: 2em">
 
@@ -4041,7 +4405,9 @@
 
 </div>
 
-> <font size="3">dsplit()</font><a class="method_anchor" id="Tensor_dsplit"></a>
+<a class="method_anchor" id="Tensor_dsplit"></a>
+
+> <font size="3">dsplit()</font>
 
 <div style="margin-left: 2em">
 
@@ -4063,7 +4429,9 @@
 
 </div>
 
-> <font size="3">element_size()</font><a class="method_anchor" id="Tensor_element_size"></a>
+<a class="method_anchor" id="Tensor_element_size"></a>
+
+> <font size="3">element_size()</font>
 
 <div style="margin-left: 2em">
 
@@ -4085,7 +4453,9 @@
 
 </div>
 
-> <font size="3">eq()</font><a class="method_anchor" id="Tensor_eq"></a>
+<a class="method_anchor" id="Tensor_eq"></a>
+
+> <font size="3">eq()</font>
 
 <div style="margin-left: 2em">
 
@@ -4107,7 +4477,9 @@
 
 </div>
 
-> <font size="3">eq_()</font><a class="method_anchor" id="Tensor_eq_"></a>
+<a class="method_anchor" id="Tensor_eq_"></a>
+
+> <font size="3">eq_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4129,7 +4501,9 @@
 
 </div>
 
-> <font size="3">equal()</font><a class="method_anchor" id="Tensor_equal"></a>
+<a class="method_anchor" id="Tensor_equal"></a>
+
+> <font size="3">equal()</font>
 
 <div style="margin-left: 2em">
 
@@ -4151,7 +4525,9 @@
 
 </div>
 
-> <font size="3">erf()</font><a class="method_anchor" id="Tensor_erf"></a>
+<a class="method_anchor" id="Tensor_erf"></a>
+
+> <font size="3">erf()</font>
 
 <div style="margin-left: 2em">
 
@@ -4173,7 +4549,9 @@
 
 </div>
 
-> <font size="3">erf_()</font><a class="method_anchor" id="Tensor_erf_"></a>
+<a class="method_anchor" id="Tensor_erf_"></a>
+
+> <font size="3">erf_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4195,7 +4573,9 @@
 
 </div>
 
-> <font size="3">erfc()</font><a class="method_anchor" id="Tensor_erfc"></a>
+<a class="method_anchor" id="Tensor_erfc"></a>
+
+> <font size="3">erfc()</font>
 
 <div style="margin-left: 2em">
 
@@ -4217,7 +4597,9 @@
 
 </div>
 
-> <font size="3">erfc_()</font><a class="method_anchor" id="Tensor_erfc_"></a>
+<a class="method_anchor" id="Tensor_erfc_"></a>
+
+> <font size="3">erfc_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4239,7 +4621,9 @@
 
 </div>
 
-> <font size="3">erfinv()</font><a class="method_anchor" id="Tensor_erfinv"></a>
+<a class="method_anchor" id="Tensor_erfinv"></a>
+
+> <font size="3">erfinv()</font>
 
 <div style="margin-left: 2em">
 
@@ -4261,7 +4645,9 @@
 
 </div>
 
-> <font size="3">erfinv_()</font><a class="method_anchor" id="Tensor_erfinv_"></a>
+<a class="method_anchor" id="Tensor_erfinv_"></a>
+
+> <font size="3">erfinv_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4283,7 +4669,9 @@
 
 </div>
 
-> <font size="3">exp()</font><a class="method_anchor" id="Tensor_exp"></a>
+<a class="method_anchor" id="Tensor_exp"></a>
+
+> <font size="3">exp()</font>
 
 <div style="margin-left: 2em">
 
@@ -4305,7 +4693,9 @@
 
 </div>
 
-> <font size="3">exp_()</font><a class="method_anchor" id="Tensor_exp_"></a>
+<a class="method_anchor" id="Tensor_exp_"></a>
+
+> <font size="3">exp_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4327,7 +4717,9 @@
 
 </div>
 
-> <font size="3">expm1()</font><a class="method_anchor" id="Tensor_expm1"></a>
+<a class="method_anchor" id="Tensor_expm1"></a>
+
+> <font size="3">expm1()</font>
 
 <div style="margin-left: 2em">
 
@@ -4349,7 +4741,9 @@
 
 </div>
 
-> <font size="3">expm1_()</font><a class="method_anchor" id="Tensor_expm1_"></a>
+<a class="method_anchor" id="Tensor_expm1_"></a>
+
+> <font size="3">expm1_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4371,7 +4765,9 @@
 
 </div>
 
-> <font size="3">expand()</font><a class="method_anchor" id="Tensor_expand"></a>
+<a class="method_anchor" id="Tensor_expand"></a>
+
+> <font size="3">expand()</font>
 
 <div style="margin-left: 2em">
 
@@ -4393,7 +4789,9 @@
 
 </div>
 
-> <font size="3">expand_as()</font><a class="method_anchor" id="Tensor_expand_as"></a>
+<a class="method_anchor" id="Tensor_expand_as"></a>
+
+> <font size="3">expand_as()</font>
 
 <div style="margin-left: 2em">
 
@@ -4415,7 +4813,9 @@
 
 </div>
 
-> <font size="3">exponential_()</font><a class="method_anchor" id="Tensor_exponential_"></a>
+<a class="method_anchor" id="Tensor_exponential_"></a>
+
+> <font size="3">exponential_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4443,7 +4843,9 @@
 
 </div>
 
-> <font size="3">fix()</font><a class="method_anchor" id="Tensor_fix"></a>
+<a class="method_anchor" id="Tensor_fix"></a>
+
+> <font size="3">fix()</font>
 
 <div style="margin-left: 2em">
 
@@ -4465,7 +4867,9 @@
 
 </div>
 
-> <font size="3">fix_()</font><a class="method_anchor" id="Tensor_fix_"></a>
+<a class="method_anchor" id="Tensor_fix_"></a>
+
+> <font size="3">fix_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4487,7 +4891,9 @@
 
 </div>
 
-> <font size="3">fill_()</font><a class="method_anchor" id="Tensor_fill_"></a>
+<a class="method_anchor" id="Tensor_fill_"></a>
+
+> <font size="3">fill_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4509,7 +4915,9 @@
 
 </div>
 
-> <font size="3">flatten()</font><a class="method_anchor" id="Tensor_flatten"></a>
+<a class="method_anchor" id="Tensor_flatten"></a>
+
+> <font size="3">flatten()</font>
 
 <div style="margin-left: 2em">
 
@@ -4531,7 +4939,9 @@
 
 </div>
 
-> <font size="3">flip()</font><a class="method_anchor" id="Tensor_flip"></a>
+<a class="method_anchor" id="Tensor_flip"></a>
+
+> <font size="3">flip()</font>
 
 <div style="margin-left: 2em">
 
@@ -4553,7 +4963,9 @@
 
 </div>
 
-> <font size="3">fliplr()</font><a class="method_anchor" id="Tensor_fliplr"></a>
+<a class="method_anchor" id="Tensor_fliplr"></a>
+
+> <font size="3">fliplr()</font>
 
 <div style="margin-left: 2em">
 
@@ -4575,7 +4987,9 @@
 
 </div>
 
-> <font size="3">flipud()</font><a class="method_anchor" id="Tensor_flipud"></a>
+<a class="method_anchor" id="Tensor_flipud"></a>
+
+> <font size="3">flipud()</font>
 
 <div style="margin-left: 2em">
 
@@ -4597,7 +5011,9 @@
 
 </div>
 
-> <font size="3">float()</font><a class="method_anchor" id="Tensor_float"></a>
+<a class="method_anchor" id="Tensor_float"></a>
+
+> <font size="3">float()</font>
 
 <div style="margin-left: 2em">
 
@@ -4619,7 +5035,9 @@
 
 </div>
 
-> <font size="3">float_power()</font><a class="method_anchor" id="Tensor_float_power"></a>
+<a class="method_anchor" id="Tensor_float_power"></a>
+
+> <font size="3">float_power()</font>
 
 <div style="margin-left: 2em">
 
@@ -4641,7 +5059,9 @@
 
 </div>
 
-> <font size="3">float_power_()</font><a class="method_anchor" id="Tensor_float_power_"></a>
+<a class="method_anchor" id="Tensor_float_power_"></a>
+
+> <font size="3">float_power_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4663,7 +5083,9 @@
 
 </div>
 
-> <font size="3">floor()</font><a class="method_anchor" id="Tensor_floor"></a>
+<a class="method_anchor" id="Tensor_floor"></a>
+
+> <font size="3">floor()</font>
 
 <div style="margin-left: 2em">
 
@@ -4685,7 +5107,9 @@
 
 </div>
 
-> <font size="3">floor_()</font><a class="method_anchor" id="Tensor_floor_"></a>
+<a class="method_anchor" id="Tensor_floor_"></a>
+
+> <font size="3">floor_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4707,7 +5131,9 @@
 
 </div>
 
-> <font size="3">floor_divide()</font><a class="method_anchor" id="Tensor_floor_divide"></a>
+<a class="method_anchor" id="Tensor_floor_divide"></a>
+
+> <font size="3">floor_divide()</font>
 
 <div style="margin-left: 2em">
 
@@ -4729,7 +5155,9 @@
 
 </div>
 
-> <font size="3">floor_divide_()</font><a class="method_anchor" id="Tensor_floor_divide_"></a>
+<a class="method_anchor" id="Tensor_floor_divide_"></a>
+
+> <font size="3">floor_divide_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4751,7 +5179,9 @@
 
 </div>
 
-> <font size="3">fmod()</font><a class="method_anchor" id="Tensor_fmod"></a>
+<a class="method_anchor" id="Tensor_fmod"></a>
+
+> <font size="3">fmod()</font>
 
 <div style="margin-left: 2em">
 
@@ -4773,7 +5203,9 @@
 
 </div>
 
-> <font size="3">fmod_()</font><a class="method_anchor" id="Tensor_fmod_"></a>
+<a class="method_anchor" id="Tensor_fmod_"></a>
+
+> <font size="3">fmod_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4795,7 +5227,9 @@
 
 </div>
 
-> <font size="3">frac()</font><a class="method_anchor" id="Tensor_frac"></a>
+<a class="method_anchor" id="Tensor_frac"></a>
+
+> <font size="3">frac()</font>
 
 <div style="margin-left: 2em">
 
@@ -4817,7 +5251,9 @@
 
 </div>
 
-> <font size="3">frac_()</font><a class="method_anchor" id="Tensor_frac_"></a>
+<a class="method_anchor" id="Tensor_frac_"></a>
+
+> <font size="3">frac_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4839,7 +5275,9 @@
 
 </div>
 
-> <font size="3">gather()</font><a class="method_anchor" id="Tensor_gather"></a>
+<a class="method_anchor" id="Tensor_gather"></a>
+
+> <font size="3">gather()</font>
 
 <div style="margin-left: 2em">
 
@@ -4868,7 +5306,9 @@
 
 </div>
 
-> <font size="3">ge()</font><a class="method_anchor" id="Tensor_ge"></a>
+<a class="method_anchor" id="Tensor_ge"></a>
+
+> <font size="3">ge()</font>
 
 <div style="margin-left: 2em">
 
@@ -4890,7 +5330,9 @@
 
 </div>
 
-> <font size="3">ge_()</font><a class="method_anchor" id="Tensor_ge_"></a>
+<a class="method_anchor" id="Tensor_ge_"></a>
+
+> <font size="3">ge_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4912,7 +5354,9 @@
 
 </div>
 
-> <font size="3">greater_equal()</font><a class="method_anchor" id="Tensor_greater_equal"></a>
+<a class="method_anchor" id="Tensor_greater_equal"></a>
+
+> <font size="3">greater_equal()</font>
 
 <div style="margin-left: 2em">
 
@@ -4934,7 +5378,9 @@
 
 </div>
 
-> <font size="3">greater_equal_()</font><a class="method_anchor" id="Tensor_greater_equal_"></a>
+<a class="method_anchor" id="Tensor_greater_equal_"></a>
+
+> <font size="3">greater_equal_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4956,7 +5402,9 @@
 
 </div>
 
-> <font size="3">geometric_()</font><a class="method_anchor" id="Tensor_geometric_"></a>
+<a class="method_anchor" id="Tensor_geometric_"></a>
+
+> <font size="3">geometric_()</font>
 
 <div style="margin-left: 2em">
 
@@ -4976,7 +5424,9 @@
 
 </div>
 
-> <font size="3">ger()</font><a class="method_anchor" id="Tensor_ger"></a>
+<a class="method_anchor" id="Tensor_ger"></a>
+
+> <font size="3">ger()</font>
 
 <div style="margin-left: 2em">
 
@@ -4996,7 +5446,9 @@
 
 </div>
 
-> <font size="3">get_device()</font><a class="method_anchor" id="Tensor_get_device"></a>
+<a class="method_anchor" id="Tensor_get_device"></a>
+
+> <font size="3">get_device()</font>
 
 <div style="margin-left: 2em">
 
@@ -5016,7 +5468,9 @@
 
 </div>
 
-> <font size="3">gt()</font><a class="method_anchor" id="Tensor_gt"></a>
+<a class="method_anchor" id="Tensor_gt"></a>
+
+> <font size="3">gt()</font>
 
 <div style="margin-left: 2em">
 
@@ -5038,7 +5492,9 @@
 
 </div>
 
-> <font size="3">gt_()</font><a class="method_anchor" id="Tensor_gt_"></a>
+<a class="method_anchor" id="Tensor_gt_"></a>
+
+> <font size="3">gt_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5060,7 +5516,9 @@
 
 </div>
 
-> <font size="3">greater()</font><a class="method_anchor" id="Tensor_greater"></a>
+<a class="method_anchor" id="Tensor_greater"></a>
+
+> <font size="3">greater()</font>
 
 <div style="margin-left: 2em">
 
@@ -5082,7 +5540,9 @@
 
 </div>
 
-> <font size="3">greater_()</font><a class="method_anchor" id="Tensor_greater_"></a>
+<a class="method_anchor" id="Tensor_greater_"></a>
+
+> <font size="3">greater_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5104,7 +5564,9 @@
 
 </div>
 
-> <font size="3">half()</font><a class="method_anchor" id="Tensor_half"></a>
+<a class="method_anchor" id="Tensor_half"></a>
+
+> <font size="3">half()</font>
 
 <div style="margin-left: 2em">
 
@@ -5126,7 +5588,9 @@
 
 </div>
 
-> <font size="3">hardshrink()</font><a class="method_anchor" id="Tensor_hardshrink"></a>
+<a class="method_anchor" id="Tensor_hardshrink"></a>
+
+> <font size="3">hardshrink()</font>
 
 <div style="margin-left: 2em">
 
@@ -5148,7 +5612,9 @@
 
 </div>
 
-> <font size="3">heaviside()</font><a class="method_anchor" id="Tensor_heaviside"></a>
+<a class="method_anchor" id="Tensor_heaviside"></a>
+
+> <font size="3">heaviside()</font>
 
 <div style="margin-left: 2em">
 
@@ -5170,7 +5636,9 @@
 
 </div>
 
-> <font size="3">histc()</font><a class="method_anchor" id="Tensor_histc"></a>
+<a class="method_anchor" id="Tensor_histc"></a>
+
+> <font size="3">histc()</font>
 
 <div style="margin-left: 2em">
 
@@ -5192,7 +5660,9 @@
 
 </div>
 
-> <font size="3">hsplit()</font><a class="method_anchor" id="Tensor_hsplit"></a>
+<a class="method_anchor" id="Tensor_hsplit"></a>
+
+> <font size="3">hsplit()</font>
 
 <div style="margin-left: 2em">
 
@@ -5214,7 +5684,9 @@
 
 </div>
 
-> <font size="3">hypot_()</font><a class="method_anchor" id="Tensor_hypot_"></a>
+<a class="method_anchor" id="Tensor_hypot_"></a>
+
+> <font size="3">hypot_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5234,7 +5706,9 @@
 
 </div>
 
-> <font size="3">i0()</font><a class="method_anchor" id="Tensor_i0"></a>
+<a class="method_anchor" id="Tensor_i0"></a>
+
+> <font size="3">i0()</font>
 
 <div style="margin-left: 2em">
 
@@ -5254,7 +5728,9 @@
 
 </div>
 
-> <font size="3">i0_()</font><a class="method_anchor" id="Tensor_i0_"></a>
+<a class="method_anchor" id="Tensor_i0_"></a>
+
+> <font size="3">i0_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5274,7 +5750,9 @@
 
 </div>
 
-> <font size="3">igamma()</font><a class="method_anchor" id="Tensor_igamma"></a>
+<a class="method_anchor" id="Tensor_igamma"></a>
+
+> <font size="3">igamma()</font>
 
 <div style="margin-left: 2em">
 
@@ -5294,7 +5772,9 @@
 
 </div>
 
-> <font size="3">igamma_()</font><a class="method_anchor" id="Tensor_igamma_"></a>
+<a class="method_anchor" id="Tensor_igamma_"></a>
+
+> <font size="3">igamma_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5314,7 +5794,9 @@
 
 </div>
 
-> <font size="3">igammac()</font><a class="method_anchor" id="Tensor_igammac"></a>
+<a class="method_anchor" id="Tensor_igammac"></a>
+
+> <font size="3">igammac()</font>
 
 <div style="margin-left: 2em">
 
@@ -5334,7 +5816,9 @@
 
 </div>
 
-> <font size="3">igammac_()</font><a class="method_anchor" id="Tensor_igammac_"></a>
+<a class="method_anchor" id="Tensor_igammac_"></a>
+
+> <font size="3">igammac_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5354,7 +5838,9 @@
 
 </div>
 
-> <font size="3">index_add_()</font><a class="method_anchor" id="Tensor_index_add_"></a>
+<a class="method_anchor" id="Tensor_index_add_"></a>
+
+> <font size="3">index_add_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5376,7 +5862,9 @@
 
 </div>
 
-> <font size="3">index_add()</font><a class="method_anchor" id="Tensor_index_add"></a>
+<a class="method_anchor" id="Tensor_index_add"></a>
+
+> <font size="3">index_add()</font>
 
 <div style="margin-left: 2em">
 
@@ -5398,7 +5886,9 @@
 
 </div>
 
-> <font size="3">index_copy_()</font><a class="method_anchor" id="Tensor_index_copy_"></a>
+<a class="method_anchor" id="Tensor_index_copy_"></a>
+
+> <font size="3">index_copy_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5420,7 +5910,9 @@
 
 </div>
 
-> <font size="3">index_copy()</font><a class="method_anchor" id="Tensor_index_copy"></a>
+<a class="method_anchor" id="Tensor_index_copy"></a>
+
+> <font size="3">index_copy()</font>
 
 <div style="margin-left: 2em">
 
@@ -5442,7 +5934,9 @@
 
 </div>
 
-> <font size="3">index_fill_()</font><a class="method_anchor" id="Tensor_index_fill_"></a>
+<a class="method_anchor" id="Tensor_index_fill_"></a>
+
+> <font size="3">index_fill_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5464,7 +5958,9 @@
 
 </div>
 
-> <font size="3">index_fill()</font><a class="method_anchor" id="Tensor_index_fill"></a>
+<a class="method_anchor" id="Tensor_index_fill"></a>
+
+> <font size="3">index_fill()</font>
 
 <div style="margin-left: 2em">
 
@@ -5486,7 +5982,9 @@
 
 </div>
 
-> <font size="3">index_put_()</font><a class="method_anchor" id="Tensor_index_put_"></a>
+<a class="method_anchor" id="Tensor_index_put_"></a>
+
+> <font size="3">index_put_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5514,7 +6012,9 @@
 
 </div>
 
-> <font size="3">index_put()</font><a class="method_anchor" id="Tensor_index_put"></a>
+<a class="method_anchor" id="Tensor_index_put"></a>
+
+> <font size="3">index_put()</font>
 
 <div style="margin-left: 2em">
 
@@ -5542,7 +6042,9 @@
 
 </div>
 
-> <font size="3">index_reduce_()</font><a class="method_anchor" id="Tensor_index_reduce_"></a>
+<a class="method_anchor" id="Tensor_index_reduce_"></a>
+
+> <font size="3">index_reduce_()</font>
 
 <div style="margin-left: 2em">
 
@@ -5564,7 +6066,9 @@
 
 </div>
 
-> <font size="3">index_reduce()</font><a class="method_anchor" id="Tensor_index_reduce"></a>
+<a class="method_anchor" id="Tensor_index_reduce"></a>
+
+> <font size="3">index_reduce()</font>
 
 <div style="margin-left: 2em">
 
@@ -5586,7 +6090,9 @@
 
 </div>
 
-> <font size="3">index_select()</font><a class="method_anchor" id="Tensor_index_select"></a>
+<a class="method_anchor" id="Tensor_index_select"></a>
+
+> <font size="3">index_select()</font>
 
 <div style="margin-left: 2em">
 
@@ -5609,7 +6115,9 @@
 </div>
 
 <!-- npu="910b,A3" id1422 -->
-> <font size="3">indices()</font><a class="method_anchor" id="Tensor_indices"></a>
+<a class="method_anchor" id="Tensor_indices"></a>
+
+> <font size="3">indices()</font>
 
 <div style="margin-left: 2em">
 
@@ -5629,7 +6137,9 @@
 </div>
 <!-- end id1423 -->
 
-> <font size="3">inner()</font><a class="method_anchor" id="Tensor_inner"></a>
+<a class="method_anchor" id="Tensor_inner"></a>
+
+> <font size="3">inner()</font>
 
 <div style="margin-left: 2em">
 
@@ -5651,7 +6161,9 @@
 
 </div>
 
-> <font size="3">int()</font><a class="method_anchor" id="Tensor_int"></a>
+<a class="method_anchor" id="Tensor_int"></a>
+
+> <font size="3">int()</font>
 
 <div style="margin-left: 2em">
 
@@ -5673,7 +6185,9 @@
 
 </div>
 
-> <font size="3">int_repr()</font><a class="method_anchor" id="Tensor_int_repr"></a>
+<a class="method_anchor" id="Tensor_int_repr"></a>
+
+> <font size="3">int_repr()</font>
 
 <div style="margin-left: 2em">
 
@@ -5693,7 +6207,9 @@
 
 </div>
 
-> <font size="3">inverse()</font><a class="method_anchor" id="Tensor_inverse"></a>
+<a class="method_anchor" id="Tensor_inverse"></a>
+
+> <font size="3">inverse()</font>
 
 <div style="margin-left: 2em">
 
@@ -5713,7 +6229,9 @@
 
 </div>
 
-> <font size="3">isclose()</font><a class="method_anchor" id="Tensor_isclose"></a>
+<a class="method_anchor" id="Tensor_isclose"></a>
+
+> <font size="3">isclose()</font>
 
 <div style="margin-left: 2em">
 
@@ -5735,7 +6253,9 @@
 
 </div>
 
-> <font size="3">isfinite()</font><a class="method_anchor" id="Tensor_isfinite"></a>
+<a class="method_anchor" id="Tensor_isfinite"></a>
+
+> <font size="3">isfinite()</font>
 
 <div style="margin-left: 2em">
 
@@ -5757,7 +6277,9 @@
 
 </div>
 
-> <font size="3">isinf()</font><a class="method_anchor" id="Tensor_isinf"></a>
+<a class="method_anchor" id="Tensor_isinf"></a>
+
+> <font size="3">isinf()</font>
 
 <div style="margin-left: 2em">
 
@@ -5779,7 +6301,9 @@
 
 </div>
 
-> <font size="3">isposinf()</font><a class="method_anchor" id="Tensor_isposinf"></a>
+<a class="method_anchor" id="Tensor_isposinf"></a>
+
+> <font size="3">isposinf()</font>
 
 <div style="margin-left: 2em">
 
@@ -5801,7 +6325,9 @@
 
 </div>
 
-> <font size="3">isneginf()</font><a class="method_anchor" id="Tensor_isneginf"></a>
+<a class="method_anchor" id="Tensor_isneginf"></a>
+
+> <font size="3">isneginf()</font>
 
 <div style="margin-left: 2em">
 
@@ -5823,7 +6349,9 @@
 
 </div>
 
-> <font size="3">isnan()</font><a class="method_anchor" id="Tensor_isnan"></a>
+<a class="method_anchor" id="Tensor_isnan"></a>
+
+> <font size="3">isnan()</font>
 
 <div style="margin-left: 2em">
 
@@ -5845,7 +6373,9 @@
 
 </div>
 
-> <font size="3">is_contiguous()</font><a class="method_anchor" id="Tensor_is_contiguous"></a>
+<a class="method_anchor" id="Tensor_is_contiguous"></a>
+
+> <font size="3">is_contiguous()</font>
 
 <div style="margin-left: 2em">
 
@@ -5867,7 +6397,9 @@
 
 </div>
 
-> <font size="3">is_complex()</font><a class="method_anchor" id="Tensor_is_complex"></a>
+<a class="method_anchor" id="Tensor_is_complex"></a>
+
+> <font size="3">is_complex()</font>
 
 <div style="margin-left: 2em">
 
@@ -5889,7 +6421,9 @@
 
 </div>
 
-> <font size="3">is_conj()</font><a class="method_anchor" id="Tensor_is_conj"></a>
+<a class="method_anchor" id="Tensor_is_conj"></a>
+
+> <font size="3">is_conj()</font>
 
 <div style="margin-left: 2em">
 
@@ -5911,7 +6445,9 @@
 
 </div>
 
-> <font size="3">is_floating_point()</font><a class="method_anchor" id="Tensor_is_floating_point"></a>
+<a class="method_anchor" id="Tensor_is_floating_point"></a>
+
+> <font size="3">is_floating_point()</font>
 
 <div style="margin-left: 2em">
 
@@ -5933,7 +6469,9 @@
 
 </div>
 
-> <font size="3">is_inference()</font><a class="method_anchor" id="Tensor_is_inference"></a>
+<a class="method_anchor" id="Tensor_is_inference"></a>
+
+> <font size="3">is_inference()</font>
 
 <div style="margin-left: 2em">
 
@@ -5955,7 +6493,9 @@
 
 </div>
 
-> <font size="3">is_leaf()</font><a class="method_anchor" id="Tensor_is_leaf"></a>
+<a class="method_anchor" id="Tensor_is_leaf"></a>
+
+> <font size="3">is_leaf()</font>
 
 <div style="margin-left: 2em">
 
@@ -5975,7 +6515,9 @@
 
 </div>
 
-> <font size="3">is_pinned()</font><a class="method_anchor" id="Tensor_is_pinned"></a>
+<a class="method_anchor" id="Tensor_is_pinned"></a>
+
+> <font size="3">is_pinned()</font>
 
 <div style="margin-left: 2em">
 
@@ -5997,7 +6539,9 @@
 
 </div>
 
-> <font size="3">is_set_to()</font><a class="method_anchor" id="Tensor_is_set_to"></a>
+<a class="method_anchor" id="Tensor_is_set_to"></a>
+
+> <font size="3">is_set_to()</font>
 
 <div style="margin-left: 2em">
 
@@ -6019,7 +6563,9 @@
 
 </div>
 
-> <font size="3">is_shared()</font><a class="method_anchor" id="Tensor_is_shared"></a>
+<a class="method_anchor" id="Tensor_is_shared"></a>
+
+> <font size="3">is_shared()</font>
 
 <div style="margin-left: 2em">
 
@@ -6039,7 +6585,9 @@
 
 </div>
 
-> <font size="3">is_signed()</font><a class="method_anchor" id="Tensor_is_signed"></a>
+<a class="method_anchor" id="Tensor_is_signed"></a>
+
+> <font size="3">is_signed()</font>
 
 <div style="margin-left: 2em">
 
@@ -6062,7 +6610,9 @@
 </div>
 
 <!-- npu="910b,A3" id1424 -->
-> <font size="3">is_sparse()</font><a class="method_anchor" id="Tensor_is_sparse"></a>
+<a class="method_anchor" id="Tensor_is_sparse"></a>
+
+> <font size="3">is_sparse()</font>
 
 <div style="margin-left: 2em">
 
@@ -6084,7 +6634,9 @@
 </div>
 <!-- end id1425 -->
 
-> <font size="3">isreal()</font><a class="method_anchor" id="Tensor_isreal"></a>
+<a class="method_anchor" id="Tensor_isreal"></a>
+
+> <font size="3">isreal()</font>
 
 <div style="margin-left: 2em">
 
@@ -6106,7 +6658,9 @@
 
 </div>
 
-> <font size="3">item()</font><a class="method_anchor" id="Tensor_item"></a>
+<a class="method_anchor" id="Tensor_item"></a>
+
+> <font size="3">item()</font>
 
 <div style="margin-left: 2em">
 
@@ -6128,7 +6682,9 @@
 
 </div>
 
-> <font size="3">kthvalue()</font><a class="method_anchor" id="Tensor_kthvalue"></a>
+<a class="method_anchor" id="Tensor_kthvalue"></a>
+
+> <font size="3">kthvalue()</font>
 
 <div style="margin-left: 2em">
 
@@ -6150,7 +6706,9 @@
 
 </div>
 
-> <font size="3">lcm()</font><a class="method_anchor" id="Tensor_lcm"></a>
+<a class="method_anchor" id="Tensor_lcm"></a>
+
+> <font size="3">lcm()</font>
 
 <div style="margin-left: 2em">
 
@@ -6170,7 +6728,9 @@
 
 </div>
 
-> <font size="3">ldexp()</font><a class="method_anchor" id="Tensor_ldexp"></a>
+<a class="method_anchor" id="Tensor_ldexp"></a>
+
+> <font size="3">ldexp()</font>
 
 <div style="margin-left: 2em">
 
@@ -6192,7 +6752,9 @@
 
 </div>
 
-> <font size="3">ldexp_()</font><a class="method_anchor" id="Tensor_ldexp_"></a>
+<a class="method_anchor" id="Tensor_ldexp_"></a>
+
+> <font size="3">ldexp_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6214,7 +6776,9 @@
 
 </div>
 
-> <font size="3">le()</font><a class="method_anchor" id="Tensor_le"></a>
+<a class="method_anchor" id="Tensor_le"></a>
+
+> <font size="3">le()</font>
 
 <div style="margin-left: 2em">
 
@@ -6236,7 +6800,9 @@
 
 </div>
 
-> <font size="3">le_()</font><a class="method_anchor" id="Tensor_le_"></a>
+<a class="method_anchor" id="Tensor_le_"></a>
+
+> <font size="3">le_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6258,7 +6824,9 @@
 
 </div>
 
-> <font size="3">less_equal()</font><a class="method_anchor" id="Tensor_less_equal"></a>
+<a class="method_anchor" id="Tensor_less_equal"></a>
+
+> <font size="3">less_equal()</font>
 
 <div style="margin-left: 2em">
 
@@ -6280,7 +6848,9 @@
 
 </div>
 
-> <font size="3">less_equal_()</font><a class="method_anchor" id="Tensor_less_equal_"></a>
+<a class="method_anchor" id="Tensor_less_equal_"></a>
+
+> <font size="3">less_equal_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6302,7 +6872,9 @@
 
 </div>
 
-> <font size="3">lerp()</font><a class="method_anchor" id="Tensor_lerp"></a>
+<a class="method_anchor" id="Tensor_lerp"></a>
+
+> <font size="3">lerp()</font>
 
 <div style="margin-left: 2em">
 
@@ -6324,7 +6896,9 @@
 
 </div>
 
-> <font size="3">lerp_()</font><a class="method_anchor" id="Tensor_lerp_"></a>
+<a class="method_anchor" id="Tensor_lerp_"></a>
+
+> <font size="3">lerp_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6346,7 +6920,9 @@
 
 </div>
 
-> <font size="3">lgamma()</font><a class="method_anchor" id="Tensor_lgamma"></a>
+<a class="method_anchor" id="Tensor_lgamma"></a>
+
+> <font size="3">lgamma()</font>
 
 <div style="margin-left: 2em">
 
@@ -6366,7 +6942,9 @@
 
 </div>
 
-> <font size="3">lgamma_()</font><a class="method_anchor" id="Tensor_lgamma_"></a>
+<a class="method_anchor" id="Tensor_lgamma_"></a>
+
+> <font size="3">lgamma_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6386,7 +6964,9 @@
 
 </div>
 
-> <font size="3">log()</font><a class="method_anchor" id="Tensor_log"></a>
+<a class="method_anchor" id="Tensor_log"></a>
+
+> <font size="3">log()</font>
 
 <div style="margin-left: 2em">
 
@@ -6408,7 +6988,9 @@
 
 </div>
 
-> <font size="3">log_()</font><a class="method_anchor" id="Tensor_log_"></a>
+<a class="method_anchor" id="Tensor_log_"></a>
+
+> <font size="3">log_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6430,7 +7012,9 @@
 
 </div>
 
-> <font size="3">log10()</font><a class="method_anchor" id="Tensor_log10"></a>
+<a class="method_anchor" id="Tensor_log10"></a>
+
+> <font size="3">log10()</font>
 
 <div style="margin-left: 2em">
 
@@ -6452,7 +7036,9 @@
 
 </div>
 
-> <font size="3">log10_()</font><a class="method_anchor" id="Tensor_log10_"></a>
+<a class="method_anchor" id="Tensor_log10_"></a>
+
+> <font size="3">log10_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6474,7 +7060,9 @@
 
 </div>
 
-> <font size="3">log1p()</font><a class="method_anchor" id="Tensor_log1p"></a>
+<a class="method_anchor" id="Tensor_log1p"></a>
+
+> <font size="3">log1p()</font>
 
 <div style="margin-left: 2em">
 
@@ -6496,7 +7084,9 @@
 
 </div>
 
-> <font size="3">log1p_()</font><a class="method_anchor" id="Tensor_log1p_"></a>
+<a class="method_anchor" id="Tensor_log1p_"></a>
+
+> <font size="3">log1p_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6518,7 +7108,9 @@
 
 </div>
 
-> <font size="3">log2()</font><a class="method_anchor" id="Tensor_log2"></a>
+<a class="method_anchor" id="Tensor_log2"></a>
+
+> <font size="3">log2()</font>
 
 <div style="margin-left: 2em">
 
@@ -6540,7 +7132,9 @@
 
 </div>
 
-> <font size="3">log2_()</font><a class="method_anchor" id="Tensor_log2_"></a>
+<a class="method_anchor" id="Tensor_log2_"></a>
+
+> <font size="3">log2_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6562,7 +7156,9 @@
 
 </div>
 
-> <font size="3">logaddexp()</font><a class="method_anchor" id="Tensor_logaddexp"></a>
+<a class="method_anchor" id="Tensor_logaddexp"></a>
+
+> <font size="3">logaddexp()</font>
 
 <div style="margin-left: 2em">
 
@@ -6584,7 +7180,9 @@
 
 </div>
 
-> <font size="3">logaddexp2()</font><a class="method_anchor" id="Tensor_logaddexp2"></a>
+<a class="method_anchor" id="Tensor_logaddexp2"></a>
+
+> <font size="3">logaddexp2()</font>
 
 <div style="margin-left: 2em">
 
@@ -6606,7 +7204,9 @@
 
 </div>
 
-> <font size="3">logsumexp()</font><a class="method_anchor" id="Tensor_logsumexp"></a>
+<a class="method_anchor" id="Tensor_logsumexp"></a>
+
+> <font size="3">logsumexp()</font>
 
 <div style="margin-left: 2em">
 
@@ -6628,7 +7228,9 @@
 
 </div>
 
-> <font size="3">logical_and()</font><a class="method_anchor" id="Tensor_logical_and"></a>
+<a class="method_anchor" id="Tensor_logical_and"></a>
+
+> <font size="3">logical_and()</font>
 
 <div style="margin-left: 2em">
 
@@ -6650,7 +7252,9 @@
 
 </div>
 
-> <font size="3">logical_and_()</font><a class="method_anchor" id="Tensor_logical_and_"></a>
+<a class="method_anchor" id="Tensor_logical_and_"></a>
+
+> <font size="3">logical_and_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6672,7 +7276,9 @@
 
 </div>
 
-> <font size="3">logical_not()</font><a class="method_anchor" id="Tensor_logical_not"></a>
+<a class="method_anchor" id="Tensor_logical_not"></a>
+
+> <font size="3">logical_not()</font>
 
 <div style="margin-left: 2em">
 
@@ -6694,7 +7300,9 @@
 
 </div>
 
-> <font size="3">logical_not_()</font><a class="method_anchor" id="Tensor_logical_not_"></a>
+<a class="method_anchor" id="Tensor_logical_not_"></a>
+
+> <font size="3">logical_not_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6716,7 +7324,9 @@
 
 </div>
 
-> <font size="3">logical_or()</font><a class="method_anchor" id="Tensor_logical_or"></a>
+<a class="method_anchor" id="Tensor_logical_or"></a>
+
+> <font size="3">logical_or()</font>
 
 <div style="margin-left: 2em">
 
@@ -6738,7 +7348,9 @@
 
 </div>
 
-> <font size="3">logical_or_()</font><a class="method_anchor" id="Tensor_logical_or_"></a>
+<a class="method_anchor" id="Tensor_logical_or_"></a>
+
+> <font size="3">logical_or_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6760,7 +7372,9 @@
 
 </div>
 
-> <font size="3">logical_xor()</font><a class="method_anchor" id="Tensor_logical_xor"></a>
+<a class="method_anchor" id="Tensor_logical_xor"></a>
+
+> <font size="3">logical_xor()</font>
 
 <div style="margin-left: 2em">
 
@@ -6785,7 +7399,9 @@
 
 </div>
 
-> <font size="3">logical_xor_()</font><a class="method_anchor" id="Tensor_logical_xor_"></a>
+<a class="method_anchor" id="Tensor_logical_xor_"></a>
+
+> <font size="3">logical_xor_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6807,7 +7423,9 @@
 
 </div>
 
-> <font size="3">logit()</font><a class="method_anchor" id="Tensor_logit"></a>
+<a class="method_anchor" id="Tensor_logit"></a>
+
+> <font size="3">logit()</font>
 
 <div style="margin-left: 2em">
 
@@ -6832,7 +7450,9 @@
 
 </div>
 
-> <font size="3">logit_()</font><a class="method_anchor" id="Tensor_logit_"></a>
+<a class="method_anchor" id="Tensor_logit_"></a>
+
+> <font size="3">logit_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6857,7 +7477,9 @@
 
 </div>
 
-> <font size="3">long()</font><a class="method_anchor" id="Tensor_long"></a>
+<a class="method_anchor" id="Tensor_long"></a>
+
+> <font size="3">long()</font>
 
 <div style="margin-left: 2em">
 
@@ -6879,7 +7501,9 @@
 
 </div>
 
-> <font size="3">lt()</font><a class="method_anchor" id="Tensor_lt"></a>
+<a class="method_anchor" id="Tensor_lt"></a>
+
+> <font size="3">lt()</font>
 
 <div style="margin-left: 2em">
 
@@ -6901,7 +7525,9 @@
 
 </div>
 
-> <font size="3">lt_()</font><a class="method_anchor" id="Tensor_lt_"></a>
+<a class="method_anchor" id="Tensor_lt_"></a>
+
+> <font size="3">lt_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6923,7 +7549,9 @@
 
 </div>
 
-> <font size="3">less()</font><a class="method_anchor" id="Tensor_less"></a>
+<a class="method_anchor" id="Tensor_less"></a>
+
+> <font size="3">less()</font>
 
 <div style="margin-left: 2em">
 
@@ -6945,7 +7573,9 @@
 
 </div>
 
-> <font size="3">less_()</font><a class="method_anchor" id="Tensor_less_"></a>
+<a class="method_anchor" id="Tensor_less_"></a>
+
+> <font size="3">less_()</font>
 
 <div style="margin-left: 2em">
 
@@ -6967,7 +7597,9 @@
 
 </div>
 
-> <font size="3">as_subclass()</font><a class="method_anchor" id="Tensor_as_subclass"></a>
+<a class="method_anchor" id="Tensor_as_subclass"></a>
+
+> <font size="3">as_subclass()</font>
 
 <div style="margin-left: 2em">
 
@@ -6987,7 +7619,9 @@
 
 </div>
 
-> <font size="3">map_()</font><a class="method_anchor" id="Tensor_map_"></a>
+<a class="method_anchor" id="Tensor_map_"></a>
+
+> <font size="3">map_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7009,7 +7643,9 @@
 
 </div>
 
-> <font size="3">masked_scatter_()</font><a class="method_anchor" id="Tensor_masked_scatter_"></a>
+<a class="method_anchor" id="Tensor_masked_scatter_"></a>
+
+> <font size="3">masked_scatter_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7031,7 +7667,9 @@
 
 </div>
 
-> <font size="3">masked_scatter()</font><a class="method_anchor" id="Tensor_masked_scatter"></a>
+<a class="method_anchor" id="Tensor_masked_scatter"></a>
+
+> <font size="3">masked_scatter()</font>
 
 <div style="margin-left: 2em">
 
@@ -7059,7 +7697,9 @@
 
 </div>
 
-> <font size="3">masked_fill_()</font><a class="method_anchor" id="Tensor_masked_fill_"></a>
+<a class="method_anchor" id="Tensor_masked_fill_"></a>
+
+> <font size="3">masked_fill_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7081,7 +7721,9 @@
 
 </div>
 
-> <font size="3">masked_fill()</font><a class="method_anchor" id="Tensor_masked_fill"></a>
+<a class="method_anchor" id="Tensor_masked_fill"></a>
+
+> <font size="3">masked_fill()</font>
 
 <div style="margin-left: 2em">
 
@@ -7103,7 +7745,9 @@
 
 </div>
 
-> <font size="3">masked_select()</font><a class="method_anchor" id="Tensor_masked_select"></a>
+<a class="method_anchor" id="Tensor_masked_select"></a>
+
+> <font size="3">masked_select()</font>
 
 <div style="margin-left: 2em">
 
@@ -7125,7 +7769,9 @@
 
 </div>
 
-> <font size="3">matmul()</font><a class="method_anchor" id="Tensor_matmul"></a>
+<a class="method_anchor" id="Tensor_matmul"></a>
+
+> <font size="3">matmul()</font>
 
 <div style="margin-left: 2em">
 
@@ -7150,7 +7796,9 @@
 
 </div>
 
-> <font size="3">matrix_power()</font><a class="method_anchor" id="Tensor_matrix_power"></a>
+<a class="method_anchor" id="Tensor_matrix_power"></a>
+
+> <font size="3">matrix_power()</font>
 
 <div style="margin-left: 2em">
 
@@ -7172,7 +7820,9 @@
 
 </div>
 
-> <font size="3">max()</font><a class="method_anchor" id="Tensor_max"></a>
+<a class="method_anchor" id="Tensor_max"></a>
+
+> <font size="3">max()</font>
 
 <div style="margin-left: 2em">
 
@@ -7194,7 +7844,9 @@
 
 </div>
 
-> <font size="3">maximum()</font><a class="method_anchor" id="Tensor_maximum"></a>
+<a class="method_anchor" id="Tensor_maximum"></a>
+
+> <font size="3">maximum()</font>
 
 <div style="margin-left: 2em">
 
@@ -7216,7 +7868,9 @@
 
 </div>
 
-> <font size="3">mean()</font><a class="method_anchor" id="Tensor_mean"></a>
+<a class="method_anchor" id="Tensor_mean"></a>
+
+> <font size="3">mean()</font>
 
 <div style="margin-left: 2em">
 
@@ -7238,7 +7892,9 @@
 
 </div>
 
-> <font size="3">nanmean()</font><a class="method_anchor" id="Tensor_nanmean"></a>
+<a class="method_anchor" id="Tensor_nanmean"></a>
+
+> <font size="3">nanmean()</font>
 
 <div style="margin-left: 2em">
 
@@ -7260,7 +7916,9 @@
 
 </div>
 
-> <font size="3">median()</font><a class="method_anchor" id="Tensor_median"></a>
+<a class="method_anchor" id="Tensor_median"></a>
+
+> <font size="3">median()</font>
 
 <div style="margin-left: 2em">
 
@@ -7285,7 +7943,9 @@
 
 </div>
 
-> <font size="3">min()</font><a class="method_anchor" id="Tensor_min"></a>
+<a class="method_anchor" id="Tensor_min"></a>
+
+> <font size="3">min()</font>
 
 <div style="margin-left: 2em">
 
@@ -7307,7 +7967,9 @@
 
 </div>
 
-> <font size="3">minimum()</font><a class="method_anchor" id="Tensor_minimum"></a>
+<a class="method_anchor" id="Tensor_minimum"></a>
+
+> <font size="3">minimum()</font>
 
 <div style="margin-left: 2em">
 
@@ -7329,7 +7991,9 @@
 
 </div>
 
-> <font size="3">mm()</font><a class="method_anchor" id="Tensor_mm"></a>
+<a class="method_anchor" id="Tensor_mm"></a>
+
+> <font size="3">mm()</font>
 
 <div style="margin-left: 2em">
 
@@ -7357,7 +8021,9 @@
 
 </div>
 
-> <font size="3">mode()</font><a class="method_anchor" id="Tensor_mode"></a>
+<a class="method_anchor" id="Tensor_mode"></a>
+
+> <font size="3">mode()</font>
 
 <div style="margin-left: 2em">
 
@@ -7377,7 +8043,9 @@
 
 </div>
 
-> <font size="3">movedim()</font><a class="method_anchor" id="Tensor_movedim"></a>
+<a class="method_anchor" id="Tensor_movedim"></a>
+
+> <font size="3">movedim()</font>
 
 <div style="margin-left: 2em">
 
@@ -7399,7 +8067,9 @@
 
 </div>
 
-> <font size="3">moveaxis()</font><a class="method_anchor" id="Tensor_moveaxis"></a>
+<a class="method_anchor" id="Tensor_moveaxis"></a>
+
+> <font size="3">moveaxis()</font>
 
 <div style="margin-left: 2em">
 
@@ -7421,7 +8091,9 @@
 
 </div>
 
-> <font size="3">msort()</font><a class="method_anchor" id="Tensor_msort"></a>
+<a class="method_anchor" id="Tensor_msort"></a>
+
+> <font size="3">msort()</font>
 
 <div style="margin-left: 2em">
 
@@ -7443,7 +8115,9 @@
 
 </div>
 
-> <font size="3">mul()</font><a class="method_anchor" id="Tensor_mul"></a>
+<a class="method_anchor" id="Tensor_mul"></a>
+
+> <font size="3">mul()</font>
 
 <div style="margin-left: 2em">
 
@@ -7465,7 +8139,9 @@
 
 </div>
 
-> <font size="3">mul_()</font><a class="method_anchor" id="Tensor_mul_"></a>
+<a class="method_anchor" id="Tensor_mul_"></a>
+
+> <font size="3">mul_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7487,7 +8163,9 @@
 
 </div>
 
-> <font size="3">multiply()</font><a class="method_anchor" id="Tensor_multiply"></a>
+<a class="method_anchor" id="Tensor_multiply"></a>
+
+> <font size="3">multiply()</font>
 
 <div style="margin-left: 2em">
 
@@ -7509,7 +8187,9 @@
 
 </div>
 
-> <font size="3">multiply_()</font><a class="method_anchor" id="Tensor_multiply_"></a>
+<a class="method_anchor" id="Tensor_multiply_"></a>
+
+> <font size="3">multiply_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7531,7 +8211,9 @@
 
 </div>
 
-> <font size="3">multinomial()</font><a class="method_anchor" id="Tensor_multinomial"></a>
+<a class="method_anchor" id="Tensor_multinomial"></a>
+
+> <font size="3">multinomial()</font>
 
 <div style="margin-left: 2em">
 
@@ -7553,7 +8235,9 @@
 
 </div>
 
-> <font size="3">mv()</font><a class="method_anchor" id="Tensor_mv"></a>
+<a class="method_anchor" id="Tensor_mv"></a>
+
+> <font size="3">mv()</font>
 
 <div style="margin-left: 2em">
 
@@ -7573,7 +8257,9 @@
 
 </div>
 
-> <font size="3">mvlgamma_()</font><a class="method_anchor" id="Tensor_mvlgamma_"></a>
+<a class="method_anchor" id="Tensor_mvlgamma_"></a>
+
+> <font size="3">mvlgamma_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7593,7 +8279,9 @@
 
 </div>
 
-> <font size="3">nansum()</font><a class="method_anchor" id="Tensor_nansum"></a>
+<a class="method_anchor" id="Tensor_nansum"></a>
+
+> <font size="3">nansum()</font>
 
 <div style="margin-left: 2em">
 
@@ -7621,7 +8309,9 @@
 
 </div>
 
-> <font size="3">narrow()</font><a class="method_anchor" id="Tensor_narrow"></a>
+<a class="method_anchor" id="Tensor_narrow"></a>
+
+> <font size="3">narrow()</font>
 
 <div style="margin-left: 2em">
 
@@ -7643,7 +8333,9 @@
 
 </div>
 
-> <font size="3">narrow_copy()</font><a class="method_anchor" id="Tensor_narrow_copy"></a>
+<a class="method_anchor" id="Tensor_narrow_copy"></a>
+
+> <font size="3">narrow_copy()</font>
 
 <div style="margin-left: 2em">
 
@@ -7665,7 +8357,9 @@
 
 </div>
 
-> <font size="3">ndimension()</font><a class="method_anchor" id="Tensor_ndimension"></a>
+<a class="method_anchor" id="Tensor_ndimension"></a>
+
+> <font size="3">ndimension()</font>
 
 <div style="margin-left: 2em">
 
@@ -7687,7 +8381,9 @@
 
 </div>
 
-> <font size="3">nan_to_num()</font><a class="method_anchor" id="Tensor_nan_to_num"></a>
+<a class="method_anchor" id="Tensor_nan_to_num"></a>
+
+> <font size="3">nan_to_num()</font>
 
 <div style="margin-left: 2em">
 
@@ -7711,7 +8407,9 @@
 
 </div>
 
-> <font size="3">nan_to_num_()</font><a class="method_anchor" id="Tensor_nan_to_num_"></a>
+<a class="method_anchor" id="Tensor_nan_to_num_"></a>
+
+> <font size="3">nan_to_num_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7731,7 +8429,9 @@
 
 </div>
 
-> <font size="3">ne()</font><a class="method_anchor" id="Tensor_ne"></a>
+<a class="method_anchor" id="Tensor_ne"></a>
+
+> <font size="3">ne()</font>
 
 <div style="margin-left: 2em">
 
@@ -7753,7 +8453,9 @@
 
 </div>
 
-> <font size="3">ne_()</font><a class="method_anchor" id="Tensor_ne_"></a>
+<a class="method_anchor" id="Tensor_ne_"></a>
+
+> <font size="3">ne_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7775,7 +8477,9 @@
 
 </div>
 
-> <font size="3">nextafter_()</font><a class="method_anchor" id="Tensor_nextafter_"></a>
+<a class="method_anchor" id="Tensor_nextafter_"></a>
+
+> <font size="3">nextafter_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7797,7 +8501,9 @@
 
 </div>
 
-> <font size="3">not_equal()</font><a class="method_anchor" id="Tensor_not_equal"></a>
+<a class="method_anchor" id="Tensor_not_equal"></a>
+
+> <font size="3">not_equal()</font>
 
 <div style="margin-left: 2em">
 
@@ -7822,7 +8528,9 @@
 
 </div>
 
-> <font size="3">not_equal_()</font><a class="method_anchor" id="Tensor_not_equal_"></a>
+<a class="method_anchor" id="Tensor_not_equal_"></a>
+
+> <font size="3">not_equal_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7844,7 +8552,9 @@
 
 </div>
 
-> <font size="3">neg()</font><a class="method_anchor" id="Tensor_neg"></a>
+<a class="method_anchor" id="Tensor_neg"></a>
+
+> <font size="3">neg()</font>
 
 <div style="margin-left: 2em">
 
@@ -7866,7 +8576,9 @@
 
 </div>
 
-> <font size="3">neg_()</font><a class="method_anchor" id="Tensor_neg_"></a>
+<a class="method_anchor" id="Tensor_neg_"></a>
+
+> <font size="3">neg_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7891,7 +8603,9 @@
 
 </div>
 
-> <font size="3">negative()</font><a class="method_anchor" id="Tensor_negative"></a>
+<a class="method_anchor" id="Tensor_negative"></a>
+
+> <font size="3">negative()</font>
 
 <div style="margin-left: 2em">
 
@@ -7913,7 +8627,9 @@
 
 </div>
 
-> <font size="3">negative_()</font><a class="method_anchor" id="Tensor_negative_"></a>
+<a class="method_anchor" id="Tensor_negative_"></a>
+
+> <font size="3">negative_()</font>
 
 <div style="margin-left: 2em">
 
@@ -7935,7 +8651,9 @@
 
 </div>
 
-> <font size="3">nelement()</font><a class="method_anchor" id="Tensor_nelement"></a>
+<a class="method_anchor" id="Tensor_nelement"></a>
+
+> <font size="3">nelement()</font>
 
 <div style="margin-left: 2em">
 
@@ -7957,7 +8675,9 @@
 
 </div>
 
-> <font size="3">nonzero()</font><a class="method_anchor" id="Tensor_nonzero"></a>
+<a class="method_anchor" id="Tensor_nonzero"></a>
+
+> <font size="3">nonzero()</font>
 
 <div style="margin-left: 2em">
 
@@ -7982,7 +8702,9 @@
 
 </div>
 
-> <font size="3">norm()</font><a class="method_anchor" id="Tensor_norm"></a>
+<a class="method_anchor" id="Tensor_norm"></a>
+
+> <font size="3">norm()</font>
 
 <div style="margin-left: 2em">
 
@@ -8010,7 +8732,9 @@
 
 </div>
 
-> <font size="3">normal_()</font><a class="method_anchor" id="Tensor_normal_"></a>
+<a class="method_anchor" id="Tensor_normal_"></a>
+
+> <font size="3">normal_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8039,7 +8763,9 @@
 
 </div>
 
-> <font size="3">numel()</font><a class="method_anchor" id="Tensor_numel"></a>
+<a class="method_anchor" id="Tensor_numel"></a>
+
+> <font size="3">numel()</font>
 
 <div style="margin-left: 2em">
 
@@ -8061,7 +8787,9 @@
 
 </div>
 
-> <font size="3">numpy()</font><a class="method_anchor" id="Tensor_numpy"></a>
+<a class="method_anchor" id="Tensor_numpy"></a>
+
+> <font size="3">numpy()</font>
 
 <div style="margin-left: 2em">
 
@@ -8083,7 +8811,9 @@
 
 </div>
 
-> <font size="3">outer()</font><a class="method_anchor" id="Tensor_outer"></a>
+<a class="method_anchor" id="Tensor_outer"></a>
+
+> <font size="3">outer()</font>
 
 <div style="margin-left: 2em">
 
@@ -8105,7 +8835,9 @@
 
 </div>
 
-> <font size="3">permute()</font><a class="method_anchor" id="Tensor_permute"></a>
+<a class="method_anchor" id="Tensor_permute"></a>
+
+> <font size="3">permute()</font>
 
 <div style="margin-left: 2em">
 
@@ -8127,7 +8859,9 @@
 
 </div>
 
-> <font size="3">pin_memory()</font><a class="method_anchor" id="Tensor_pin_memory"></a>
+<a class="method_anchor" id="Tensor_pin_memory"></a>
+
+> <font size="3">pin_memory()</font>
 
 <div style="margin-left: 2em">
 
@@ -8147,7 +8881,9 @@
 
 </div>
 
-> <font size="3">pinverse()</font><a class="method_anchor" id="Tensor_pinverse"></a>
+<a class="method_anchor" id="Tensor_pinverse"></a>
+
+> <font size="3">pinverse()</font>
 
 <div style="margin-left: 2em">
 
@@ -8167,7 +8903,9 @@
 
 </div>
 
-> <font size="3">polygamma()</font><a class="method_anchor" id="Tensor_polygamma"></a>
+<a class="method_anchor" id="Tensor_polygamma"></a>
+
+> <font size="3">polygamma()</font>
 
 <div style="margin-left: 2em">
 
@@ -8187,7 +8925,9 @@
 
 </div>
 
-> <font size="3">polygamma_()</font><a class="method_anchor" id="Tensor_polygamma_"></a>
+<a class="method_anchor" id="Tensor_polygamma_"></a>
+
+> <font size="3">polygamma_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8207,7 +8947,9 @@
 
 </div>
 
-> <font size="3">positive()</font><a class="method_anchor" id="Tensor_positive"></a>
+<a class="method_anchor" id="Tensor_positive"></a>
+
+> <font size="3">positive()</font>
 
 <div style="margin-left: 2em">
 
@@ -8229,7 +8971,9 @@
 
 </div>
 
-> <font size="3">pow()</font><a class="method_anchor" id="Tensor_pow"></a>
+<a class="method_anchor" id="Tensor_pow"></a>
+
+> <font size="3">pow()</font>
 
 <div style="margin-left: 2em">
 
@@ -8251,7 +8995,9 @@
 
 </div>
 
-> <font size="3">pow_()</font><a class="method_anchor" id="Tensor_pow_"></a>
+<a class="method_anchor" id="Tensor_pow_"></a>
+
+> <font size="3">pow_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8273,7 +9019,9 @@
 
 </div>
 
-> <font size="3">prod()</font><a class="method_anchor" id="Tensor_prod"></a>
+<a class="method_anchor" id="Tensor_prod"></a>
+
+> <font size="3">prod()</font>
 
 <div style="margin-left: 2em">
 
@@ -8295,7 +9043,9 @@
 
 </div>
 
-> <font size="3">put_()</font><a class="method_anchor" id="Tensor_put_"></a>
+<a class="method_anchor" id="Tensor_put_"></a>
+
+> <font size="3">put_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8317,7 +9067,9 @@
 
 </div>
 
-> <font size="3">qscheme()</font><a class="method_anchor" id="Tensor_qscheme"></a>
+<a class="method_anchor" id="Tensor_qscheme"></a>
+
+> <font size="3">qscheme()</font>
 
 <div style="margin-left: 2em">
 
@@ -8337,7 +9089,9 @@
 
 </div>
 
-> <font size="3">quantile()</font><a class="method_anchor" id="Tensor_quantile"></a>
+<a class="method_anchor" id="Tensor_quantile"></a>
+
+> <font size="3">quantile()</font>
 
 <div style="margin-left: 2em">
 
@@ -8357,7 +9111,9 @@
 
 </div>
 
-> <font size="3">rad2deg()</font><a class="method_anchor" id="Tensor_rad2deg"></a>
+<a class="method_anchor" id="Tensor_rad2deg"></a>
+
+> <font size="3">rad2deg()</font>
 
 <div style="margin-left: 2em">
 
@@ -8379,7 +9135,9 @@
 
 </div>
 
-> <font size="3">random_()</font><a class="method_anchor" id="Tensor_random_"></a>
+<a class="method_anchor" id="Tensor_random_"></a>
+
+> <font size="3">random_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8407,7 +9165,9 @@
 
 </div>
 
-> <font size="3">ravel()</font><a class="method_anchor" id="Tensor_ravel"></a>
+<a class="method_anchor" id="Tensor_ravel"></a>
+
+> <font size="3">ravel()</font>
 
 <div style="margin-left: 2em">
 
@@ -8429,7 +9189,9 @@
 
 </div>
 
-> <font size="3">reciprocal()</font><a class="method_anchor" id="Tensor_reciprocal"></a>
+<a class="method_anchor" id="Tensor_reciprocal"></a>
+
+> <font size="3">reciprocal()</font>
 
 <div style="margin-left: 2em">
 
@@ -8451,7 +9213,9 @@
 
 </div>
 
-> <font size="3">reciprocal_()</font><a class="method_anchor" id="Tensor_reciprocal_"></a>
+<a class="method_anchor" id="Tensor_reciprocal_"></a>
+
+> <font size="3">reciprocal_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8474,7 +9238,9 @@
 </div>
 
 <!-- npu="910b,A3" id1426 -->
-> <font size="3">record_stream()</font><a class="method_anchor" id="Tensor_record_stream"></a>
+<a class="method_anchor" id="Tensor_record_stream"></a>
+
+> <font size="3">record_stream()</font>
 
 <div style="margin-left: 2em">
 
@@ -8496,7 +9262,9 @@
 </div>
 <!-- end id1427 -->
 
-> <font size="3">register_hook()</font><a class="method_anchor" id="Tensor_register_hook"></a>
+<a class="method_anchor" id="Tensor_register_hook"></a>
+
+> <font size="3">register_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -8518,7 +9286,9 @@
 
 </div>
 
-> <font size="3">register_post_accumulate_grad_hook()</font><a class="method_anchor" id="Tensor_register_post_accumulate_grad_hook"></a>
+<a class="method_anchor" id="Tensor_register_post_accumulate_grad_hook"></a>
+
+> <font size="3">register_post_accumulate_grad_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -8538,7 +9308,9 @@
 
 </div>
 
-> <font size="3">remainder()</font><a class="method_anchor" id="Tensor_remainder"></a>
+<a class="method_anchor" id="Tensor_remainder"></a>
+
+> <font size="3">remainder()</font>
 
 <div style="margin-left: 2em">
 
@@ -8560,7 +9332,9 @@
 
 </div>
 
-> <font size="3">remainder_()</font><a class="method_anchor" id="Tensor_remainder_"></a>
+<a class="method_anchor" id="Tensor_remainder_"></a>
+
+> <font size="3">remainder_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8582,7 +9356,9 @@
 
 </div>
 
-> <font size="3">renorm()</font><a class="method_anchor" id="Tensor_renorm"></a>
+<a class="method_anchor" id="Tensor_renorm"></a>
+
+> <font size="3">renorm()</font>
 
 <div style="margin-left: 2em">
 
@@ -8602,7 +9378,9 @@
 
 </div>
 
-> <font size="3">repeat()</font><a class="method_anchor" id="Tensor_repeat"></a>
+<a class="method_anchor" id="Tensor_repeat"></a>
+
+> <font size="3">repeat()</font>
 
 <div style="margin-left: 2em">
 
@@ -8624,7 +9402,9 @@
 
 </div>
 
-> <font size="3">repeat_interleave()</font><a class="method_anchor" id="Tensor_repeat_interleave"></a>
+<a class="method_anchor" id="Tensor_repeat_interleave"></a>
+
+> <font size="3">repeat_interleave()</font>
 
 <div style="margin-left: 2em">
 
@@ -8649,7 +9429,9 @@
 
 </div>
 
-> <font size="3">requires_grad()</font><a class="method_anchor" id="Tensor_requires_grad"></a>
+<a class="method_anchor" id="Tensor_requires_grad"></a>
+
+> <font size="3">requires_grad()</font>
 
 <div style="margin-left: 2em">
 
@@ -8669,7 +9451,9 @@
 
 </div>
 
-> <font size="3">requires_grad_()</font><a class="method_anchor" id="Tensor_requires_grad_"></a>
+<a class="method_anchor" id="Tensor_requires_grad_"></a>
+
+> <font size="3">requires_grad_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8691,7 +9475,9 @@
 
 </div>
 
-> <font size="3">reshape()</font><a class="method_anchor" id="Tensor_reshape"></a>
+<a class="method_anchor" id="Tensor_reshape"></a>
+
+> <font size="3">reshape()</font>
 
 <div style="margin-left: 2em">
 
@@ -8713,7 +9499,9 @@
 
 </div>
 
-> <font size="3">reshape_as()</font><a class="method_anchor" id="Tensor_reshape_as"></a>
+<a class="method_anchor" id="Tensor_reshape_as"></a>
+
+> <font size="3">reshape_as()</font>
 
 <div style="margin-left: 2em">
 
@@ -8735,7 +9523,9 @@
 
 </div>
 
-> <font size="3">resize_()</font><a class="method_anchor" id="Tensor_resize_"></a>
+<a class="method_anchor" id="Tensor_resize_"></a>
+
+> <font size="3">resize_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8760,7 +9550,9 @@
 
 </div>
 
-> <font size="3">resize_as_()</font><a class="method_anchor" id="Tensor_resize_as_"></a>
+<a class="method_anchor" id="Tensor_resize_as_"></a>
+
+> <font size="3">resize_as_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8785,7 +9577,9 @@
 
 </div>
 
-> <font size="3">retain_grad()</font><a class="method_anchor" id="Tensor_retain_grad"></a>
+<a class="method_anchor" id="Tensor_retain_grad"></a>
+
+> <font size="3">retain_grad()</font>
 
 <div style="margin-left: 2em">
 
@@ -8807,7 +9601,9 @@
 
 </div>
 
-> <font size="3">retains_grad()</font><a class="method_anchor" id="Tensor_retains_grad"></a>
+<a class="method_anchor" id="Tensor_retains_grad"></a>
+
+> <font size="3">retains_grad()</font>
 
 <div style="margin-left: 2em">
 
@@ -8829,7 +9625,9 @@
 
 </div>
 
-> <font size="3">roll()</font><a class="method_anchor" id="Tensor_roll"></a>
+<a class="method_anchor" id="Tensor_roll"></a>
+
+> <font size="3">roll()</font>
 
 <div style="margin-left: 2em">
 
@@ -8851,7 +9649,9 @@
 
 </div>
 
-> <font size="3">rot90()</font><a class="method_anchor" id="Tensor_rot90"></a>
+<a class="method_anchor" id="Tensor_rot90"></a>
+
+> <font size="3">rot90()</font>
 
 <div style="margin-left: 2em">
 
@@ -8873,7 +9673,9 @@
 
 </div>
 
-> <font size="3">round()</font><a class="method_anchor" id="Tensor_round"></a>
+<a class="method_anchor" id="Tensor_round"></a>
+
+> <font size="3">round()</font>
 
 <div style="margin-left: 2em">
 
@@ -8895,7 +9697,9 @@
 
 </div>
 
-> <font size="3">round_()</font><a class="method_anchor" id="Tensor_round_"></a>
+<a class="method_anchor" id="Tensor_round_"></a>
+
+> <font size="3">round_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8917,7 +9721,9 @@
 
 </div>
 
-> <font size="3">rsqrt()</font><a class="method_anchor" id="Tensor_rsqrt"></a>
+<a class="method_anchor" id="Tensor_rsqrt"></a>
+
+> <font size="3">rsqrt()</font>
 
 <div style="margin-left: 2em">
 
@@ -8939,7 +9745,9 @@
 
 </div>
 
-> <font size="3">rsqrt_()</font><a class="method_anchor" id="Tensor_rsqrt_"></a>
+<a class="method_anchor" id="Tensor_rsqrt_"></a>
+
+> <font size="3">rsqrt_()</font>
 
 <div style="margin-left: 2em">
 
@@ -8961,7 +9769,9 @@
 
 </div>
 
-> <font size="3">scatter()</font><a class="method_anchor" id="Tensor_scatter"></a>
+<a class="method_anchor" id="Tensor_scatter"></a>
+
+> <font size="3">scatter()</font>
 
 <div style="margin-left: 2em">
 
@@ -8989,7 +9799,9 @@
 
 </div>
 
-> <font size="3">scatter_()</font><a class="method_anchor" id="Tensor_scatter_"></a>
+<a class="method_anchor" id="Tensor_scatter_"></a>
+
+> <font size="3">scatter_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9018,7 +9830,9 @@
 
 </div>
 
-> <font size="3">scatter_add_()</font><a class="method_anchor" id="Tensor_scatter_add_"></a>
+<a class="method_anchor" id="Tensor_scatter_add_"></a>
+
+> <font size="3">scatter_add_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9046,7 +9860,9 @@
 
 </div>
 
-> <font size="3">scatter_add()</font><a class="method_anchor" id="Tensor_scatter_add"></a>
+<a class="method_anchor" id="Tensor_scatter_add"></a>
+
+> <font size="3">scatter_add()</font>
 
 <div style="margin-left: 2em">
 
@@ -9074,7 +9890,9 @@
 
 </div>
 
-> <font size="3">scatter_reduce_()</font><a class="method_anchor" id="Tensor_scatter_reduce_"></a>
+<a class="method_anchor" id="Tensor_scatter_reduce_"></a>
+
+> <font size="3">scatter_reduce_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9094,7 +9912,9 @@
 
 </div>
 
-> <font size="3">scatter_reduce()</font><a class="method_anchor" id="Tensor_scatter_reduce"></a>
+<a class="method_anchor" id="Tensor_scatter_reduce"></a>
+
+> <font size="3">scatter_reduce()</font>
 
 <div style="margin-left: 2em">
 
@@ -9126,7 +9946,9 @@
 
 </div>
 
-> <font size="3">select()</font><a class="method_anchor" id="Tensor_select"></a>
+<a class="method_anchor" id="Tensor_select"></a>
+
+> <font size="3">select()</font>
 
 <div style="margin-left: 2em">
 
@@ -9148,7 +9970,9 @@
 
 </div>
 
-> <font size="3">select_scatter()</font><a class="method_anchor" id="Tensor_select_scatter"></a>
+<a class="method_anchor" id="Tensor_select_scatter"></a>
+
+> <font size="3">select_scatter()</font>
 
 <div style="margin-left: 2em">
 
@@ -9173,7 +9997,9 @@
 
 </div>
 
-> <font size="3">set_()</font><a class="method_anchor" id="Tensor_set_"></a>
+<a class="method_anchor" id="Tensor_set_"></a>
+
+> <font size="3">set_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9195,7 +10021,9 @@
 
 </div>
 
-> <font size="3">share_memory_()</font><a class="method_anchor" id="Tensor_share_memory_"></a>
+<a class="method_anchor" id="Tensor_share_memory_"></a>
+
+> <font size="3">share_memory_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9215,7 +10043,9 @@
 
 </div>
 
-> <font size="3">short()</font><a class="method_anchor" id="Tensor_short"></a>
+<a class="method_anchor" id="Tensor_short"></a>
+
+> <font size="3">short()</font>
 
 <div style="margin-left: 2em">
 
@@ -9237,7 +10067,9 @@
 
 </div>
 
-> <font size="3">sigmoid()</font><a class="method_anchor" id="Tensor_sigmoid"></a>
+<a class="method_anchor" id="Tensor_sigmoid"></a>
+
+> <font size="3">sigmoid()</font>
 
 <div style="margin-left: 2em">
 
@@ -9259,7 +10091,9 @@
 
 </div>
 
-> <font size="3">sigmoid_()</font><a class="method_anchor" id="Tensor_sigmoid_"></a>
+<a class="method_anchor" id="Tensor_sigmoid_"></a>
+
+> <font size="3">sigmoid_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9281,7 +10115,9 @@
 
 </div>
 
-> <font size="3">sign()</font><a class="method_anchor" id="Tensor_sign"></a>
+<a class="method_anchor" id="Tensor_sign"></a>
+
+> <font size="3">sign()</font>
 
 <div style="margin-left: 2em">
 
@@ -9303,7 +10139,9 @@
 
 </div>
 
-> <font size="3">sign_()</font><a class="method_anchor" id="Tensor_sign_"></a>
+<a class="method_anchor" id="Tensor_sign_"></a>
+
+> <font size="3">sign_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9325,7 +10163,9 @@
 
 </div>
 
-> <font size="3">sgn()</font><a class="method_anchor" id="Tensor_sgn"></a>
+<a class="method_anchor" id="Tensor_sgn"></a>
+
+> <font size="3">sgn()</font>
 
 <div style="margin-left: 2em">
 
@@ -9347,7 +10187,9 @@
 
 </div>
 
-> <font size="3">sgn_()</font><a class="method_anchor" id="Tensor_sgn_"></a>
+<a class="method_anchor" id="Tensor_sgn_"></a>
+
+> <font size="3">sgn_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9369,7 +10211,9 @@
 
 </div>
 
-> <font size="3">signbit()</font><a class="method_anchor" id="torch_Tensor_signbit"></a>
+<a class="method_anchor" id="torch_Tensor_signbit"></a>
+
+> <font size="3">signbit()</font>
 
 <div style="margin-left: 2em">
 
@@ -9389,7 +10233,9 @@
 
 </div>
 
-> <font size="3">sin()</font><a class="method_anchor" id="Tensor_sin"></a>
+<a class="method_anchor" id="Tensor_sin"></a>
+
+> <font size="3">sin()</font>
 
 <div style="margin-left: 2em">
 
@@ -9411,7 +10257,9 @@
 
 </div>
 
-> <font size="3">sin_()</font><a class="method_anchor" id="Tensor_sin_"></a>
+<a class="method_anchor" id="Tensor_sin_"></a>
+
+> <font size="3">sin_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9433,7 +10281,9 @@
 
 </div>
 
-> <font size="3">sinc()</font><a class="method_anchor" id="Tensor_sinc"></a>
+<a class="method_anchor" id="Tensor_sinc"></a>
+
+> <font size="3">sinc()</font>
 
 <div style="margin-left: 2em">
 
@@ -9453,7 +10303,9 @@
 
 </div>
 
-> <font size="3">sinc_()</font><a class="method_anchor" id="torch_Tensor_sinc_"></a>
+<a class="method_anchor" id="torch_Tensor_sinc_"></a>
+
+> <font size="3">sinc_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9473,7 +10325,9 @@
 
 </div>
 
-> <font size="3">sinh()</font><a class="method_anchor" id="Tensor_sinh"></a>
+<a class="method_anchor" id="Tensor_sinh"></a>
+
+> <font size="3">sinh()</font>
 
 <div style="margin-left: 2em">
 
@@ -9495,7 +10349,9 @@
 
 </div>
 
-> <font size="3">sinh_()</font><a class="method_anchor" id="Tensor_sinh_"></a>
+<a class="method_anchor" id="Tensor_sinh_"></a>
+
+> <font size="3">sinh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9517,7 +10373,9 @@
 
 </div>
 
-> <font size="3">asinh()</font><a class="method_anchor" id="Tensor_asinh"></a>
+<a class="method_anchor" id="Tensor_asinh"></a>
+
+> <font size="3">asinh()</font>
 
 <div style="margin-left: 2em">
 
@@ -9539,7 +10397,9 @@
 
 </div>
 
-> <font size="3">asinh_()</font><a class="method_anchor" id="Tensor_asinh_"></a>
+<a class="method_anchor" id="Tensor_asinh_"></a>
+
+> <font size="3">asinh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9561,7 +10421,9 @@
 
 </div>
 
-> <font size="3">arcsinh()</font><a class="method_anchor" id="Tensor_arcsinh"></a>
+<a class="method_anchor" id="Tensor_arcsinh"></a>
+
+> <font size="3">arcsinh()</font>
 
 <div style="margin-left: 2em">
 
@@ -9583,7 +10445,9 @@
 
 </div>
 
-> <font size="3">arcsinh_()</font><a class="method_anchor" id="Tensor_arcsinh_"></a>
+<a class="method_anchor" id="Tensor_arcsinh_"></a>
+
+> <font size="3">arcsinh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9605,7 +10469,9 @@
 
 </div>
 
-> <font size="3">shape()</font><a class="method_anchor" id="Tensor_shape"></a>
+<a class="method_anchor" id="Tensor_shape"></a>
+
+> <font size="3">shape()</font>
 
 <div style="margin-left: 2em">
 
@@ -9625,7 +10491,9 @@
 
 </div>
 
-> <font size="3">size()</font><a class="method_anchor" id="Tensor_size"></a>
+<a class="method_anchor" id="Tensor_size"></a>
+
+> <font size="3">size()</font>
 
 <div style="margin-left: 2em">
 
@@ -9647,7 +10515,9 @@
 
 </div>
 
-> <font size="3">slogdet()</font><a class="method_anchor" id="Tensor_slogdet"></a>
+<a class="method_anchor" id="Tensor_slogdet"></a>
+
+> <font size="3">slogdet()</font>
 
 <div style="margin-left: 2em">
 
@@ -9669,7 +10539,9 @@
 
 </div>
 
-> <font size="3">slice_scatter()</font><a class="method_anchor" id="Tensor_slice_scatter"></a>
+<a class="method_anchor" id="Tensor_slice_scatter"></a>
+
+> <font size="3">slice_scatter()</font>
 
 <div style="margin-left: 2em">
 
@@ -9691,7 +10563,9 @@
 
 </div>
 
-> <font size="3">softmax()</font><a class="method_anchor" id="Tensor_softmax"></a>
+<a class="method_anchor" id="Tensor_softmax"></a>
+
+> <font size="3">softmax()</font>
 
 <div style="margin-left: 2em">
 
@@ -9713,7 +10587,9 @@
 
 </div>
 
-> <font size="3">sort()</font><a class="method_anchor" id="Tensor_sort"></a>
+<a class="method_anchor" id="Tensor_sort"></a>
+
+> <font size="3">sort()</font>
 
 <div style="margin-left: 2em">
 
@@ -9741,7 +10617,9 @@
 
 </div>
 
-> <font size="3">split()</font><a class="method_anchor" id="Tensor_split"></a>
+<a class="method_anchor" id="Tensor_split"></a>
+
+> <font size="3">split()</font>
 
 <div style="margin-left: 2em">
 
@@ -9763,7 +10641,9 @@
 
 </div>
 
-> <font size="3">sparse_dim()</font><a class="method_anchor" id="Tensor_sparse_dim"></a>
+<a class="method_anchor" id="Tensor_sparse_dim"></a>
+
+> <font size="3">sparse_dim()</font>
 
 <div style="margin-left: 2em">
 
@@ -9783,7 +10663,9 @@
 
 </div>
 
-> <font size="3">sqrt()</font><a class="method_anchor" id="Tensor_sqrt"></a>
+<a class="method_anchor" id="Tensor_sqrt"></a>
+
+> <font size="3">sqrt()</font>
 
 <div style="margin-left: 2em">
 
@@ -9805,7 +10687,9 @@
 
 </div>
 
-> <font size="3">sqrt_()</font><a class="method_anchor" id="Tensor_sqrt_"></a>
+<a class="method_anchor" id="Tensor_sqrt_"></a>
+
+> <font size="3">sqrt_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9827,7 +10711,9 @@
 
 </div>
 
-> <font size="3">square()</font><a class="method_anchor" id="Tensor_square"></a>
+<a class="method_anchor" id="Tensor_square"></a>
+
+> <font size="3">square()</font>
 
 <div style="margin-left: 2em">
 
@@ -9849,7 +10735,9 @@
 
 </div>
 
-> <font size="3">square_()</font><a class="method_anchor" id="Tensor_square_"></a>
+<a class="method_anchor" id="Tensor_square_"></a>
+
+> <font size="3">square_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9871,7 +10759,9 @@
 
 </div>
 
-> <font size="3">squeeze()</font><a class="method_anchor" id="Tensor_squeeze"></a>
+<a class="method_anchor" id="Tensor_squeeze"></a>
+
+> <font size="3">squeeze()</font>
 
 <div style="margin-left: 2em">
 
@@ -9893,7 +10783,9 @@
 
 </div>
 
-> <font size="3">squeeze_()</font><a class="method_anchor" id="Tensor_squeeze_"></a>
+<a class="method_anchor" id="Tensor_squeeze_"></a>
+
+> <font size="3">squeeze_()</font>
 
 <div style="margin-left: 2em">
 
@@ -9915,7 +10807,9 @@
 
 </div>
 
-> <font size="3">std()</font><a class="method_anchor" id="Tensor_std"></a>
+<a class="method_anchor" id="Tensor_std"></a>
+
+> <font size="3">std()</font>
 
 <div style="margin-left: 2em">
 
@@ -9941,7 +10835,9 @@
 
 </div>
 
-> <font size="3">stft()</font><a class="method_anchor" id="torch_Tensor_stft"></a>
+<a class="method_anchor" id="torch_Tensor_stft"></a>
+
+> <font size="3">stft()</font>
 
 <div style="margin-left: 2em">
 
@@ -9961,7 +10857,9 @@
 
 </div>
 
-> <font size="3">storage()</font><a class="method_anchor" id="Tensor_storage"></a>
+<a class="method_anchor" id="Tensor_storage"></a>
+
+> <font size="3">storage()</font>
 
 <div style="margin-left: 2em">
 
@@ -9983,7 +10881,9 @@
 
 </div>
 
-> <font size="3">trace()</font><a class="method_anchor" id="torch_Tensor_trace"></a>
+<a class="method_anchor" id="torch_Tensor_trace"></a>
+
+> <font size="3">trace()</font>
 
 <div style="margin-left: 2em">
 
@@ -10003,7 +10903,9 @@
 
 </div>
 
-> <font size="3">untyped_storage()</font><a class="method_anchor" id="Tensor_untyped_storage"></a>
+<a class="method_anchor" id="Tensor_untyped_storage"></a>
+
+> <font size="3">untyped_storage()</font>
 
 <div style="margin-left: 2em">
 
@@ -10025,7 +10927,9 @@
 
 </div>
 
-> <font size="3">storage_offset()</font><a class="method_anchor" id="Tensor_storage_offset"></a>
+<a class="method_anchor" id="Tensor_storage_offset"></a>
+
+> <font size="3">storage_offset()</font>
 
 <div style="margin-left: 2em">
 
@@ -10047,7 +10951,9 @@
 
 </div>
 
-> <font size="3">storage_type()</font><a class="method_anchor" id="Tensor_storage_type"></a>
+<a class="method_anchor" id="Tensor_storage_type"></a>
+
+> <font size="3">storage_type()</font>
 
 <div style="margin-left: 2em">
 
@@ -10069,7 +10975,9 @@
 
 </div>
 
-> <font size="3">stride()</font><a class="method_anchor" id="Tensor_stride"></a>
+<a class="method_anchor" id="Tensor_stride"></a>
+
+> <font size="3">stride()</font>
 
 <div style="margin-left: 2em">
 
@@ -10091,7 +10999,9 @@
 
 </div>
 
-> <font size="3">sub()</font><a class="method_anchor" id="Tensor_sub"></a>
+<a class="method_anchor" id="Tensor_sub"></a>
+
+> <font size="3">sub()</font>
 
 <div style="margin-left: 2em">
 
@@ -10113,7 +11023,9 @@
 
 </div>
 
-> <font size="3">sub_()</font><a class="method_anchor" id="Tensor_sub_"></a>
+<a class="method_anchor" id="Tensor_sub_"></a>
+
+> <font size="3">sub_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10135,7 +11047,9 @@
 
 </div>
 
-> <font size="3">subtract_()</font><a class="method_anchor" id="Tensor_subtract_"></a>
+<a class="method_anchor" id="Tensor_subtract_"></a>
+
+> <font size="3">subtract_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10157,7 +11071,9 @@
 
 </div>
 
-> <font size="3">sum()</font><a class="method_anchor" id="Tensor_sum"></a>
+<a class="method_anchor" id="Tensor_sum"></a>
+
+> <font size="3">sum()</font>
 
 <div style="margin-left: 2em">
 
@@ -10179,7 +11095,9 @@
 
 </div>
 
-> <font size="3">sum_to_size()</font><a class="method_anchor" id="Tensor_sum_to_size"></a>
+<a class="method_anchor" id="Tensor_sum_to_size"></a>
+
+> <font size="3">sum_to_size()</font>
 
 <div style="margin-left: 2em">
 
@@ -10201,7 +11119,9 @@
 
 </div>
 
-> <font size="3">swapaxes()</font><a class="method_anchor" id="Tensor_swapaxes"></a>
+<a class="method_anchor" id="Tensor_swapaxes"></a>
+
+> <font size="3">swapaxes()</font>
 
 <div style="margin-left: 2em">
 
@@ -10223,7 +11143,9 @@
 
 </div>
 
-> <font size="3">swapdims()</font><a class="method_anchor" id="Tensor_swapdims"></a>
+<a class="method_anchor" id="Tensor_swapdims"></a>
+
+> <font size="3">swapdims()</font>
 
 <div style="margin-left: 2em">
 
@@ -10246,7 +11168,9 @@
 </div>
 
 <!-- npu="910b,A3" id1428 -->
-> <font size="3">t()</font><a class="method_anchor" id="Tensor_t"></a>
+<a class="method_anchor" id="Tensor_t"></a>
+
+> <font size="3">t()</font>
 
 <div style="margin-left: 2em">
 
@@ -10268,7 +11192,9 @@
 </div>
 <!-- end id1429 -->
 
-> <font size="3">t_()</font><a class="method_anchor" id="Tensor_t_"></a>
+<a class="method_anchor" id="Tensor_t_"></a>
+
+> <font size="3">t_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10290,7 +11216,9 @@
 
 </div>
 
-> <font size="3">tensor_split()</font><a class="method_anchor" id="Tensor_tensor_split"></a>
+<a class="method_anchor" id="Tensor_tensor_split"></a>
+
+> <font size="3">tensor_split()</font>
 
 <div style="margin-left: 2em">
 
@@ -10312,7 +11240,9 @@
 
 </div>
 
-> <font size="3">tile()</font><a class="method_anchor" id="Tensor_tile"></a>
+<a class="method_anchor" id="Tensor_tile"></a>
+
+> <font size="3">tile()</font>
 
 <div style="margin-left: 2em">
 
@@ -10340,7 +11270,9 @@
 
 </div>
 
-> <font size="3">to()</font><a class="method_anchor" id="Tensor_to"></a>
+<a class="method_anchor" id="Tensor_to"></a>
+
+> <font size="3">to()</font>
 
 <div style="margin-left: 2em">
 
@@ -10369,7 +11301,9 @@
 
 </div>
 
-> <font size="3">to_mkldnn()</font><a class="method_anchor" id="Tensor_to_mkldnn"></a>
+<a class="method_anchor" id="Tensor_to_mkldnn"></a>
+
+> <font size="3">to_mkldnn()</font>
 
 <div style="margin-left: 2em">
 
@@ -10389,7 +11323,9 @@
 
 </div>
 
-> <font size="3">take()</font><a class="method_anchor" id="Tensor_take"></a>
+<a class="method_anchor" id="Tensor_take"></a>
+
+> <font size="3">take()</font>
 
 <div style="margin-left: 2em">
 
@@ -10411,7 +11347,9 @@
 
 </div>
 
-> <font size="3">take_along_dim()</font><a class="method_anchor" id="Tensor_take_along_dim"></a>
+<a class="method_anchor" id="Tensor_take_along_dim"></a>
+
+> <font size="3">take_along_dim()</font>
 
 <div style="margin-left: 2em">
 
@@ -10433,7 +11371,9 @@
 
 </div>
 
-> <font size="3">tan()</font><a class="method_anchor" id="Tensor_tan"></a>
+<a class="method_anchor" id="Tensor_tan"></a>
+
+> <font size="3">tan()</font>
 
 <div style="margin-left: 2em">
 
@@ -10455,7 +11395,9 @@
 
 </div>
 
-> <font size="3">tan_()</font><a class="method_anchor" id="Tensor_tan_"></a>
+<a class="method_anchor" id="Tensor_tan_"></a>
+
+> <font size="3">tan_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10477,7 +11419,9 @@
 
 </div>
 
-> <font size="3">tanh()</font><a class="method_anchor" id="Tensor_tanh"></a>
+<a class="method_anchor" id="Tensor_tanh"></a>
+
+> <font size="3">tanh()</font>
 
 <div style="margin-left: 2em">
 
@@ -10505,7 +11449,9 @@
 
 </div>
 
-> <font size="3">tanh_()</font><a class="method_anchor" id="Tensor_tanh_"></a>
+<a class="method_anchor" id="Tensor_tanh_"></a>
+
+> <font size="3">tanh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10527,7 +11473,9 @@
 
 </div>
 
-> <font size="3">atanh()</font><a class="method_anchor" id="Tensor_atanh"></a>
+<a class="method_anchor" id="Tensor_atanh"></a>
+
+> <font size="3">atanh()</font>
 
 <div style="margin-left: 2em">
 
@@ -10549,7 +11497,9 @@
 
 </div>
 
-> <font size="3">atanh_()</font><a class="method_anchor" id="Tensor_atanh_"></a>
+<a class="method_anchor" id="Tensor_atanh_"></a>
+
+> <font size="3">atanh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10571,7 +11521,9 @@
 
 </div>
 
-> <font size="3">arctanh()</font><a class="method_anchor" id="Tensor_arctanh"></a>
+<a class="method_anchor" id="Tensor_arctanh"></a>
+
+> <font size="3">arctanh()</font>
 
 <div style="margin-left: 2em">
 
@@ -10593,7 +11545,9 @@
 
 </div>
 
-> <font size="3">arctanh_()</font><a class="method_anchor" id="Tensor_arctanh_"></a>
+<a class="method_anchor" id="Tensor_arctanh_"></a>
+
+> <font size="3">arctanh_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10615,7 +11569,9 @@
 
 </div>
 
-> <font size="3">tolist()</font><a class="method_anchor" id="Tensor_tolist"></a>
+<a class="method_anchor" id="Tensor_tolist"></a>
+
+> <font size="3">tolist()</font>
 
 <div style="margin-left: 2em">
 
@@ -10637,7 +11593,9 @@
 
 </div>
 
-> <font size="3">topk()</font><a class="method_anchor" id="Tensor_topk"></a>
+<a class="method_anchor" id="Tensor_topk"></a>
+
+> <font size="3">topk()</font>
 
 <div style="margin-left: 2em">
 
@@ -10663,7 +11621,9 @@
 
 </div>
 
-> <font size="3">to_dense()</font><a class="method_anchor" id="Tensor_to_dense"></a>
+<a class="method_anchor" id="Tensor_to_dense"></a>
+
+> <font size="3">to_dense()</font>
 
 <div style="margin-left: 2em">
 
@@ -10683,7 +11643,9 @@
 
 </div>
 
-> <font size="3">to_sparse_csr()</font><a class="method_anchor" id="Tensor_to_sparse_csr"></a>
+<a class="method_anchor" id="Tensor_to_sparse_csr"></a>
+
+> <font size="3">to_sparse_csr()</font>
 
 <div style="margin-left: 2em">
 
@@ -10703,7 +11665,9 @@
 
 </div>
 
-> <font size="3">to_sparse_csc()</font><a class="method_anchor" id="Tensor_to_sparse_csc"></a>
+<a class="method_anchor" id="Tensor_to_sparse_csc"></a>
+
+> <font size="3">to_sparse_csc()</font>
 
 <div style="margin-left: 2em">
 
@@ -10723,7 +11687,9 @@
 
 </div>
 
-> <font size="3">to_sparse_bsr()</font><a class="method_anchor" id="Tensor_to_sparse_bsr"></a>
+<a class="method_anchor" id="Tensor_to_sparse_bsr"></a>
+
+> <font size="3">to_sparse_bsr()</font>
 
 <div style="margin-left: 2em">
 
@@ -10743,7 +11709,9 @@
 
 </div>
 
-> <font size="3">to_sparse_bsc()</font><a class="method_anchor" id="Tensor_to_sparse_bsc"></a>
+<a class="method_anchor" id="Tensor_to_sparse_bsc"></a>
+
+> <font size="3">to_sparse_bsc()</font>
 
 <div style="margin-left: 2em">
 
@@ -10763,7 +11731,9 @@
 
 </div>
 
-> <font size="3">transpose()</font><a class="method_anchor" id="Tensor_transpose"></a>
+<a class="method_anchor" id="Tensor_transpose"></a>
+
+> <font size="3">transpose()</font>
 
 <div style="margin-left: 2em">
 
@@ -10785,7 +11755,9 @@
 
 </div>
 
-> <font size="3">transpose_()</font><a class="method_anchor" id="Tensor_transpose_"></a>
+<a class="method_anchor" id="Tensor_transpose_"></a>
+
+> <font size="3">transpose_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10807,7 +11779,9 @@
 
 </div>
 
-> <font size="3">tril()</font><a class="method_anchor" id="Tensor_tril"></a>
+<a class="method_anchor" id="Tensor_tril"></a>
+
+> <font size="3">tril()</font>
 
 <div style="margin-left: 2em">
 
@@ -10829,7 +11803,9 @@
 
 </div>
 
-> <font size="3">tril_()</font><a class="method_anchor" id="Tensor_tril_"></a>
+<a class="method_anchor" id="Tensor_tril_"></a>
+
+> <font size="3">tril_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10851,7 +11827,9 @@
 
 </div>
 
-> <font size="3">triu()</font><a class="method_anchor" id="Tensor_triu"></a>
+<a class="method_anchor" id="Tensor_triu"></a>
+
+> <font size="3">triu()</font>
 
 <div style="margin-left: 2em">
 
@@ -10873,7 +11851,9 @@
 
 </div>
 
-> <font size="3">triu_()</font><a class="method_anchor" id="Tensor_triu_"></a>
+<a class="method_anchor" id="Tensor_triu_"></a>
+
+> <font size="3">triu_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10895,7 +11875,9 @@
 
 </div>
 
-> <font size="3">true_divide()</font><a class="method_anchor" id="Tensor_true_divide"></a>
+<a class="method_anchor" id="Tensor_true_divide"></a>
+
+> <font size="3">true_divide()</font>
 
 <div style="margin-left: 2em">
 
@@ -10917,7 +11899,9 @@
 
 </div>
 
-> <font size="3">true_divide_()</font><a class="method_anchor" id="Tensor_true_divide_"></a>
+<a class="method_anchor" id="Tensor_true_divide_"></a>
+
+> <font size="3">true_divide_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10939,7 +11923,9 @@
 
 </div>
 
-> <font size="3">trunc()</font><a class="method_anchor" id="Tensor_trunc"></a>
+<a class="method_anchor" id="Tensor_trunc"></a>
+
+> <font size="3">trunc()</font>
 
 <div style="margin-left: 2em">
 
@@ -10961,7 +11947,9 @@
 
 </div>
 
-> <font size="3">trunc_()</font><a class="method_anchor" id="Tensor_trunc_"></a>
+<a class="method_anchor" id="Tensor_trunc_"></a>
+
+> <font size="3">trunc_()</font>
 
 <div style="margin-left: 2em">
 
@@ -10983,7 +11971,9 @@
 
 </div>
 
-> <font size="3">type()</font><a class="method_anchor" id="Tensor_type"></a>
+<a class="method_anchor" id="Tensor_type"></a>
+
+> <font size="3">type()</font>
 
 <div style="margin-left: 2em">
 
@@ -11005,7 +11995,9 @@
 
 </div>
 
-> <font size="3">type_as()</font><a class="method_anchor" id="Tensor_type_as"></a>
+<a class="method_anchor" id="Tensor_type_as"></a>
+
+> <font size="3">type_as()</font>
 
 <div style="margin-left: 2em">
 
@@ -11027,7 +12019,9 @@
 
 </div>
 
-> <font size="3">unbind()</font><a class="method_anchor" id="Tensor_unbind"></a>
+<a class="method_anchor" id="Tensor_unbind"></a>
+
+> <font size="3">unbind()</font>
 
 <div style="margin-left: 2em">
 
@@ -11049,7 +12043,9 @@
 
 </div>
 
-> <font size="3">unflatten()</font><a class="method_anchor" id="Tensor_unflatten"></a>
+<a class="method_anchor" id="Tensor_unflatten"></a>
+
+> <font size="3">unflatten()</font>
 
 <div style="margin-left: 2em">
 
@@ -11071,7 +12067,9 @@
 
 </div>
 
-> <font size="3">unfold()</font><a class="method_anchor" id="Tensor_unfold"></a>
+<a class="method_anchor" id="Tensor_unfold"></a>
+
+> <font size="3">unfold()</font>
 
 <div style="margin-left: 2em">
 
@@ -11093,7 +12091,9 @@
 
 </div>
 
-> <font size="3">uniform_()</font><a class="method_anchor" id="Tensor_uniform_"></a>
+<a class="method_anchor" id="Tensor_uniform_"></a>
+
+> <font size="3">uniform_()</font>
 
 <div style="margin-left: 2em">
 
@@ -11122,7 +12122,9 @@
 
 </div>
 
-> <font size="3">unique()</font><a class="method_anchor" id="Tensor_unique"></a>
+<a class="method_anchor" id="Tensor_unique"></a>
+
+> <font size="3">unique()</font>
 
 <div style="margin-left: 2em">
 
@@ -11147,7 +12149,9 @@
 
 </div>
 
-> <font size="3">unique_consecutive()</font><a class="method_anchor" id="Tensor_unique_consecutive"></a>
+<a class="method_anchor" id="Tensor_unique_consecutive"></a>
+
+> <font size="3">unique_consecutive()</font>
 
 <div style="margin-left: 2em">
 
@@ -11169,7 +12173,9 @@
 
 </div>
 
-> <font size="3">unsqueeze()</font><a class="method_anchor" id="Tensor_unsqueeze"></a>
+<a class="method_anchor" id="Tensor_unsqueeze"></a>
+
+> <font size="3">unsqueeze()</font>
 
 <div style="margin-left: 2em">
 
@@ -11191,7 +12197,9 @@
 
 </div>
 
-> <font size="3">unsqueeze_()</font><a class="method_anchor" id="Tensor_unsqueeze_"></a>
+<a class="method_anchor" id="Tensor_unsqueeze_"></a>
+
+> <font size="3">unsqueeze_()</font>
 
 <div style="margin-left: 2em">
 
@@ -11214,7 +12222,9 @@
 </div>
 
 <!-- npu="910b,A3" id1430 -->
-> <font size="3">values()</font><a class="method_anchor" id="Tensor_values"></a>
+<a class="method_anchor" id="Tensor_values"></a>
+
+> <font size="3">values()</font>
 
 <div style="margin-left: 2em">
 
@@ -11236,7 +12246,9 @@
 </div>
 <!-- end id1431 -->
 
-> <font size="3">var()</font><a class="method_anchor" id="Tensor_var"></a>
+<a class="method_anchor" id="Tensor_var"></a>
+
+> <font size="3">var()</font>
 
 <div style="margin-left: 2em">
 
@@ -11261,7 +12273,9 @@
 
 </div>
 
-> <font size="3">vdot()</font><a class="method_anchor" id="torch_Tensor_vdot"></a>
+<a class="method_anchor" id="torch_Tensor_vdot"></a>
+
+> <font size="3">vdot()</font>
 
 <div style="margin-left: 2em">
 
@@ -11281,7 +12295,9 @@
 
 </div>
 
-> <font size="3">view()</font><a class="method_anchor" id="Tensor_view"></a>
+<a class="method_anchor" id="Tensor_view"></a>
+
+> <font size="3">view()</font>
 
 <div style="margin-left: 2em">
 
@@ -11303,7 +12319,9 @@
 
 </div>
 
-> <font size="3">view_as()</font><a class="method_anchor" id="Tensor_view_as"></a>
+<a class="method_anchor" id="Tensor_view_as"></a>
+
+> <font size="3">view_as()</font>
 
 <div style="margin-left: 2em">
 
@@ -11325,7 +12343,9 @@
 
 </div>
 
-> <font size="3">vsplit()</font><a class="method_anchor" id="Tensor_vsplit"></a>
+<a class="method_anchor" id="Tensor_vsplit"></a>
+
+> <font size="3">vsplit()</font>
 
 <div style="margin-left: 2em">
 
@@ -11347,7 +12367,9 @@
 
 </div>
 
-> <font size="3">where()</font><a class="method_anchor" id="Tensor_where"></a>
+<a class="method_anchor" id="Tensor_where"></a>
+
+> <font size="3">where()</font>
 
 <div style="margin-left: 2em">
 
@@ -11369,7 +12391,9 @@
 
 </div>
 
-> <font size="3">xlogy()</font><a class="method_anchor" id="Tensor_xlogy"></a>
+<a class="method_anchor" id="Tensor_xlogy"></a>
+
+> <font size="3">xlogy()</font>
 
 <div style="margin-left: 2em">
 
@@ -11391,7 +12415,9 @@
 
 </div>
 
-> <font size="3">xlogy_()</font><a class="method_anchor" id="Tensor_xlogy_"></a>
+<a class="method_anchor" id="Tensor_xlogy_"></a>
+
+> <font size="3">xlogy_()</font>
 
 <div style="margin-left: 2em">
 
@@ -11413,7 +12439,9 @@
 
 </div>
 
-> <font size="3">zero_()</font><a class="method_anchor" id="Tensor_zero_"></a>
+<a class="method_anchor" id="Tensor_zero_"></a>
+
+> <font size="3">zero_()</font>
 
 <div style="margin-left: 2em">
 

@@ -23,9 +23,7 @@
 
 ## Autocasting
 
-<a class="method_anchor" id="torch_autocast"></a>
-
-### torch.autocast
+### torch.autocast<a class="method_anchor" id="torch_autocast"></a>
 
 <div style="margin-left: 2em">
 
@@ -47,9 +45,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_amp_custom_fwd"></a>
-
-### torch.amp.custom_fwd
+### torch.amp.custom_fwd<a class="method_anchor" id="torch_amp_custom_fwd"></a>
 
 <div style="margin-left: 2em">
 
@@ -69,9 +65,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_amp_autocast"></a>
-
-### torch.cuda.amp.autocast
+### torch.cuda.amp.autocast<a class="method_anchor" id="torch_cuda_amp_autocast"></a>
 
 <div style="margin-left: 2em">
 
@@ -93,9 +87,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_amp_custom_fwd"></a>
-
-### torch.cuda.amp.custom_fwd
+### torch.cuda.amp.custom_fwd<a class="method_anchor" id="torch_cuda_amp_custom_fwd"></a>
 
 <div style="margin-left: 2em">
 
@@ -117,9 +109,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_amp_custom_bwd"></a>
-
-### torch.cuda.amp.custom_bwd
+### torch.cuda.amp.custom_bwd<a class="method_anchor" id="torch_cuda_amp_custom_bwd"></a>
 
 <div style="margin-left: 2em">
 
@@ -141,9 +131,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cpu_amp_autocast"></a>
-
-### torch.cpu.amp.autocast
+### torch.cpu.amp.autocast<a class="method_anchor" id="torch_cpu_amp_autocast"></a>
 
 <div style="margin-left: 2em">
 
@@ -167,9 +155,7 @@
 
 ## Gradient Scaling
 
-<a class="method_anchor" id="torch_cuda_amp_GradScaler"></a>
-
-### <code><i>class</i></code> torch.cuda.amp.GradScaler
+### <code><i>class</i></code> torch.cuda.amp.GradScaler<a class="method_anchor" id="torch_cuda_amp_GradScaler"></a>
 
 <div style="margin-left: 2em">
 

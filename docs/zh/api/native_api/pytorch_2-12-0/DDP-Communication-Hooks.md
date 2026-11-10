@@ -25,9 +25,7 @@
 
 ## What Does a Communication Hook Operate On?
 
-<a class="method_anchor" id="torch_distributed_GradBucket"></a>
-
-### <code><i>class</i></code> torch.distributed.GradBucket
+### <code><i>class</i></code> torch.distributed.GradBucket<a class="method_anchor" id="torch_distributed_GradBucket"></a>
 
 <div style="margin-left: 2em">
 
@@ -47,7 +45,9 @@
 
 **限制与说明**：`input`仅支持fp32
 
-> <font size="3">index()</font><a class="method_anchor" id="torch_distributed_GradBucket_index"></a>
+<a class="method_anchor" id="torch_distributed_GradBucket_index"></a>
+
+> <font size="3">index()</font>
 
 <div style="margin-left: 2em">
 
@@ -69,7 +69,9 @@
 
 </div>
 
-> <font size="3">buffer()</font><a class="method_anchor" id="torch_distributed_GradBucket_buffer"></a>
+<a class="method_anchor" id="torch_distributed_GradBucket_buffer"></a>
+
+> <font size="3">buffer()</font>
 
 <div style="margin-left: 2em">
 
@@ -91,7 +93,9 @@
 
 </div>
 
-> <font size="3">gradients()</font><a class="method_anchor" id="torch_distributed_GradBucket_gradients"></a>
+<a class="method_anchor" id="torch_distributed_GradBucket_gradients"></a>
+
+> <font size="3">gradients()</font>
 
 <div style="margin-left: 2em">
 
@@ -113,7 +117,9 @@
 
 </div>
 
-> <font size="3">is_last()</font><a class="method_anchor" id="torch_distributed_GradBucket_is_last"></a>
+<a class="method_anchor" id="torch_distributed_GradBucket_is_last"></a>
+
+> <font size="3">is_last()</font>
 
 <div style="margin-left: 2em">
 
@@ -133,7 +139,9 @@
 
 </div>
 
-> <font size="3">set_buffer()</font><a class="method_anchor" id="torch_distributed_GradBucket_set_buffer"></a>
+<a class="method_anchor" id="torch_distributed_GradBucket_set_buffer"></a>
+
+> <font size="3">set_buffer()</font>
 
 <div style="margin-left: 2em">
 
@@ -153,7 +161,9 @@
 
 </div>
 
-> <font size="3">parameters()</font><a class="method_anchor" id="torch_distributed_GradBucket_parameters"></a>
+<a class="method_anchor" id="torch_distributed_GradBucket_parameters"></a>
+
+> <font size="3">parameters()</font>
 
 <div style="margin-left: 2em">
 
@@ -177,9 +187,7 @@
 
 ## Default Communication Hooks
 
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_allreduce_hook"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.allreduce_hook
+### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.allreduce_hook<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_allreduce_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -201,9 +209,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_fp16_compress_hook"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_hook
+### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_hook<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_fp16_compress_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -226,9 +232,7 @@
 </div>
 
 <!-- npu="910b,A3" id56 -->
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_bf16_compress_hook"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_hook
+### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_hook<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_bf16_compress_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -249,9 +253,7 @@
 <!-- end id57 -->
 
 <!-- npu="910b,A3" id52 -->
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_fp16_compress_wrapper"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_wrapper
+### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.fp16_compress_wrapper<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_fp16_compress_wrapper"></a>
 
 <div style="margin-left: 2em">
 
@@ -274,9 +276,7 @@
 <!-- end id53 -->
 
 <!-- npu="910b,A3" id54 -->
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_bf16_compress_wrapper"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_wrapper
+### torch.distributed.algorithms.ddp_comm_hooks.default_hooks.bf16_compress_wrapper<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_default_hooks_bf16_compress_wrapper"></a>
 
 <div style="margin-left: 2em">
 
@@ -298,9 +298,7 @@
 
 ## PowerSGD Communication Hook
 
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_PowerSGDState"></a>
-
-### <code><i>class</i></code> torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState
+### <code><i>class</i></code> torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.PowerSGDState<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_PowerSGDState"></a>
 
 <div style="margin-left: 2em">
 
@@ -318,7 +316,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id42 -->
 
-> <font size="3">\_\_getstate\_\_()</font><a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_PowerSGDState___getstate__"></a>
+<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_PowerSGDState___getstate__"></a>
+
+> <font size="3">\_\_getstate\_\_()</font>
 
 <div style="margin-left: 2em">
 
@@ -340,9 +340,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_powerSGD_hook"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook
+### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.powerSGD_hook<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_powerSGD_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -362,9 +360,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_batched_powerSGD_hook"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.batched_powerSGD_hook
+### torch.distributed.algorithms.ddp_comm_hooks.powerSGD_hook.batched_powerSGD_hook<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_powerSGD_hook_batched_powerSGD_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -386,9 +382,7 @@
 
 ## Debugging Communication Hooks
 
-<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_debugging_hooks_noop_hook"></a>
-
-### torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook
+### torch.distributed.algorithms.ddp_comm_hooks.debugging_hooks.noop_hook<a class="method_anchor" id="torch_distributed_algorithms_ddp_comm_hooks_debugging_hooks_noop_hook"></a>
 
 <div style="margin-left: 2em">
 

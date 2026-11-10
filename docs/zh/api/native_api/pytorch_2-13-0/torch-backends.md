@@ -33,9 +33,7 @@
 ## torch.backends.cpu
 
 <!-- npu="910b,A3" id98 -->
-<a class="method_anchor" id="torch_backends_cpu_get_cpu_capability"></a>
-
-### torch.backends.cpu.get_cpu_capability
+### torch.backends.cpu.get_cpu_capability<a class="method_anchor" id="torch_backends_cpu_get_cpu_capability"></a>
 
 <div style="margin-left: 2em">
 
@@ -58,9 +56,7 @@
 <!-- end id109 -->
 ## torch.backends.cuda
 
-<a class="method_anchor" id="torch_backends_cuda_is_built"></a>
-
-### torch.backends.cuda.is_built
+### torch.backends.cuda.is_built<a class="method_anchor" id="torch_backends_cuda_is_built"></a>
 
 <div style="margin-left: 2em">
 
@@ -80,9 +76,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_matmul_allow_tf32"></a>
-
-### torch.backends.cuda.matmul.allow_tf32
+### torch.backends.cuda.matmul.allow_tf32<a class="method_anchor" id="torch_backends_cuda_matmul_allow_tf32"></a>
 
 <div style="margin-left: 2em">
 
@@ -104,9 +98,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache"></a>
-
-### torch.backends.cuda.cufft_plan_cache
+### torch.backends.cuda.cufft_plan_cache<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache"></a>
 
 <div style="margin-left: 2em">
 
@@ -129,9 +121,7 @@
 </div>
 
 <!-- npu="910b,A3" id100 -->
-<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_size"></a>
-
-### torch.backends.cuda.cufft_plan_cache.size
+### torch.backends.cuda.cufft_plan_cache.size<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_size"></a>
 
 <div style="margin-left: 2em">
 
@@ -154,9 +144,7 @@
 <!-- end id101 -->
 
 <!-- npu="910b,A3" id102 -->
-<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_max_size"></a>
-
-### torch.backends.cuda.cufft_plan_cache.max_size
+### torch.backends.cuda.cufft_plan_cache.max_size<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_max_size"></a>
 
 <div style="margin-left: 2em">
 
@@ -181,9 +169,7 @@
 <!-- end id103 -->
 
 <!-- npu="910b,A3" id104 -->
-<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_clear"></a>
-
-### torch.backends.cuda.cufft_plan_cache.clear
+### torch.backends.cuda.cufft_plan_cache.clear<a class="method_anchor" id="torch_backends_cuda_cufft_plan_cache_clear"></a>
 
 <div style="margin-left: 2em">
 
@@ -205,9 +191,7 @@
 </div>
 <!-- end id105 -->
 
-<a class="method_anchor" id="torch_backends_cuda_preferred_linalg_library"></a>
-
-### torch.backends.cuda.preferred_linalg_library
+### torch.backends.cuda.preferred_linalg_library<a class="method_anchor" id="torch_backends_cuda_preferred_linalg_library"></a>
 
 <div style="margin-left: 2em">
 
@@ -227,9 +211,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_flash_sdp_enabled"></a>
-
-### torch.backends.cuda.flash_sdp_enabled
+### torch.backends.cuda.flash_sdp_enabled<a class="method_anchor" id="torch_backends_cuda_flash_sdp_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -249,9 +231,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_enable_mem_efficient_sdp"></a>
-
-### torch.backends.cuda.enable_mem_efficient_sdp
+### torch.backends.cuda.enable_mem_efficient_sdp<a class="method_anchor" id="torch_backends_cuda_enable_mem_efficient_sdp"></a>
 
 <div style="margin-left: 2em">
 
@@ -271,9 +251,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_mem_efficient_sdp_enabled"></a>
-
-### torch.backends.cuda.mem_efficient_sdp_enabled
+### torch.backends.cuda.mem_efficient_sdp_enabled<a class="method_anchor" id="torch_backends_cuda_mem_efficient_sdp_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -293,9 +271,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_enable_flash_sdp"></a>
-
-### torch.backends.cuda.enable_flash_sdp
+### torch.backends.cuda.enable_flash_sdp<a class="method_anchor" id="torch_backends_cuda_enable_flash_sdp"></a>
 
 <div style="margin-left: 2em">
 
@@ -315,9 +291,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_math_sdp_enabled"></a>
-
-### torch.backends.cuda.math_sdp_enabled
+### torch.backends.cuda.math_sdp_enabled<a class="method_anchor" id="torch_backends_cuda_math_sdp_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -337,9 +311,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_enable_math_sdp"></a>
-
-### torch.backends.cuda.enable_math_sdp
+### torch.backends.cuda.enable_math_sdp<a class="method_anchor" id="torch_backends_cuda_enable_math_sdp"></a>
 
 <div style="margin-left: 2em">
 
@@ -359,9 +331,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cuda_sdp_kernel"></a>
-
-### torch.backends.cuda.sdp_kernel
+### torch.backends.cuda.sdp_kernel<a class="method_anchor" id="torch_backends_cuda_sdp_kernel"></a>
 
 <div style="margin-left: 2em">
 
@@ -383,9 +353,7 @@
 
 ## torch.backends.cudnn
 
-<a class="method_anchor" id="torch_backends_cudnn_is_available"></a>
-
-### torch.backends.cudnn.is_available
+### torch.backends.cudnn.is_available<a class="method_anchor" id="torch_backends_cudnn_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -407,9 +375,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cudnn_enabled"></a>
-
-### torch.backends.cudnn.enabled
+### torch.backends.cudnn.enabled<a class="method_anchor" id="torch_backends_cudnn_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -431,9 +397,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cudnn_allow_tf32"></a>
-
-### torch.backends.cudnn.allow_tf32
+### torch.backends.cudnn.allow_tf32<a class="method_anchor" id="torch_backends_cudnn_allow_tf32"></a>
 
 <div style="margin-left: 2em">
 
@@ -455,9 +419,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cudnn_deterministic"></a>
-
-### torch.backends.cudnn.deterministic
+### torch.backends.cudnn.deterministic<a class="method_anchor" id="torch_backends_cudnn_deterministic"></a>
 
 <div style="margin-left: 2em">
 
@@ -477,9 +439,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_cudnn_benchmark"></a>
-
-### torch.backends.cudnn.benchmark
+### torch.backends.cudnn.benchmark<a class="method_anchor" id="torch_backends_cudnn_benchmark"></a>
 
 <div style="margin-left: 2em">
 
@@ -503,9 +463,7 @@
 
 ## torch.backends.mps
 
-<a class="method_anchor" id="torch_backends_mps_is_available"></a>
-
-### torch.backends.mps.is_available
+### torch.backends.mps.is_available<a class="method_anchor" id="torch_backends_mps_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -525,9 +483,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_mps_is_built"></a>
-
-### torch.backends.mps.is_built
+### torch.backends.mps.is_built<a class="method_anchor" id="torch_backends_mps_is_built"></a>
 
 <div style="margin-left: 2em">
 
@@ -550,9 +506,7 @@
 ## torch.backends.mkl
 
 <!-- npu="910b,A3" id106 -->
-<a class="method_anchor" id="torch_backends_mkl_is_available"></a>
-
-### torch.backends.mkl.is_available
+### torch.backends.mkl.is_available<a class="method_anchor" id="torch_backends_mkl_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -572,9 +526,7 @@
 </div>
 <!-- end id107 -->
 
-<a class="method_anchor" id="torch_backends_mkl_verbose"></a>
-
-### torch.backends.mkl.verbose
+### torch.backends.mkl.verbose<a class="method_anchor" id="torch_backends_mkl_verbose"></a>
 
 <div style="margin-left: 2em">
 
@@ -596,9 +548,7 @@
 
 ## torch.backends.mkldnn
 
-<a class="method_anchor" id="torch_backends_mkldnn_is_available"></a>
-
-### torch.backends.mkldnn.is_available
+### torch.backends.mkldnn.is_available<a class="method_anchor" id="torch_backends_mkldnn_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -618,9 +568,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_mkldnn_verbose"></a>
-
-### torch.backends.mkldnn.verbose
+### torch.backends.mkldnn.verbose<a class="method_anchor" id="torch_backends_mkldnn_verbose"></a>
 
 <div style="margin-left: 2em">
 
@@ -642,9 +590,7 @@
 
 ## torch.backends.openmp
 
-<a class="method_anchor" id="torch_backends_openmp_is_available"></a>
-
-### torch.backends.openmp.is_available
+### torch.backends.openmp.is_available<a class="method_anchor" id="torch_backends_openmp_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -668,9 +614,7 @@
 
 ## torch.backends.opt_einsum
 
-<a class="method_anchor" id="torch_backends_opt_einsum_is_available"></a>
-
-### torch.backends.opt_einsum.is_available
+### torch.backends.opt_einsum.is_available<a class="method_anchor" id="torch_backends_opt_einsum_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -692,9 +636,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_opt_einsum_get_opt_einsum"></a>
-
-### torch.backends.opt_einsum.get_opt_einsum
+### torch.backends.opt_einsum.get_opt_einsum<a class="method_anchor" id="torch_backends_opt_einsum_get_opt_einsum"></a>
 
 <div style="margin-left: 2em">
 
@@ -716,9 +658,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_opt_einsum_enabled"></a>
-
-### torch.backends.opt_einsum.enabled
+### torch.backends.opt_einsum.enabled<a class="method_anchor" id="torch_backends_opt_einsum_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -738,9 +678,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_backends_opt_einsum_strategy"></a>
-
-### torch.backends.opt_einsum.strategy
+### torch.backends.opt_einsum.strategy<a class="method_anchor" id="torch_backends_opt_einsum_strategy"></a>
 
 <div style="margin-left: 2em">
 

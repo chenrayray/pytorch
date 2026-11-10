@@ -20,9 +20,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_device_count"></a>
-
-### torch.accelerator.device_count
+### torch.accelerator.device_count<a class="method_anchor" id="torch_accelerator_device_count"></a>
 
 <div style="margin-left: 2em">
 
@@ -42,9 +40,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_is_available"></a>
-
-### torch.accelerator.is_available
+### torch.accelerator.is_available<a class="method_anchor" id="torch_accelerator_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -64,9 +60,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_current_accelerator"></a>
-
-### torch.accelerator.current_accelerator
+### torch.accelerator.current_accelerator<a class="method_anchor" id="torch_accelerator_current_accelerator"></a>
 
 <div style="margin-left: 2em">
 
@@ -86,9 +80,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_set_device_index"></a>
-
-### torch.accelerator.set_device_index
+### torch.accelerator.set_device_index<a class="method_anchor" id="torch_accelerator_set_device_index"></a>
 
 <div style="margin-left: 2em">
 
@@ -108,9 +100,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_set_device_idx"></a>
-
-### torch.accelerator.set_device_idx
+### torch.accelerator.set_device_idx<a class="method_anchor" id="torch_accelerator_set_device_idx"></a>
 
 <div style="margin-left: 2em">
 
@@ -130,9 +120,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_current_device_index"></a>
-
-### torch.accelerator.current_device_index
+### torch.accelerator.current_device_index<a class="method_anchor" id="torch_accelerator_current_device_index"></a>
 
 <div style="margin-left: 2em">
 
@@ -152,9 +140,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_current_device_idx"></a>
-
-### torch.accelerator.current_device_idx
+### torch.accelerator.current_device_idx<a class="method_anchor" id="torch_accelerator_current_device_idx"></a>
 
 <div style="margin-left: 2em">
 
@@ -174,9 +160,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_set_stream"></a>
-
-### torch.accelerator.set_stream
+### torch.accelerator.set_stream<a class="method_anchor" id="torch_accelerator_set_stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -196,9 +180,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_current_stream"></a>
-
-### torch.accelerator.current_stream
+### torch.accelerator.current_stream<a class="method_anchor" id="torch_accelerator_current_stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -218,9 +200,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_synchronize"></a>
-
-### torch.accelerator.synchronize
+### torch.accelerator.synchronize<a class="method_anchor" id="torch_accelerator_synchronize"></a>
 
 <div style="margin-left: 2em">
 
@@ -240,9 +220,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_device_index"></a>
-
-### torch.accelerator.device_index
+### torch.accelerator.device_index<a class="method_anchor" id="torch_accelerator_device_index"></a>
 
 <div style="margin-left: 2em">
 
@@ -264,9 +242,7 @@
 
 ## Memory management
 
-<a class="method_anchor" id="torch_accelerator_memory_empty_cache"></a>
-
-### torch.accelerator.memory.empty_cache
+### torch.accelerator.memory.empty_cache<a class="method_anchor" id="torch_accelerator_memory_empty_cache"></a>
 
 <div style="margin-left: 2em">
 
@@ -286,9 +262,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_empty_host_cache"></a>
-
-### torch.accelerator.memory.empty_host_cache
+### torch.accelerator.memory.empty_host_cache<a class="method_anchor" id="torch_accelerator_memory_empty_host_cache"></a>
 
 <div style="margin-left: 2em">
 
@@ -308,9 +282,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_get_memory_info"></a>
-
-### torch.accelerator.memory.get_memory_info
+### torch.accelerator.memory.get_memory_info<a class="method_anchor" id="torch_accelerator_memory_get_memory_info"></a>
 
 <div style="margin-left: 2em">
 
@@ -330,9 +302,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_max_memory_allocated"></a>
-
-### torch.accelerator.memory.max_memory_allocated
+### torch.accelerator.memory.max_memory_allocated<a class="method_anchor" id="torch_accelerator_memory_max_memory_allocated"></a>
 
 <div style="margin-left: 2em">
 
@@ -352,9 +322,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_max_memory_reserved"></a>
-
-### torch.accelerator.memory.max_memory_reserved
+### torch.accelerator.memory.max_memory_reserved<a class="method_anchor" id="torch_accelerator_memory_max_memory_reserved"></a>
 
 <div style="margin-left: 2em">
 
@@ -374,9 +342,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_memory_allocated"></a>
-
-### torch.accelerator.memory.memory_allocated
+### torch.accelerator.memory.memory_allocated<a class="method_anchor" id="torch_accelerator_memory_memory_allocated"></a>
 
 <div style="margin-left: 2em">
 
@@ -396,9 +362,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_memory_reserved"></a>
-
-### torch.accelerator.memory.memory_reserved
+### torch.accelerator.memory.memory_reserved<a class="method_anchor" id="torch_accelerator_memory_memory_reserved"></a>
 
 <div style="margin-left: 2em">
 
@@ -418,9 +382,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_memory_stats"></a>
-
-### torch.accelerator.memory.memory_stats
+### torch.accelerator.memory.memory_stats<a class="method_anchor" id="torch_accelerator_memory_memory_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -440,9 +402,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_reset_accumulated_memory_stats"></a>
-
-### torch.accelerator.memory.reset_accumulated_memory_stats
+### torch.accelerator.memory.reset_accumulated_memory_stats<a class="method_anchor" id="torch_accelerator_memory_reset_accumulated_memory_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -462,9 +422,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_accelerator_memory_reset_peak_memory_stats"></a>
-
-### torch.accelerator.memory.reset_peak_memory_stats
+### torch.accelerator.memory.reset_peak_memory_stats<a class="method_anchor" id="torch_accelerator_memory_reset_peak_memory_stats"></a>
 
 <div style="margin-left: 2em">
 

@@ -22,9 +22,7 @@
 
 ## Loading models from Hub
 
-<a class="method_anchor" id="torch_hub_list"></a>
-
-### torch.hub.list
+### torch.hub.list<a class="method_anchor" id="torch_hub_list"></a>
 
 <div style="margin-left: 2em">
 
@@ -45,9 +43,7 @@
 </div>
 
 <!-- npu="910b,A3" id22 -->
-<a class="method_anchor" id="torch_hub_help"></a>
-
-### torch.hub.help
+### torch.hub.help<a class="method_anchor" id="torch_hub_help"></a>
 
 <div style="margin-left: 2em">
 
@@ -67,9 +63,7 @@
 </div>
 <!-- end id23 -->
 
-<a class="method_anchor" id="torch_hub_load"></a>
-
-### torch.hub.load
+### torch.hub.load<a class="method_anchor" id="torch_hub_load"></a>
 
 <div style="margin-left: 2em">
 
@@ -89,9 +83,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hub_download_url_to_file"></a>
-
-### torch.hub.download_url_to_file
+### torch.hub.download_url_to_file<a class="method_anchor" id="torch_hub_download_url_to_file"></a>
 
 <div style="margin-left: 2em">
 
@@ -111,9 +103,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hub_load_state_dict_from_url"></a>
-
-### torch.hub.load_state_dict_from_url
+### torch.hub.load_state_dict_from_url<a class="method_anchor" id="torch_hub_load_state_dict_from_url"></a>
 
 <div style="margin-left: 2em">
 
@@ -133,9 +123,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hub_get_dir"></a>
-
-### torch.hub.get_dir
+### torch.hub.get_dir<a class="method_anchor" id="torch_hub_get_dir"></a>
 
 <div style="margin-left: 2em">
 
@@ -155,9 +143,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_hub_set_dir"></a>
-
-### torch.hub.set_dir
+### torch.hub.set_dir<a class="method_anchor" id="torch_hub_set_dir"></a>
 
 <div style="margin-left: 2em">
 

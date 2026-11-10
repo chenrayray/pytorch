@@ -23,9 +23,7 @@
 ## Named tensor API reference
 
 <!-- npu="910b,A3,950" id25 -->
-<a class="method_anchor" id="torch_Tensor"></a>
-
-### <code><i>class</i></code> torch.Tensor
+### <code><i>class</i></code> torch.Tensor<a class="method_anchor" id="torch_Tensor"></a>
 <!-- end id25 -->
 
 <div style="margin-left: 2em">
@@ -48,7 +46,9 @@
 <!-- end id27 -->
 
 <!-- npu="910b,A3" id28 -->
-> <font size="3">names</font><a class="method_anchor" id="torch_Tensor_names"></a>
+<a class="method_anchor" id="torch_Tensor_names"></a>
+
+> <font size="3">names</font>
 
 <div style="margin-left: 2em">
 
@@ -71,7 +71,9 @@
 <!-- end id29 -->
 
 <!-- npu="910b,A3" id30 -->
-> <font size="3">rename()</font><a class="method_anchor" id="torch_Tensor_rename"></a>
+<a class="method_anchor" id="torch_Tensor_rename"></a>
+
+> <font size="3">rename()</font>
 
 <div style="margin-left: 2em">
 
@@ -94,7 +96,9 @@
 <!-- end id31 -->
 
 <!-- npu="910b,A3" id32 -->
-> <font size="3">rename_()</font><a class="method_anchor" id="torch_Tensor_rename_"></a>
+<a class="method_anchor" id="torch_Tensor_rename_"></a>
+
+> <font size="3">rename_()</font>
 
 <div style="margin-left: 2em">
 
@@ -117,7 +121,9 @@
 <!-- end id33 -->
 
 <!-- npu="910b,A3" id34 -->
-> <font size="3">align_to</font><a class="method_anchor" id="torch_Tensor_align_to"></a>
+<a class="method_anchor" id="torch_Tensor_align_to"></a>
+
+> <font size="3">align_to</font>
 
 <div style="margin-left: 2em">
 
@@ -140,7 +146,9 @@
 <!-- end id35 -->
 
 <!-- npu="910b,A3" id36 -->
-> <font size="3">refine_names()</font><a class="method_anchor" id="torch_Tensor_refine_names"></a>
+<a class="method_anchor" id="torch_Tensor_refine_names"></a>
+
+> <font size="3">refine_names()</font>
 
 <div style="margin-left: 2em">
 
@@ -163,7 +171,9 @@
 <!-- end id37 -->
 
 <!-- npu="910b,A3" id38 -->
-> <font size="3">align_as()</font><a class="method_anchor" id="torch_Tensor_align_as"></a>
+<a class="method_anchor" id="torch_Tensor_align_as"></a>
+
+> <font size="3">align_as()</font>
 
 <div style="margin-left: 2em">
 
@@ -185,7 +195,9 @@
 </div>
 <!-- end id39 -->
 
-> <font size="3">flatten()</font><a class="method_anchor" id="torch_Tensor_flatten"></a>
+<a class="method_anchor" id="torch_Tensor_flatten"></a>
+
+> <font size="3">flatten()</font>
 
 <div style="margin-left: 2em">
 

@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_rename_privateuse1_backend"></a>
-
-### torch.utils.rename_privateuse1_backend
+### torch.utils.rename_privateuse1_backend<a class="method_anchor" id="torch_utils_rename_privateuse1_backend"></a>
 
 <div style="margin-left: 2em">
 
@@ -35,9 +33,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_swap_tensors"></a>
-
-### torch.utils.swap_tensors
+### torch.utils.swap_tensors<a class="method_anchor" id="torch_utils_swap_tensors"></a>
 
 <div style="margin-left: 2em">
 
@@ -57,9 +53,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_set_module"></a>
-
-### torch.utils.set\_module
+### torch.utils.set\_module<a class="method_anchor" id="torch_utils_set_module"></a>
 
 <div style="margin-left: 2em">
 

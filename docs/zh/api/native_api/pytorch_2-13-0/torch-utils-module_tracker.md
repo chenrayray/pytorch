@@ -14,9 +14,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_module_tracker_ModuleTracker"></a>
-
-### <code><i>class</i></code> torch.utils.module_tracker.ModuleTracker
+### <code><i>class</i></code> torch.utils.module_tracker.ModuleTracker<a class="method_anchor" id="torch_utils_module_tracker_ModuleTracker"></a>
 
 <div style="margin-left: 2em">
 

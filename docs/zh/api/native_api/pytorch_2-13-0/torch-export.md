@@ -22,9 +22,7 @@
 
 ## API Reference
 
-<a class="method_anchor" id="torch_export_export"></a>
-
-### torch.export.export
+### torch.export.export<a class="method_anchor" id="torch_export_export"></a>
 
 <div style="margin-left: 2em">
 

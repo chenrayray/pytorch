@@ -24,9 +24,7 @@
 
 ## PyTorch DTensor (Distributed Tensor)
 
-<a class="method_anchor" id="torch_distributed_tensor_DTensor"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.DTensor
+### <code><i>class</i></code> torch.distributed.tensor.DTensor<a class="method_anchor" id="torch_distributed_tensor_DTensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -46,7 +44,9 @@
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
-> <font size="3">from_local()</font><a class="method_anchor" id="torch_distributed_tensor_DTensor_from_local"></a>
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_from_local"></a>
+
+> <font size="3">from_local()</font>
 
 <div style="margin-left: 2em">
 
@@ -68,7 +68,9 @@
 
 </div>
 
-> <font size="3">full_tensor()</font><a class="method_anchor" id="torch_distributed_tensor_DTensor_full_tensor"></a>
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_full_tensor"></a>
+
+> <font size="3">full_tensor()</font>
 
 <div style="margin-left: 2em">
 
@@ -88,7 +90,9 @@
 
 </div>
 
-> <font size="3">redistribute()</font><a class="method_anchor" id="torch_distributed_tensor_DTensor_redistribute"></a>
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_redistribute"></a>
+
+> <font size="3">redistribute()</font>
 
 <div style="margin-left: 2em">
 
@@ -110,7 +114,9 @@
 
 </div>
 
-> <font size="3">to_local()</font><a class="method_anchor" id="torch_distributed_tensor_DTensor_to_local"></a>
+<a class="method_anchor" id="torch_distributed_tensor_DTensor_to_local"></a>
+
+> <font size="3">to_local()</font>
 
 <div style="margin-left: 2em">
 
@@ -132,9 +138,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_placement_types_Shard"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.placement_types.Shard
+### <code><i>class</i></code> torch.distributed.tensor.placement_types.Shard<a class="method_anchor" id="torch_distributed_tensor_placement_types_Shard"></a>
 
 <div style="margin-left: 2em">
 
@@ -156,9 +160,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_placement_types_Replicate"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.placement_types.Replicate
+### <code><i>class</i></code> torch.distributed.tensor.placement_types.Replicate<a class="method_anchor" id="torch_distributed_tensor_placement_types_Replicate"></a>
 
 <div style="margin-left: 2em">
 
@@ -178,9 +180,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.placement_types.Placement
+### <code><i>class</i></code> torch.distributed.tensor.placement_types.Placement<a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement"></a>
 
 <div style="margin-left: 2em">
 
@@ -198,7 +198,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id15 -->
 
-> <font size="3">is_replicate()</font><a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement_is_replicate"></a>
+<a class="method_anchor" id="torch_distributed_tensor_placement_types_Placement_is_replicate"></a>
+
+> <font size="3">is_replicate()</font>
 
 <div style="margin-left: 2em">
 
@@ -222,9 +224,7 @@
 
 ## Different ways to create a DTensor
 
-<a class="method_anchor" id="torch_distributed_tensor_distribute_tensor"></a>
-
-### torch.distributed.tensor.distribute_tensor
+### torch.distributed.tensor.distribute_tensor<a class="method_anchor" id="torch_distributed_tensor_distribute_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -246,9 +246,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_distribute_module"></a>
-
-### torch.distributed.tensor.distribute_module
+### torch.distributed.tensor.distribute_module<a class="method_anchor" id="torch_distributed_tensor_distribute_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -272,9 +270,7 @@
 
 ## Experimental Features
 
-<a class="method_anchor" id="torch_distributed_tensor_experimental_context_parallel"></a>
-
-### torch.distributed.tensor.experimental.context_parallel
+### torch.distributed.tensor.experimental.context_parallel<a class="method_anchor" id="torch_distributed_tensor_experimental_context_parallel"></a>
 
 <div style="margin-left: 2em">
 
