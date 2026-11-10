@@ -250,9 +250,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_compute_values"></a>
-
-> <font size="3">compute_values()</font>
+> <font size="3">compute_values()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_compute_values"></a>
 
 <div style="margin-left: 2em">
 
@@ -272,9 +270,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
-
-> <font size="3">model_proto()</font>
+> <font size="3">model_proto()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
 
 <div style="margin-left: 2em">
 
@@ -294,9 +290,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
-
-> <font size="3">save()</font>
+> <font size="3">save()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
 
 <div style="margin-left: 2em">
 
@@ -316,9 +310,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
-
-> <font size="3">initialize_inference_session()</font>
+> <font size="3">initialize_inference_session()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
 
 <div style="margin-left: 2em">
 
@@ -338,9 +330,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_release"></a>
-
-> <font size="3">release()</font>
+> <font size="3">release()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_release"></a>
 
 <div style="margin-left: 2em">
 
@@ -360,9 +350,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_optimize"></a>
-
-> <font size="3">optimize()</font>
+> <font size="3">optimize()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_optimize"></a>
 
 <div style="margin-left: 2em">
 
@@ -448,9 +436,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id45 -->
 
-<a class="method_anchor" id="torch_onnx_OnnxRegistry_get_op_functions"></a>
-
-> <font size="3">get_op_functions()</font>
+> <font size="3">get_op_functions()</font><a class="method_anchor" id="torch_onnx_OnnxRegistry_get_op_functions"></a>
 
 <div style="margin-left: 2em">
 
@@ -470,9 +456,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_OnnxRegistry_is_registered_op"></a>
-
-> <font size="3">is_registered_op()</font>
+> <font size="3">is_registered_op()</font><a class="method_anchor" id="torch_onnx_OnnxRegistry_is_registered_op"></a>
 
 <div style="margin-left: 2em">
 
@@ -492,9 +476,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_OnnxRegistry_opset_version"></a>
-
-> <font size="3"><code><i>property</i></code> opset_version</font>
+> <font size="3"><code><i>property</i></code> opset_version</font><a class="method_anchor" id="torch_onnx_OnnxRegistry_opset_version"></a>
 
 <div style="margin-left: 2em">
 
@@ -514,9 +496,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_OnnxRegistry_register_op"></a>
-
-> <font size="3">register_op()</font>
+> <font size="3">register_op()</font><a class="method_anchor" id="torch_onnx_OnnxRegistry_register_op"></a>
 
 <div style="margin-left: 2em">
 
@@ -685,9 +665,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id78 -->
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_dtype"></a>
-
-> <font size="3">dtype()</font>
+> <font size="3">dtype()</font><a class="method_anchor" id="torch_onnx_JitScalarType_dtype"></a>
 
 <div style="margin-left: 2em">
 
@@ -707,9 +685,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_from_dtype"></a>
-
-> <font size="3">from_dtype()</font>
+> <font size="3">from_dtype()</font><a class="method_anchor" id="torch_onnx_JitScalarType_from_dtype"></a>
 
 <div style="margin-left: 2em">
 
@@ -731,9 +707,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_from_onnx_type"></a>
-
-> <font size="3">from_onnx_type()</font>
+> <font size="3">from_onnx_type()</font><a class="method_anchor" id="torch_onnx_JitScalarType_from_onnx_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -753,9 +727,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_from_value"></a>
-
-> <font size="3">from_value()</font>
+> <font size="3">from_value()</font><a class="method_anchor" id="torch_onnx_JitScalarType_from_value"></a>
 
 <div style="margin-left: 2em">
 
@@ -775,9 +747,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_onnx_compatible"></a>
-
-> <font size="3">onnx_compatible()</font>
+> <font size="3">onnx_compatible()</font><a class="method_anchor" id="torch_onnx_JitScalarType_onnx_compatible"></a>
 
 <div style="margin-left: 2em">
 
@@ -797,9 +767,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_onnx_type"></a>
-
-> <font size="3">onnx_type()</font>
+> <font size="3">onnx_type()</font><a class="method_anchor" id="torch_onnx_JitScalarType_onnx_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -819,9 +787,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_scalar_name"></a>
-
-> <font size="3">scalar_name()</font>
+> <font size="3">scalar_name()</font><a class="method_anchor" id="torch_onnx_JitScalarType_scalar_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -841,9 +807,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_JitScalarType_torch_name"></a>
-
-> <font size="3">torch_name()</font>
+> <font size="3">torch_name()</font><a class="method_anchor" id="torch_onnx_JitScalarType_torch_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -869,9 +833,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
-
-> <font size="3">apply_weights()</font>
+> <font size="3">apply_weights()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
 
 <div style="margin-left: 2em">
 
@@ -935,9 +897,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id127 -->
 
-<a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
-
-> <font size="3"><code><i>classmethod</i></code> from_tensors()</font>
+> <font size="3"><code><i>classmethod</i></code> from_tensors()</font><a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
 
 <div style="margin-left: 2em">
 

@@ -185,9 +185,7 @@
 
 **限制与说明**：`input`仅支持fp32
 
-<a class="method_anchor" id="torch_jit_ScriptModule_add_module"></a>
-
-> <font size="3">add_module()</font>
+> <font size="3">add_module()</font><a class="method_anchor" id="torch_jit_ScriptModule_add_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -207,9 +205,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_apply"></a>
-
-> <font size="3">apply()</font>
+> <font size="3">apply()</font><a class="method_anchor" id="torch_jit_ScriptModule_apply"></a>
 
 <div style="margin-left: 2em">
 
@@ -231,9 +227,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_bfloat16"></a>
-
-> <font size="3">bfloat16()</font>
+> <font size="3">bfloat16()</font><a class="method_anchor" id="torch_jit_ScriptModule_bfloat16"></a>
 
 <div style="margin-left: 2em">
 
@@ -253,9 +247,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_buffers"></a>
-
-> <font size="3">buffers()</font>
+> <font size="3">buffers()</font><a class="method_anchor" id="torch_jit_ScriptModule_buffers"></a>
 
 <div style="margin-left: 2em">
 
@@ -277,9 +269,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_children"></a>
-
-> <font size="3">children()</font>
+> <font size="3">children()</font><a class="method_anchor" id="torch_jit_ScriptModule_children"></a>
 
 <div style="margin-left: 2em">
 
@@ -299,9 +289,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_code"></a>
-
-> <font size="3">code()</font>
+> <font size="3">code()</font><a class="method_anchor" id="torch_jit_ScriptModule_code"></a>
 
 <div style="margin-left: 2em">
 
@@ -321,9 +309,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_code_with_constants"></a>
-
-> <font size="3">code_with_constants()</font>
+> <font size="3">code_with_constants()</font><a class="method_anchor" id="torch_jit_ScriptModule_code_with_constants"></a>
 
 <div style="margin-left: 2em">
 
@@ -343,9 +329,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_compile"></a>
-
-> <font size="3">compile()</font>
+> <font size="3">compile()</font><a class="method_anchor" id="torch_jit_ScriptModule_compile"></a>
 
 <div style="margin-left: 2em">
 
@@ -365,9 +349,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_cpu"></a>
-
-> <font size="3">cpu()</font>
+> <font size="3">cpu()</font><a class="method_anchor" id="torch_jit_ScriptModule_cpu"></a>
 
 <div style="margin-left: 2em">
 
@@ -389,9 +371,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_cuda"></a>
-
-> <font size="3">cuda()</font>
+> <font size="3">cuda()</font><a class="method_anchor" id="torch_jit_ScriptModule_cuda"></a>
 
 <div style="margin-left: 2em">
 
@@ -413,9 +393,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_double"></a>
-
-> <font size="3">double()</font>
+> <font size="3">double()</font><a class="method_anchor" id="torch_jit_ScriptModule_double"></a>
 
 <div style="margin-left: 2em">
 
@@ -437,9 +415,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_eval"></a>
-
-> <font size="3">eval()</font>
+> <font size="3">eval()</font><a class="method_anchor" id="torch_jit_ScriptModule_eval"></a>
 
 <div style="margin-left: 2em">
 
@@ -461,9 +437,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_extra_repr"></a>
-
-> <font size="3">extra_repr()</font>
+> <font size="3">extra_repr()</font><a class="method_anchor" id="torch_jit_ScriptModule_extra_repr"></a>
 
 <div style="margin-left: 2em">
 
@@ -485,9 +459,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_float"></a>
-
-> <font size="3">float()</font>
+> <font size="3">float()</font><a class="method_anchor" id="torch_jit_ScriptModule_float"></a>
 
 <div style="margin-left: 2em">
 
@@ -509,9 +481,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_get_buffer"></a>
-
-> <font size="3">get_buffer()</font>
+> <font size="3">get_buffer()</font><a class="method_anchor" id="torch_jit_ScriptModule_get_buffer"></a>
 
 <div style="margin-left: 2em">
 
@@ -533,9 +503,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_get_parameter"></a>
-
-> <font size="3">get_parameter()</font>
+> <font size="3">get_parameter()</font><a class="method_anchor" id="torch_jit_ScriptModule_get_parameter"></a>
 
 <div style="margin-left: 2em">
 
@@ -557,9 +525,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_get_submodule"></a>
-
-> <font size="3">get_submodule()</font>
+> <font size="3">get_submodule()</font><a class="method_anchor" id="torch_jit_ScriptModule_get_submodule"></a>
 
 <div style="margin-left: 2em">
 
@@ -581,9 +547,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_graph"></a>
-
-> <font size="3">graph()</font>
+> <font size="3">graph()</font><a class="method_anchor" id="torch_jit_ScriptModule_graph"></a>
 
 <div style="margin-left: 2em">
 
@@ -603,9 +567,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_half"></a>
-
-> <font size="3">half()</font>
+> <font size="3">half()</font><a class="method_anchor" id="torch_jit_ScriptModule_half"></a>
 
 <div style="margin-left: 2em">
 
@@ -627,9 +589,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_inlined_graph"></a>
-
-> <font size="3">inlined_graph</font>
+> <font size="3">inlined_graph</font><a class="method_anchor" id="torch_jit_ScriptModule_inlined_graph"></a>
 
 <div style="margin-left: 2em">
 
@@ -649,9 +609,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_ipu"></a>
-
-> <font size="3">ipu()</font>
+> <font size="3">ipu()</font><a class="method_anchor" id="torch_jit_ScriptModule_ipu"></a>
 
 <div style="margin-left: 2em">
 
@@ -673,9 +631,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_jit_ScriptModule_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -695,9 +651,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_modules"></a>
-
-> <font size="3">modules()</font>
+> <font size="3">modules()</font><a class="method_anchor" id="torch_jit_ScriptModule_modules"></a>
 
 <div style="margin-left: 2em">
 
@@ -717,9 +671,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_mtia"></a>
-
-> <font size="3">mtia()</font>
+> <font size="3">mtia()</font><a class="method_anchor" id="torch_jit_ScriptModule_mtia"></a>
 
 <div style="margin-left: 2em">
 
@@ -741,9 +693,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_named_buffers"></a>
-
-> <font size="3">named_buffers()</font>
+> <font size="3">named_buffers()</font><a class="method_anchor" id="torch_jit_ScriptModule_named_buffers"></a>
 
 <div style="margin-left: 2em">
 
@@ -765,9 +715,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_named_children"></a>
-
-> <font size="3">named_children()</font>
+> <font size="3">named_children()</font><a class="method_anchor" id="torch_jit_ScriptModule_named_children"></a>
 
 <div style="margin-left: 2em">
 
@@ -789,9 +737,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_named_modules"></a>
-
-> <font size="3">named_modules()</font>
+> <font size="3">named_modules()</font><a class="method_anchor" id="torch_jit_ScriptModule_named_modules"></a>
 
 <div style="margin-left: 2em">
 
@@ -813,9 +759,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_named_parameters"></a>
-
-> <font size="3">named_parameters()</font>
+> <font size="3">named_parameters()</font><a class="method_anchor" id="torch_jit_ScriptModule_named_parameters"></a>
 
 <div style="margin-left: 2em">
 
@@ -837,9 +781,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_parameters"></a>
-
-> <font size="3">parameters()</font>
+> <font size="3">parameters()</font><a class="method_anchor" id="torch_jit_ScriptModule_parameters"></a>
 
 <div style="margin-left: 2em">
 
@@ -861,9 +803,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_backward_hook"></a>
-
-> <font size="3">register_backward_hook()</font>
+> <font size="3">register_backward_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_backward_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -885,9 +825,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_forward_hook"></a>
-
-> <font size="3">register_forward_hook()</font>
+> <font size="3">register_forward_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_forward_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -909,9 +847,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_forward_pre_hook"></a>
-
-> <font size="3">register_forward_pre_hook()</font>
+> <font size="3">register_forward_pre_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_forward_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -933,9 +869,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_full_backward_hook"></a>
-
-> <font size="3">register_full_backward_hook()</font>
+> <font size="3">register_full_backward_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_full_backward_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -957,9 +891,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_full_backward_pre_hook"></a>
-
-> <font size="3">register_full_backward_pre_hook()</font>
+> <font size="3">register_full_backward_pre_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_full_backward_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -981,9 +913,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1005,9 +935,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1029,9 +957,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1053,9 +979,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_jit_ScriptModule_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1077,9 +1001,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_requires_grad_"></a>
-
-> <font size="3">requires_grad_()</font>
+> <font size="3">requires_grad_()</font><a class="method_anchor" id="torch_jit_ScriptModule_requires_grad_"></a>
 
 <div style="margin-left: 2em">
 
@@ -1101,9 +1023,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_save"></a>
-
-> <font size="3">save()</font>
+> <font size="3">save()</font><a class="method_anchor" id="torch_jit_ScriptModule_save"></a>
 
 <div style="margin-left: 2em">
 
@@ -1125,9 +1045,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_jit_ScriptModule_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1149,9 +1067,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_to"></a>
-
-> <font size="3">to()</font>
+> <font size="3">to()</font><a class="method_anchor" id="torch_jit_ScriptModule_to"></a>
 
 <div style="margin-left: 2em">
 
@@ -1173,9 +1089,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_to_empty"></a>
-
-> <font size="3">to_empty()</font>
+> <font size="3">to_empty()</font><a class="method_anchor" id="torch_jit_ScriptModule_to_empty"></a>
 
 <div style="margin-left: 2em">
 
@@ -1197,9 +1111,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_train"></a>
-
-> <font size="3">train()</font>
+> <font size="3">train()</font><a class="method_anchor" id="torch_jit_ScriptModule_train"></a>
 
 <div style="margin-left: 2em">
 
@@ -1221,9 +1133,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_type"></a>
-
-> <font size="3">type()</font>
+> <font size="3">type()</font><a class="method_anchor" id="torch_jit_ScriptModule_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -1245,9 +1155,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_xpu"></a>
-
-> <font size="3">xpu()</font>
+> <font size="3">xpu()</font><a class="method_anchor" id="torch_jit_ScriptModule_xpu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1269,9 +1177,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptModule_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_jit_ScriptModule_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -1317,9 +1223,7 @@
 
 **限制与说明**：`input`仅支持fp32
 
-<a class="method_anchor" id="torch_jit_ScriptFunction_get_debug_state"></a>
-
-> <font size="3">get_debug_state()</font>
+> <font size="3">get_debug_state()</font><a class="method_anchor" id="torch_jit_ScriptFunction_get_debug_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -1341,9 +1245,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptFunction_save"></a>
-
-> <font size="3">save()</font>
+> <font size="3">save()</font><a class="method_anchor" id="torch_jit_ScriptFunction_save"></a>
 
 <div style="margin-left: 2em">
 
@@ -1365,9 +1267,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_ScriptFunction_save_to_buffer"></a>
-
-> <font size="3">save_to_buffer()</font>
+> <font size="3">save_to_buffer()</font><a class="method_anchor" id="torch_jit_ScriptFunction_save_to_buffer"></a>
 
 <div style="margin-left: 2em">
 
@@ -1655,9 +1555,7 @@
 
 **限制与说明**：`input`仅支持fp32
 
-<a class="method_anchor" id="torch_jit_Attribute_count"></a>
-
-> <font size="3">count()</font>
+> <font size="3">count()</font><a class="method_anchor" id="torch_jit_Attribute_count"></a>
 
 <div style="margin-left: 2em">
 
@@ -1679,9 +1577,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_Attribute_index"></a>
-
-> <font size="3">index()</font>
+> <font size="3">index()</font><a class="method_anchor" id="torch_jit_Attribute_index"></a>
 
 <div style="margin-left: 2em">
 
@@ -1703,9 +1599,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_Attribute_type"></a>
-
-> <font size="3">type()</font>
+> <font size="3">type()</font><a class="method_anchor" id="torch_jit_Attribute_type"></a>
 
 <div style="margin-left: 2em">
 
@@ -1725,9 +1619,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_jit_Attribute_value"></a>
-
-> <font size="3">value()</font>
+> <font size="3">value()</font><a class="method_anchor" id="torch_jit_Attribute_value"></a>
 
 <div style="margin-left: 2em">
 

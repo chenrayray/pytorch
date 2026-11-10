@@ -69,9 +69,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -91,9 +89,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_batch_shape"></a>
-
-> <font size="3">batch_shape()</font>
+> <font size="3">batch_shape()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_batch_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -113,9 +109,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -135,9 +129,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -157,9 +149,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_enumerate_support"></a>
-
-> <font size="3">enumerate_support()</font>
+> <font size="3">enumerate_support()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -179,9 +169,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_event_shape"></a>
-
-> <font size="3">event_shape()</font>
+> <font size="3">event_shape()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_event_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -201,9 +189,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_Distribution_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_Distribution_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -223,9 +209,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_Distribution_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_Distribution_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -245,9 +229,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -267,9 +249,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -289,9 +269,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -311,9 +289,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_Distribution_perplexity"></a>
-
-> <font size="3">perplexity()</font>
+> <font size="3">perplexity()</font><a class="method_anchor" id="torch_distributions_Distribution_perplexity"></a>
 
 <div style="margin-left: 2em">
 
@@ -333,9 +309,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_Distribution_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_Distribution_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -355,9 +329,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_set_default_validate_args"></a>
-
-> <font size="3">set_default_validate_args()</font>
+> <font size="3">set_default_validate_args()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_set_default_validate_args"></a>
 
 <div style="margin-left: 2em">
 
@@ -377,9 +349,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_stddev"></a>
-
-> <font size="3">stddev()</font>
+> <font size="3">stddev()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_stddev"></a>
 
 <div style="margin-left: 2em">
 
@@ -399,9 +369,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -421,9 +389,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_distribution_Distribution_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_distribution_Distribution_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -467,9 +433,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1642 -->
 
-<a class="method_anchor" id="torch_distributions_exp_family_ExponentialFamily_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_exp_family_ExponentialFamily_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -513,9 +477,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id33 -->
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -535,9 +497,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -557,9 +517,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_enumerate_support"></a>
-
-> <font size="3">enumerate_support()</font>
+> <font size="3">enumerate_support()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -579,9 +537,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -601,9 +557,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_has_enumerate_support"></a>
-
-> <font size="3">has_enumerate_support()</font>
+> <font size="3">has_enumerate_support()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_has_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -623,9 +577,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -645,9 +597,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -667,9 +617,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -690,9 +638,7 @@
 </div>
 
 <!-- npu="910b,A3" id1436 -->
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -712,9 +658,7 @@
 </div>
 <!-- end id1437 -->
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -734,9 +678,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -756,9 +698,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -779,9 +719,7 @@
 </div>
 
 <!-- npu="910b,A3" id1438 -->
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -801,9 +739,7 @@
 </div>
 <!-- end id1439 -->
 
-<a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -847,9 +783,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id75 -->
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_beta_Beta_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -869,9 +803,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_concentration0"></a>
-
-> <font size="3">concentration0()</font>
+> <font size="3">concentration0()</font><a class="method_anchor" id="torch_distributions_beta_Beta_concentration0"></a>
 
 <div style="margin-left: 2em">
 
@@ -891,9 +823,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_concentration1"></a>
-
-> <font size="3">concentration1()</font>
+> <font size="3">concentration1()</font><a class="method_anchor" id="torch_distributions_beta_Beta_concentration1"></a>
 
 <div style="margin-left: 2em">
 
@@ -913,9 +843,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_beta_Beta_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -936,9 +864,7 @@
 </div>
 
 <!-- npu="910b,A3" id1440 -->
-<a class="method_anchor" id="torch_distributions_beta_Beta_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_beta_Beta_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -958,9 +884,7 @@
 </div>
 <!-- end id1441 -->
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_beta_Beta_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -980,9 +904,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_beta_Beta_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -1002,9 +924,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_beta_Beta_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -1024,9 +944,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_beta_Beta_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -1046,9 +964,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_beta_Beta_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -1068,9 +984,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_beta_Beta_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -1090,9 +1004,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_beta_Beta_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_beta_Beta_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -1138,9 +1050,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -1160,9 +1070,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -1182,9 +1090,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_Binomial_enumerate_support"></a>
-
-> <font size="3">enumerate_support()</font>
+> <font size="3">enumerate_support()</font><a class="method_anchor" id="torch_distributions_Binomial_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -1204,9 +1110,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -1226,9 +1130,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_has_enumerate_support"></a>
-
-> <font size="3">has_enumerate_support()</font>
+> <font size="3">has_enumerate_support()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_has_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -1248,9 +1150,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -1272,9 +1172,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -1294,9 +1192,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -1316,9 +1212,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -1338,9 +1232,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -1360,9 +1252,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -1382,9 +1272,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -1404,9 +1292,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -1426,9 +1312,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_binomial_Binomial_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_binomial_Binomial_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -1472,9 +1356,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id156 -->
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -1494,9 +1376,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -1516,9 +1396,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_enumerate_support"></a>
-
-> <font size="3">enumerate_support()</font>
+> <font size="3">enumerate_support()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -1538,9 +1416,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -1560,9 +1436,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_has_enumerate_support"></a>
-
-> <font size="3">has_enumerate_support()</font>
+> <font size="3">has_enumerate_support()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_has_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -1582,9 +1456,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -1604,9 +1476,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -1626,9 +1496,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -1648,9 +1516,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -1670,9 +1536,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -1692,9 +1556,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -1715,9 +1577,7 @@
 </div>
 
 <!-- npu="910b,A3" id1442 -->
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -1737,9 +1597,7 @@
 </div>
 <!-- end id1443 -->
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -1759,9 +1617,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_categorical_Categorical_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_categorical_Categorical_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -1805,9 +1661,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id198 -->
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -1827,9 +1681,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -1849,9 +1701,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -1871,9 +1721,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -1893,9 +1741,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -1915,9 +1761,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -1937,9 +1781,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -1961,9 +1803,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -1983,9 +1823,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -2005,9 +1843,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2030,9 +1866,7 @@
 </div>
 
 <!-- npu="910b,A3" id1444 -->
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -2053,9 +1887,7 @@
 <!-- end id1445 -->
 
 <!-- npu="910b,A3" id1446 -->
-<a class="method_anchor" id="torch_distributions_cauchy_Cauchy_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_cauchy_Cauchy_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -2101,9 +1933,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_chi2_Chi2_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_chi2_Chi2_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -2123,9 +1953,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_chi2_Chi2_df"></a>
-
-> <font size="3">df()</font>
+> <font size="3">df()</font><a class="method_anchor" id="torch_distributions_chi2_Chi2_df"></a>
 
 <div style="margin-left: 2em">
 
@@ -2145,9 +1973,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_chi2_Chi2_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_chi2_Chi2_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -2191,9 +2017,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id249 -->
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -2213,9 +2037,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -2235,9 +2057,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -2257,9 +2077,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -2279,9 +2097,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2301,9 +2117,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -2323,9 +2137,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -2345,9 +2157,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -2367,9 +2177,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -2389,9 +2197,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -2411,9 +2217,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -2433,9 +2237,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2455,9 +2257,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2477,9 +2277,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_stddev"></a>
-
-> <font size="3">stddev()</font>
+> <font size="3">stddev()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_stddev"></a>
 
 <div style="margin-left: 2em">
 
@@ -2499,9 +2297,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -2521,9 +2317,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -2569,9 +2363,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -2591,9 +2383,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -2613,9 +2403,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -2635,9 +2423,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2657,9 +2443,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -2681,9 +2465,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -2703,9 +2485,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -2725,9 +2505,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2749,9 +2527,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -2771,9 +2547,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -2821,9 +2595,7 @@
 **限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1433 -->
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -2843,9 +2615,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -2865,9 +2635,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -2887,9 +2655,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -2909,9 +2675,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2931,9 +2695,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -2953,9 +2715,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -2975,9 +2735,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -2997,9 +2755,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -3019,9 +2775,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -3041,9 +2795,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_stddev"></a>
-
-> <font size="3">stddev()</font>
+> <font size="3">stddev()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_stddev"></a>
 
 <div style="margin-left: 2em">
 
@@ -3063,9 +2815,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -3085,9 +2835,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_exponential_Exponential_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_exponential_Exponential_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -3133,9 +2881,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -3155,9 +2901,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -3177,9 +2921,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -3199,9 +2941,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -3222,9 +2962,7 @@
 </div>
 
 <!-- npu="910b,A3" id1448 -->
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -3245,9 +2983,7 @@
 <!-- end id1449 -->
 
 <!-- npu="910b,A3" id1450 -->
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -3267,9 +3003,7 @@
 </div>
 <!-- end id1451 -->
 
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -3289,9 +3023,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -3311,9 +3043,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -3360,9 +3090,7 @@
 **限制与说明**： 可能回退至CPU执行
 
 <!-- npu="910b,A3" id1452 -->
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -3382,9 +3110,7 @@
 </div>
 <!-- end id1453 -->
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -3406,9 +3132,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -3429,9 +3153,7 @@
 </div>
 
 <!-- npu="910b,A3" id1454 -->
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -3451,9 +3173,7 @@
 </div>
 <!-- end id1455 -->
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -3473,9 +3193,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -3497,9 +3215,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -3519,9 +3235,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -3542,9 +3256,7 @@
 </div>
 
 <!-- npu="910b,A3" id1456 -->
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -3564,9 +3276,7 @@
 </div>
 <!-- end id1457 -->
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -3586,9 +3296,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gamma_Gamma_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_gamma_Gamma_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -3633,9 +3341,7 @@
 <!-- end id441 -->
 
 <!-- npu="910b,A3" id1458 -->
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -3655,9 +3361,7 @@
 </div>
 <!-- end id1459 -->
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -3677,9 +3381,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -3700,9 +3402,7 @@
 </div>
 
 <!-- npu="910b,A3" id1460 -->
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -3722,9 +3422,7 @@
 </div>
 <!-- end id1461 -->
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -3744,9 +3442,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -3766,9 +3462,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -3788,9 +3482,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -3810,9 +3502,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -3832,9 +3522,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -3854,9 +3542,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_geometric_Geometric_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_geometric_Geometric_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -3900,9 +3586,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id477 -->
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -3922,9 +3606,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -3945,9 +3627,7 @@
 </div>
 
 <!-- npu="910b,A3" id1462 -->
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -3967,9 +3647,7 @@
 </div>
 <!-- end id1463 -->
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -3989,9 +3667,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -4011,9 +3687,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -4033,9 +3707,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_stddev"></a>
-
-> <font size="3">stddev()</font>
+> <font size="3">stddev()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_stddev"></a>
 
 <div style="margin-left: 2em">
 
@@ -4055,9 +3727,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -4077,9 +3747,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_gumbel_Gumbel_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_gumbel_Gumbel_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -4125,9 +3793,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -4147,9 +3813,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -4169,9 +3833,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -4192,9 +3854,7 @@
 </div>
 
 <!-- npu="910b,A3" id1464 -->
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -4214,9 +3874,7 @@
 </div>
 <!-- end id1465 -->
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -4236,9 +3894,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -4258,9 +3914,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -4280,9 +3934,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -4302,9 +3954,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -4324,9 +3974,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_scale"></a>
-
-> <font size="3">scale()</font>
+> <font size="3">scale()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_scale"></a>
 
 <div style="margin-left: 2em">
 
@@ -4346,9 +3994,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -4368,9 +4014,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -4416,9 +4060,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -4438,9 +4080,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -4460,9 +4100,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -4482,9 +4120,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -4504,9 +4140,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -4526,9 +4160,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -4548,9 +4180,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -4570,9 +4200,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -4592,9 +4220,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -4614,9 +4240,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_scale"></a>
-
-> <font size="3">scale()</font>
+> <font size="3">scale()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_scale"></a>
 
 <div style="margin-left: 2em">
 
@@ -4636,9 +4260,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -4659,9 +4281,7 @@
 </div>
 
 <!-- npu="910b,A3" id1466 -->
-<a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -4705,9 +4325,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id585 -->
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_independent_Independent_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -4727,9 +4345,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_independent_Independent_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -4749,9 +4365,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_Independent_enumerate_support"></a>
-
-> <font size="3">enumerate_support()</font>
+> <font size="3">enumerate_support()</font><a class="method_anchor" id="torch_distributions_Independent_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -4772,9 +4386,7 @@
 </div>
 
 <!-- npu="910b,A3" id1667 -->
-<a class="method_anchor" id="torch_distributions_independent_Independent_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_independent_Independent_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -4795,9 +4407,7 @@
 <!-- end id1469 -->
 
 <!-- npu="910b,A3" id1470 -->
-<a class="method_anchor" id="torch_distributions_independent_Independent_has_enumerate_support"></a>
-
-> <font size="3">has_enumerate_support()</font>
+> <font size="3">has_enumerate_support()</font><a class="method_anchor" id="torch_distributions_independent_Independent_has_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -4818,9 +4428,7 @@
 <!-- end id1471 -->
 
 <!-- npu="910b,A3" id1472 -->
-<a class="method_anchor" id="torch_distributions_independent_Independent_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_independent_Independent_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -4840,9 +4448,7 @@
 </div>
 <!-- end id1473 -->
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_independent_Independent_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -4862,9 +4468,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_independent_Independent_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -4884,9 +4488,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_independent_Independent_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -4906,9 +4508,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_independent_Independent_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -4929,9 +4529,7 @@
 </div>
 
 <!-- npu="910b,A3" id1474 -->
-<a class="method_anchor" id="torch_distributions_independent_Independent_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_independent_Independent_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -4951,9 +4549,7 @@
 </div>
 <!-- end id1475 -->
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_independent_Independent_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -4973,9 +4569,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_independent_Independent_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_independent_Independent_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -5019,9 +4613,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1585 -->
 
-<a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_arg_constraints"></a>
-
-> <font size="3">arg_constraints</font>
+> <font size="3">arg_constraints</font><a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -5041,9 +4633,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_InverseGamma_concentration"></a>
-
-> <font size="3">concentration</font>
+> <font size="3">concentration</font><a class="method_anchor" id="torch_distributions_InverseGamma_concentration"></a>
 
 <div style="margin-left: 2em">
 
@@ -5063,9 +4653,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -5085,9 +4673,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_InverseGamma_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_InverseGamma_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -5107,9 +4693,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_InverseGamma_has_rsample"></a>
-
-> <font size="3">has_rsample</font>
+> <font size="3">has_rsample</font><a class="method_anchor" id="torch_distributions_InverseGamma_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -5129,9 +4713,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_InverseGamma_mean"></a>
-
-> <font size="3">mean</font>
+> <font size="3">mean</font><a class="method_anchor" id="torch_distributions_InverseGamma_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -5151,9 +4733,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_mode"></a>
-
-> <font size="3">mode</font>
+> <font size="3">mode</font><a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -5173,9 +4753,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_InverseGamma_rate"></a>
-
-> <font size="3">rate</font>
+> <font size="3">rate</font><a class="method_anchor" id="torch_distributions_InverseGamma_rate"></a>
 
 <div style="margin-left: 2em">
 
@@ -5195,9 +4773,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_support"></a>
-
-> <font size="3">support</font>
+> <font size="3">support</font><a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -5217,9 +4793,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_variance"></a>
-
-> <font size="3">variance</font>
+> <font size="3">variance</font><a class="method_anchor" id="torch_distributions_inverse_gamma_InverseGamma_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -5261,9 +4835,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id624 -->
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -5283,9 +4855,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -5307,9 +4877,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -5329,9 +4897,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -5351,9 +4917,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -5373,9 +4937,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -5395,9 +4957,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -5417,9 +4977,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -5466,9 +5024,7 @@
 **限制与说明**： 可能回退至CPU执行
 
 <!-- npu="910b,A3" id1476 -->
-<a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -5489,9 +5045,7 @@
 <!-- end id1477 -->
 
 <!-- npu="910b,A3" id1478 -->
-<a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -5512,9 +5066,7 @@
 <!-- end id1479 -->
 
 <!-- npu="910b,A3" id1480 -->
-<a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -5535,9 +5087,7 @@
 <!-- end id1481 -->
 
 <!-- npu="910b,A3" id1482 -->
-<a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -5558,9 +5108,7 @@
 <!-- end id1483 -->
 
 <!-- npu="910b,A3" id1484 -->
-<a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -5604,9 +5152,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id669 -->
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -5626,9 +5172,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -5648,9 +5192,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -5671,9 +5213,7 @@
 </div>
 
 <!-- npu="910b,A3" id1486 -->
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -5693,9 +5233,7 @@
 </div>
 <!-- end id1487 -->
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -5715,9 +5253,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -5739,9 +5275,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -5761,9 +5295,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -5783,9 +5315,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -5805,9 +5335,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -5828,9 +5356,7 @@
 </div>
 
 <!-- npu="910b,A3" id1488 -->
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_stddev"></a>
-
-> <font size="3">stddev()</font>
+> <font size="3">stddev()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_stddev"></a>
 
 <div style="margin-left: 2em">
 
@@ -5850,9 +5376,7 @@
 </div>
 <!-- end id1489 -->
 
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -5873,9 +5397,7 @@
 </div>
 
 <!-- npu="910b,A3" id1490 -->
-<a class="method_anchor" id="torch_distributions_laplace_Laplace_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_laplace_Laplace_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -5919,9 +5441,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id711 -->
 
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -5941,9 +5461,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -5966,9 +5484,7 @@
 </div>
 
 <!-- npu="910b,A3" id1492 -->
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -5989,9 +5505,7 @@
 <!-- end id1493 -->
 
 <!-- npu="910b,A3" id1494 -->
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -6011,9 +5525,7 @@
 </div>
 <!-- end id1495 -->
 
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_loc"></a>
-
-> <font size="3">loc()</font>
+> <font size="3">loc()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_loc"></a>
 
 <div style="margin-left: 2em">
 
@@ -6033,9 +5545,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6055,9 +5565,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -6078,9 +5586,7 @@
 </div>
 
 <!-- npu="910b,A3" id1496 -->
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_scale"></a>
-
-> <font size="3">scale()</font>
+> <font size="3">scale()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_scale"></a>
 
 <div style="margin-left: 2em">
 
@@ -6100,9 +5606,7 @@
 </div>
 <!-- end id1497 -->
 
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -6122,9 +5626,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_log_normal_LogNormal_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_log_normal_LogNormal_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -6168,9 +5670,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id744 -->
 
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -6190,9 +5690,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_covariance_matrix"></a>
-
-> <font size="3">covariance_matrix()</font>
+> <font size="3">covariance_matrix()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_covariance_matrix"></a>
 
 <div style="margin-left: 2em">
 
@@ -6213,9 +5711,7 @@
 </div>
 
 <!-- npu="910b,A3" id1498 -->
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -6236,9 +5732,7 @@
 <!-- end id1499 -->
 
 <!-- npu="910b,A3" id1500 -->
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -6259,9 +5753,7 @@
 <!-- end id1501 -->
 
 <!-- npu="910b,A3" id1502 -->
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -6282,9 +5774,7 @@
 <!-- end id1503 -->
 
 <!-- npu="910b,A3" id1504 -->
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -6304,9 +5794,7 @@
 </div>
 <!-- end id1505 -->
 
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6326,9 +5814,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -6348,9 +5834,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_precision_matrix"></a>
-
-> <font size="3">precision_matrix()</font>
+> <font size="3">precision_matrix()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_precision_matrix"></a>
 
 <div style="margin-left: 2em">
 
@@ -6370,9 +5854,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -6393,9 +5875,7 @@
 </div>
 
 <!-- npu="910b,A3" id1506 -->
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_scale_tril"></a>
-
-> <font size="3">scale_tril()</font>
+> <font size="3">scale_tril()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_scale_tril"></a>
 
 <div style="margin-left: 2em">
 
@@ -6415,9 +5895,7 @@
 </div>
 <!-- end id1507 -->
 
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -6438,9 +5916,7 @@
 </div>
 
 <!-- npu="910b,A3" id1508 -->
-<a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -6484,9 +5960,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id786 -->
 
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -6506,9 +5980,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -6528,9 +6000,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_component_distribution"></a>
-
-> <font size="3">component_distribution()</font>
+> <font size="3">component_distribution()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_component_distribution"></a>
 
 <div style="margin-left: 2em">
 
@@ -6551,9 +6021,7 @@
 </div>
 
 <!-- npu="910b,A3" id1510 -->
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -6574,9 +6042,7 @@
 <!-- end id1511 -->
 
 <!-- npu="910b,A3" id1512 -->
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -6596,9 +6062,7 @@
 </div>
 <!-- end id1513 -->
 
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -6619,9 +6083,7 @@
 </div>
 
 <!-- npu="910b,A3" id1514 -->
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6641,9 +6103,7 @@
 </div>
 <!-- end id1515 -->
 
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_mixture_distribution"></a>
-
-> <font size="3">mixture_distribution()</font>
+> <font size="3">mixture_distribution()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_mixture_distribution"></a>
 
 <div style="margin-left: 2em">
 
@@ -6664,9 +6124,7 @@
 </div>
 
 <!-- npu="910b,A3" id1516 -->
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -6686,9 +6144,7 @@
 </div>
 <!-- end id1517 -->
 
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -6708,9 +6164,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -6754,9 +6208,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id822 -->
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -6776,9 +6228,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -6798,9 +6248,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -6821,9 +6269,7 @@
 </div>
 
 <!-- npu="910b,A3" id1518 -->
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -6844,9 +6290,7 @@
 <!-- end id1519 -->
 
 <!-- npu="910b,A3" id1520 -->
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -6866,9 +6310,7 @@
 </div>
 <!-- end id1521 -->
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -6888,9 +6330,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -6910,9 +6350,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -6933,9 +6371,7 @@
 </div>
 
 <!-- npu="910b,A3" id1522 -->
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -6955,9 +6391,7 @@
 </div>
 <!-- end id1523 -->
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -6977,9 +6411,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_total_count"></a>
-
-> <font size="3">total_count()</font>
+> <font size="3">total_count()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_total_count"></a>
 
 <div style="margin-left: 2em">
 
@@ -6999,9 +6431,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multinomial_Multinomial_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_multinomial_Multinomial_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -7045,9 +6475,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id861 -->
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -7067,9 +6495,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_covariance_matrix"></a>
-
-> <font size="3">covariance_matrix()</font>
+> <font size="3">covariance_matrix()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_covariance_matrix"></a>
 
 <div style="margin-left: 2em">
 
@@ -7092,9 +6518,7 @@
 </div>
 
 <!-- npu="910b,A3" id1524 -->
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -7114,9 +6538,7 @@
 </div>
 <!-- end id1525 -->
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -7136,9 +6558,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -7158,9 +6578,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -7182,9 +6600,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -7204,9 +6620,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -7226,9 +6640,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_precision_matrix"></a>
-
-> <font size="3">precision_matrix()</font>
+> <font size="3">precision_matrix()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_precision_matrix"></a>
 
 <div style="margin-left: 2em">
 
@@ -7248,9 +6660,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -7272,9 +6682,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_scale_tril"></a>
-
-> <font size="3">scale_tril()</font>
+> <font size="3">scale_tril()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_scale_tril"></a>
 
 <div style="margin-left: 2em">
 
@@ -7295,9 +6703,7 @@
 </div>
 
 <!-- npu="910b,A3" id1526 -->
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -7317,9 +6723,7 @@
 </div>
 <!-- end id1527 -->
 
-<a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -7365,9 +6769,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -7387,9 +6789,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -7409,9 +6809,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -7431,9 +6829,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -7453,9 +6849,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -7475,9 +6869,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -7497,9 +6889,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -7519,9 +6909,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -7541,9 +6929,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -7566,9 +6952,7 @@
 </div>
 
 <!-- npu="910b,A3" id1528 -->
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -7588,9 +6972,7 @@
 </div>
 <!-- end id1529 -->
 
-<a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -7638,9 +7020,7 @@
 **限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1434 -->
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_normal_Normal_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -7660,9 +7040,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_normal_Normal_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -7682,9 +7060,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_normal_Normal_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -7704,9 +7080,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_normal_Normal_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -7726,9 +7100,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_normal_Normal_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -7748,9 +7120,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_normal_Normal_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -7770,9 +7140,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_normal_Normal_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -7792,9 +7160,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_normal_Normal_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -7814,9 +7180,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_normal_Normal_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -7836,9 +7200,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_normal_Normal_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -7859,9 +7221,7 @@
 </div>
 
 <!-- npu="910b,A3" id1530 -->
-<a class="method_anchor" id="torch_distributions_normal_Normal_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_normal_Normal_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -7881,9 +7241,7 @@
 </div>
 <!-- end id1531 -->
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_stddev"></a>
-
-> <font size="3">stddev()</font>
+> <font size="3">stddev()</font><a class="method_anchor" id="torch_distributions_normal_Normal_stddev"></a>
 
 <div style="margin-left: 2em">
 
@@ -7903,9 +7261,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_normal_Normal_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -7925,9 +7281,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_normal_Normal_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_normal_Normal_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -7971,9 +7325,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id981 -->
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -7993,9 +7345,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -8015,9 +7365,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_enumerate_support"></a>
-
-> <font size="3">enumerate_support()</font>
+> <font size="3">enumerate_support()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -8038,9 +7386,7 @@
 </div>
 
 <!-- npu="910b,A3" id1532 -->
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -8060,9 +7406,7 @@
 </div>
 <!-- end id1533 -->
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_has_enumerate_support"></a>
-
-> <font size="3">has_enumerate_support()</font>
+> <font size="3">has_enumerate_support()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_has_enumerate_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -8082,9 +7426,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -8104,9 +7446,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -8126,9 +7466,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -8148,9 +7486,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -8170,9 +7506,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -8192,9 +7526,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -8214,9 +7546,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -8236,9 +7566,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -8258,9 +7586,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -8304,9 +7630,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1023 -->
 
-<a class="method_anchor" id="torch_distributions_pareto_Pareto_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_pareto_Pareto_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -8326,9 +7650,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_pareto_Pareto_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_pareto_Pareto_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -8349,9 +7671,7 @@
 </div>
 
 <!-- npu="910b,A3" id1534 -->
-<a class="method_anchor" id="torch_distributions_pareto_Pareto_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_pareto_Pareto_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -8371,9 +7691,7 @@
 </div>
 <!-- end id1535 -->
 
-<a class="method_anchor" id="torch_distributions_pareto_Pareto_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_pareto_Pareto_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -8393,9 +7711,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_pareto_Pareto_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_pareto_Pareto_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -8415,9 +7731,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_pareto_Pareto_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_pareto_Pareto_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -8437,9 +7751,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_pareto_Pareto_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_pareto_Pareto_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -8485,9 +7797,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -8507,9 +7817,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -8529,9 +7837,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -8551,9 +7857,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -8573,9 +7877,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -8595,9 +7897,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -8617,9 +7917,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -8639,9 +7937,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_poisson_Poisson_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_poisson_Poisson_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -8685,9 +7981,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1074 -->
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -8708,9 +8002,7 @@
 </div>
 
 <!-- npu="910b,A3" id1536 -->
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -8730,9 +8022,7 @@
 </div>
 <!-- end id1537 -->
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -8752,9 +8042,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -8774,9 +8062,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -8796,9 +8082,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -8818,9 +8102,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_temperature"></a>
-
-> <font size="3">temperature()</font>
+> <font size="3">temperature()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_temperature"></a>
 
 <div style="margin-left: 2em">
 
@@ -8864,9 +8146,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1098 -->
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -8886,9 +8166,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -8908,9 +8186,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -8930,9 +8206,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -8952,9 +8226,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_param_shape"></a>
-
-> <font size="3">param_shape()</font>
+> <font size="3">param_shape()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_param_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -8974,9 +8246,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -8996,9 +8266,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9018,9 +8286,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -9066,9 +8332,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -9088,9 +8352,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -9110,9 +8372,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9132,9 +8392,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_logits"></a>
-
-> <font size="3">logits()</font>
+> <font size="3">logits()</font><a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -9154,9 +8412,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_probs"></a>
-
-> <font size="3">probs()</font>
+> <font size="3">probs()</font><a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_probs"></a>
 
 <div style="margin-left: 2em">
 
@@ -9176,9 +8432,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -9199,9 +8453,7 @@
 </div>
 
 <!-- npu="910b,A3" id1538 -->
-<a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_temperature"></a>
-
-> <font size="3">temperature()</font>
+> <font size="3">temperature()</font><a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_temperature"></a>
 
 <div style="margin-left: 2em">
 
@@ -9247,9 +8499,7 @@
 
 **限制与说明**： 可能回退至CPU执行
 
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -9269,9 +8519,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -9291,9 +8539,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -9314,9 +8560,7 @@
 </div>
 
 <!-- npu="910b,A3" id1540 -->
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9336,9 +8580,7 @@
 </div>
 <!-- end id1541 -->
 
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -9359,9 +8601,7 @@
 </div>
 
 <!-- npu="910b,A3" id1542 -->
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -9381,9 +8621,7 @@
 </div>
 <!-- end id1543 -->
 
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -9403,9 +8641,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9425,9 +8661,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -9448,9 +8682,7 @@
 </div>
 
 <!-- npu="910b,A3" id1544 -->
-<a class="method_anchor" id="torch_distributions_studentT_StudentT_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_studentT_StudentT_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -9495,9 +8727,7 @@
 <!-- end id1182 -->
 
 <!-- npu="910b,A3" id1546 -->
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -9517,9 +8747,7 @@
 </div>
 <!-- end id1547 -->
 
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -9540,9 +8768,7 @@
 </div>
 
 <!-- npu="910b,A3" id1548 -->
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -9562,9 +8788,7 @@
 </div>
 <!-- end id1549 -->
 
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9584,9 +8808,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -9606,9 +8828,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -9628,9 +8848,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9651,9 +8869,7 @@
 </div>
 
 <!-- npu="910b,A3" id1550 -->
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9673,9 +8889,7 @@
 </div>
 <!-- end id1551 -->
 
-<a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -9723,9 +8937,7 @@
 **限制与说明**： 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同。
 <!-- end id1435 -->
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -9745,9 +8957,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_cdf"></a>
-
-> <font size="3">cdf()</font>
+> <font size="3">cdf()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_cdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -9767,9 +8977,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -9789,9 +8997,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -9811,9 +9017,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9833,9 +9037,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_icdf"></a>
-
-> <font size="3">icdf()</font>
+> <font size="3">icdf()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_icdf"></a>
 
 <div style="margin-left: 2em">
 
@@ -9855,9 +9057,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -9877,9 +9077,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -9899,9 +9097,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -9921,9 +9117,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -9943,9 +9137,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_stddev"></a>
-
-> <font size="3">stddev()</font>
+> <font size="3">stddev()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_stddev"></a>
 
 <div style="margin-left: 2em">
 
@@ -9965,9 +9157,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -9987,9 +9177,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_uniform_Uniform_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_uniform_Uniform_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -10033,9 +9221,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1251 -->
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -10056,9 +9242,7 @@
 </div>
 
 <!-- npu="910b,A3" id1552 -->
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -10078,9 +9262,7 @@
 </div>
 <!-- end id1553 -->
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -10100,9 +9282,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -10122,9 +9302,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -10144,9 +9322,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -10166,9 +9342,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_sample"></a>
-
-> <font size="3">sample()</font>
+> <font size="3">sample()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -10188,9 +9362,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -10210,9 +9382,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_von_mises_VonMises_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_von_mises_VonMises_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -10256,9 +9426,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1281 -->
 
-<a class="method_anchor" id="torch_distributions_weibull_Weibull_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_weibull_Weibull_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -10278,9 +9446,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_weibull_Weibull_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_weibull_Weibull_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -10301,9 +9467,7 @@
 </div>
 
 <!-- npu="910b,A3" id1554 -->
-<a class="method_anchor" id="torch_distributions_weibull_Weibull_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_weibull_Weibull_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -10323,9 +9487,7 @@
 </div>
 <!-- end id1555 -->
 
-<a class="method_anchor" id="torch_distributions_weibull_Weibull_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_weibull_Weibull_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -10345,9 +9507,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_weibull_Weibull_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_weibull_Weibull_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -10367,9 +9527,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_weibull_Weibull_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_weibull_Weibull_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -10389,9 +9547,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_weibull_Weibull_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_weibull_Weibull_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -10436,9 +9592,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1304 -->
 
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_arg_constraints"></a>
-
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_arg_constraints"></a>
 
 <div style="margin-left: 2em">
 
@@ -10458,9 +9612,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_covariance_matrix"></a>
-
-> <font size="3">covariance_matrix()</font>
+> <font size="3">covariance_matrix()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_covariance_matrix"></a>
 
 <div style="margin-left: 2em">
 
@@ -10480,9 +9632,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_entropy"></a>
-
-> <font size="3">entropy()</font>
+> <font size="3">entropy()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -10502,9 +9652,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_expand"></a>
-
-> <font size="3">expand()</font>
+> <font size="3">expand()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_expand"></a>
 
 <div style="margin-left: 2em">
 
@@ -10524,9 +9672,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_has_rsample"></a>
-
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_has_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -10547,9 +9693,7 @@
 </div>
 
 <!-- npu="910b,A3" id1558 -->
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_log_prob"></a>
-
-> <font size="3">log_prob()</font>
+> <font size="3">log_prob()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_log_prob"></a>
 
 <div style="margin-left: 2em">
 
@@ -10569,9 +9713,7 @@
 </div>
 <!-- end id1559 -->
 
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_mean"></a>
-
-> <font size="3">mean()</font>
+> <font size="3">mean()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_mean"></a>
 
 <div style="margin-left: 2em">
 
@@ -10592,9 +9734,7 @@
 </div>
 
 <!-- npu="910b,A3" id1560 -->
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_mode"></a>
-
-> <font size="3">mode()</font>
+> <font size="3">mode()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -10615,9 +9755,7 @@
 <!-- end id1561 -->
 
 <!-- npu="910b,A3" id1562 -->
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_precision_matrix"></a>
-
-> <font size="3">precision_matrix()</font>
+> <font size="3">precision_matrix()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_precision_matrix"></a>
 
 <div style="margin-left: 2em">
 
@@ -10638,9 +9776,7 @@
 <!-- end id1563 -->
 
 <!-- npu="910b,A3" id1564 -->
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_rsample"></a>
-
-> <font size="3">rsample()</font>
+> <font size="3">rsample()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_rsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -10661,9 +9797,7 @@
 <!-- end id1565 -->
 
 <!-- npu="910b,A3" id1566 -->
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_scale_tril"></a>
-
-> <font size="3">scale_tril()</font>
+> <font size="3">scale_tril()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_scale_tril"></a>
 
 <div style="margin-left: 2em">
 
@@ -10684,9 +9818,7 @@
 <!-- end id1567 -->
 
 <!-- npu="910b,A3" id1568 -->
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_support"></a>
-
-> <font size="3">support()</font>
+> <font size="3">support()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_support"></a>
 
 <div style="margin-left: 2em">
 
@@ -10706,9 +9838,7 @@
 </div>
 <!-- end id1569 -->
 
-<a class="method_anchor" id="torch_distributions_wishart_Wishart_variance"></a>
-
-> <font size="3">variance()</font>
+> <font size="3">variance()</font><a class="method_anchor" id="torch_distributions_wishart_Wishart_variance"></a>
 
 <div style="margin-left: 2em">
 
@@ -11199,9 +10329,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1636 -->
 
-<a class="method_anchor" id="torch_distributions_transforms_Transform_inv"></a>
-
-> <font size="3">inv()</font>
+> <font size="3">inv()</font><a class="method_anchor" id="torch_distributions_transforms_Transform_inv"></a>
 
 <div style="margin-left: 2em">
 
@@ -11221,9 +10349,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_transforms_Transform_sign"></a>
-
-> <font size="3">sign()</font>
+> <font size="3">sign()</font><a class="method_anchor" id="torch_distributions_transforms_Transform_sign"></a>
 
 <div style="margin-left: 2em">
 
@@ -11243,9 +10369,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_transforms_Transform_log_abs_det_jacobian"></a>
-
-> <font size="3">log_abs_det_jacobian()</font>
+> <font size="3">log_abs_det_jacobian()</font><a class="method_anchor" id="torch_distributions_transforms_Transform_log_abs_det_jacobian"></a>
 
 <div style="margin-left: 2em">
 
@@ -11265,9 +10389,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_transforms_Transform_forward_shape"></a>
-
-> <font size="3">forward_shape()</font>
+> <font size="3">forward_shape()</font><a class="method_anchor" id="torch_distributions_transforms_Transform_forward_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -11287,9 +10409,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributions_transforms_Transform_inverse_shape"></a>
-
-> <font size="3">inverse_shape()</font>
+> <font size="3">inverse_shape()</font><a class="method_anchor" id="torch_distributions_transforms_Transform_inverse_shape"></a>
 
 <div style="margin-left: 2em">
 
@@ -11333,9 +10453,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1576 -->
 
-<a class="method_anchor" id="torch_distributions_constraints_Constraint_check"></a>
-
-> <font size="3">check()</font>
+> <font size="3">check()</font><a class="method_anchor" id="torch_distributions_constraints_Constraint_check"></a>
 
 <div style="margin-left: 2em">
 
@@ -11534,9 +10652,7 @@
 <!-- end id1428 -->
 
 <!-- npu="910b,A3" id1572 -->
-<a class="method_anchor" id="torch_distributions_constraint_registry_ConstraintRegistry_register"></a>
-
-> <font size="3">register()</font>
+> <font size="3">register()</font><a class="method_anchor" id="torch_distributions_constraint_registry_ConstraintRegistry_register"></a>
 
 <div style="margin-left: 2em">
 

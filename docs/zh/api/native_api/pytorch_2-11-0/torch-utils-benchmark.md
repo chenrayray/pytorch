@@ -33,9 +33,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-<a class="method_anchor" id="torch_utils_benchmark_Timer_adaptive_autorange"></a>
-
-> <font size="3">adaptive_autorange()</font>
+> <font size="3">adaptive_autorange()</font><a class="method_anchor" id="torch_utils_benchmark_Timer_adaptive_autorange"></a>
 
 <div style="margin-left: 2em">
 
@@ -55,9 +53,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Timer_blocked_autorange"></a>
-
-> <font size="3">blocked_autorange()</font>
+> <font size="3">blocked_autorange()</font><a class="method_anchor" id="torch_utils_benchmark_Timer_blocked_autorange"></a>
 
 <div style="margin-left: 2em">
 
@@ -77,9 +73,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Timer_collect_callgrind"></a>
-
-> <font size="3">collect_callgrind()</font>
+> <font size="3">collect_callgrind()</font><a class="method_anchor" id="torch_utils_benchmark_Timer_collect_callgrind"></a>
 
 <div style="margin-left: 2em">
 
@@ -99,9 +93,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Timer_timeit"></a>
-
-> <font size="3">timeit()</font>
+> <font size="3">timeit()</font><a class="method_anchor" id="torch_utils_benchmark_Timer_timeit"></a>
 
 <div style="margin-left: 2em">
 
@@ -143,9 +135,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
 
-<a class="method_anchor" id="torch_utils_benchmark_Measurement_merge"></a>
-
-> <font size="3">merge()</font>
+> <font size="3">merge()</font><a class="method_anchor" id="torch_utils_benchmark_Measurement_merge"></a>
 
 <div style="margin-left: 2em">
 
@@ -165,9 +155,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Measurement_significant_figures"></a>
-
-> <font size="3">significant_figures</font>
+> <font size="3">significant_figures</font><a class="method_anchor" id="torch_utils_benchmark_Measurement_significant_figures"></a>
 
 <div style="margin-left: 2em">
 
@@ -209,9 +197,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
 
-<a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_as_standardized"></a>
-
-> <font size="3">as_standardized()</font>
+> <font size="3">as_standardized()</font><a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_as_standardized"></a>
 
 <div style="margin-left: 2em">
 
@@ -231,9 +217,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_counts"></a>
-
-> <font size="3">counts()</font>
+> <font size="3">counts()</font><a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_counts"></a>
 
 <div style="margin-left: 2em">
 
@@ -253,9 +237,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_delta"></a>
-
-> <font size="3">delta()</font>
+> <font size="3">delta()</font><a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_delta"></a>
 
 <div style="margin-left: 2em">
 
@@ -275,9 +257,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_stats"></a>
-
-> <font size="3">stats()</font>
+> <font size="3">stats()</font><a class="method_anchor" id="torch_utils_benchmark_CallgrindStats_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -319,9 +299,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id36 -->
 
-<a class="method_anchor" id="torch_utils_benchmark_FunctionCounts_denoise"></a>
-
-> <font size="3">denoise()</font>
+> <font size="3">denoise()</font><a class="method_anchor" id="torch_utils_benchmark_FunctionCounts_denoise"></a>
 
 <div style="margin-left: 2em">
 
@@ -341,9 +319,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_FunctionCounts_filter"></a>
-
-> <font size="3">filter()</font>
+> <font size="3">filter()</font><a class="method_anchor" id="torch_utils_benchmark_FunctionCounts_filter"></a>
 
 <div style="margin-left: 2em">
 
@@ -363,9 +339,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_FunctionCounts_transform"></a>
-
-> <font size="3">transform()</font>
+> <font size="3">transform()</font><a class="method_anchor" id="torch_utils_benchmark_FunctionCounts_transform"></a>
 
 <div style="margin-left: 2em">
 
@@ -407,9 +381,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id48 -->
 
-<a class="method_anchor" id="torch_utils_benchmark_Compare_colorize"></a>
-
-> <font size="3">colorize()</font>
+> <font size="3">colorize()</font><a class="method_anchor" id="torch_utils_benchmark_Compare_colorize"></a>
 
 <div style="margin-left: 2em">
 
@@ -429,9 +401,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Compare_extend_results"></a>
-
-> <font size="3">extend_results()</font>
+> <font size="3">extend_results()</font><a class="method_anchor" id="torch_utils_benchmark_Compare_extend_results"></a>
 
 <div style="margin-left: 2em">
 
@@ -451,9 +421,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Compare_highlight_warnings"></a>
-
-> <font size="3">highlight_warnings()</font>
+> <font size="3">highlight_warnings()</font><a class="method_anchor" id="torch_utils_benchmark_Compare_highlight_warnings"></a>
 
 <div style="margin-left: 2em">
 
@@ -473,9 +441,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Compare_print"></a>
-
-> <font size="3">print()</font>
+> <font size="3">print()</font><a class="method_anchor" id="torch_utils_benchmark_Compare_print"></a>
 
 <div style="margin-left: 2em">
 
@@ -495,9 +461,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_benchmark_Compare_trim_significant_figures"></a>
-
-> <font size="3">trim_significant_figures()</font>
+> <font size="3">trim_significant_figures()</font><a class="method_anchor" id="torch_utils_benchmark_Compare_trim_significant_figures"></a>
 
 <div style="margin-left: 2em">
 

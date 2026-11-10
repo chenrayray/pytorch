@@ -48,9 +48,7 @@
 <!-- end id27 -->
 
 <!-- npu="910b,A3" id28 -->
-<a class="method_anchor" id="torch_Tensor_names"></a>
-
-> <font size="3">names</font>
+> <font size="3">names</font><a class="method_anchor" id="torch_Tensor_names"></a>
 
 <div style="margin-left: 2em">
 
@@ -73,9 +71,7 @@
 <!-- end id29 -->
 
 <!-- npu="910b,A3" id30 -->
-<a class="method_anchor" id="torch_Tensor_rename"></a>
-
-> <font size="3">rename()</font>
+> <font size="3">rename()</font><a class="method_anchor" id="torch_Tensor_rename"></a>
 
 <div style="margin-left: 2em">
 
@@ -98,9 +94,7 @@
 <!-- end id31 -->
 
 <!-- npu="910b,A3" id32 -->
-<a class="method_anchor" id="torch_Tensor_rename_"></a>
-
-> <font size="3">rename_()</font>
+> <font size="3">rename_()</font><a class="method_anchor" id="torch_Tensor_rename_"></a>
 
 <div style="margin-left: 2em">
 
@@ -123,9 +117,7 @@
 <!-- end id33 -->
 
 <!-- npu="910b,A3" id34 -->
-<a class="method_anchor" id="torch_Tensor_align_to"></a>
-
-> <font size="3">align_to()</font>
+> <font size="3">align_to()</font><a class="method_anchor" id="torch_Tensor_align_to"></a>
 
 <div style="margin-left: 2em">
 
@@ -148,9 +140,7 @@
 <!-- end id35 -->
 
 <!-- npu="910b,A3" id36 -->
-<a class="method_anchor" id="torch_Tensor_refine_names"></a>
-
-> <font size="3">refine_names()</font>
+> <font size="3">refine_names()</font><a class="method_anchor" id="torch_Tensor_refine_names"></a>
 
 <div style="margin-left: 2em">
 
@@ -173,9 +163,7 @@
 <!-- end id37 -->
 
 <!-- npu="910b,A3" id38 -->
-<a class="method_anchor" id="torch_Tensor_align_as"></a>
-
-> <font size="3">align_as()</font>
+> <font size="3">align_as()</font><a class="method_anchor" id="torch_Tensor_align_as"></a>
 
 <div style="margin-left: 2em">
 
@@ -197,9 +185,7 @@
 </div>
 <!-- end id39 -->
 
-<a class="method_anchor" id="torch_Tensor_flatten"></a>
-
-> <font size="3">flatten()</font>
+> <font size="3">flatten()</font><a class="method_anchor" id="torch_Tensor_flatten"></a>
 
 <div style="margin-left: 2em">
 

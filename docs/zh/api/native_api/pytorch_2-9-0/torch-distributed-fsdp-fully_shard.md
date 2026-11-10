@@ -24,9 +24,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_distributed_fsdp_FSDPModule_unshard"></a>
-
-> <font size="3">unshard()</font>
+> <font size="3">unshard()</font><a class="method_anchor" id="torch_distributed_fsdp_FSDPModule_unshard"></a>
 
 <div style="margin-left: 2em">
 

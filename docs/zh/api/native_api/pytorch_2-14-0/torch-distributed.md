@@ -324,9 +324,7 @@
 <!-- end id35 -->
 
 <!-- npu="910b,A3" id244 -->
-<a class="method_anchor" id="torch_distributed_Backend_register_backend"></a>
-
-> <font size="3">register_backend()</font>
+> <font size="3">register_backend()</font><a class="method_anchor" id="torch_distributed_Backend_register_backend"></a>
 
 <div style="margin-left: 2em">
 
@@ -463,9 +461,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id54 -->
 
-<a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_from_group"></a>
-
-> <font size="3">from_group()</font>
+> <font size="3">from_group()</font><a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_from_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -485,9 +481,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_all_groups"></a>
-
-> <font size="3">get_all_groups()</font>
+> <font size="3">get_all_groups()</font><a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_all_groups"></a>
 
 <div style="margin-left: 2em">
 
@@ -507,9 +501,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_coordinate"></a>
-
-> <font size="3">get_coordinate()</font>
+> <font size="3">get_coordinate()</font><a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_coordinate"></a>
 
 <div style="margin-left: 2em">
 
@@ -529,9 +521,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_group"></a>
-
-> <font size="3">get_group()</font>
+> <font size="3">get_group()</font><a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -551,9 +541,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_local_rank"></a>
-
-> <font size="3">get_local_rank()</font>
+> <font size="3">get_local_rank()</font><a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_local_rank"></a>
 
 <div style="margin-left: 2em">
 
@@ -573,9 +561,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_rank"></a>
-
-> <font size="3">get_rank()</font>
+> <font size="3">get_rank()</font><a class="method_anchor" id="torch_distributed_device_mesh_DeviceMesh_get_rank"></a>
 
 <div style="margin-left: 2em">
 
@@ -1163,9 +1149,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id290 -->
 
-<a class="method_anchor" id="torch_distributed_Work_boxed"></a>
-
-> <font size="3">boxed()</font>
+> <font size="3">boxed()</font><a class="method_anchor" id="torch_distributed_Work_boxed"></a>
 
 <div style="margin-left: 2em">
 
@@ -1185,9 +1169,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Work_exception"></a>
-
-> <font size="3">exception()</font>
+> <font size="3">exception()</font><a class="method_anchor" id="torch_distributed_Work_exception"></a>
 
 <div style="margin-left: 2em">
 
@@ -1207,9 +1189,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Work_get_future"></a>
-
-> <font size="3">get_future()</font>
+> <font size="3">get_future()</font><a class="method_anchor" id="torch_distributed_Work_get_future"></a>
 
 <div style="margin-left: 2em">
 
@@ -1229,9 +1209,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Work_is_completed"></a>
-
-> <font size="3">is_completed()</font>
+> <font size="3">is_completed()</font><a class="method_anchor" id="torch_distributed_Work_is_completed"></a>
 
 <div style="margin-left: 2em">
 
@@ -1251,9 +1229,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Work_source_rank"></a>
-
-> <font size="3">source_rank()</font>
+> <font size="3">source_rank()</font><a class="method_anchor" id="torch_distributed_Work_source_rank"></a>
 
 <div style="margin-left: 2em">
 
@@ -1273,9 +1249,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Work_synchronize"></a>
-
-> <font size="3">synchronize()</font>
+> <font size="3">synchronize()</font><a class="method_anchor" id="torch_distributed_Work_synchronize"></a>
 
 <div style="margin-left: 2em">
 
@@ -1295,9 +1269,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Work_wait"></a>
-
-> <font size="3">wait()</font>
+> <font size="3">wait()</font><a class="method_anchor" id="torch_distributed_Work_wait"></a>
 
 <div style="margin-left: 2em">
 
@@ -1392,9 +1364,7 @@
 <!-- end id143 -->
 
 <!-- npu="910b,A3" id248 -->
-<a class="method_anchor" id="torch_distributed_PrefixStore___init__"></a>
-
-> <font size="3">\_\_init\_\_()</font>
+> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_distributed_PrefixStore___init__"></a>
 
 <div style="margin-left: 2em">
 
@@ -1415,9 +1385,7 @@
 <!-- end id249 -->
 
 <!-- npu="910b,A3" id250 -->
-<a class="method_anchor" id="torch_distributed_PrefixStore_underlying_store"></a>
-
-> <font size="3">underlying_store()</font>
+> <font size="3">underlying_store()</font><a class="method_anchor" id="torch_distributed_PrefixStore_underlying_store"></a>
 
 <div style="margin-left: 2em">
 
@@ -1461,9 +1429,7 @@
 <!-- end id153 -->
 
 <!-- npu="910b,A3" id252 -->
-<a class="method_anchor" id="torch_distributed_Store___init__"></a>
-
-> <font size="3">\_\_init\_\_()</font>
+> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_distributed_Store___init__"></a>
 
 <div style="margin-left: 2em">
 
@@ -1483,9 +1449,7 @@
 </div>
 <!-- end id253 -->
 
-<a class="method_anchor" id="torch_distributed_Store_add"></a>
-
-> <font size="3">add()</font>
+> <font size="3">add()</font><a class="method_anchor" id="torch_distributed_Store_add"></a>
 
 <div style="margin-left: 2em">
 
@@ -1506,9 +1470,7 @@
 </div>
 
 <!-- npu="910b,A3" id254 -->
-<a class="method_anchor" id="torch_distributed_Store_append"></a>
-
-> <font size="3">append()</font>
+> <font size="3">append()</font><a class="method_anchor" id="torch_distributed_Store_append"></a>
 
 <div style="margin-left: 2em">
 
@@ -1529,9 +1491,7 @@
 <!-- end id255 -->
 
 <!-- npu="910b,A3" id256 -->
-<a class="method_anchor" id="torch_distributed_Store_check"></a>
-
-> <font size="3">check()</font>
+> <font size="3">check()</font><a class="method_anchor" id="torch_distributed_Store_check"></a>
 
 <div style="margin-left: 2em">
 
@@ -1551,9 +1511,7 @@
 </div>
 <!-- end id257 -->
 
-<a class="method_anchor" id="torch_distributed_Store_compare_set"></a>
-
-> <font size="3">compare_set()</font>
+> <font size="3">compare_set()</font><a class="method_anchor" id="torch_distributed_Store_compare_set"></a>
 
 <div style="margin-left: 2em">
 
@@ -1573,9 +1531,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Store_delete_key"></a>
-
-> <font size="3">delete_key()</font>
+> <font size="3">delete_key()</font><a class="method_anchor" id="torch_distributed_Store_delete_key"></a>
 
 <div style="margin-left: 2em">
 
@@ -1595,9 +1551,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Store_get"></a>
-
-> <font size="3">get()</font>
+> <font size="3">get()</font><a class="method_anchor" id="torch_distributed_Store_get"></a>
 
 <div style="margin-left: 2em">
 
@@ -1618,9 +1572,7 @@
 </div>
 
 <!-- npu="910b,A3" id258 -->
-<a class="method_anchor" id="torch_distributed_Store_has_extended_api"></a>
-
-> <font size="3">has_extended_api()</font>
+> <font size="3">has_extended_api()</font><a class="method_anchor" id="torch_distributed_Store_has_extended_api"></a>
 
 <div style="margin-left: 2em">
 
@@ -1641,9 +1593,7 @@
 <!-- end id259 -->
 
 <!-- npu="910b,A3" id262 -->
-<a class="method_anchor" id="torch_distributed_Store_multi_get"></a>
-
-> <font size="3">multi_get()</font>
+> <font size="3">multi_get()</font><a class="method_anchor" id="torch_distributed_Store_multi_get"></a>
 
 <div style="margin-left: 2em">
 
@@ -1664,9 +1614,7 @@
 <!-- end id263 -->
 
 <!-- npu="910b,A3" id260 -->
-<a class="method_anchor" id="torch_distributed_Store_multi_set"></a>
-
-> <font size="3">multi_set()</font>
+> <font size="3">multi_set()</font><a class="method_anchor" id="torch_distributed_Store_multi_set"></a>
 
 <div style="margin-left: 2em">
 
@@ -1686,9 +1634,7 @@
 </div>
 <!-- end id261 -->
 
-<a class="method_anchor" id="torch_distributed_Store_num_keys"></a>
-
-> <font size="3">num_keys()</font>
+> <font size="3">num_keys()</font><a class="method_anchor" id="torch_distributed_Store_num_keys"></a>
 
 <div style="margin-left: 2em">
 
@@ -1708,9 +1654,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Store_set"></a>
-
-> <font size="3">set()</font>
+> <font size="3">set()</font><a class="method_anchor" id="torch_distributed_Store_set"></a>
 
 <div style="margin-left: 2em">
 
@@ -1730,9 +1674,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_Store_set_timeout"></a>
-
-> <font size="3">set_timeout()</font>
+> <font size="3">set_timeout()</font><a class="method_anchor" id="torch_distributed_Store_set_timeout"></a>
 
 <div style="margin-left: 2em">
 
@@ -1753,9 +1695,7 @@
 </div>
 
 <!-- npu="910b,A3" id264 -->
-<a class="method_anchor" id="torch_distributed_Store_timeout"></a>
-
-> <font size="3">timeout()</font>
+> <font size="3">timeout()</font><a class="method_anchor" id="torch_distributed_Store_timeout"></a>
 
 <div style="margin-left: 2em">
 
@@ -1775,9 +1715,7 @@
 </div>
 <!-- end id265 -->
 
-<a class="method_anchor" id="torch_distributed_Store_wait"></a>
-
-> <font size="3">wait()</font>
+> <font size="3">wait()</font><a class="method_anchor" id="torch_distributed_Store_wait"></a>
 
 <div style="margin-left: 2em">
 
@@ -1820,9 +1758,7 @@
 <!-- end id201 -->
 
 <!-- npu="910b,A3" id266 -->
-<a class="method_anchor" id="torch_distributed_TCPStore___init__"></a>
-
-> <font size="3">\_\_init\_\_()</font>
+> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_distributed_TCPStore___init__"></a>
 
 <div style="margin-left: 2em">
 
@@ -1843,9 +1779,7 @@
 <!-- end id267 -->
 
 <!-- npu="910b,A3" id268 -->
-<a class="method_anchor" id="torch_distributed_TCPStore_host"></a>
-
-> <font size="3">host()</font>
+> <font size="3">host()</font><a class="method_anchor" id="torch_distributed_TCPStore_host"></a>
 
 <div style="margin-left: 2em">
 
@@ -1866,9 +1800,7 @@
 <!-- end id269 -->
 
 <!-- npu="910b,A3" id270 -->
-<a class="method_anchor" id="torch_distributed_TCPStore_libuvBackend"></a>
-
-> <font size="3">libuvBackend()</font>
+> <font size="3">libuvBackend()</font><a class="method_anchor" id="torch_distributed_TCPStore_libuvBackend"></a>
 
 <div style="margin-left: 2em">
 
@@ -1889,9 +1821,7 @@
 <!-- end id271 -->
 
 <!-- npu="910b,A3" id272 -->
-<a class="method_anchor" id="torch_distributed_TCPStore_port"></a>
-
-> <font size="3">port()</font>
+> <font size="3">port()</font><a class="method_anchor" id="torch_distributed_TCPStore_port"></a>
 
 <div style="margin-left: 2em">
 
@@ -1936,9 +1866,7 @@
 <!-- end id215 -->
 
 <!-- npu="910b,A3" id276 -->
-<a class="method_anchor" id="torch_distributed_HashStore___init__"></a>
-
-> <font size="3">\_\_init\_\_()</font>
+> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_distributed_HashStore___init__"></a>
 
 <div style="margin-left: 2em">
 
@@ -1982,9 +1910,7 @@
 <!-- end id222 -->
 
 <!-- npu="910b,A3" id278 -->
-<a class="method_anchor" id="torch_distributed_FileStore___init__"></a>
-
-> <font size="3">\_\_init\_\_()</font>
+> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_distributed_FileStore___init__"></a>
 
 <div style="margin-left: 2em">
 
@@ -2005,9 +1931,7 @@
 <!-- end id279 -->
 
 <!-- npu="910b,A3" id280 -->
-<a class="method_anchor" id="torch_distributed_FileStore_path"></a>
-
-> <font size="3">path()</font>
+> <font size="3">path()</font><a class="method_anchor" id="torch_distributed_FileStore_path"></a>
 
 <div style="margin-left: 2em">
 

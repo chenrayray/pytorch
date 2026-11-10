@@ -153,9 +153,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
-
-> <font size="3">apply_weights()</font>
+> <font size="3">apply_weights()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
 
 <div style="margin-left: 2em">
 
@@ -175,9 +173,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
-
-> <font size="3">model_proto()</font>
+> <font size="3">model_proto()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
 
 <div style="margin-left: 2em">
 
@@ -197,9 +193,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
-
-> <font size="3">save()</font>
+> <font size="3">save()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
 
 <div style="margin-left: 2em">
 
@@ -219,9 +213,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
-
-> <font size="3">initialize_inference_session()</font>
+> <font size="3">initialize_inference_session()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
 
 <div style="margin-left: 2em">
 
@@ -241,9 +233,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_release"></a>
-
-> <font size="3">release()</font>
+> <font size="3">release()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_release"></a>
 
 <div style="margin-left: 2em">
 
@@ -263,9 +253,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_ONNXProgram_optimize"></a>
-
-> <font size="3">optimize()</font>
+> <font size="3">optimize()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_optimize"></a>
 
 <div style="margin-left: 2em">
 
@@ -351,9 +339,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id47 -->
 
-<a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
-
-> <font size="3"><code><i>classmethod</i></code> from_tensors()</font>
+> <font size="3"><code><i>classmethod</i></code> from_tensors()</font><a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
 
 <div style="margin-left: 2em">
 

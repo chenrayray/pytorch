@@ -174,9 +174,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_autograd_forward_ad_UnpackedDualTensor_primal"></a>
-
-> <font size="3">primal</font>
+> <font size="3">primal</font><a class="method_anchor" id="torch_autograd_forward_ad_UnpackedDualTensor_primal"></a>
 
 <div style="margin-left: 2em">
 
@@ -350,9 +348,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_autograd_function_BackwardCFunction_apply"></a>
-
-> <font size="3">apply()</font>
+> <font size="3">apply()</font><a class="method_anchor" id="torch_autograd_function_BackwardCFunction_apply"></a>
 
 <div style="margin-left: 2em">
 
@@ -395,9 +391,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id75 -->
 
-<a class="method_anchor" id="torch_autograd_Function_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_autograd_Function_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -417,9 +411,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_Function_backward"></a>
-
-> <font size="3">backward()</font>
+> <font size="3">backward()</font><a class="method_anchor" id="torch_autograd_Function_backward"></a>
 
 <div style="margin-left: 2em">
 
@@ -440,9 +432,7 @@
 </div>
 
 <!-- npu="910b,A3" id254 -->
-<a class="method_anchor" id="torch_autograd_Function_jvp"></a>
-
-> <font size="3">jvp()</font>
+> <font size="3">jvp()</font><a class="method_anchor" id="torch_autograd_Function_jvp"></a>
 
 <div style="margin-left: 2em">
 
@@ -462,9 +452,7 @@
 </div>
 <!-- end id255 -->
 
-<a class="method_anchor" id="torch_autograd_Function_vmap"></a>
-
-> <font size="3">vmap()</font>
+> <font size="3">vmap()</font><a class="method_anchor" id="torch_autograd_Function_vmap"></a>
 
 <div style="margin-left: 2em">
 
@@ -492,9 +480,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="FunctionCtx_mark_dirty"></a>
-
-> <font size="3">mark_dirty()</font>
+> <font size="3">mark_dirty()</font><a class="method_anchor" id="FunctionCtx_mark_dirty"></a>
 
 <div style="margin-left: 2em">
 
@@ -514,9 +500,7 @@
 
 </div>
 
-<a class="method_anchor" id="FunctionCtx_mark_non_differentiable"></a>
-
-> <font size="3">mark_non_differentiable()</font>
+> <font size="3">mark_non_differentiable()</font><a class="method_anchor" id="FunctionCtx_mark_non_differentiable"></a>
 
 <div style="margin-left: 2em">
 
@@ -536,9 +520,7 @@
 
 </div>
 
-<a class="method_anchor" id="FunctionCtx_save_for_backward"></a>
-
-> <font size="3">save_for_backward()</font>
+> <font size="3">save_for_backward()</font><a class="method_anchor" id="FunctionCtx_save_for_backward"></a>
 
 <div style="margin-left: 2em">
 
@@ -558,9 +540,7 @@
 
 </div>
 
-<a class="method_anchor" id="FunctionCtx_set_materialize_grads"></a>
-
-> <font size="3">set_materialize_grads()</font>
+> <font size="3">set_materialize_grads()</font><a class="method_anchor" id="FunctionCtx_set_materialize_grads"></a>
 
 <div style="margin-left: 2em">
 
@@ -608,9 +588,7 @@
 
 <div style="margin-left: 2em">
 
-<a class="method_anchor" id="torch_autograd_function_InplaceFunction_save_for_forward"></a>
-
-> <font size="3">save_for_forward()</font>
+> <font size="3">save_for_forward()</font><a class="method_anchor" id="torch_autograd_function_InplaceFunction_save_for_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -654,9 +632,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id108 -->
 
-<a class="method_anchor" id="NestedIOFunction_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="NestedIOFunction_forward"></a>
 
 <div style="margin-left: 2em">
 
@@ -676,9 +652,7 @@
 
 </div>
 
-<a class="method_anchor" id="NestedIOFunction_forward_extended"></a>
-
-> <font size="3">forward_extended()</font>
+> <font size="3">forward_extended()</font><a class="method_anchor" id="NestedIOFunction_forward_extended"></a>
 
 <div style="margin-left: 2em">
 
@@ -698,9 +672,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_function_NestedIOFunction_mark_dirty"></a>
-
-> <font size="3">mark_dirty()</font>
+> <font size="3">mark_dirty()</font><a class="method_anchor" id="torch_autograd_function_NestedIOFunction_mark_dirty"></a>
 
 <div style="margin-left: 2em">
 
@@ -720,9 +692,7 @@
 
 </div>
 
-<a class="method_anchor" id="NestedIOFunction_save_for_backward"></a>
-
-> <font size="3">save_for_backward()</font>
+> <font size="3">save_for_backward()</font><a class="method_anchor" id="NestedIOFunction_save_for_backward"></a>
 
 <div style="margin-left: 2em">
 
@@ -742,9 +712,7 @@
 
 </div>
 
-<a class="method_anchor" id="NestedIOFunction_vmap"></a>
-
-> <font size="3">vmap()</font>
+> <font size="3">vmap()</font><a class="method_anchor" id="NestedIOFunction_vmap"></a>
 
 <div style="margin-left: 2em">
 
@@ -1016,9 +984,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id147 -->
 
-<a class="method_anchor" id="torch_autograd_profiler_KinetoStepTracker_increment_step"></a>
-
-> <font size="3">increment_step()</font>
+> <font size="3">increment_step()</font><a class="method_anchor" id="torch_autograd_profiler_KinetoStepTracker_increment_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -1038,9 +1004,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_profiler_KinetoStepTracker_current_step"></a>
-
-> <font size="3">current_step()</font>
+> <font size="3">current_step()</font><a class="method_anchor" id="torch_autograd_profiler_KinetoStepTracker_current_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -1082,9 +1046,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id243 -->
 
-<a class="method_anchor" id="torch_autograd_profiler_util_Interval_elapsed_us"></a>
-
-> <font size="3">elapsed_us()</font>
+> <font size="3">elapsed_us()</font><a class="method_anchor" id="torch_autograd_profiler_util_Interval_elapsed_us"></a>
 
 <div style="margin-left: 2em">
 
@@ -1126,9 +1088,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id234 -->
 
-<a class="method_anchor" id="torch_autograd_profiler_util_Kernel_count"></a>
-
-> <font size="3">count</font>
+> <font size="3">count</font><a class="method_anchor" id="torch_autograd_profiler_util_Kernel_count"></a>
 
 <div style="margin-left: 2em">
 
@@ -1148,9 +1108,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_profiler_util_Kernel_name"></a>
-
-> <font size="3">name</font>
+> <font size="3">name</font><a class="method_anchor" id="torch_autograd_profiler_util_Kernel_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -1170,9 +1128,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_profiler_util_Kernel_duration"></a>
-
-> <font size="3">duration</font>
+> <font size="3">duration</font><a class="method_anchor" id="torch_autograd_profiler_util_Kernel_duration"></a>
 
 <div style="margin-left: 2em">
 
@@ -1214,9 +1170,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id240 -->
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
-
-> <font size="3">values()</font>
+> <font size="3">values()</font><a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
 
 <div style="margin-left: 2em">
 
@@ -1236,9 +1190,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_fromkeys"></a>
-
-> <font size="3">fromkeys()</font>
+> <font size="3">fromkeys()</font><a class="method_anchor" id="torch_autograd_profiler_util_StringTable_fromkeys"></a>
 
 <div style="margin-left: 2em">
 
@@ -1258,9 +1210,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_get"></a>
-
-> <font size="3">get()</font>
+> <font size="3">get()</font><a class="method_anchor" id="torch_autograd_profiler_util_StringTable_get"></a>
 
 <div style="margin-left: 2em">
 
@@ -1280,9 +1230,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_keys"></a>
-
-> <font size="3">keys()</font>
+> <font size="3">keys()</font><a class="method_anchor" id="torch_autograd_profiler_util_StringTable_keys"></a>
 
 <div style="margin-left: 2em">
 
@@ -1302,9 +1250,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_update"></a>
-
-> <font size="3">update()</font>
+> <font size="3">update()</font><a class="method_anchor" id="torch_autograd_profiler_util_StringTable_update"></a>
 
 <div style="margin-left: 2em">
 
@@ -1402,9 +1348,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <div style="margin-left: 2em">
 
 <!-- npu="910b,A3" id260 -->
-<a class="method_anchor" id="Node_name"></a>
-
-> <font size="3">name()</font>
+> <font size="3">name()</font><a class="method_anchor" id="Node_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -1425,9 +1369,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- end id261 -->
 
 <!-- npu="910b,A3" id262 -->
-<a class="method_anchor" id="Node_metadata"></a>
-
-> <font size="3">metadata()</font>
+> <font size="3">metadata()</font><a class="method_anchor" id="Node_metadata"></a>
 
 <div style="margin-left: 2em">
 
@@ -1448,9 +1390,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 <!-- end id263 -->
 
 <!-- npu="910b,A3" id264 -->
-<a class="method_anchor" id="Node_next_functions"></a>
-
-> <font size="3">next_functions()</font>
+> <font size="3">next_functions()</font><a class="method_anchor" id="Node_next_functions"></a>
 
 <div style="margin-left: 2em">
 
@@ -1470,9 +1410,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 </div>
 <!-- end id265 -->
 
-<a class="method_anchor" id="Node_register_hook"></a>
-
-> <font size="3">register_hook()</font>
+> <font size="3">register_hook()</font><a class="method_anchor" id="Node_register_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1492,9 +1430,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 
 </div>
 
-<a class="method_anchor" id="Node_register_prehook"></a>
-
-> <font size="3">register_prehook()</font>
+> <font size="3">register_prehook()</font><a class="method_anchor" id="Node_register_prehook"></a>
 
 <div style="margin-left: 2em">
 

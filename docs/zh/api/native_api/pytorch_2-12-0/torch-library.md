@@ -42,9 +42,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-<a class="method_anchor" id="torch_library_Library_define"></a>
-
-> <font size="3">define()</font>
+> <font size="3">define()</font><a class="method_anchor" id="torch_library_Library_define"></a>
 
 <div style="margin-left: 2em">
 
@@ -64,9 +62,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_library_Library_impl"></a>
-
-> <font size="3">impl()</font>
+> <font size="3">impl()</font><a class="method_anchor" id="torch_library_Library_impl"></a>
 
 <div style="margin-left: 2em">
 

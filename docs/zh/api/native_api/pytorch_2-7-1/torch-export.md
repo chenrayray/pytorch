@@ -174,9 +174,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id90 -->
 
-<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_copy"></a>
-
-> <font size="3">copy()</font>
+> <font size="3">copy()</font><a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_copy"></a>
 
 <div style="margin-left: 2em">
 
@@ -196,9 +194,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_items"></a>
-
-> <font size="3">items()</font>
+> <font size="3">items()</font><a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_items"></a>
 
 <div style="margin-left: 2em">
 
@@ -218,9 +214,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_keys"></a>
-
-> <font size="3">keys()</font>
+> <font size="3">keys()</font><a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_keys"></a>
 
 <div style="margin-left: 2em">
 
@@ -240,9 +234,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_materialize"></a>
-
-> <font size="3">materialize()</font>
+> <font size="3">materialize()</font><a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_materialize"></a>
 
 <div style="margin-left: 2em">
 
@@ -262,9 +254,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_pop"></a>
-
-> <font size="3">pop()</font>
+> <font size="3">pop()</font><a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_pop"></a>
 
 <div style="margin-left: 2em">
 
@@ -284,9 +274,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_update"></a>
-
-> <font size="3">update()</font>
+> <font size="3">update()</font><a class="method_anchor" id="torch_export_decomp_utils_CustomDecompTable_update"></a>
 
 <div style="margin-left: 2em">
 
@@ -482,9 +470,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id93 -->
 
-<a class="method_anchor" id="torch_export_unflatten_FlatArgsAdapter_adapt"></a>
-
-> <font size="3">adapt()</font>
+> <font size="3">adapt()</font><a class="method_anchor" id="torch_export_unflatten_FlatArgsAdapter_adapt"></a>
 
 <div style="margin-left: 2em">
 

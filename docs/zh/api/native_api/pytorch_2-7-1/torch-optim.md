@@ -69,9 +69,7 @@
 <!-- end id3 -->
 
 <!-- npu="910b,A3" id653 -->
-<a class="method_anchor" id="Optimizer_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="Optimizer_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -91,9 +89,7 @@
 </div>
 <!-- end id654 -->
 
-<a class="method_anchor" id="Optimizer_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="Optimizer_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -114,9 +110,7 @@
 </div>
 
 <!-- npu="910b,A3" id655 -->
-<a class="method_anchor" id="Optimizer_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="Optimizer_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -136,9 +130,7 @@
 </div>
 <!-- end id656 -->
 
-<a class="method_anchor" id="Optimizer_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="Optimizer_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -158,9 +150,7 @@
 
 </div>
 
-<a class="method_anchor" id="Optimizer_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="Optimizer_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -214,9 +204,7 @@
   optimizer = torch.optim.Adadelta(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-<a class="method_anchor" id="torch_optim_Adadelta_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_Adadelta_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -236,9 +224,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_Adadelta_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -258,9 +244,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adadelta_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -280,9 +264,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adadelta_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -302,9 +284,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adadelta_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -324,9 +304,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adadelta_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -346,9 +324,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_Adadelta_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -368,9 +344,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_Adadelta_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -390,9 +364,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_Adadelta_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -412,9 +384,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_Adadelta_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -434,9 +404,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adadelta_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_Adadelta_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -478,9 +446,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id719 -->
 
-<a class="method_anchor" id="torch_optim_Adafactor_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_Adafactor_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -532,9 +498,7 @@
   optimizer = torch.optim.Adagrad(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-<a class="method_anchor" id="torch_optim_Adagrad_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_Adagrad_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -554,9 +518,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_Adagrad_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -576,9 +538,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adagrad_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -598,9 +558,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adagrad_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -620,9 +578,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adagrad_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -642,9 +598,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adagrad_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -664,9 +618,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_Adagrad_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -686,9 +638,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_Adagrad_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -708,9 +658,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_Adagrad_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -730,9 +678,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_Adagrad_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -752,9 +698,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adagrad_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_Adagrad_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -811,9 +755,7 @@
 - <term>Atlas A2训练系列产品</term>和<term>Atlas A3训练系列产品</term>暂不支持将`fused`设置为`True`。
 <!-- end id652 -->
 
-<a class="method_anchor" id="torch_optim_Adam_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_Adam_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -833,9 +775,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_Adam_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -855,9 +795,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adam_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -877,9 +815,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adam_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -899,9 +835,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adam_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -921,9 +855,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adam_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -943,9 +875,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_Adam_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -965,9 +895,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_Adam_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -987,9 +915,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_Adam_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1009,9 +935,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_Adam_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -1031,9 +955,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adam_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_Adam_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -1087,9 +1009,7 @@
 
 - 优化器在启动`fused`的情况下（`fused=True`），暂不支持`grad_scale`和`found_inf`参数。对标`_single_tensor_adamw`实现，fp32与cpu/cuda一致，fp16和bf16采用升精度实现，与cpu/cuda不一致
 
-<a class="method_anchor" id="torch_optim_AdamW_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_AdamW_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -1109,9 +1029,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_AdamW_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1131,9 +1049,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_AdamW_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1153,9 +1069,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_AdamW_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1175,9 +1089,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_AdamW_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1197,9 +1109,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_AdamW_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1219,9 +1129,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_AdamW_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1241,9 +1149,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_AdamW_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1263,9 +1169,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_AdamW_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1285,9 +1189,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_AdamW_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -1309,9 +1211,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_AdamW_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_AdamW_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -1355,9 +1255,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id722 -->
 
-<a class="method_anchor" id="torch_optim_SparseAdam_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_SparseAdam_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -1377,9 +1275,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_SparseAdam_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1399,9 +1295,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_SparseAdam_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1421,9 +1315,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_SparseAdam_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1443,9 +1335,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_SparseAdam_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1465,9 +1355,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_SparseAdam_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1487,9 +1375,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_SparseAdam_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1509,9 +1395,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_SparseAdam_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1531,9 +1415,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_SparseAdam_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -1553,9 +1435,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SparseAdam_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_SparseAdam_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -1607,9 +1487,7 @@
   optimizer = torch.optim.Adamax(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-<a class="method_anchor" id="torch_optim_Adamax_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_Adamax_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -1631,9 +1509,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_Adamax_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1655,9 +1531,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adamax_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1677,9 +1551,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adamax_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1699,9 +1571,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Adamax_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1721,9 +1591,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Adamax_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1743,9 +1611,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_Adamax_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1765,9 +1631,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_Adamax_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1787,9 +1651,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_Adamax_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1811,9 +1673,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_Adamax_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -1835,9 +1695,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Adamax_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_Adamax_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -1883,9 +1741,7 @@
 
 **限制与说明**：`params`仅支持fp16，fp32
 
-<a class="method_anchor" id="torch_optim_ASGD_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_ASGD_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -1907,9 +1763,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_ASGD_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1931,9 +1785,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_ASGD_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1953,9 +1805,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_ASGD_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1975,9 +1825,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_ASGD_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1997,9 +1845,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_ASGD_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2019,9 +1865,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_ASGD_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2041,9 +1885,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_ASGD_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2063,9 +1905,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_ASGD_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -2087,9 +1927,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_ASGD_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -2111,9 +1949,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_ASGD_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_ASGD_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -2157,9 +1993,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id267 -->
 
-<a class="method_anchor" id="torch_optim_LBFGS_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_LBFGS_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -2179,9 +2013,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_LBFGS_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -2201,9 +2033,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_LBFGS_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2223,9 +2053,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_LBFGS_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2245,9 +2073,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_LBFGS_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2267,9 +2093,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_LBFGS_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2289,9 +2113,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_LBFGS_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2311,9 +2133,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_LBFGS_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2333,9 +2153,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_LBFGS_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -2355,9 +2173,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_LBFGS_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -2377,9 +2193,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_LBFGS_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_LBFGS_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -2431,9 +2245,7 @@
   optimizer = torch.optim.NAdam(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-<a class="method_anchor" id="torch_optim_NAdam_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_NAdam_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -2455,9 +2267,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_NAdam_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -2479,9 +2289,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_NAdam_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2501,9 +2309,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_NAdam_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2523,9 +2329,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_NAdam_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2545,9 +2349,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_NAdam_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2567,9 +2369,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_NAdam_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2589,9 +2389,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_NAdam_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2611,9 +2409,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_NAdam_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -2635,9 +2431,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_NAdam_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -2659,9 +2453,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_NAdam_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_NAdam_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -2715,9 +2507,7 @@
   optimizer = torch.optim.RAdam(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-<a class="method_anchor" id="torch_optim_RAdam_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_RAdam_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -2739,9 +2529,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_RAdam_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -2763,9 +2551,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_RAdam_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2785,9 +2571,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_RAdam_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2807,9 +2591,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_RAdam_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2829,9 +2611,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_RAdam_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2851,9 +2631,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_RAdam_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2873,9 +2651,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_RAdam_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -2895,9 +2671,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_RAdam_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -2919,9 +2693,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_RAdam_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -2943,9 +2715,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RAdam_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_RAdam_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -2999,9 +2769,7 @@
   optimizer = torch.optim.RMSprop(model.parameters(), lr=1e-3, foreach=False)
   ```
 
-<a class="method_anchor" id="torch_optim_RMSprop_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_RMSprop_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -3021,9 +2789,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_RMSprop_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3043,9 +2809,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_RMSprop_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3065,9 +2829,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_RMSprop_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3087,9 +2849,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_RMSprop_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3109,9 +2869,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_RMSprop_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3131,9 +2889,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_RMSprop_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3153,9 +2909,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_RMSprop_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3175,9 +2929,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_RMSprop_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3197,9 +2949,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_RMSprop_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -3219,9 +2969,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_RMSprop_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_RMSprop_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -3263,9 +3011,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id411 -->
 
-<a class="method_anchor" id="torch_optim_Rprop_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_Rprop_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -3287,9 +3033,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_Rprop_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3311,9 +3055,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Rprop_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3333,9 +3075,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Rprop_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3355,9 +3095,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_Rprop_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3377,9 +3115,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_Rprop_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3399,9 +3135,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_Rprop_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3421,9 +3155,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_Rprop_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3443,9 +3175,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_Rprop_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3467,9 +3197,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_Rprop_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -3491,9 +3219,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_Rprop_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_Rprop_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -3549,9 +3275,7 @@
 
 - 优化器支持启动`fused`，即(`fused=True`)。
 
-<a class="method_anchor" id="torch_optim_SGD_add_param_group"></a>
-
-> <font size="3">add_param_group()</font>
+> <font size="3">add_param_group()</font><a class="method_anchor" id="torch_optim_SGD_add_param_group"></a>
 
 <div style="margin-left: 2em">
 
@@ -3573,9 +3297,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_SGD_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3597,9 +3319,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_register_load_state_dict_post_hook"></a>
-
-> <font size="3">register_load_state_dict_post_hook()</font>
+> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_SGD_register_load_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3619,9 +3339,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_register_load_state_dict_pre_hook"></a>
-
-> <font size="3">register_load_state_dict_pre_hook()</font>
+> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_SGD_register_load_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3641,9 +3359,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_register_state_dict_post_hook"></a>
-
-> <font size="3">register_state_dict_post_hook()</font>
+> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_optim_SGD_register_state_dict_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3663,9 +3379,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_register_state_dict_pre_hook"></a>
-
-> <font size="3">register_state_dict_pre_hook()</font>
+> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_optim_SGD_register_state_dict_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3685,9 +3399,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_register_step_post_hook"></a>
-
-> <font size="3">register_step_post_hook()</font>
+> <font size="3">register_step_post_hook()</font><a class="method_anchor" id="torch_optim_SGD_register_step_post_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3707,9 +3419,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_register_step_pre_hook"></a>
-
-> <font size="3">register_step_pre_hook()</font>
+> <font size="3">register_step_pre_hook()</font><a class="method_anchor" id="torch_optim_SGD_register_step_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -3729,9 +3439,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_SGD_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3753,9 +3461,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_SGD_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -3777,9 +3483,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_SGD_zero_grad"></a>
-
-> <font size="3">zero_grad()</font>
+> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_optim_SGD_zero_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -3825,9 +3529,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id662 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -3847,9 +3549,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -3869,9 +3569,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3891,9 +3589,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -3913,9 +3609,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LRScheduler_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -3957,9 +3651,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id483 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -3979,9 +3671,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4001,9 +3691,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4023,9 +3711,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LambdaLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4067,9 +3753,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id495 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4091,9 +3775,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4113,9 +3795,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4137,9 +3817,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiplicativeLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4183,9 +3861,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id507 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4207,9 +3883,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4229,9 +3903,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4253,9 +3925,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_StepLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4299,9 +3969,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id519 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4323,9 +3991,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4345,9 +4011,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4369,9 +4033,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_MultiStepLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4415,9 +4077,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id531 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4439,9 +4099,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4461,9 +4119,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4485,9 +4141,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ConstantLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4531,9 +4185,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id543 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4553,9 +4205,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4575,9 +4225,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4597,9 +4245,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_LinearLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4641,9 +4287,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id555 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4663,9 +4307,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4685,9 +4327,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4707,9 +4347,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ExponentialLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4751,9 +4389,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id567 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4773,9 +4409,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4795,9 +4429,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4817,9 +4449,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_PolynomialLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4861,9 +4491,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id579 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4883,9 +4511,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4905,9 +4531,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4927,9 +4551,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -4971,9 +4593,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id591 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -4993,9 +4613,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5015,9 +4633,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5037,9 +4653,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ChainedScheduler_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -5081,9 +4695,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id603 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -5103,9 +4715,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5125,9 +4735,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_recursive_undo"></a>
-
-> <font size="3">recursive_undo()</font>
+> <font size="3">recursive_undo()</font><a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_recursive_undo"></a>
 
 <div style="margin-left: 2em">
 
@@ -5147,9 +4755,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5169,9 +4775,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_lr_scheduler_SequentialLR_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -5213,9 +4817,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id615 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ReduceLROnPlateau_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ReduceLROnPlateau_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5235,9 +4837,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_ReduceLROnPlateau_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_lr_scheduler_ReduceLROnPlateau_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -5279,9 +4879,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id618 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CyclicLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CyclicLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -5301,9 +4899,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CyclicLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CyclicLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -5323,9 +4919,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CyclicLR_scale_fn"></a>
-
-> <font size="3">scale_fn()</font>
+> <font size="3">scale_fn()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CyclicLR_scale_fn"></a>
 
 <div style="margin-left: 2em">
 
@@ -5367,9 +4961,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id627 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -5389,9 +4981,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -5411,9 +5001,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5433,9 +5021,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_OneCycleLR_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5477,9 +5063,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id639 -->
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_get_last_lr"></a>
-
-> <font size="3">get_last_lr()</font>
+> <font size="3">get_last_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_get_last_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -5499,9 +5083,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_get_lr"></a>
-
-> <font size="3">get_lr()</font>
+> <font size="3">get_lr()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_get_lr"></a>
 
 <div style="margin-left: 2em">
 
@@ -5521,9 +5103,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_load_state_dict"></a>
-
-> <font size="3">load_state_dict()</font>
+> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_load_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5543,9 +5123,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_state_dict"></a>
-
-> <font size="3">state_dict()</font>
+> <font size="3">state_dict()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_state_dict"></a>
 
 <div style="margin-left: 2em">
 
@@ -5565,9 +5143,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_step"></a>
-
-> <font size="3">step()</font>
+> <font size="3">step()</font><a class="method_anchor" id="torch_optim_lr_scheduler_CosineAnnealingWarmRestarts_step"></a>
 
 <div style="margin-left: 2em">
 
@@ -5611,9 +5187,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id725 -->
 
-<a class="method_anchor" id="torch_optim_swa_utils_AveragedModel_forward"></a>
-
-> <font size="3">forward()</font>
+> <font size="3">forward()</font><a class="method_anchor" id="torch_optim_swa_utils_AveragedModel_forward"></a>
 
 <div style="margin-left: 2em">
 
