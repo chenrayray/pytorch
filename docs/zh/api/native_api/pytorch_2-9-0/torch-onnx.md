@@ -46,6 +46,8 @@
 <!-- end id2 -->
 
 <!-- npu="910b,A3" id39 -->
+<a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
+
 > <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
@@ -67,6 +69,8 @@
 <!-- end id40 -->
 
 <!-- npu="910b,A3" id41 -->
+<a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
+
 > <font size="3">save()</font>
 
 <div style="margin-left: 2em">
@@ -86,6 +90,8 @@
 <!-- npu="910b,A3" id42 -->
 </div>
 <!-- end id42 -->
+
+<a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
 
 > <font size="3">initialize_inference_session()</font>
 
@@ -226,6 +232,8 @@
 
 <div style="margin-left: 2em">
 
+<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
+
 > <font size="3">apply_weights()</font>
 
 <div style="margin-left: 2em">
@@ -271,6 +279,8 @@
 ### <code><i>class</i></code> torch.onnx.verification.VerificationInfo
 
 <div style="margin-left: 2em">
+
+<a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
 
 > <font size="3">from_tensors()</font>
 

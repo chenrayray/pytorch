@@ -191,6 +191,8 @@
 <!-- end id23 -->
 
 <!-- npu="910b,A3" id110 -->
+<a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
+
 > <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
@@ -212,6 +214,8 @@
 <!-- end id111 -->
 
 <!-- npu="910b,A3" id112 -->
+<a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
+
 > <font size="3">save()</font>
 
 <div style="margin-left: 2em">
@@ -231,6 +235,8 @@
 <!-- npu="910b,A3" id113 -->
 </div>
 <!-- end id113 -->
+
+<a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
 
 > <font size="3">initialize_inference_session()</font>
 
@@ -305,6 +311,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id45 -->
 
+<a class="method_anchor" id="torch_onnx_OnnxRegistry_get_op_functions"></a>
+
 > <font size="3">get_op_functions()</font>
 
 <div style="margin-left: 2em">
@@ -324,6 +332,8 @@
 <!-- end id48 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_OnnxRegistry_is_registered_op"></a>
 
 > <font size="3">is_registered_op()</font>
 
@@ -345,6 +355,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_OnnxRegistry_opset_version"></a>
+
 > <font size="3"><code><i>property</i></code> opset_version</font>
 
 <div style="margin-left: 2em">
@@ -364,6 +376,8 @@
 <!-- end id54 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_OnnxRegistry_register_op"></a>
 
 > <font size="3">register_op()</font>
 
@@ -520,6 +534,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id78 -->
 
+<a class="method_anchor" id="torch_onnx_JitScalarType_dtype"></a>
+
 > <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
@@ -539,6 +555,8 @@
 <!-- end id81 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_JitScalarType_from_dtype"></a>
 
 > <font size="3">from_dtype()</font>
 
@@ -562,6 +580,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_JitScalarType_from_value"></a>
+
 > <font size="3">from_value()</font>
 
 <div style="margin-left: 2em">
@@ -584,6 +604,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_JitScalarType_onnx_compatible"></a>
+
 > <font size="3">onnx_compatible()</font>
 
 <div style="margin-left: 2em">
@@ -603,6 +625,8 @@
 <!-- end id90 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_JitScalarType_onnx_type"></a>
 
 > <font size="3">onnx_type()</font>
 
@@ -624,6 +648,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_JitScalarType_scalar_name"></a>
+
 > <font size="3">scalar_name()</font>
 
 <div style="margin-left: 2em">
@@ -643,6 +669,8 @@
 <!-- end id96 -->
 
 </div>
+
+<a class="method_anchor" id="torch_onnx_JitScalarType_torch_name"></a>
 
 > <font size="3">torch_name()</font>
 
@@ -669,6 +697,8 @@
 ### <code><i>class</i></code> torch.onnx.ONNXProgram
 
 <div style="margin-left: 2em">
+
+<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
 
 > <font size="3">apply_weights()</font>
 
@@ -715,6 +745,8 @@
 ### <code><i>class</i></code> torch.onnx.verification.VerificationInfo
 
 <div style="margin-left: 2em">
+
+<a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
 
 > <font size="3">from_tensors()</font>
 

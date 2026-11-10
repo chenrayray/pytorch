@@ -2451,6 +2451,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id276 -->
 
+<a class="method_anchor" id="torch_Generator_device"></a>
+
 > <font size="3">device()</font>
 
 <div style="margin-left: 2em">
@@ -2470,6 +2472,8 @@
 <!-- end id279 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Generator_get_state"></a>
 
 > <font size="3">get_state()</font>
 
@@ -2491,6 +2495,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_Generator_initial_seed"></a>
+
 > <font size="3">initial_seed()</font>
 
 <div style="margin-left: 2em">
@@ -2510,6 +2516,8 @@
 <!-- end id285 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Generator_manual_seed"></a>
 
 > <font size="3">manual_seed()</font>
 
@@ -2531,6 +2539,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_Generator_seed"></a>
+
 > <font size="3">seed()</font>
 
 <div style="margin-left: 2em">
@@ -2550,6 +2560,8 @@
 <!-- end id291 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Generator_set_state"></a>
 
 > <font size="3">set_state()</font>
 
@@ -2571,6 +2583,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_Generator_clone_state"></a>
+
 > <font size="3">clone_state()</font>
 
 <div style="margin-left: 2em">
@@ -2590,6 +2604,8 @@
 <!-- end id297 -->
 
 </div>
+
+<a class="method_anchor" id="torch_Generator_graphsafe_set_state"></a>
 
 > <font size="3">graphsafe_set_state()</font>
 
@@ -3038,6 +3054,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1319 -->
 
+<a class="method_anchor" id="torch_quasirandom_SobolEngine_draw"></a>
+
 > <font size="3">draw()</font>
 
 <div style="margin-left: 2em">
@@ -3290,6 +3308,8 @@
 <!-- end id386 -->
 
 <!-- npu="910b,A3" id1155 -->
+<a class="method_anchor" id="torch_autograd_grad_mode_set_grad_enabled_clone"></a>
+
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -3352,6 +3372,8 @@
 <!-- end id395 -->
 
 <!-- npu="910b,A3" id1159 -->
+<a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
+
 > <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
@@ -10216,6 +10238,8 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1080 -->
 
+<a class="method_anchor" id="torch_SymFloat_is_integer"></a>
+
 > <font size="3">is_integer()</font>
 
 <div style="margin-left: 2em">
@@ -10450,6 +10474,8 @@
 <!-- npu="950" id1107 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1107 -->
+
+<a class="method_anchor" id="torch_Tag_name"></a>
 
 > <font size="3">name()</font>
 
