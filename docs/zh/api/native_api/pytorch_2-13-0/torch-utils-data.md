@@ -21,9 +21,7 @@
 </div>
 
 <!-- npu="910b,A3" id67 -->
-<a class="method_anchor" id="torch_utils_data_IterDataPipe"></a>
-
-### <code><i>class</i></code> torch.utils.data.IterDataPipe
+### <code><i>class</i></code> torch.utils.data.IterDataPipe<a class="method_anchor" id="torch_utils_data_IterDataPipe"></a>
 
 <div style="margin-left: 2em">
 
@@ -46,9 +44,7 @@
 <!-- end id68 -->
 
 <!-- npu="910b,A3" id69 -->
-<a class="method_anchor" id="torch_utils_data_MapDataPipe"></a>
-
-### <code><i>class</i></code> torch.utils.data.MapDataPipe
+### <code><i>class</i></code> torch.utils.data.MapDataPipe<a class="method_anchor" id="torch_utils_data_MapDataPipe"></a>
 
 <div style="margin-left: 2em">
 
@@ -70,9 +66,7 @@
 </div>
 <!-- end id70 -->
 
-<a class="method_anchor" id="torch_utils_data_random_split"></a>
-
-### torch.utils.data.random_split
+### torch.utils.data.random_split<a class="method_anchor" id="torch_utils_data_random_split"></a>
 
 <div style="margin-left: 2em">
 
@@ -94,9 +88,7 @@
 
 ## Memory Pinning
 
-<a class="method_anchor" id="torch_utils_data_DataLoader"></a>
-
-### <code><i>class</i></code> torch.utils.data.DataLoader
+### <code><i>class</i></code> torch.utils.data.DataLoader<a class="method_anchor" id="torch_utils_data_DataLoader"></a>
 
 <div style="margin-left: 2em">
 
@@ -121,9 +113,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_Dataset"></a>
-
-### <code><i>class</i></code> torch.utils.data.Dataset
+### <code><i>class</i></code> torch.utils.data.Dataset<a class="method_anchor" id="torch_utils_data_Dataset"></a>
 
 <div style="margin-left: 2em">
 
@@ -145,9 +135,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_IterableDataset"></a>
-
-### <code><i>class</i></code> torch.utils.data.IterableDataset
+### <code><i>class</i></code> torch.utils.data.IterableDataset<a class="method_anchor" id="torch_utils_data_IterableDataset"></a>
 
 <div style="margin-left: 2em">
 
@@ -167,9 +155,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_TensorDataset"></a>
-
-### <code><i>class</i></code> torch.utils.data.TensorDataset
+### <code><i>class</i></code> torch.utils.data.TensorDataset<a class="method_anchor" id="torch_utils_data_TensorDataset"></a>
 
 <div style="margin-left: 2em">
 
@@ -190,9 +176,7 @@
 </div>
 
 <!-- npu="910b,A3" id71 -->
-<a class="method_anchor" id="torch_utils_data_StackDataset"></a>
-
-### <code><i>class</i></code> torch.utils.data.StackDataset
+### <code><i>class</i></code> torch.utils.data.StackDataset<a class="method_anchor" id="torch_utils_data_StackDataset"></a>
 
 <div style="margin-left: 2em">
 
@@ -212,9 +196,7 @@
 </div>
 <!-- end id72 -->
 
-<a class="method_anchor" id="torch_utils_data_ConcatDataset"></a>
-
-### <code><i>class</i></code> torch.utils.data.ConcatDataset
+### <code><i>class</i></code> torch.utils.data.ConcatDataset<a class="method_anchor" id="torch_utils_data_ConcatDataset"></a>
 
 <div style="margin-left: 2em">
 
@@ -234,9 +216,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_ChainDataset"></a>
-
-### <code><i>class</i></code> torch.utils.data.ChainDataset
+### <code><i>class</i></code> torch.utils.data.ChainDataset<a class="method_anchor" id="torch_utils_data_ChainDataset"></a>
 
 <div style="margin-left: 2em">
 
@@ -256,9 +236,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_Subset"></a>
-
-### <code><i>class</i></code> torch.utils.data.Subset
+### <code><i>class</i></code> torch.utils.data.Subset<a class="method_anchor" id="torch_utils_data_Subset"></a>
 
 <div style="margin-left: 2em">
 
@@ -280,9 +258,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data__utils_collate_collate"></a>
-
-### torch.utils.data._utils.collate.collate
+### torch.utils.data._utils.collate.collate<a class="method_anchor" id="torch_utils_data__utils_collate_collate"></a>
 
 <div style="margin-left: 2em">
 
@@ -304,9 +280,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_default_collate"></a>
-
-### torch.utils.data.default_collate
+### torch.utils.data.default_collate<a class="method_anchor" id="torch_utils_data_default_collate"></a>
 
 <div style="margin-left: 2em">
 
@@ -328,9 +302,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_default_convert"></a>
-
-### torch.utils.data.default_convert
+### torch.utils.data.default_convert<a class="method_anchor" id="torch_utils_data_default_convert"></a>
 
 <div style="margin-left: 2em">
 
@@ -350,9 +322,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_distributed_DistributedSampler"></a>
-
-### <code><i>class</i></code> torch.utils.data.distributed.DistributedSampler
+### <code><i>class</i></code> torch.utils.data.distributed.DistributedSampler<a class="method_anchor" id="torch_utils_data_distributed_DistributedSampler"></a>
 
 <div style="margin-left: 2em">
 
@@ -374,9 +344,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_get_worker_info"></a>
-
-### torch.utils.data.get_worker_info
+### torch.utils.data.get_worker_info<a class="method_anchor" id="torch_utils_data_get_worker_info"></a>
 
 <div style="margin-left: 2em">
 
@@ -396,9 +364,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_Sampler"></a>
-
-### <code><i>class</i></code> torch.utils.data.Sampler
+### <code><i>class</i></code> torch.utils.data.Sampler<a class="method_anchor" id="torch_utils_data_Sampler"></a>
 
 <div style="margin-left: 2em">
 
@@ -420,9 +386,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_SequentialSampler"></a>
-
-### <code><i>class</i></code> torch.utils.data.SequentialSampler
+### <code><i>class</i></code> torch.utils.data.SequentialSampler<a class="method_anchor" id="torch_utils_data_SequentialSampler"></a>
 
 <div style="margin-left: 2em">
 
@@ -444,9 +408,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_RandomSampler"></a>
-
-### <code><i>class</i></code> torch.utils.data.RandomSampler
+### <code><i>class</i></code> torch.utils.data.RandomSampler<a class="method_anchor" id="torch_utils_data_RandomSampler"></a>
 
 <div style="margin-left: 2em">
 
@@ -468,9 +430,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_SubsetRandomSampler"></a>
-
-### <code><i>class</i></code> torch.utils.data.SubsetRandomSampler
+### <code><i>class</i></code> torch.utils.data.SubsetRandomSampler<a class="method_anchor" id="torch_utils_data_SubsetRandomSampler"></a>
 
 <div style="margin-left: 2em">
 
@@ -492,9 +452,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_WeightedRandomSampler"></a>
-
-### <code><i>class</i></code> torch.utils.data.WeightedRandomSampler
+### <code><i>class</i></code> torch.utils.data.WeightedRandomSampler<a class="method_anchor" id="torch_utils_data_WeightedRandomSampler"></a>
 
 <div style="margin-left: 2em">
 
@@ -516,9 +474,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_utils_data_BatchSampler"></a>
-
-### <code><i>class</i></code> torch.utils.data.BatchSampler
+### <code><i>class</i></code> torch.utils.data.BatchSampler<a class="method_anchor" id="torch_utils_data_BatchSampler"></a>
 
 <div style="margin-left: 2em">
 

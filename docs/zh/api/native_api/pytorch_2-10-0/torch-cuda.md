@@ -36,9 +36,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_StreamContext"></a>
-
-### <code><i>class</i></code> torch.cuda.StreamContext
+### <code><i>class</i></code> torch.cuda.StreamContext<a class="method_anchor" id="torch_cuda_StreamContext"></a>
 
 <div style="margin-left: 2em">
 
@@ -60,9 +58,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_can_device_access_peer"></a>
-
-### torch.cuda.can_device_access_peer
+### torch.cuda.can_device_access_peer<a class="method_anchor" id="torch_cuda_can_device_access_peer"></a>
 
 <div style="margin-left: 2em">
 
@@ -84,9 +80,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_current_blas_handle"></a>
-
-### torch.cuda.current_blas_handle
+### torch.cuda.current_blas_handle<a class="method_anchor" id="torch_cuda_current_blas_handle"></a>
 
 <div style="margin-left: 2em">
 
@@ -108,9 +102,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_current_device"></a>
-
-### torch.cuda.current_device
+### torch.cuda.current_device<a class="method_anchor" id="torch_cuda_current_device"></a>
 
 <div style="margin-left: 2em">
 
@@ -132,9 +124,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_current_stream"></a>
-
-### torch.cuda.current_stream
+### torch.cuda.current_stream<a class="method_anchor" id="torch_cuda_current_stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -158,9 +148,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_default_stream"></a>
-
-### torch.cuda.default_stream
+### torch.cuda.default_stream<a class="method_anchor" id="torch_cuda_default_stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -184,9 +172,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_device_count"></a>
-
-### torch.cuda.device_count
+### torch.cuda.device_count<a class="method_anchor" id="torch_cuda_device_count"></a>
 
 <div style="margin-left: 2em">
 
@@ -208,9 +194,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_device_memory_used"></a>
-
-### torch.cuda.device_memory_used
+### torch.cuda.device_memory_used<a class="method_anchor" id="torch_cuda_device_memory_used"></a>
 
 <div style="margin-left: 2em">
 
@@ -230,9 +214,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_device_of"></a>
-
-### torch.cuda.device_of
+### torch.cuda.device_of<a class="method_anchor" id="torch_cuda_device_of"></a>
 
 <div style="margin-left: 2em">
 
@@ -254,9 +236,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_device_capability"></a>
-
-### torch.cuda.get_device_capability
+### torch.cuda.get_device_capability<a class="method_anchor" id="torch_cuda_get_device_capability"></a>
 
 <div style="margin-left: 2em">
 
@@ -280,9 +260,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_device_name"></a>
-
-### torch.cuda.get_device_name
+### torch.cuda.get_device_name<a class="method_anchor" id="torch_cuda_get_device_name"></a>
 
 <div style="margin-left: 2em">
 
@@ -304,9 +282,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_device_properties"></a>
-
-### torch.cuda.get_device_properties
+### torch.cuda.get_device_properties<a class="method_anchor" id="torch_cuda_get_device_properties"></a>
 
 <div style="margin-left: 2em">
 
@@ -330,9 +306,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_stream_from_external"></a>
-
-### torch.cuda.get\_stream\_from\_external
+### torch.cuda.get\_stream\_from\_external<a class="method_anchor" id="torch_cuda_get_stream_from_external"></a>
 
 <div style="margin-left: 2em">
 
@@ -352,9 +326,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_sync_debug_mode"></a>
-
-### torch.cuda.get_sync_debug_mode
+### torch.cuda.get_sync_debug_mode<a class="method_anchor" id="torch_cuda_get_sync_debug_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -376,9 +348,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_init"></a>
-
-### torch.cuda.init
+### torch.cuda.init<a class="method_anchor" id="torch_cuda_init"></a>
 
 <div style="margin-left: 2em">
 
@@ -400,9 +370,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_ipc_collect"></a>
-
-### torch.cuda.ipc_collect
+### torch.cuda.ipc_collect<a class="method_anchor" id="torch_cuda_ipc_collect"></a>
 
 <div style="margin-left: 2em">
 
@@ -424,9 +392,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_is_available"></a>
-
-### torch.cuda.is_available
+### torch.cuda.is_available<a class="method_anchor" id="torch_cuda_is_available"></a>
 
 <div style="margin-left: 2em">
 
@@ -448,9 +414,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_is_bf16_supported"></a>
-
-### torch.cuda.is_bf16_supported
+### torch.cuda.is_bf16_supported<a class="method_anchor" id="torch_cuda_is_bf16_supported"></a>
 
 <div style="margin-left: 2em">
 
@@ -471,9 +435,7 @@
 </div>
 
 <!-- npu="910b,A3" id239 -->
-<a class="method_anchor" id="torch_cuda_is_initialized"></a>
-
-### torch.cuda.is_initialized
+### torch.cuda.is_initialized<a class="method_anchor" id="torch_cuda_is_initialized"></a>
 
 <div style="margin-left: 2em">
 
@@ -495,9 +457,7 @@
 </div>
 <!-- end id240 -->
 
-<a class="method_anchor" id="torch_cuda_is_tf32_supported"></a>
-
-### torch.cuda.is\_tf32\_supported
+### torch.cuda.is\_tf32\_supported<a class="method_anchor" id="torch_cuda_is_tf32_supported"></a>
 
 <div style="margin-left: 2em">
 
@@ -517,9 +477,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory_usage"></a>
-
-### torch.cuda.memory_usage
+### torch.cuda.memory_usage<a class="method_anchor" id="torch_cuda_memory_usage"></a>
 
 <div style="margin-left: 2em">
 
@@ -539,9 +497,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_set_device"></a>
-
-### torch.cuda.set_device
+### torch.cuda.set_device<a class="method_anchor" id="torch_cuda_set_device"></a>
 
 <div style="margin-left: 2em">
 
@@ -563,9 +519,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_set_stream"></a>
-
-### torch.cuda.set_stream
+### torch.cuda.set_stream<a class="method_anchor" id="torch_cuda_set_stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -587,9 +541,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_set_sync_debug_mode"></a>
-
-### torch.cuda.set_sync_debug_mode
+### torch.cuda.set_sync_debug_mode<a class="method_anchor" id="torch_cuda_set_sync_debug_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -611,9 +563,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_stream"></a>
-
-### torch.cuda.stream
+### torch.cuda.stream<a class="method_anchor" id="torch_cuda_stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -635,9 +585,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_synchronize"></a>
-
-### torch.cuda.synchronize
+### torch.cuda.synchronize<a class="method_anchor" id="torch_cuda_synchronize"></a>
 
 <div style="margin-left: 2em">
 
@@ -659,9 +607,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_utilization"></a>
-
-### torch.cuda.utilization
+### torch.cuda.utilization<a class="method_anchor" id="torch_cuda_utilization"></a>
 
 <div style="margin-left: 2em">
 
@@ -683,9 +629,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_temperature"></a>
-
-### torch.cuda.temperature
+### torch.cuda.temperature<a class="method_anchor" id="torch_cuda_temperature"></a>
 
 <div style="margin-left: 2em">
 
@@ -709,9 +653,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_power_draw"></a>
-
-### torch.cuda.power_draw
+### torch.cuda.power_draw<a class="method_anchor" id="torch_cuda_power_draw"></a>
 
 <div style="margin-left: 2em">
 
@@ -736,9 +678,7 @@
 </div>
 
 <!-- npu="910b,A3" id241 -->
-<a class="method_anchor" id="torch_cuda__sanitizer_enable_cuda_sanitizer"></a>
-
-### torch.cuda._sanitizer.enable_cuda_sanitizer
+### torch.cuda._sanitizer.enable_cuda_sanitizer<a class="method_anchor" id="torch_cuda__sanitizer_enable_cuda_sanitizer"></a>
 
 <div style="margin-left: 2em">
 
@@ -760,9 +700,7 @@
 </div>
 <!-- end id242 -->
 
-<a class="method_anchor" id="torch_cuda_clock_rate"></a>
-
-### torch.cuda.clock_rate
+### torch.cuda.clock_rate<a class="method_anchor" id="torch_cuda_clock_rate"></a>
 
 <div style="margin-left: 2em">
 
@@ -788,9 +726,7 @@
 
 ## Random Number Generator
 
-<a class="method_anchor" id="torch_cuda_get_rng_state"></a>
-
-### torch.cuda.get_rng_state
+### torch.cuda.get_rng_state<a class="method_anchor" id="torch_cuda_get_rng_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -812,9 +748,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_rng_state_all"></a>
-
-### torch.cuda.get_rng_state_all
+### torch.cuda.get_rng_state_all<a class="method_anchor" id="torch_cuda_get_rng_state_all"></a>
 
 <div style="margin-left: 2em">
 
@@ -834,9 +768,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_set_rng_state"></a>
-
-### torch.cuda.set_rng_state
+### torch.cuda.set_rng_state<a class="method_anchor" id="torch_cuda_set_rng_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -858,9 +790,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_set_rng_state_all"></a>
-
-### torch.cuda.set_rng_state_all
+### torch.cuda.set_rng_state_all<a class="method_anchor" id="torch_cuda_set_rng_state_all"></a>
 
 <div style="margin-left: 2em">
 
@@ -882,9 +812,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_manual_seed"></a>
-
-### torch.cuda.manual_seed
+### torch.cuda.manual_seed<a class="method_anchor" id="torch_cuda_manual_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -906,9 +834,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_manual_seed_all"></a>
-
-### torch.cuda.manual_seed_all
+### torch.cuda.manual_seed_all<a class="method_anchor" id="torch_cuda_manual_seed_all"></a>
 
 <div style="margin-left: 2em">
 
@@ -930,9 +856,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_seed"></a>
-
-### torch.cuda.seed
+### torch.cuda.seed<a class="method_anchor" id="torch_cuda_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -954,9 +878,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_seed_all"></a>
-
-### torch.cuda.seed_all
+### torch.cuda.seed_all<a class="method_anchor" id="torch_cuda_seed_all"></a>
 
 <div style="margin-left: 2em">
 
@@ -978,9 +900,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_initial_seed"></a>
-
-### torch.cuda.initial_seed
+### torch.cuda.initial_seed<a class="method_anchor" id="torch_cuda_initial_seed"></a>
 
 <div style="margin-left: 2em">
 
@@ -1004,9 +924,7 @@
 
 ## Communication collectives
 
-<a class="method_anchor" id="torch_cuda_comm_broadcast"></a>
-
-### torch.cuda.comm.broadcast
+### torch.cuda.comm.broadcast<a class="method_anchor" id="torch_cuda_comm_broadcast"></a>
 
 <div style="margin-left: 2em">
 
@@ -1026,9 +944,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_comm_broadcast_coalesced"></a>
-
-### torch.cuda.comm.broadcast\_coalesced
+### torch.cuda.comm.broadcast\_coalesced<a class="method_anchor" id="torch_cuda_comm_broadcast_coalesced"></a>
 
 <div style="margin-left: 2em">
 
@@ -1048,9 +964,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_comm_reduce_add"></a>
-
-### torch.cuda.comm.reduce\_add
+### torch.cuda.comm.reduce\_add<a class="method_anchor" id="torch_cuda_comm_reduce_add"></a>
 
 <div style="margin-left: 2em">
 
@@ -1072,9 +986,7 @@
 
 ## Streams and events
 
-<a class="method_anchor" id="torch_cuda_Stream"></a>
-
-### <code><i>class</i></code> torch.cuda.Stream
+### <code><i>class</i></code> torch.cuda.Stream<a class="method_anchor" id="torch_cuda_Stream"></a>
 
 <div style="margin-left: 2em">
 
@@ -1095,7 +1007,9 @@
 <!-- end id105 -->
 
 <!-- npu="910b,A3" id243 -->
-> <font size="3">wait_stream()</font><a class="method_anchor" id="torch_cuda_Stream_wait_stream"></a>
+<a class="method_anchor" id="torch_cuda_Stream_wait_stream"></a>
+
+> <font size="3">wait_stream()</font>
 
 <div style="margin-left: 2em">
 
@@ -1115,7 +1029,9 @@
 </div>
 <!-- end id244 -->
 
-> <font size="3">query()</font><a class="method_anchor" id="torch_cuda_Stream_query"></a>
+<a class="method_anchor" id="torch_cuda_Stream_query"></a>
+
+> <font size="3">query()</font>
 
 <div style="margin-left: 2em">
 
@@ -1135,7 +1051,9 @@
 
 </div>
 
-> <font size="3">record_event()</font><a class="method_anchor" id="torch_cuda_Stream_record_event"></a>
+<a class="method_anchor" id="torch_cuda_Stream_record_event"></a>
+
+> <font size="3">record_event()</font>
 
 <div style="margin-left: 2em">
 
@@ -1155,7 +1073,9 @@
 
 </div>
 
-> <font size="3">synchronize()</font><a class="method_anchor" id="torch_cuda_Stream_synchronize"></a>
+<a class="method_anchor" id="torch_cuda_Stream_synchronize"></a>
+
+> <font size="3">synchronize()</font>
 
 <div style="margin-left: 2em">
 
@@ -1175,7 +1095,9 @@
 
 </div>
 
-> <font size="3">wait_event()</font><a class="method_anchor" id="torch_cuda_Stream_wait_event"></a>
+<a class="method_anchor" id="torch_cuda_Stream_wait_event"></a>
+
+> <font size="3">wait_event()</font>
 
 <div style="margin-left: 2em">
 
@@ -1197,9 +1119,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_ExternalStream"></a>
-
-### <code><i>class</i></code> torch.cuda.ExternalStream
+### <code><i>class</i></code> torch.cuda.ExternalStream<a class="method_anchor" id="torch_cuda_ExternalStream"></a>
 
 <div style="margin-left: 2em">
 
@@ -1219,9 +1139,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_Event"></a>
-
-### <code><i>class</i></code> torch.cuda.Event
+### <code><i>class</i></code> torch.cuda.Event<a class="method_anchor" id="torch_cuda_Event"></a>
 
 <div style="margin-left: 2em">
 
@@ -1241,7 +1159,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id111 -->
 
-> <font size="3">elapsed_time()</font><a class="method_anchor" id="torch_cuda_Event_elapsed_time"></a>
+<a class="method_anchor" id="torch_cuda_Event_elapsed_time"></a>
+
+> <font size="3">elapsed_time()</font>
 
 <div style="margin-left: 2em">
 
@@ -1261,7 +1181,9 @@
 
 </div>
 
-> <font size="3">from_ipc_handle()</font><a class="method_anchor" id="torch_cuda_Event_from_ipc_handle"></a>
+<a class="method_anchor" id="torch_cuda_Event_from_ipc_handle"></a>
+
+> <font size="3">from_ipc_handle()</font>
 
 <div style="margin-left: 2em">
 
@@ -1281,7 +1203,9 @@
 
 </div>
 
-> <font size="3">ipc_handle()</font><a class="method_anchor" id="torch_cuda_Event_ipc_handle"></a>
+<a class="method_anchor" id="torch_cuda_Event_ipc_handle"></a>
+
+> <font size="3">ipc_handle()</font>
 
 <div style="margin-left: 2em">
 
@@ -1301,7 +1225,9 @@
 
 </div>
 
-> <font size="3">query()</font><a class="method_anchor" id="torch_cuda_Event_query"></a>
+<a class="method_anchor" id="torch_cuda_Event_query"></a>
+
+> <font size="3">query()</font>
 
 <div style="margin-left: 2em">
 
@@ -1321,7 +1247,9 @@
 
 </div>
 
-> <font size="3">record()</font><a class="method_anchor" id="torch_cuda_Event_record"></a>
+<a class="method_anchor" id="torch_cuda_Event_record"></a>
+
+> <font size="3">record()</font>
 
 <div style="margin-left: 2em">
 
@@ -1341,7 +1269,9 @@
 
 </div>
 
-> <font size="3">synchronize()</font><a class="method_anchor" id="torch_cuda_Event_synchronize"></a>
+<a class="method_anchor" id="torch_cuda_Event_synchronize"></a>
+
+> <font size="3">synchronize()</font>
 
 <div style="margin-left: 2em">
 
@@ -1361,7 +1291,9 @@
 
 </div>
 
-> <font size="3">wait()</font><a class="method_anchor" id="torch_cuda_Event_wait"></a>
+<a class="method_anchor" id="torch_cuda_Event_wait"></a>
+
+> <font size="3">wait()</font>
 
 <div style="margin-left: 2em">
 
@@ -1385,9 +1317,7 @@
 
 ## Graphs (beta)
 
-<a class="method_anchor" id="torch_cuda_is_current_stream_capturing"></a>
-
-### torch.cuda.is_current_stream_capturing
+### torch.cuda.is_current_stream_capturing<a class="method_anchor" id="torch_cuda_is_current_stream_capturing"></a>
 
 <div style="margin-left: 2em">
 
@@ -1409,9 +1339,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_graph_pool_handle"></a>
-
-### torch.cuda.graph_pool_handle
+### torch.cuda.graph_pool_handle<a class="method_anchor" id="torch_cuda_graph_pool_handle"></a>
 
 <div style="margin-left: 2em">
 
@@ -1435,9 +1363,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_CUDAGraph"></a>
-
-### <code><i>class</i></code> torch.cuda.CUDAGraph
+### <code><i>class</i></code> torch.cuda.CUDAGraph<a class="method_anchor" id="torch_cuda_CUDAGraph"></a>
 
 <div style="margin-left: 2em">
 
@@ -1459,7 +1385,9 @@
 
 **限制与说明**： 当前仅支持推理场景，不支持训练场景
 
-> <font size="3">capture_begin()</font><a class="method_anchor" id="torch_cuda_CUDAGraph_capture_begin"></a>
+<a class="method_anchor" id="torch_cuda_CUDAGraph_capture_begin"></a>
+
+> <font size="3">capture_begin()</font>
 
 <div style="margin-left: 2em">
 
@@ -1481,7 +1409,9 @@
 
 </div>
 
-> <font size="3">capture_end()</font><a class="method_anchor" id="torch_cuda_CUDAGraph_capture_end"></a>
+<a class="method_anchor" id="torch_cuda_CUDAGraph_capture_end"></a>
+
+> <font size="3">capture_end()</font>
 
 <div style="margin-left: 2em">
 
@@ -1504,7 +1434,9 @@
 </div>
 
 <!-- npu="910b,A3" id144 -->
-> <font size="3">debug_dump()</font><a class="method_anchor" id="torch_cuda_CUDAGraph_debug_dump"></a>
+<a class="method_anchor" id="torch_cuda_CUDAGraph_debug_dump"></a>
+
+> <font size="3">debug_dump()</font>
 
 <div style="margin-left: 2em">
 
@@ -1527,7 +1459,9 @@
 </div>
 <!-- end id144 -->
 
-> <font size="3">enable_debug_mode()</font><a class="method_anchor" id="torch_cuda_CUDAGraph_enable_debug_mode"></a>
+<a class="method_anchor" id="torch_cuda_CUDAGraph_enable_debug_mode"></a>
+
+> <font size="3">enable_debug_mode()</font>
 
 <div style="margin-left: 2em">
 
@@ -1548,7 +1482,9 @@
 </div>
 
 <!-- npu="910b,A3" id147 -->
-> <font size="3">pool()</font><a class="method_anchor" id="torch_cuda_CUDAGraph_pool"></a>
+<a class="method_anchor" id="torch_cuda_CUDAGraph_pool"></a>
+
+> <font size="3">pool()</font>
 
 <div style="margin-left: 2em">
 
@@ -1568,7 +1504,9 @@
 </div>
 <!-- end id147 -->
 
-> <font size="3">replay()</font><a class="method_anchor" id="torch_cuda_CUDAGraph_replay"></a>
+<a class="method_anchor" id="torch_cuda_CUDAGraph_replay"></a>
+
+> <font size="3">replay()</font>
 
 <div style="margin-left: 2em">
 
@@ -1590,7 +1528,9 @@
 
 </div>
 
-> <font size="3">reset()</font><a class="method_anchor" id="torch_cuda_CUDAGraph_reset"></a>
+<a class="method_anchor" id="torch_cuda_CUDAGraph_reset"></a>
+
+> <font size="3">reset()</font>
 
 <div style="margin-left: 2em">
 
@@ -1614,9 +1554,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_graph"></a>
-
-### torch.cuda.graph
+### torch.cuda.graph<a class="method_anchor" id="torch_cuda_graph"></a>
 
 <div style="margin-left: 2em">
 
@@ -1640,9 +1578,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_make_graphed_callables"></a>
-
-### torch.cuda.make_graphed_callables
+### torch.cuda.make_graphed_callables<a class="method_anchor" id="torch_cuda_make_graphed_callables"></a>
 
 <div style="margin-left: 2em">
 
@@ -1668,9 +1604,7 @@
 
 ## Memory management
 
-<a class="method_anchor" id="torch_cuda_device"></a>
-
-### torch.cuda.device
+### torch.cuda.device<a class="method_anchor" id="torch_cuda_device"></a>
 
 <div style="margin-left: 2em">
 
@@ -1692,9 +1626,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_empty_cache"></a>
-
-### torch.cuda.empty_cache
+### torch.cuda.empty_cache<a class="method_anchor" id="torch_cuda_empty_cache"></a>
 
 <div style="margin-left: 2em">
 
@@ -1716,9 +1648,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_per_process_memory_fraction"></a>
-
-### torch.cuda.get\_per\_process\_memory\_fraction
+### torch.cuda.get\_per\_process\_memory\_fraction<a class="method_anchor" id="torch_cuda_get_per_process_memory_fraction"></a>
 
 <div style="margin-left: 2em">
 
@@ -1738,9 +1668,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_mem_get_info"></a>
-
-### torch.cuda.mem_get_info
+### torch.cuda.mem_get_info<a class="method_anchor" id="torch_cuda_mem_get_info"></a>
 
 <div style="margin-left: 2em">
 
@@ -1762,9 +1690,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory_stats"></a>
-
-### torch.cuda.memory_stats
+### torch.cuda.memory_stats<a class="method_anchor" id="torch_cuda_memory_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -1786,9 +1712,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_reset_accumulated_memory_stats"></a>
-
-### torch.cuda.reset\_accumulated\_memory\_stats
+### torch.cuda.reset\_accumulated\_memory\_stats<a class="method_anchor" id="torch_cuda_reset_accumulated_memory_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -1808,9 +1732,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_host_memory_stats"></a>
-
-### torch.cuda.host_memory_stats
+### torch.cuda.host_memory_stats<a class="method_anchor" id="torch_cuda_host_memory_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -1832,9 +1754,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory_summary"></a>
-
-### torch.cuda.memory_summary
+### torch.cuda.memory_summary<a class="method_anchor" id="torch_cuda_memory_summary"></a>
 
 <div style="margin-left: 2em">
 
@@ -1856,9 +1776,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory_snapshot"></a>
-
-### torch.cuda.memory\_snapshot
+### torch.cuda.memory\_snapshot<a class="method_anchor" id="torch_cuda_memory_snapshot"></a>
 
 <div style="margin-left: 2em">
 
@@ -1878,9 +1796,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory_allocated"></a>
-
-### torch.cuda.memory_allocated
+### torch.cuda.memory_allocated<a class="method_anchor" id="torch_cuda_memory_allocated"></a>
 
 <div style="margin-left: 2em">
 
@@ -1902,9 +1818,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_max_memory_allocated"></a>
-
-### torch.cuda.max_memory_allocated
+### torch.cuda.max_memory_allocated<a class="method_anchor" id="torch_cuda_max_memory_allocated"></a>
 
 <div style="margin-left: 2em">
 
@@ -1926,9 +1840,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_reset_max_memory_allocated"></a>
-
-### torch.cuda.reset_max_memory_allocated
+### torch.cuda.reset_max_memory_allocated<a class="method_anchor" id="torch_cuda_reset_max_memory_allocated"></a>
 
 <div style="margin-left: 2em">
 
@@ -1950,9 +1862,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory_reserved"></a>
-
-### torch.cuda.memory_reserved
+### torch.cuda.memory_reserved<a class="method_anchor" id="torch_cuda_memory_reserved"></a>
 
 <div style="margin-left: 2em">
 
@@ -1974,9 +1884,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_max_memory_reserved"></a>
-
-### torch.cuda.max_memory_reserved
+### torch.cuda.max_memory_reserved<a class="method_anchor" id="torch_cuda_max_memory_reserved"></a>
 
 <div style="margin-left: 2em">
 
@@ -1999,9 +1907,7 @@
 </div>
 
 <!-- npu="910b,A3" id245 -->
-<a class="method_anchor" id="torch_cuda_set_per_process_memory_fraction"></a>
-
-### torch.cuda.set_per_process_memory_fraction
+### torch.cuda.set_per_process_memory_fraction<a class="method_anchor" id="torch_cuda_set_per_process_memory_fraction"></a>
 
 <div style="margin-left: 2em">
 
@@ -2023,9 +1929,7 @@
 </div>
 <!-- end id246 -->
 
-<a class="method_anchor" id="torch_cuda_memory_cached"></a>
-
-### torch.cuda.memory_cached
+### torch.cuda.memory_cached<a class="method_anchor" id="torch_cuda_memory_cached"></a>
 
 <div style="margin-left: 2em">
 
@@ -2047,9 +1951,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_max_memory_cached"></a>
-
-### torch.cuda.max_memory_cached
+### torch.cuda.max_memory_cached<a class="method_anchor" id="torch_cuda_max_memory_cached"></a>
 
 <div style="margin-left: 2em">
 
@@ -2071,9 +1973,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_reset_max_memory_cached"></a>
-
-### torch.cuda.reset_max_memory_cached
+### torch.cuda.reset_max_memory_cached<a class="method_anchor" id="torch_cuda_reset_max_memory_cached"></a>
 
 <div style="margin-left: 2em">
 
@@ -2095,9 +1995,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_reset_peak_memory_stats"></a>
-
-### torch.cuda.reset_peak_memory_stats
+### torch.cuda.reset_peak_memory_stats<a class="method_anchor" id="torch_cuda_reset_peak_memory_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -2119,9 +2017,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_reset_peak_host_memory_stats"></a>
-
-### torch.cuda.reset_peak_host_memory_stats
+### torch.cuda.reset_peak_host_memory_stats<a class="method_anchor" id="torch_cuda_reset_peak_host_memory_stats"></a>
 
 <div style="margin-left: 2em">
 
@@ -2143,9 +2039,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_caching_allocator_alloc"></a>
-
-### torch.cuda.caching_allocator_alloc
+### torch.cuda.caching_allocator_alloc<a class="method_anchor" id="torch_cuda_caching_allocator_alloc"></a>
 
 <div style="margin-left: 2em">
 
@@ -2167,9 +2061,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_caching_allocator_delete"></a>
-
-### torch.cuda.caching_allocator_delete
+### torch.cuda.caching_allocator_delete<a class="method_anchor" id="torch_cuda_caching_allocator_delete"></a>
 
 <div style="margin-left: 2em">
 
@@ -2191,9 +2083,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_get_allocator_backend"></a>
-
-### torch.cuda.get_allocator_backend
+### torch.cuda.get_allocator_backend<a class="method_anchor" id="torch_cuda_get_allocator_backend"></a>
 
 <div style="margin-left: 2em">
 
@@ -2216,9 +2106,7 @@
 </div>
 
 <!-- npu="910b,A3" id247 -->
-<a class="method_anchor" id="torch_cuda_CUDAPluggableAllocator"></a>
-
-### <code><i>class</i></code> torch.cuda.CUDAPluggableAllocator
+### <code><i>class</i></code> torch.cuda.CUDAPluggableAllocator<a class="method_anchor" id="torch_cuda_CUDAPluggableAllocator"></a>
 
 <div style="margin-left: 2em">
 
@@ -2243,9 +2131,7 @@
 <!-- end id248 -->
 
 <!-- npu="910b,A3" id249 -->
-<a class="method_anchor" id="torch_cuda_change_current_allocator"></a>
-
-### torch.cuda.change_current_allocator
+### torch.cuda.change_current_allocator<a class="method_anchor" id="torch_cuda_change_current_allocator"></a>
 
 <div style="margin-left: 2em">
 
@@ -2269,9 +2155,7 @@
 </div>
 <!-- end id250 -->
 
-<a class="method_anchor" id="torch_cuda_MemPool"></a>
-
-### <code><i>class</i></code> torch.cuda.memory.MemPool
+### <code><i>class</i></code> torch.cuda.memory.MemPool<a class="method_anchor" id="torch_cuda_MemPool"></a>
 
 <div style="margin-left: 2em">
 
@@ -2304,7 +2188,9 @@
 - Ascend 950DT支持使用默认NPU缓存分配器创建内存池，不支持通过`allocator`参数指定`NPUPluggableAllocator`。
 <!-- end id238 -->
 
-> <font size="3">allocator</font><a class="method_anchor" id="torch_cuda_MemPool_allocator"></a>
+<a class="method_anchor" id="torch_cuda_MemPool_allocator"></a>
+
+> <font size="3">allocator</font>
 
 <div style="margin-left: 2em">
 
@@ -2324,7 +2210,9 @@
 
 </div>
 
-> <font size="3">id</font><a class="method_anchor" id="torch_cuda_MemPool_id"></a>
+<a class="method_anchor" id="torch_cuda_MemPool_id"></a>
+
+> <font size="3">id</font>
 
 <div style="margin-left: 2em">
 
@@ -2344,7 +2232,9 @@
 
 </div>
 
-> <font size="3">snapshot()</font><a class="method_anchor" id="torch_cuda_MemPool_snapshot"></a>
+<a class="method_anchor" id="torch_cuda_MemPool_snapshot"></a>
+
+> <font size="3">snapshot()</font>
 
 <div style="margin-left: 2em">
 
@@ -2364,7 +2254,9 @@
 
 </div>
 
-> <font size="3">use_count()</font><a class="method_anchor" id="torch_cuda_MemPool_use_count"></a>
+<a class="method_anchor" id="torch_cuda_MemPool_use_count"></a>
+
+> <font size="3">use_count()</font>
 
 <div style="margin-left: 2em">
 
@@ -2386,9 +2278,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory_caching_allocator_enable"></a>
-
-### torch.cuda.memory.caching_allocator_enable
+### torch.cuda.memory.caching_allocator_enable<a class="method_anchor" id="torch_cuda_memory_caching_allocator_enable"></a>
 
 <div style="margin-left: 2em">
 
@@ -2408,9 +2298,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_use_mem_pool"></a>
-
-### <code><i>class</i></code> torch.cuda.use_mem_pool
+### <code><i>class</i></code> torch.cuda.use_mem_pool<a class="method_anchor" id="torch_cuda_use_mem_pool"></a>
 
 <div style="margin-left: 2em">
 
@@ -2432,9 +2320,7 @@
 
 ## NVIDIA Tools Extension (NVTX)
 
-<a class="method_anchor" id="torch_cuda_nvtx_range_push"></a>
-
-### torch.cuda.nvtx.range_push
+### torch.cuda.nvtx.range_push<a class="method_anchor" id="torch_cuda_nvtx_range_push"></a>
 
 <div style="margin-left: 2em">
 
@@ -2454,9 +2340,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_nvtx_range_pop"></a>
-
-### torch.cuda.nvtx.range_pop
+### torch.cuda.nvtx.range_pop<a class="method_anchor" id="torch_cuda_nvtx_range_pop"></a>
 
 <div style="margin-left: 2em">
 
@@ -2476,9 +2360,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_nvtx_range"></a>
-
-### torch.cuda.nvtx.range
+### torch.cuda.nvtx.range<a class="method_anchor" id="torch_cuda_nvtx_range"></a>
 
 <div style="margin-left: 2em">
 
@@ -2500,9 +2382,7 @@
 
 ## Jiterator (beta)
 
-<a class="method_anchor" id="torch_cuda_jiterator__create_multi_output_jit_fn"></a>
-
-### torch.cuda.jiterator.\_create\_multi\_output\_jit\_fn
+### torch.cuda.jiterator.\_create\_multi\_output\_jit\_fn<a class="method_anchor" id="torch_cuda_jiterator__create_multi_output_jit_fn"></a>
 
 <div style="margin-left: 2em">
 
@@ -2524,9 +2404,7 @@
 
 ## TunableOp
 
-<a class="method_anchor" id="torch_cuda_tunable_is_enabled"></a>
-
-### torch.cuda.tunable.is\_enabled
+### torch.cuda.tunable.is\_enabled<a class="method_anchor" id="torch_cuda_tunable_is_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -2546,9 +2424,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_tuning_is_enabled"></a>
-
-### torch.cuda.tunable.tuning\_is\_enabled
+### torch.cuda.tunable.tuning\_is\_enabled<a class="method_anchor" id="torch_cuda_tunable_tuning_is_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -2568,9 +2444,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_record_untuned_enable"></a>
-
-### torch.cuda.tunable.record\_untuned\_enable
+### torch.cuda.tunable.record\_untuned\_enable<a class="method_anchor" id="torch_cuda_tunable_record_untuned_enable"></a>
 
 <div style="margin-left: 2em">
 
@@ -2590,9 +2464,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_record_untuned_is_enabled"></a>
-
-### torch.cuda.tunable.record\_untuned\_is\_enabled
+### torch.cuda.tunable.record\_untuned\_is\_enabled<a class="method_anchor" id="torch_cuda_tunable_record_untuned_is_enabled"></a>
 
 <div style="margin-left: 2em">
 
@@ -2612,9 +2484,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_get_max_tuning_duration"></a>
-
-### torch.cuda.tunable.get\_max\_tuning\_duration
+### torch.cuda.tunable.get\_max\_tuning\_duration<a class="method_anchor" id="torch_cuda_tunable_get_max_tuning_duration"></a>
 
 <div style="margin-left: 2em">
 
@@ -2634,9 +2504,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_get_max_tuning_iterations"></a>
-
-### torch.cuda.tunable.get\_max\_tuning\_iterations
+### torch.cuda.tunable.get\_max\_tuning\_iterations<a class="method_anchor" id="torch_cuda_tunable_get_max_tuning_iterations"></a>
 
 <div style="margin-left: 2em">
 
@@ -2656,9 +2524,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_set_filename"></a>
-
-### torch.cuda.tunable.set\_filename
+### torch.cuda.tunable.set\_filename<a class="method_anchor" id="torch_cuda_tunable_set_filename"></a>
 
 <div style="margin-left: 2em">
 
@@ -2678,9 +2544,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_get_filename"></a>
-
-### torch.cuda.tunable.get\_filename
+### torch.cuda.tunable.get\_filename<a class="method_anchor" id="torch_cuda_tunable_get_filename"></a>
 
 <div style="margin-left: 2em">
 
@@ -2700,9 +2564,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_get_validators"></a>
-
-### torch.cuda.tunable.get\_validators
+### torch.cuda.tunable.get\_validators<a class="method_anchor" id="torch_cuda_tunable_get_validators"></a>
 
 <div style="margin-left: 2em">
 
@@ -2722,9 +2584,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_tune_gemm_in_file"></a>
-
-### torch.cuda.tunable.tune\_gemm\_in\_file
+### torch.cuda.tunable.tune\_gemm\_in\_file<a class="method_anchor" id="torch_cuda_tunable_tune_gemm_in_file"></a>
 
 <div style="margin-left: 2em">
 
@@ -2744,9 +2604,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_tunable_get_rotating_buffer_size"></a>
-
-### torch.cuda.tunable.get\_rotating\_buffer\_size
+### torch.cuda.tunable.get\_rotating\_buffer\_size<a class="method_anchor" id="torch_cuda_tunable_get_rotating_buffer_size"></a>
 
 <div style="margin-left: 2em">
 
@@ -2768,9 +2626,7 @@
 
 ## GPUDirect Storage (prototype)
 
-<a class="method_anchor" id="torch_cuda_gds_gds_deregister_buffer"></a>
-
-### torch.cuda.gds.gds\_deregister\_buffer
+### torch.cuda.gds.gds\_deregister\_buffer<a class="method_anchor" id="torch_cuda_gds_gds_deregister_buffer"></a>
 
 <div style="margin-left: 2em">
 
@@ -2794,7 +2650,9 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">deregister_handle()</font><a class="method_anchor" id="torch_cuda_gds_GdsFile_deregister_handle"></a>
+<a class="method_anchor" id="torch_cuda_gds_GdsFile_deregister_handle"></a>
+
+> <font size="3">deregister_handle()</font>
 
 <div style="margin-left: 2em">
 
@@ -2814,7 +2672,9 @@
 
 </div>
 
-> <font size="3">register_handle()</font><a class="method_anchor" id="torch_cuda_gds_GdsFile_register_handle"></a>
+<a class="method_anchor" id="torch_cuda_gds_GdsFile_register_handle"></a>
+
+> <font size="3">register_handle()</font>
 
 <div style="margin-left: 2em">
 
@@ -2834,7 +2694,9 @@
 
 </div>
 
-> <font size="3">save_storage()</font><a class="method_anchor" id="torch_cuda_gds_GdsFile_save_storage"></a>
+<a class="method_anchor" id="torch_cuda_gds_GdsFile_save_storage"></a>
+
+> <font size="3">save_storage()</font>
 
 <div style="margin-left: 2em">
 

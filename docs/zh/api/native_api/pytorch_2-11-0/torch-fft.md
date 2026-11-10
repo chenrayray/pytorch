@@ -28,9 +28,7 @@
 
 ## Fast Fourier Transforms
 
-<a class="method_anchor" id="torch_fft_fft"></a>
-
-### torch.fft.fft
+### torch.fft.fft<a class="method_anchor" id="torch_fft_fft"></a>
 
 <div style="margin-left: 2em">
 
@@ -50,9 +48,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_ifft"></a>
-
-### torch.fft.ifft
+### torch.fft.ifft<a class="method_anchor" id="torch_fft_ifft"></a>
 
 <div style="margin-left: 2em">
 
@@ -72,9 +68,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_fft2"></a>
-
-### torch.fft.fft2
+### torch.fft.fft2<a class="method_anchor" id="torch_fft_fft2"></a>
 
 <div style="margin-left: 2em">
 
@@ -94,9 +88,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_ifft2"></a>
-
-### torch.fft.ifft2
+### torch.fft.ifft2<a class="method_anchor" id="torch_fft_ifft2"></a>
 
 <div style="margin-left: 2em">
 
@@ -116,9 +108,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_fftn"></a>
-
-### torch.fft.fftn
+### torch.fft.fftn<a class="method_anchor" id="torch_fft_fftn"></a>
 
 <div style="margin-left: 2em">
 
@@ -138,9 +128,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_ifftn"></a>
-
-### torch.fft.ifftn
+### torch.fft.ifftn<a class="method_anchor" id="torch_fft_ifftn"></a>
 
 <div style="margin-left: 2em">
 
@@ -160,9 +148,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_rfft"></a>
-
-### torch.fft.rfft
+### torch.fft.rfft<a class="method_anchor" id="torch_fft_rfft"></a>
 
 <div style="margin-left: 2em">
 
@@ -182,9 +168,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_irfft"></a>
-
-### torch.fft.irfft
+### torch.fft.irfft<a class="method_anchor" id="torch_fft_irfft"></a>
 
 <div style="margin-left: 2em">
 
@@ -204,9 +188,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_rfft2"></a>
-
-### torch.fft.rfft2
+### torch.fft.rfft2<a class="method_anchor" id="torch_fft_rfft2"></a>
 
 <div style="margin-left: 2em">
 
@@ -226,9 +208,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_irfft2"></a>
-
-### torch.fft.irfft2
+### torch.fft.irfft2<a class="method_anchor" id="torch_fft_irfft2"></a>
 
 <div style="margin-left: 2em">
 
@@ -248,9 +228,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_rfftn"></a>
-
-### torch.fft.rfftn
+### torch.fft.rfftn<a class="method_anchor" id="torch_fft_rfftn"></a>
 
 <div style="margin-left: 2em">
 
@@ -281,9 +259,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_irfftn"></a>
-
-### torch.fft.irfftn
+### torch.fft.irfftn<a class="method_anchor" id="torch_fft_irfftn"></a>
 
 <div style="margin-left: 2em">
 
@@ -303,9 +279,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_hfft"></a>
-
-### torch.fft.hfft
+### torch.fft.hfft<a class="method_anchor" id="torch_fft_hfft"></a>
 
 <div style="margin-left: 2em">
 
@@ -325,9 +299,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_ihfft"></a>
-
-### torch.fft.ihfft
+### torch.fft.ihfft<a class="method_anchor" id="torch_fft_ihfft"></a>
 
 <div style="margin-left: 2em">
 
@@ -347,9 +319,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_hfft2"></a>
-
-### torch.fft.hfft2
+### torch.fft.hfft2<a class="method_anchor" id="torch_fft_hfft2"></a>
 
 <div style="margin-left: 2em">
 
@@ -369,9 +339,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_ihfft2"></a>
-
-### torch.fft.ihfft2
+### torch.fft.ihfft2<a class="method_anchor" id="torch_fft_ihfft2"></a>
 
 <div style="margin-left: 2em">
 
@@ -391,9 +359,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_hfftn"></a>
-
-### torch.fft.hfftn
+### torch.fft.hfftn<a class="method_anchor" id="torch_fft_hfftn"></a>
 
 <div style="margin-left: 2em">
 
@@ -413,9 +379,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_ihfftn"></a>
-
-### torch.fft.ihfftn
+### torch.fft.ihfftn<a class="method_anchor" id="torch_fft_ihfftn"></a>
 
 <div style="margin-left: 2em">
 
@@ -437,9 +401,7 @@
 
 ## Helper Functions
 
-<a class="method_anchor" id="torch_fft_fftfreq"></a>
-
-### torch.fft.fftfreq
+### torch.fft.fftfreq<a class="method_anchor" id="torch_fft_fftfreq"></a>
 
 <div style="margin-left: 2em">
 
@@ -459,9 +421,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_rfftfreq"></a>
-
-### torch.fft.rfftfreq
+### torch.fft.rfftfreq<a class="method_anchor" id="torch_fft_rfftfreq"></a>
 
 <div style="margin-left: 2em">
 
@@ -481,9 +441,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_fftshift"></a>
-
-### torch.fft.fftshift
+### torch.fft.fftshift<a class="method_anchor" id="torch_fft_fftshift"></a>
 
 <div style="margin-left: 2em">
 
@@ -503,9 +461,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_fft_ifftshift"></a>
-
-### torch.fft.ifftshift
+### torch.fft.ifftshift<a class="method_anchor" id="torch_fft_ifftshift"></a>
 
 <div style="margin-left: 2em">
 

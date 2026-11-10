@@ -24,9 +24,7 @@
 
 ## Function Transforms
 
-<a class="method_anchor" id="torch_func_vmap"></a>
-
-### torch.func.vmap
+### torch.func.vmap<a class="method_anchor" id="torch_func_vmap"></a>
 
 <div style="margin-left: 2em">
 
@@ -46,9 +44,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_grad"></a>
-
-### torch.func.grad
+### torch.func.grad<a class="method_anchor" id="torch_func_grad"></a>
 
 <div style="margin-left: 2em">
 
@@ -68,9 +64,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_grad_and_value"></a>
-
-### torch.func.grad_and_value
+### torch.func.grad_and_value<a class="method_anchor" id="torch_func_grad_and_value"></a>
 
 <div style="margin-left: 2em">
 
@@ -90,9 +84,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_vjp"></a>
-
-### torch.func.vjp
+### torch.func.vjp<a class="method_anchor" id="torch_func_vjp"></a>
 
 <div style="margin-left: 2em">
 
@@ -112,9 +104,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_jvp"></a>
-
-### torch.func.jvp
+### torch.func.jvp<a class="method_anchor" id="torch_func_jvp"></a>
 
 <div style="margin-left: 2em">
 
@@ -134,9 +124,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_linearize"></a>
-
-### torch.func.linearize
+### torch.func.linearize<a class="method_anchor" id="torch_func_linearize"></a>
 
 <div style="margin-left: 2em">
 
@@ -156,9 +144,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_jacrev"></a>
-
-### torch.func.jacrev
+### torch.func.jacrev<a class="method_anchor" id="torch_func_jacrev"></a>
 
 <div style="margin-left: 2em">
 
@@ -178,9 +164,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_jacfwd"></a>
-
-### torch.func.jacfwd
+### torch.func.jacfwd<a class="method_anchor" id="torch_func_jacfwd"></a>
 
 <div style="margin-left: 2em">
 
@@ -200,9 +184,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_hessian"></a>
-
-### torch.func.hessian
+### torch.func.hessian<a class="method_anchor" id="torch_func_hessian"></a>
 
 <div style="margin-left: 2em">
 
@@ -222,9 +204,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_functionalize"></a>
-
-### torch.func.functionalize
+### torch.func.functionalize<a class="method_anchor" id="torch_func_functionalize"></a>
 
 <div style="margin-left: 2em">
 
@@ -246,9 +226,7 @@
 
 ## Utilities for working with torch.nn.Modules
 
-<a class="method_anchor" id="torch_func_functional_call"></a>
-
-### torch.func.functional_call
+### torch.func.functional_call<a class="method_anchor" id="torch_func_functional_call"></a>
 
 <div style="margin-left: 2em">
 
@@ -268,9 +246,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_stack_module_state"></a>
-
-### torch.func.stack_module_state
+### torch.func.stack_module_state<a class="method_anchor" id="torch_func_stack_module_state"></a>
 
 <div style="margin-left: 2em">
 
@@ -290,9 +266,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_func_replace_all_batch_norm_modules_"></a>
-
-### torch.func.replace_all_batch_norm_modules_
+### torch.func.replace_all_batch_norm_modules_<a class="method_anchor" id="torch_func_replace_all_batch_norm_modules_"></a>
 
 <div style="margin-left: 2em">
 
@@ -314,9 +288,7 @@
 
 ## Debug utilities
 
-<a class="method_anchor" id="torch_func_debug_unwrap"></a>
-
-### torch.func.debug_unwrap
+### torch.func.debug_unwrap<a class="method_anchor" id="torch_func_debug_unwrap"></a>
 
 <div style="margin-left: 2em">
 

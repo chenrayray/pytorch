@@ -27,9 +27,7 @@
 ## torch.fx.experimental.symbolic_shapes
 
 <!-- npu="910b,A3,950" id229 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ShapeEnv
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ShapeEnv<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv"></a>
 <!-- end id229 -->
 
 <div style="margin-left: 2em">
@@ -48,7 +46,9 @@
 <!-- end id2 -->
 
 <!-- npu="910b,A3" id231 -->
-> <font size="3">add_backed_var_to_val()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_add_backed_var_to_val"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_add_backed_var_to_val"></a>
+
+> <font size="3">add_backed_var_to_val()</font>
 
 <div style="margin-left: 2em">
 
@@ -69,7 +69,9 @@
 <!-- end id232 -->
 
 <!-- npu="910b,A3" id233 -->
-> <font size="3">format_guards()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_format_guards"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_format_guards"></a>
+
+> <font size="3">format_guards()</font>
 
 <div style="margin-left: 2em">
 
@@ -90,7 +92,9 @@
 <!-- end id234 -->
 
 <!-- npu="910b,A3" id235 -->
-> <font size="3">freeze()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_freeze"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_freeze"></a>
+
+> <font size="3">freeze()</font>
 
 <div style="margin-left: 2em">
 
@@ -111,7 +115,9 @@
 <!-- end id236 -->
 
 <!-- npu="910b,A3" id237 -->
-> <font size="3">freeze_runtime_asserts()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_freeze_runtime_asserts"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_freeze_runtime_asserts"></a>
+
+> <font size="3">freeze_runtime_asserts()</font>
 
 <div style="margin-left: 2em">
 
@@ -132,7 +138,9 @@
 <!-- end id238 -->
 
 <!-- npu="910b,A3" id239 -->
-> <font size="3">get_axioms()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_get_axioms"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_get_axioms"></a>
+
+> <font size="3">get_axioms()</font>
 
 <div style="margin-left: 2em">
 
@@ -153,7 +161,9 @@
 <!-- end id240 -->
 
 <!-- npu="910b,A3" id241 -->
-> <font size="3">get_implications()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_get_implications"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_get_implications"></a>
+
+> <font size="3">get_implications()</font>
 
 <div style="margin-left: 2em">
 
@@ -174,7 +184,9 @@
 <!-- end id242 -->
 
 <!-- npu="910b,A3" id243 -->
-> <font size="3">create_symbolic_sizes_strides_storage_offset()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symbolic_sizes_strides_storage_offset"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symbolic_sizes_strides_storage_offset"></a>
+
+> <font size="3">create_symbolic_sizes_strides_storage_offset()</font>
 
 <div style="margin-left: 2em">
 
@@ -195,7 +207,9 @@
 <!-- end id244 -->
 
 <!-- npu="910b,A3" id245 -->
-> <font size="3">create_symboolnode()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symboolnode"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symboolnode"></a>
+
+> <font size="3">create_symboolnode()</font>
 
 <div style="margin-left: 2em">
 
@@ -216,7 +230,9 @@
 <!-- end id246 -->
 
 <!-- npu="910b,A3" id247 -->
-> <font size="3">create_symfloatnode()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symfloatnode"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symfloatnode"></a>
+
+> <font size="3">create_symfloatnode()</font>
 
 <div style="margin-left: 2em">
 
@@ -237,7 +253,9 @@
 <!-- end id248 -->
 
 <!-- npu="910b,A3" id249 -->
-> <font size="3">create_symintnode()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symintnode"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symintnode"></a>
+
+> <font size="3">create_symintnode()</font>
 
 <div style="margin-left: 2em">
 
@@ -258,7 +276,9 @@
 <!-- end id250 -->
 
 <!-- npu="910b,A3" id251 -->
-> <font size="3">create_unbacked_symbool()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_unbacked_symbool"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_unbacked_symbool"></a>
+
+> <font size="3">create_unbacked_symbool()</font>
 
 <div style="margin-left: 2em">
 
@@ -279,7 +299,9 @@
 <!-- end id252 -->
 
 <!-- npu="910b,A3" id253 -->
-> <font size="3">deserialize_symexpr()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_deserialize_symexpr"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_deserialize_symexpr"></a>
+
+> <font size="3">deserialize_symexpr()</font>
 
 <div style="margin-left: 2em">
 
@@ -300,7 +322,9 @@
 <!-- end id254 -->
 
 <!-- npu="910b,A3" id255 -->
-> <font size="3">evaluate_guards_expression()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_guards_expression"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_guards_expression"></a>
+
+> <font size="3">evaluate_guards_expression()</font>
 
 <div style="margin-left: 2em">
 
@@ -321,7 +345,9 @@
 <!-- end id256 -->
 
 <!-- npu="910b,A3" id257 -->
-> <font size="3">evaluate_guards_for_args()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_guards_for_args"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_guards_for_args"></a>
+
+> <font size="3">evaluate_guards_for_args()</font>
 
 <div style="margin-left: 2em">
 
@@ -342,7 +368,9 @@
 <!-- end id258 -->
 
 <!-- npu="910b,A3" id259 -->
-> <font size="3">evaluate_sym_node()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_sym_node"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_sym_node"></a>
+
+> <font size="3">evaluate_sym_node()</font>
 
 <div style="margin-left: 2em">
 
@@ -363,7 +391,9 @@
 <!-- end id260 -->
 
 <!-- npu="910b,A3" id261 -->
-> <font size="3">evaluate_symexpr()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_symexpr"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_evaluate_symexpr"></a>
+
+> <font size="3">evaluate_symexpr()</font>
 
 <div style="margin-left: 2em">
 
@@ -384,7 +414,9 @@
 <!-- end id262 -->
 
 <!-- npu="910b,A3" id263 -->
-> <font size="3">size_hint()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_size_hint"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_size_hint"></a>
+
+> <font size="3">size_hint()</font>
 
 <div style="margin-left: 2em">
 
@@ -405,7 +437,9 @@
 <!-- end id264 -->
 
 <!-- npu="910b,A3" id265 -->
-> <font size="3">suppress_guards()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_suppress_guards"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_suppress_guards"></a>
+
+> <font size="3">suppress_guards()</font>
 
 <div style="margin-left: 2em">
 
@@ -426,7 +460,9 @@
 <!-- end id266 -->
 
 <!-- npu="910b,A3" id267 -->
-> <font size="3">produce_guards_expression()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_produce_guards_expression"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_produce_guards_expression"></a>
+
+> <font size="3">produce_guards_expression()</font>
 
 <div style="margin-left: 2em">
 
@@ -449,7 +485,9 @@
 <!-- end id268 -->
 
 <!-- npu="910b,A3" id269 -->
-> <font size="3">replace()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_replace"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_replace"></a>
+
+> <font size="3">replace()</font>
 
 <div style="margin-left: 2em">
 
@@ -470,7 +508,9 @@
 <!-- end id270 -->
 
 <!-- npu="910b,A3" id271 -->
-> <font size="3">simplify()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_simplify"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_simplify"></a>
+
+> <font size="3">simplify()</font>
 
 <div style="margin-left: 2em">
 
@@ -491,7 +531,9 @@
 <!-- end id272 -->
 
 <!-- npu="910b,A3" id273 -->
-> <font size="3">create_symbol()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symbol"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_create_symbol"></a>
+
+> <font size="3">create_symbol()</font>
 
 <div style="margin-left: 2em">
 
@@ -512,7 +554,9 @@
 <!-- end id274 -->
 
 <!-- npu="910b,A3" id275 -->
-> <font size="3">bound_sympy()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_bound_sympy"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_bound_sympy"></a>
+
+> <font size="3">bound_sympy()</font>
 
 <div style="margin-left: 2em">
 
@@ -533,7 +577,9 @@
 <!-- end id276 -->
 
 <!-- npu="910b,A3" id277 -->
-> <font size="3">check_equal()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_check_equal"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_check_equal"></a>
+
+> <font size="3">check_equal()</font>
 
 <div style="margin-left: 2em">
 
@@ -554,7 +600,9 @@
 <!-- end id278 -->
 
 <!-- npu="910b,A3" id279 -->
-> <font size="3">cleanup()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_cleanup"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_cleanup"></a>
+
+> <font size="3">cleanup()</font>
 
 <div style="margin-left: 2em">
 
@@ -574,7 +622,9 @@
 </div>
 <!-- end id280 -->
 
-> <font size="3">bind_symbols()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_bind_symbols"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnv_bind_symbols"></a>
+
+> <font size="3">bind_symbols()</font>
 
 <div style="margin-left: 2em">
 
@@ -597,9 +647,7 @@
 </div>
 
 <!-- npu="910b,A3" id355 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimDynamic"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimDynamic
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DimDynamic<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimDynamic"></a>
 
 <div style="margin-left: 2em">
 
@@ -620,9 +668,7 @@
 <!-- end id356 -->
 
 <!-- npu="910b,A3" id315 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_EqualityConstraint"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.EqualityConstraint
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.EqualityConstraint<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_EqualityConstraint"></a>
 
 <div style="margin-left: 2em">
 
@@ -643,9 +689,7 @@
 <!-- end id316 -->
 
 <!-- npu="910b,A3" id287 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StatelessSymbolicContext"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StatelessSymbolicContext
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StatelessSymbolicContext<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StatelessSymbolicContext"></a>
 
 <div style="margin-left: 2em">
 
@@ -666,9 +710,7 @@
 <!-- end id288 -->
 
 <!-- npu="910b,A3" id285 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StatefulSymbolicContext"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StatefulSymbolicContext
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StatefulSymbolicContext<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StatefulSymbolicContext"></a>
 
 <div style="margin-left: 2em">
 
@@ -689,9 +731,7 @@
 <!-- end id286 -->
 
 <!-- npu="910b,A3" id305 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_SubclassSymbolicContext"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.SubclassSymbolicContext
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.SubclassSymbolicContext<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_SubclassSymbolicContext"></a>
 
 <div style="margin-left: 2em">
 
@@ -717,7 +757,9 @@
 <div style="margin-left: 2em">
 
 <!-- npu="910b,A3" id347 -->
-> <font size="3">forced_specializations()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_forced_specializations"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_forced_specializations"></a>
+
+> <font size="3">forced_specializations()</font>
 
 <div style="margin-left: 2em">
 
@@ -738,7 +780,9 @@
 <!-- end id348 -->
 
 <!-- npu="910b,A3" id349 -->
-> <font size="3">prettify_results()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_prettify_results"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_prettify_results"></a>
+
+> <font size="3">prettify_results()</font>
 
 <div style="margin-left: 2em">
 
@@ -759,7 +803,9 @@
 <!-- end id350 -->
 
 <!-- npu="910b,A3" id351 -->
-> <font size="3">rewrite_with_congruences()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_rewrite_with_congruences"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_rewrite_with_congruences"></a>
+
+> <font size="3">rewrite_with_congruences()</font>
 
 <div style="margin-left: 2em">
 
@@ -780,7 +826,9 @@
 <!-- end id352 -->
 
 <!-- npu="910b,A3" id353 -->
-> <font size="3">solve()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_solve"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DimConstraints_solve"></a>
+
+> <font size="3">solve()</font>
 
 <div style="margin-left: 2em">
 
@@ -804,9 +852,7 @@
 <!-- end id379 -->
 
 <!-- npu="910b,A3" id283 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnvSettings"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ShapeEnvSettings
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ShapeEnvSettings<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ShapeEnvSettings"></a>
 
 <div style="margin-left: 2em">
 
@@ -832,7 +878,9 @@
 <div style="margin-left: 2em">
 
 <!-- npu="910b,A3" id321 -->
-> <font size="3">boxed_run()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_boxed_run"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_boxed_run"></a>
+
+> <font size="3">boxed_run()</font>
 
 <div style="margin-left: 2em">
 
@@ -853,7 +901,9 @@
 <!-- end id322 -->
 
 <!-- npu="910b,A3" id323 -->
-> <font size="3">call_function()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_call_function"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_call_function"></a>
+
+> <font size="3">call_function()</font>
 
 <div style="margin-left: 2em">
 
@@ -874,7 +924,9 @@
 <!-- end id324 -->
 
 <!-- npu="910b,A3" id325 -->
-> <font size="3">call_method()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_call_method"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_call_method"></a>
+
+> <font size="3">call_method()</font>
 
 <div style="margin-left: 2em">
 
@@ -895,7 +947,9 @@
 <!-- end id326 -->
 
 <!-- npu="910b,A3" id327 -->
-> <font size="3">call_module()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_call_module"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_call_module"></a>
+
+> <font size="3">call_module()</font>
 
 <div style="margin-left: 2em">
 
@@ -916,7 +970,9 @@
 <!-- end id328 -->
 
 <!-- npu="910b,A3" id329 -->
-> <font size="3">fetch_args_kwargs_from_env()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_fetch_args_kwargs_from_env"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_fetch_args_kwargs_from_env"></a>
+
+> <font size="3">fetch_args_kwargs_from_env()</font>
 
 <div style="margin-left: 2em">
 
@@ -937,7 +993,9 @@
 <!-- end id330 -->
 
 <!-- npu="910b,A3" id331 -->
-> <font size="3">fetch_attr()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_fetch_attr"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_fetch_attr"></a>
+
+> <font size="3">fetch_attr()</font>
 
 <div style="margin-left: 2em">
 
@@ -958,7 +1016,9 @@
 <!-- end id332 -->
 
 <!-- npu="910b,A3" id333 -->
-> <font size="3">get_attr()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_get_attr"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_get_attr"></a>
+
+> <font size="3">get_attr()</font>
 
 <div style="margin-left: 2em">
 
@@ -979,7 +1039,9 @@
 <!-- end id334 -->
 
 <!-- npu="910b,A3" id335 -->
-> <font size="3">map_nodes_to_values()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_map_nodes_to_values"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_PropagateUnbackedSymInts_map_nodes_to_values"></a>
+
+> <font size="3">map_nodes_to_values()</font>
 
 <div style="margin-left: 2em">
 
@@ -1002,9 +1064,7 @@
 </div>
 <!-- end id377 -->
 
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_hint_int"></a>
-
-### torch.fx.experimental.symbolic_shapes.hint_int
+### torch.fx.experimental.symbolic_shapes.hint_int<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_hint_int"></a>
 
 <div style="margin-left: 2em">
 
@@ -1025,9 +1085,7 @@
 </div>
 
 <!-- npu="910b,A3" id299 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_concrete_int"></a>
-
-### torch.fx.experimental.symbolic_shapes.is_concrete_int
+### torch.fx.experimental.symbolic_shapes.is_concrete_int<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_concrete_int"></a>
 
 <div style="margin-left: 2em">
 
@@ -1049,9 +1107,7 @@
 
 <!-- npu="910b,A3" id375 -->
 <!-- npu="910b,A3" id301 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StrictMinMaxConstraint"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.StrictMinMaxConstraint<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StrictMinMaxConstraint"></a>
 <!-- end id301 -->
 
 <div style="margin-left: 2em">
@@ -1070,7 +1126,9 @@
 <!-- end id116 -->
 
 <!-- npu="910b,A3" id303 -->
-> <font size="3">render()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StrictMinMaxConstraint_render"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_StrictMinMaxConstraint_render"></a>
+
+> <font size="3">render()</font>
 
 <div style="margin-left: 2em">
 
@@ -1094,9 +1152,7 @@
 <!-- end id375 -->
 
 <!-- npu="910b,A3" id295 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_concrete_bool"></a>
-
-### torch.fx.experimental.symbolic_shapes.is_concrete_bool
+### torch.fx.experimental.symbolic_shapes.is_concrete_bool<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_concrete_bool"></a>
 
 <div style="margin-left: 2em">
 
@@ -1117,9 +1173,7 @@
 <!-- end id296 -->
 
 <!-- npu="910b,A3" id297 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_concrete_float"></a>
-
-### torch.fx.experimental.symbolic_shapes.is_concrete_float
+### torch.fx.experimental.symbolic_shapes.is_concrete_float<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_concrete_float"></a>
 
 <div style="margin-left: 2em">
 
@@ -1140,9 +1194,7 @@
 <!-- end id298 -->
 
 <!-- npu="910b,A3" id319 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_has_free_symbols"></a>
-
-### torch.fx.experimental.symbolic_shapes.has_free_symbols
+### torch.fx.experimental.symbolic_shapes.has_free_symbols<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_has_free_symbols"></a>
 
 <div style="margin-left: 2em">
 
@@ -1164,9 +1216,7 @@
 
 <!-- npu="910b,A3" id376 -->
 <!-- npu="910b,A3" id311 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DivideByKey"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DivideByKey
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.DivideByKey<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DivideByKey"></a>
 <!-- end id311 -->
 
 <div style="margin-left: 2em">
@@ -1185,7 +1235,9 @@
 <!-- end id131 -->
 
 <!-- npu="910b,A3" id313 -->
-> <font size="3">get()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DivideByKey_get"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_DivideByKey_get"></a>
+
+> <font size="3">get()</font>
 
 <div style="margin-left: 2em">
 
@@ -1208,9 +1260,7 @@
 </div>
 <!-- end id376 -->
 
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_has_free_unbacked_symbols"></a>
-
-### torch.fx.experimental.symbolic_shapes.has_free_unbacked_symbols
+### torch.fx.experimental.symbolic_shapes.has_free_unbacked_symbols<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_has_free_unbacked_symbols"></a>
 
 <div style="margin-left: 2em">
 
@@ -1231,9 +1281,7 @@
 </div>
 
 <!-- npu="910b,A3" id317 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_guard_size_oblivious"></a>
-
-### torch.fx.experimental.symbolic_shapes.guard_size_oblivious
+### torch.fx.experimental.symbolic_shapes.guard_size_oblivious<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_guard_size_oblivious"></a>
 
 <div style="margin-left: 2em">
 
@@ -1254,9 +1302,7 @@
 <!-- end id318 -->
 
 <!-- npu="910b,A3" id307 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_sym_eq"></a>
-
-### torch.fx.experimental.symbolic_shapes.sym_eq
+### torch.fx.experimental.symbolic_shapes.sym_eq<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_sym_eq"></a>
 
 <div style="margin-left: 2em">
 
@@ -1277,9 +1323,7 @@
 <!-- end id308 -->
 
 <!-- npu="910b,A3" id339 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_constrain_range"></a>
-
-### torch.fx.experimental.symbolic_shapes.constrain_range
+### torch.fx.experimental.symbolic_shapes.constrain_range<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_constrain_range"></a>
 
 <div style="margin-left: 2em">
 
@@ -1302,9 +1346,7 @@
 <!-- end id340 -->
 
 <!-- npu="910b,A3" id341 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_constrain_unify"></a>
-
-### torch.fx.experimental.symbolic_shapes.constrain_unify
+### torch.fx.experimental.symbolic_shapes.constrain_unify<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_constrain_unify"></a>
 
 <div style="margin-left: 2em">
 
@@ -1327,9 +1369,7 @@
 <!-- end id342 -->
 
 <!-- npu="910b,A3" id289 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_canonicalize_bool_expr"></a>
-
-### torch.fx.experimental.symbolic_shapes.canonicalize_bool_expr
+### torch.fx.experimental.symbolic_shapes.canonicalize_bool_expr<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_canonicalize_bool_expr"></a>
 
 <div style="margin-left: 2em">
 
@@ -1350,9 +1390,7 @@
 <!-- end id290 -->
 
 <!-- npu="910b,A3" id309 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_statically_known_true"></a>
-
-### torch.fx.experimental.symbolic_shapes.statically_known_true
+### torch.fx.experimental.symbolic_shapes.statically_known_true<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_statically_known_true"></a>
 
 <div style="margin-left: 2em">
 
@@ -1373,9 +1411,7 @@
 <!-- end id310 -->
 
 <!-- npu="910b,A3" id281 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_lru_cache"></a>
-
-### torch.fx.experimental.symbolic_shapes.lru_cache
+### torch.fx.experimental.symbolic_shapes.lru_cache<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_lru_cache"></a>
 
 <div style="margin-left: 2em">
 
@@ -1396,9 +1432,7 @@
 <!-- end id282 -->
 
 <!-- npu="910b,A3" id291 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_check_consistent"></a>
-
-### torch.fx.experimental.symbolic_shapes.check_consistent
+### torch.fx.experimental.symbolic_shapes.check_consistent<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_check_consistent"></a>
 
 <div style="margin-left: 2em">
 
@@ -1420,9 +1454,7 @@
 
 <!-- npu="910b,A3" id378 -->
 <!-- npu="910b,A3" id343 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ConvertIntKey"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ConvertIntKey
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.ConvertIntKey<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ConvertIntKey"></a>
 <!-- end id343 -->
 
 <div style="margin-left: 2em">
@@ -1441,7 +1473,9 @@
 <!-- end id179 -->
 
 <!-- npu="910b,A3" id345 -->
-> <font size="3">get()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ConvertIntKey_get"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_ConvertIntKey_get"></a>
+
+> <font size="3">get()</font>
 
 <div style="margin-left: 2em">
 
@@ -1465,9 +1499,7 @@
 <!-- end id378 -->
 
 <!-- npu="910b,A3" id337 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_compute_unbacked_bindings"></a>
-
-### torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings
+### torch.fx.experimental.symbolic_shapes.compute_unbacked_bindings<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_compute_unbacked_bindings"></a>
 
 <div style="margin-left: 2em">
 
@@ -1488,9 +1520,7 @@
 <!-- end id338 -->
 
 <!-- npu="910b,A3" id293 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_accessor_node"></a>
-
-### torch.fx.experimental.symbolic_shapes.is_accessor_node
+### torch.fx.experimental.symbolic_shapes.is_accessor_node<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_accessor_node"></a>
 
 <div style="margin-left: 2em">
 
@@ -1512,9 +1542,7 @@
 
 <!-- npu="910b,A3" id380 -->
 <!-- npu="910b,A3" id357 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_CallMethodKey"></a>
-
-### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.CallMethodKey
+### <code><i>class</i></code> torch.fx.experimental.symbolic_shapes.CallMethodKey<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_CallMethodKey"></a>
 <!-- end id357 -->
 
 <div style="margin-left: 2em">
@@ -1533,7 +1561,9 @@
 <!-- end id200 -->
 
 <!-- npu="910b,A3" id359 -->
-> <font size="3">get()</font><a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_CallMethodKey_get"></a>
+<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_CallMethodKey_get"></a>
+
+> <font size="3">get()</font>
 
 <div style="margin-left: 2em">
 
@@ -1557,9 +1587,7 @@
 <!-- end id380 -->
 
 <!-- npu="910b,A3" id361 -->
-<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_symbolic"></a>
-
-### torch.fx.experimental.symbolic_shapes.is_symbolic
+### torch.fx.experimental.symbolic_shapes.is_symbolic<a class="method_anchor" id="torch_fx_experimental_symbolic_shapes_is_symbolic"></a>
 
 <div style="margin-left: 2em">
 
@@ -1583,9 +1611,7 @@
 ## torch.fx.experimental.proxy_tensor
 
 <!-- npu="910b,A3" id367 -->
-<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_make_fx"></a>
-
-### torch.fx.experimental.proxy_tensor.make_fx
+### torch.fx.experimental.proxy_tensor.make_fx<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_make_fx"></a>
 
 <div style="margin-left: 2em">
 
@@ -1606,9 +1632,7 @@
 <!-- end id368 -->
 
 <!-- npu="910b,A3" id365 -->
-<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_handle_sym_dispatch"></a>
-
-### torch.fx.experimental.proxy_tensor.handle_sym_dispatch
+### torch.fx.experimental.proxy_tensor.handle_sym_dispatch<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_handle_sym_dispatch"></a>
 
 <div style="margin-left: 2em">
 
@@ -1629,9 +1653,7 @@
 <!-- end id366 -->
 
 <!-- npu="910b,A3" id363 -->
-<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_get_proxy_mode"></a>
-
-### torch.fx.experimental.proxy_tensor.get_proxy_mode
+### torch.fx.experimental.proxy_tensor.get_proxy_mode<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_get_proxy_mode"></a>
 
 <div style="margin-left: 2em">
 
@@ -1652,9 +1674,7 @@
 <!-- end id364 -->
 
 <!-- npu="910b,A3" id371 -->
-<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_maybe_enable_thunkify"></a>
-
-### torch.fx.experimental.proxy_tensor.maybe_enable_thunkify
+### torch.fx.experimental.proxy_tensor.maybe_enable_thunkify<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_maybe_enable_thunkify"></a>
 
 <div style="margin-left: 2em">
 
@@ -1675,9 +1695,7 @@
 <!-- end id372 -->
 
 <!-- npu="910b,A3" id369 -->
-<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_maybe_disable_thunkify"></a>
-
-### torch.fx.experimental.proxy_tensor.maybe_disable_thunkify
+### torch.fx.experimental.proxy_tensor.maybe_disable_thunkify<a class="method_anchor" id="torch_fx_experimental_proxy_tensor_maybe_disable_thunkify"></a>
 
 <div style="margin-left: 2em">
 

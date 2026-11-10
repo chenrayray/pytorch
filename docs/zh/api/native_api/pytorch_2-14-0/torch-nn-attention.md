@@ -17,9 +17,7 @@
 
 ## Utils
 
-<a class="method_anchor" id="torch_nn_attention_SDPBackend"></a>
-
-### <code><i>class</i></code> torch.nn.attention.SDPBackend
+### <code><i>class</i></code> torch.nn.attention.SDPBackend<a class="method_anchor" id="torch_nn_attention_SDPBackend"></a>
 
 <div style="margin-left: 2em">
 
@@ -37,7 +35,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id12 -->
 
-> <font size="3">name</font><a class="method_anchor" id="torch_nn_attention_SDPBackend_name"></a>
+<a class="method_anchor" id="torch_nn_attention_SDPBackend_name"></a>
+
+> <font size="3">name</font>
 
 <div style="margin-left: 2em">
 
@@ -65,9 +65,7 @@
 
 #### BlockMask Utilities
 
-<a class="method_anchor" id="torch_nn_attention_flex_attention_noop_mask"></a>
-
-##### torch.nn.attention.flex_attention.noop_mask
+##### torch.nn.attention.flex_attention.noop_mask<a class="method_anchor" id="torch_nn_attention_flex_attention_noop_mask"></a>
 
 <div style="margin-left: 2em">
 
@@ -89,9 +87,7 @@
 
 #### BlockMask
 
-<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask"></a>
-
-##### <code><i>class</i></code> torch.nn.attention.flex_attention.BlockMask
+##### <code><i>class</i></code> torch.nn.attention.flex_attention.BlockMask<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask"></a>
 
 <div style="margin-left: 2em">
 
@@ -109,7 +105,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">BLOCK_SIZE</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_BLOCK_SIZE"></a>
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_BLOCK_SIZE"></a>
+
+> <font size="3">BLOCK_SIZE</font>
 
 <div style="margin-left: 2em">
 
@@ -129,7 +127,9 @@
 
 </div>
 
-> <font size="3">kv_indices</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_kv_indices"></a>
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_kv_indices"></a>
+
+> <font size="3">kv_indices</font>
 
 <div style="margin-left: 2em">
 
@@ -149,7 +149,9 @@
 
 </div>
 
-> <font size="3">seq\_lengths</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_seq_lengths"></a>
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_seq_lengths"></a>
+
+> <font size="3">seq\_lengths</font>
 
 <div style="margin-left: 2em">
 
@@ -169,7 +171,9 @@
 
 </div>
 
-> <font size="3"><code><i>property</i></code> shape</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_shape"></a>
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_shape"></a>
+
+> <font size="3"><code><i>property</i></code> shape</font>
 
 <div style="margin-left: 2em">
 
@@ -189,7 +193,9 @@
 
 </div>
 
-> <font size="3">to()</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_to"></a>
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_to"></a>
+
+> <font size="3">to()</font>
 
 <div style="margin-left: 2em">
 
@@ -209,7 +215,9 @@
 
 </div>
 
-> <font size="3">to_dense()</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_to_dense"></a>
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_to_dense"></a>
+
+> <font size="3">to_dense()</font>
 
 <div style="margin-left: 2em">
 
@@ -233,9 +241,7 @@
 
 ### torch.nn.attention.bias
 
-<a class="method_anchor" id="torch_nn_attention_bias_causal_lower_right"></a>
-
-#### torch.nn.attention.bias.causal_lower_right
+#### torch.nn.attention.bias.causal_lower_right<a class="method_anchor" id="torch_nn_attention_bias_causal_lower_right"></a>
 
 <div style="margin-left: 2em">
 
@@ -259,7 +265,9 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">from_kv_blocks()</font><a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_from_kv_blocks"></a>
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_from_kv_blocks"></a>
+
+> <font size="3">from_kv_blocks()</font>
 
 <div style="margin-left: 2em">
 

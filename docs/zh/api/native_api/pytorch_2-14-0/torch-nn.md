@@ -38,9 +38,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_parameter_Parameter"></a>
-
-### <code><i>class</i></code> torch.nn.parameter.Parameter
+### <code><i>class</i></code> torch.nn.parameter.Parameter<a class="method_anchor" id="torch_nn_parameter_Parameter"></a>
 
 <div style="margin-left: 2em">
 
@@ -62,9 +60,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_parameter_Buffer"></a>
-
-### <code><i>class</i></code> torch.nn.parameter.Buffer
+### <code><i>class</i></code> torch.nn.parameter.Buffer<a class="method_anchor" id="torch_nn_parameter_Buffer"></a>
 
 <div style="margin-left: 2em">
 
@@ -86,9 +82,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_parameter_UninitializedParameter"></a>
-
-### <code><i>class</i></code> torch.nn.parameter.UninitializedParameter
+### <code><i>class</i></code> torch.nn.parameter.UninitializedParameter<a class="method_anchor" id="torch_nn_parameter_UninitializedParameter"></a>
 
 <div style="margin-left: 2em">
 
@@ -106,7 +100,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_parameter_UninitializedParameter_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_parameter_UninitializedParameter_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -128,9 +124,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_parameter_UninitializedBuffer"></a>
-
-### <code><i>class</i></code> torch.nn.parameter.UninitializedBuffer
+### <code><i>class</i></code> torch.nn.parameter.UninitializedBuffer<a class="method_anchor" id="torch_nn_parameter_UninitializedBuffer"></a>
 
 <div style="margin-left: 2em">
 
@@ -152,9 +146,7 @@
 
 ## Containers
 
-<a class="method_anchor" id="torch_nn_Module"></a>
-
-### <code><i>class</i></code> torch.nn.Module
+### <code><i>class</i></code> torch.nn.Module<a class="method_anchor" id="torch_nn_Module"></a>
 
 <div style="margin-left: 2em">
 
@@ -174,7 +166,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">add_module()</font><a class="method_anchor" id="torch_nn_Module_add_module"></a>
+<a class="method_anchor" id="torch_nn_Module_add_module"></a>
+
+> <font size="3">add_module()</font>
 
 <div style="margin-left: 2em">
 
@@ -194,7 +188,9 @@
 
 </div>
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_Module_apply"></a>
+<a class="method_anchor" id="torch_nn_Module_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -214,7 +210,9 @@
 
 </div>
 
-> <font size="3">bfloat16()</font><a class="method_anchor" id="torch_nn_Module_bfloat16"></a>
+<a class="method_anchor" id="torch_nn_Module_bfloat16"></a>
+
+> <font size="3">bfloat16()</font>
 
 <div style="margin-left: 2em">
 
@@ -234,7 +232,9 @@
 
 </div>
 
-> <font size="3">buffers()</font><a class="method_anchor" id="torch_nn_Module_buffers"></a>
+<a class="method_anchor" id="torch_nn_Module_buffers"></a>
+
+> <font size="3">buffers()</font>
 
 <div style="margin-left: 2em">
 
@@ -254,7 +254,9 @@
 
 </div>
 
-> <font size="3">children()</font><a class="method_anchor" id="torch_nn_Module_children"></a>
+<a class="method_anchor" id="torch_nn_Module_children"></a>
+
+> <font size="3">children()</font>
 
 <div style="margin-left: 2em">
 
@@ -274,7 +276,9 @@
 
 </div>
 
-> <font size="3">compile()</font><a class="method_anchor" id="torch_nn_Module_compile"></a>
+<a class="method_anchor" id="torch_nn_Module_compile"></a>
+
+> <font size="3">compile()</font>
 
 <div style="margin-left: 2em">
 
@@ -294,7 +298,9 @@
 
 </div>
 
-> <font size="3">cpu()</font><a class="method_anchor" id="torch_nn_Module_cpu"></a>
+<a class="method_anchor" id="torch_nn_Module_cpu"></a>
+
+> <font size="3">cpu()</font>
 
 <div style="margin-left: 2em">
 
@@ -316,7 +322,9 @@
 
 </div>
 
-> <font size="3">cuda()</font><a class="method_anchor" id="torch_nn_Module_cuda"></a>
+<a class="method_anchor" id="torch_nn_Module_cuda"></a>
+
+> <font size="3">cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -338,7 +346,9 @@
 
 </div>
 
-> <font size="3">double()</font><a class="method_anchor" id="torch_nn_Module_double"></a>
+<a class="method_anchor" id="torch_nn_Module_double"></a>
+
+> <font size="3">double()</font>
 
 <div style="margin-left: 2em">
 
@@ -358,7 +368,9 @@
 
 </div>
 
-> <font size="3">eval()</font><a class="method_anchor" id="torch_nn_Module_eval"></a>
+<a class="method_anchor" id="torch_nn_Module_eval"></a>
+
+> <font size="3">eval()</font>
 
 <div style="margin-left: 2em">
 
@@ -380,7 +392,9 @@
 
 </div>
 
-> <font size="3">extra_repr()</font><a class="method_anchor" id="torch_nn_Module_extra_repr"></a>
+<a class="method_anchor" id="torch_nn_Module_extra_repr"></a>
+
+> <font size="3">extra_repr()</font>
 
 <div style="margin-left: 2em">
 
@@ -402,7 +416,9 @@
 
 </div>
 
-> <font size="3">float()</font><a class="method_anchor" id="torch_nn_Module_float"></a>
+<a class="method_anchor" id="torch_nn_Module_float"></a>
+
+> <font size="3">float()</font>
 
 <div style="margin-left: 2em">
 
@@ -424,7 +440,9 @@
 
 </div>
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_Module_forward"></a>
+<a class="method_anchor" id="torch_nn_Module_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -446,7 +464,9 @@
 
 </div>
 
-> <font size="3">get_buffer()</font><a class="method_anchor" id="torch_nn_Module_get_buffer"></a>
+<a class="method_anchor" id="torch_nn_Module_get_buffer"></a>
+
+> <font size="3">get_buffer()</font>
 
 <div style="margin-left: 2em">
 
@@ -466,7 +486,9 @@
 
 </div>
 
-> <font size="3">get_extra_state()</font><a class="method_anchor" id="torch_nn_Module_get_extra_state"></a>
+<a class="method_anchor" id="torch_nn_Module_get_extra_state"></a>
+
+> <font size="3">get_extra_state()</font>
 
 <div style="margin-left: 2em">
 
@@ -486,7 +508,9 @@
 
 </div>
 
-> <font size="3">get_parameter()</font><a class="method_anchor" id="torch_nn_Module_get_parameter"></a>
+<a class="method_anchor" id="torch_nn_Module_get_parameter"></a>
+
+> <font size="3">get_parameter()</font>
 
 <div style="margin-left: 2em">
 
@@ -508,7 +532,9 @@
 
 </div>
 
-> <font size="3">get_submodule()</font><a class="method_anchor" id="torch_nn_Module_get_submodule"></a>
+<a class="method_anchor" id="torch_nn_Module_get_submodule"></a>
+
+> <font size="3">get_submodule()</font>
 
 <div style="margin-left: 2em">
 
@@ -530,7 +556,9 @@
 
 </div>
 
-> <font size="3">half()</font><a class="method_anchor" id="torch_nn_Module_half"></a>
+<a class="method_anchor" id="torch_nn_Module_half"></a>
+
+> <font size="3">half()</font>
 
 <div style="margin-left: 2em">
 
@@ -552,7 +580,9 @@
 
 </div>
 
-> <font size="3">load_state_dict()</font><a class="method_anchor" id="torch_nn_Module_load_state_dict"></a>
+<a class="method_anchor" id="torch_nn_Module_load_state_dict"></a>
+
+> <font size="3">load_state_dict()</font>
 
 <div style="margin-left: 2em">
 
@@ -574,7 +604,9 @@
 
 </div>
 
-> <font size="3">modules()</font><a class="method_anchor" id="torch_nn_Module_modules"></a>
+<a class="method_anchor" id="torch_nn_Module_modules"></a>
+
+> <font size="3">modules()</font>
 
 <div style="margin-left: 2em">
 
@@ -596,7 +628,9 @@
 
 </div>
 
-> <font size="3">named_buffers()</font><a class="method_anchor" id="torch_nn_Module_named_buffers"></a>
+<a class="method_anchor" id="torch_nn_Module_named_buffers"></a>
+
+> <font size="3">named_buffers()</font>
 
 <div style="margin-left: 2em">
 
@@ -616,7 +650,9 @@
 
 </div>
 
-> <font size="3">named_children()</font><a class="method_anchor" id="torch_nn_Module_named_children"></a>
+<a class="method_anchor" id="torch_nn_Module_named_children"></a>
+
+> <font size="3">named_children()</font>
 
 <div style="margin-left: 2em">
 
@@ -638,7 +674,9 @@
 
 </div>
 
-> <font size="3">named_modules()</font><a class="method_anchor" id="torch_nn_Module_named_modules"></a>
+<a class="method_anchor" id="torch_nn_Module_named_modules"></a>
+
+> <font size="3">named_modules()</font>
 
 <div style="margin-left: 2em">
 
@@ -660,7 +698,9 @@
 
 </div>
 
-> <font size="3">named_parameters()</font><a class="method_anchor" id="torch_nn_Module_named_parameters"></a>
+<a class="method_anchor" id="torch_nn_Module_named_parameters"></a>
+
+> <font size="3">named_parameters()</font>
 
 <div style="margin-left: 2em">
 
@@ -680,7 +720,9 @@
 
 </div>
 
-> <font size="3">parameters()</font><a class="method_anchor" id="torch_nn_Module_parameters"></a>
+<a class="method_anchor" id="torch_nn_Module_parameters"></a>
+
+> <font size="3">parameters()</font>
 
 <div style="margin-left: 2em">
 
@@ -700,7 +742,9 @@
 
 </div>
 
-> <font size="3">register_backward_hook()</font><a class="method_anchor" id="torch_nn_Module_register_backward_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_backward_hook"></a>
+
+> <font size="3">register_backward_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -720,7 +764,9 @@
 
 </div>
 
-> <font size="3">register_buffer()</font><a class="method_anchor" id="torch_nn_Module_register_buffer"></a>
+<a class="method_anchor" id="torch_nn_Module_register_buffer"></a>
+
+> <font size="3">register_buffer()</font>
 
 <div style="margin-left: 2em">
 
@@ -740,7 +786,9 @@
 
 </div>
 
-> <font size="3">register_forward_hook()</font><a class="method_anchor" id="torch_nn_Module_register_forward_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_forward_hook"></a>
+
+> <font size="3">register_forward_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -760,7 +808,9 @@
 
 </div>
 
-> <font size="3">register_forward_pre_hook()</font><a class="method_anchor" id="torch_nn_Module_register_forward_pre_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_forward_pre_hook"></a>
+
+> <font size="3">register_forward_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -780,7 +830,9 @@
 
 </div>
 
-> <font size="3">register_full_backward_hook()</font><a class="method_anchor" id="torch_nn_Module_register_full_backward_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_full_backward_hook"></a>
+
+> <font size="3">register_full_backward_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -800,7 +852,9 @@
 
 </div>
 
-> <font size="3">register_full_backward_pre_hook()</font><a class="method_anchor" id="torch_nn_Module_register_full_backward_pre_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_full_backward_pre_hook"></a>
+
+> <font size="3">register_full_backward_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -820,7 +874,9 @@
 
 </div>
 
-> <font size="3">register_load_state_dict_post_hook()</font><a class="method_anchor" id="torch_nn_Module_register_load_state_dict_post_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_load_state_dict_post_hook"></a>
+
+> <font size="3">register_load_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -840,7 +896,9 @@
 
 </div>
 
-> <font size="3">register_load_state_dict_pre_hook()</font><a class="method_anchor" id="torch_nn_Module_register_load_state_dict_pre_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_load_state_dict_pre_hook"></a>
+
+> <font size="3">register_load_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -860,7 +918,9 @@
 
 </div>
 
-> <font size="3">register_module()</font><a class="method_anchor" id="torch_nn_Module_register_module"></a>
+<a class="method_anchor" id="torch_nn_Module_register_module"></a>
+
+> <font size="3">register_module()</font>
 
 <div style="margin-left: 2em">
 
@@ -880,7 +940,9 @@
 
 </div>
 
-> <font size="3">register_parameter()</font><a class="method_anchor" id="torch_nn_Module_register_parameter"></a>
+<a class="method_anchor" id="torch_nn_Module_register_parameter"></a>
+
+> <font size="3">register_parameter()</font>
 
 <div style="margin-left: 2em">
 
@@ -900,7 +962,9 @@
 
 </div>
 
-> <font size="3">register_state_dict_post_hook()</font><a class="method_anchor" id="torch_nn_Module_register_state_dict_post_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_state_dict_post_hook"></a>
+
+> <font size="3">register_state_dict_post_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -920,7 +984,9 @@
 
 </div>
 
-> <font size="3">register_state_dict_pre_hook()</font><a class="method_anchor" id="torch_nn_Module_register_state_dict_pre_hook"></a>
+<a class="method_anchor" id="torch_nn_Module_register_state_dict_pre_hook"></a>
+
+> <font size="3">register_state_dict_pre_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -940,7 +1006,9 @@
 
 </div>
 
-> <font size="3">requires_grad_()</font><a class="method_anchor" id="torch_nn_Module_requires_grad_"></a>
+<a class="method_anchor" id="torch_nn_Module_requires_grad_"></a>
+
+> <font size="3">requires_grad_()</font>
 
 <div style="margin-left: 2em">
 
@@ -960,7 +1028,9 @@
 
 </div>
 
-> <font size="3">set_extra_state()</font><a class="method_anchor" id="torch_nn_Module_set_extra_state"></a>
+<a class="method_anchor" id="torch_nn_Module_set_extra_state"></a>
+
+> <font size="3">set_extra_state()</font>
 
 <div style="margin-left: 2em">
 
@@ -980,7 +1050,9 @@
 
 </div>
 
-> <font size="3">set_submodule()</font><a class="method_anchor" id="torch_nn_Module_set_submodule"></a>
+<a class="method_anchor" id="torch_nn_Module_set_submodule"></a>
+
+> <font size="3">set_submodule()</font>
 
 <div style="margin-left: 2em">
 
@@ -1000,7 +1072,9 @@
 
 </div>
 
-> <font size="3">state_dict()</font><a class="method_anchor" id="torch_nn_Module_state_dict"></a>
+<a class="method_anchor" id="torch_nn_Module_state_dict"></a>
+
+> <font size="3">state_dict()</font>
 
 <div style="margin-left: 2em">
 
@@ -1022,7 +1096,9 @@
 
 </div>
 
-> <font size="3">to()</font><a class="method_anchor" id="torch_nn_Module_to"></a>
+<a class="method_anchor" id="torch_nn_Module_to"></a>
+
+> <font size="3">to()</font>
 
 <div style="margin-left: 2em">
 
@@ -1044,7 +1120,9 @@
 
 </div>
 
-> <font size="3">to_empty()</font><a class="method_anchor" id="torch_nn_Module_to_empty"></a>
+<a class="method_anchor" id="torch_nn_Module_to_empty"></a>
+
+> <font size="3">to_empty()</font>
 
 <div style="margin-left: 2em">
 
@@ -1066,7 +1144,9 @@
 
 </div>
 
-> <font size="3">train()</font><a class="method_anchor" id="torch_nn_Module_train"></a>
+<a class="method_anchor" id="torch_nn_Module_train"></a>
+
+> <font size="3">train()</font>
 
 <div style="margin-left: 2em">
 
@@ -1088,7 +1168,9 @@
 
 </div>
 
-> <font size="3">type()</font><a class="method_anchor" id="torch_nn_Module_type"></a>
+<a class="method_anchor" id="torch_nn_Module_type"></a>
+
+> <font size="3">type()</font>
 
 <div style="margin-left: 2em">
 
@@ -1110,7 +1192,9 @@
 
 </div>
 
-> <font size="3">xpu()</font><a class="method_anchor" id="torch_nn_Module_xpu"></a>
+<a class="method_anchor" id="torch_nn_Module_xpu"></a>
+
+> <font size="3">xpu()</font>
 
 <div style="margin-left: 2em">
 
@@ -1132,7 +1216,9 @@
 
 </div>
 
-> <font size="3">zero_grad()</font><a class="method_anchor" id="torch_nn_Module_zero_grad"></a>
+<a class="method_anchor" id="torch_nn_Module_zero_grad"></a>
+
+> <font size="3">zero_grad()</font>
 
 <div style="margin-left: 2em">
 
@@ -1156,9 +1242,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Sequential"></a>
-
-### <code><i>class</i></code> torch.nn.Sequential
+### <code><i>class</i></code> torch.nn.Sequential<a class="method_anchor" id="torch_nn_Sequential"></a>
 
 <div style="margin-left: 2em">
 
@@ -1178,7 +1262,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">append()</font><a class="method_anchor" id="torch_nn_Sequential_append"></a>
+<a class="method_anchor" id="torch_nn_Sequential_append"></a>
+
+> <font size="3">append()</font>
 
 <div style="margin-left: 2em">
 
@@ -1202,9 +1288,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ModuleList"></a>
-
-### <code><i>class</i></code> torch.nn.ModuleList
+### <code><i>class</i></code> torch.nn.ModuleList<a class="method_anchor" id="torch_nn_ModuleList"></a>
 
 <div style="margin-left: 2em">
 
@@ -1224,7 +1308,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">append()</font><a class="method_anchor" id="torch_nn_ModuleList_append"></a>
+<a class="method_anchor" id="torch_nn_ModuleList_append"></a>
+
+> <font size="3">append()</font>
 
 <div style="margin-left: 2em">
 
@@ -1246,7 +1332,9 @@
 
 </div>
 
-> <font size="3">extend()</font><a class="method_anchor" id="torch_nn_ModuleList_extend"></a>
+<a class="method_anchor" id="torch_nn_ModuleList_extend"></a>
+
+> <font size="3">extend()</font>
 
 <div style="margin-left: 2em">
 
@@ -1268,7 +1356,9 @@
 
 </div>
 
-> <font size="3">insert()</font><a class="method_anchor" id="torch_nn_ModuleList_insert"></a>
+<a class="method_anchor" id="torch_nn_ModuleList_insert"></a>
+
+> <font size="3">insert()</font>
 
 <div style="margin-left: 2em">
 
@@ -1292,9 +1382,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ModuleDict"></a>
-
-### <code><i>class</i></code> torch.nn.ModuleDict
+### <code><i>class</i></code> torch.nn.ModuleDict<a class="method_anchor" id="torch_nn_ModuleDict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1314,7 +1402,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">clear()</font><a class="method_anchor" id="torch_nn_ModuleDict_clear"></a>
+<a class="method_anchor" id="torch_nn_ModuleDict_clear"></a>
+
+> <font size="3">clear()</font>
 
 <div style="margin-left: 2em">
 
@@ -1336,7 +1426,9 @@
 
 </div>
 
-> <font size="3">items()</font><a class="method_anchor" id="torch_nn_ModuleDict_items"></a>
+<a class="method_anchor" id="torch_nn_ModuleDict_items"></a>
+
+> <font size="3">items()</font>
 
 <div style="margin-left: 2em">
 
@@ -1358,7 +1450,9 @@
 
 </div>
 
-> <font size="3">keys()</font><a class="method_anchor" id="torch_nn_ModuleDict_keys"></a>
+<a class="method_anchor" id="torch_nn_ModuleDict_keys"></a>
+
+> <font size="3">keys()</font>
 
 <div style="margin-left: 2em">
 
@@ -1380,7 +1474,9 @@
 
 </div>
 
-> <font size="3">pop()</font><a class="method_anchor" id="torch_nn_ModuleDict_pop"></a>
+<a class="method_anchor" id="torch_nn_ModuleDict_pop"></a>
+
+> <font size="3">pop()</font>
 
 <div style="margin-left: 2em">
 
@@ -1402,7 +1498,9 @@
 
 </div>
 
-> <font size="3">update()</font><a class="method_anchor" id="torch_nn_ModuleDict_update"></a>
+<a class="method_anchor" id="torch_nn_ModuleDict_update"></a>
+
+> <font size="3">update()</font>
 
 <div style="margin-left: 2em">
 
@@ -1424,7 +1522,9 @@
 
 </div>
 
-> <font size="3">values()</font><a class="method_anchor" id="torch_nn_ModuleDict_values"></a>
+<a class="method_anchor" id="torch_nn_ModuleDict_values"></a>
+
+> <font size="3">values()</font>
 
 <div style="margin-left: 2em">
 
@@ -1448,9 +1548,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ParameterList"></a>
-
-### <code><i>class</i></code> torch.nn.ParameterList
+### <code><i>class</i></code> torch.nn.ParameterList<a class="method_anchor" id="torch_nn_ParameterList"></a>
 
 <div style="margin-left: 2em">
 
@@ -1470,7 +1568,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">append()</font><a class="method_anchor" id="torch_nn_ParameterList_append"></a>
+<a class="method_anchor" id="torch_nn_ParameterList_append"></a>
+
+> <font size="3">append()</font>
 
 <div style="margin-left: 2em">
 
@@ -1492,7 +1592,9 @@
 
 </div>
 
-> <font size="3">extend()</font><a class="method_anchor" id="torch_nn_ParameterList_extend"></a>
+<a class="method_anchor" id="torch_nn_ParameterList_extend"></a>
+
+> <font size="3">extend()</font>
 
 <div style="margin-left: 2em">
 
@@ -1516,9 +1618,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ParameterDict"></a>
-
-### <code><i>class</i></code> torch.nn.ParameterDict
+### <code><i>class</i></code> torch.nn.ParameterDict<a class="method_anchor" id="torch_nn_ParameterDict"></a>
 
 <div style="margin-left: 2em">
 
@@ -1538,7 +1638,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">clear()</font><a class="method_anchor" id="torch_nn_ParameterDict_clear"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_clear"></a>
+
+> <font size="3">clear()</font>
 
 <div style="margin-left: 2em">
 
@@ -1560,7 +1662,9 @@
 
 </div>
 
-> <font size="3">copy()</font><a class="method_anchor" id="torch_nn_ParameterDict_copy"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_copy"></a>
+
+> <font size="3">copy()</font>
 
 <div style="margin-left: 2em">
 
@@ -1582,7 +1686,9 @@
 
 </div>
 
-> <font size="3">fromkeys()</font><a class="method_anchor" id="torch_nn_ParameterDict_fromkeys"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_fromkeys"></a>
+
+> <font size="3">fromkeys()</font>
 
 <div style="margin-left: 2em">
 
@@ -1604,7 +1710,9 @@
 
 </div>
 
-> <font size="3">get()</font><a class="method_anchor" id="torch_nn_ParameterDict_get"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_get"></a>
+
+> <font size="3">get()</font>
 
 <div style="margin-left: 2em">
 
@@ -1626,7 +1734,9 @@
 
 </div>
 
-> <font size="3">items()</font><a class="method_anchor" id="torch_nn_ParameterDict_items"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_items"></a>
+
+> <font size="3">items()</font>
 
 <div style="margin-left: 2em">
 
@@ -1648,7 +1758,9 @@
 
 </div>
 
-> <font size="3">keys()</font><a class="method_anchor" id="torch_nn_ParameterDict_keys"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_keys"></a>
+
+> <font size="3">keys()</font>
 
 <div style="margin-left: 2em">
 
@@ -1670,7 +1782,9 @@
 
 </div>
 
-> <font size="3">pop()</font><a class="method_anchor" id="torch_nn_ParameterDict_pop"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_pop"></a>
+
+> <font size="3">pop()</font>
 
 <div style="margin-left: 2em">
 
@@ -1692,7 +1806,9 @@
 
 </div>
 
-> <font size="3">popitem()</font><a class="method_anchor" id="torch_nn_ParameterDict_popitem"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_popitem"></a>
+
+> <font size="3">popitem()</font>
 
 <div style="margin-left: 2em">
 
@@ -1714,7 +1830,9 @@
 
 </div>
 
-> <font size="3">setdefault()</font><a class="method_anchor" id="torch_nn_ParameterDict_setdefault"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_setdefault"></a>
+
+> <font size="3">setdefault()</font>
 
 <div style="margin-left: 2em">
 
@@ -1736,7 +1854,9 @@
 
 </div>
 
-> <font size="3">update()</font><a class="method_anchor" id="torch_nn_ParameterDict_update"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_update"></a>
+
+> <font size="3">update()</font>
 
 <div style="margin-left: 2em">
 
@@ -1758,7 +1878,9 @@
 
 </div>
 
-> <font size="3">values()</font><a class="method_anchor" id="torch_nn_ParameterDict_values"></a>
+<a class="method_anchor" id="torch_nn_ParameterDict_values"></a>
+
+> <font size="3">values()</font>
 
 <div style="margin-left: 2em">
 
@@ -1782,9 +1904,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_forward_pre_hook"></a>
-
-### torch.nn.modules.module.register_module_forward_pre_hook
+### torch.nn.modules.module.register_module_forward_pre_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_forward_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1804,9 +1924,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_forward_hook"></a>
-
-### torch.nn.modules.module.register_module_forward_hook
+### torch.nn.modules.module.register_module_forward_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_forward_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1826,9 +1944,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_backward_hook"></a>
-
-### torch.nn.modules.module.register_module_backward_hook
+### torch.nn.modules.module.register_module_backward_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_backward_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1848,9 +1964,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_full_backward_pre_hook"></a>
-
-### torch.nn.modules.module.register_module_full_backward_pre_hook
+### torch.nn.modules.module.register_module_full_backward_pre_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_full_backward_pre_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1870,9 +1984,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_full_backward_hook"></a>
-
-### torch.nn.modules.module.register_module_full_backward_hook
+### torch.nn.modules.module.register_module_full_backward_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_full_backward_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1892,9 +2004,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_buffer_registration_hook"></a>
-
-### torch.nn.modules.module.register_module_buffer_registration_hook
+### torch.nn.modules.module.register_module_buffer_registration_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_buffer_registration_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1914,9 +2024,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_module_registration_hook"></a>
-
-### torch.nn.modules.module.register_module_module_registration_hook
+### torch.nn.modules.module.register_module_module_registration_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_module_registration_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1936,9 +2044,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_module_register_module_parameter_registration_hook"></a>
-
-### torch.nn.modules.module.register_module_parameter_registration_hook
+### torch.nn.modules.module.register_module_parameter_registration_hook<a class="method_anchor" id="torch_nn_modules_module_register_module_parameter_registration_hook"></a>
 
 <div style="margin-left: 2em">
 
@@ -1960,9 +2066,7 @@
 
 ## Convolution Layers
 
-<a class="method_anchor" id="torch_nn_Conv1d"></a>
-
-### <code><i>class</i></code> torch.nn.Conv1d
+### <code><i>class</i></code> torch.nn.Conv1d<a class="method_anchor" id="torch_nn_Conv1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -1984,9 +2088,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Conv2d"></a>
-
-### <code><i>class</i></code> torch.nn.Conv2d
+### <code><i>class</i></code> torch.nn.Conv2d<a class="method_anchor" id="torch_nn_Conv2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2019,9 +2121,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Conv3d"></a>
-
-### <code><i>class</i></code> torch.nn.Conv3d
+### <code><i>class</i></code> torch.nn.Conv3d<a class="method_anchor" id="torch_nn_Conv3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2043,9 +2143,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ConvTranspose1d"></a>
-
-### <code><i>class</i></code> torch.nn.ConvTranspose1d
+### <code><i>class</i></code> torch.nn.ConvTranspose1d<a class="method_anchor" id="torch_nn_ConvTranspose1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2067,9 +2165,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ConvTranspose2d"></a>
-
-### <code><i>class</i></code> torch.nn.ConvTranspose2d
+### <code><i>class</i></code> torch.nn.ConvTranspose2d<a class="method_anchor" id="torch_nn_ConvTranspose2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2097,9 +2193,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ConvTranspose3d"></a>
-
-### <code><i>class</i></code> torch.nn.ConvTranspose3d
+### <code><i>class</i></code> torch.nn.ConvTranspose3d<a class="method_anchor" id="torch_nn_ConvTranspose3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2121,9 +2215,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyConv1d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyConv1d
+### <code><i>class</i></code> torch.nn.LazyConv1d<a class="method_anchor" id="torch_nn_LazyConv1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2143,7 +2235,9 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyConv1d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyConv1d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -2165,9 +2259,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyConv2d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyConv2d
+### <code><i>class</i></code> torch.nn.LazyConv2d<a class="method_anchor" id="torch_nn_LazyConv2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2187,7 +2279,9 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyConv2d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyConv2d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -2209,9 +2303,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyConv3d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyConv3d
+### <code><i>class</i></code> torch.nn.LazyConv3d<a class="method_anchor" id="torch_nn_LazyConv3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2229,7 +2321,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1114 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyConv3d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyConv3d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -2251,9 +2345,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyConvTranspose1d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyConvTranspose1d
+### <code><i>class</i></code> torch.nn.LazyConvTranspose1d<a class="method_anchor" id="torch_nn_LazyConvTranspose1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2273,7 +2365,9 @@
 
 **限制与说明**： `input`仅支持fp16
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyConvTranspose1d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyConvTranspose1d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -2295,9 +2389,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyConvTranspose2d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyConvTranspose2d
+### <code><i>class</i></code> torch.nn.LazyConvTranspose2d<a class="method_anchor" id="torch_nn_LazyConvTranspose2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2317,7 +2409,9 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyConvTranspose2d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyConvTranspose2d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -2339,9 +2433,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyConvTranspose3d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyConvTranspose3d
+### <code><i>class</i></code> torch.nn.LazyConvTranspose3d<a class="method_anchor" id="torch_nn_LazyConvTranspose3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2359,7 +2451,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1117 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyConvTranspose3d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyConvTranspose3d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -2381,9 +2475,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Unfold"></a>
-
-### <code><i>class</i></code> torch.nn.Unfold
+### <code><i>class</i></code> torch.nn.Unfold<a class="method_anchor" id="torch_nn_Unfold"></a>
 
 <div style="margin-left: 2em">
 
@@ -2405,9 +2497,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Fold"></a>
-
-### <code><i>class</i></code> torch.nn.Fold
+### <code><i>class</i></code> torch.nn.Fold<a class="method_anchor" id="torch_nn_Fold"></a>
 
 <div style="margin-left: 2em">
 
@@ -2431,9 +2521,7 @@
 
 ## Pooling layers
 
-<a class="method_anchor" id="torch_nn_MaxPool1d"></a>
-
-### <code><i>class</i></code> torch.nn.MaxPool1d
+### <code><i>class</i></code> torch.nn.MaxPool1d<a class="method_anchor" id="torch_nn_MaxPool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2453,9 +2541,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MaxPool2d"></a>
-
-### <code><i>class</i></code> torch.nn.MaxPool2d
+### <code><i>class</i></code> torch.nn.MaxPool2d<a class="method_anchor" id="torch_nn_MaxPool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2489,9 +2575,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MaxPool3d"></a>
-
-### <code><i>class</i></code> torch.nn.MaxPool3d
+### <code><i>class</i></code> torch.nn.MaxPool3d<a class="method_anchor" id="torch_nn_MaxPool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2511,9 +2595,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MaxUnpool1d"></a>
-
-### <code><i>class</i></code> torch.nn.MaxUnpool1d
+### <code><i>class</i></code> torch.nn.MaxUnpool1d<a class="method_anchor" id="torch_nn_MaxUnpool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2541,9 +2623,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MaxUnpool2d"></a>
-
-### <code><i>class</i></code> torch.nn.MaxUnpool2d
+### <code><i>class</i></code> torch.nn.MaxUnpool2d<a class="method_anchor" id="torch_nn_MaxUnpool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2565,9 +2645,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MaxUnpool3d"></a>
-
-### <code><i>class</i></code> torch.nn.MaxUnpool3d
+### <code><i>class</i></code> torch.nn.MaxUnpool3d<a class="method_anchor" id="torch_nn_MaxUnpool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2587,9 +2665,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AvgPool1d"></a>
-
-### <code><i>class</i></code> torch.nn.AvgPool1d
+### <code><i>class</i></code> torch.nn.AvgPool1d<a class="method_anchor" id="torch_nn_AvgPool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2611,9 +2687,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AvgPool2d"></a>
-
-### <code><i>class</i></code> torch.nn.AvgPool2d
+### <code><i>class</i></code> torch.nn.AvgPool2d<a class="method_anchor" id="torch_nn_AvgPool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2635,9 +2709,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AvgPool3d"></a>
-
-### <code><i>class</i></code> torch.nn.AvgPool3d
+### <code><i>class</i></code> torch.nn.AvgPool3d<a class="method_anchor" id="torch_nn_AvgPool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2657,9 +2729,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_FractionalMaxPool2d"></a>
-
-### <code><i>class</i></code> torch.nn.FractionalMaxPool2d
+### <code><i>class</i></code> torch.nn.FractionalMaxPool2d<a class="method_anchor" id="torch_nn_FractionalMaxPool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2679,9 +2749,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_FractionalMaxPool3d"></a>
-
-### <code><i>class</i></code> torch.nn.FractionalMaxPool3d
+### <code><i>class</i></code> torch.nn.FractionalMaxPool3d<a class="method_anchor" id="torch_nn_FractionalMaxPool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2701,9 +2769,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LPPool1d"></a>
-
-### <code><i>class</i></code> torch.nn.LPPool1d
+### <code><i>class</i></code> torch.nn.LPPool1d<a class="method_anchor" id="torch_nn_LPPool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2725,9 +2791,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LPPool2d"></a>
-
-### <code><i>class</i></code> torch.nn.LPPool2d
+### <code><i>class</i></code> torch.nn.LPPool2d<a class="method_anchor" id="torch_nn_LPPool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2749,9 +2813,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LPPool3d"></a>
-
-### <code><i>class</i></code> torch.nn.LPPool3d
+### <code><i>class</i></code> torch.nn.LPPool3d<a class="method_anchor" id="torch_nn_LPPool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2771,9 +2833,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AdaptiveMaxPool1d"></a>
-
-### <code><i>class</i></code> torch.nn.AdaptiveMaxPool1d
+### <code><i>class</i></code> torch.nn.AdaptiveMaxPool1d<a class="method_anchor" id="torch_nn_AdaptiveMaxPool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2793,9 +2853,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AdaptiveMaxPool2d"></a>
-
-### <code><i>class</i></code> torch.nn.AdaptiveMaxPool2d
+### <code><i>class</i></code> torch.nn.AdaptiveMaxPool2d<a class="method_anchor" id="torch_nn_AdaptiveMaxPool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2815,9 +2873,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AdaptiveMaxPool3d"></a>
-
-### <code><i>class</i></code> torch.nn.AdaptiveMaxPool3d
+### <code><i>class</i></code> torch.nn.AdaptiveMaxPool3d<a class="method_anchor" id="torch_nn_AdaptiveMaxPool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2839,9 +2895,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AdaptiveAvgPool1d"></a>
-
-### <code><i>class</i></code> torch.nn.AdaptiveAvgPool1d
+### <code><i>class</i></code> torch.nn.AdaptiveAvgPool1d<a class="method_anchor" id="torch_nn_AdaptiveAvgPool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2863,9 +2917,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AdaptiveAvgPool2d"></a>
-
-### <code><i>class</i></code> torch.nn.AdaptiveAvgPool2d
+### <code><i>class</i></code> torch.nn.AdaptiveAvgPool2d<a class="method_anchor" id="torch_nn_AdaptiveAvgPool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2887,9 +2939,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AdaptiveAvgPool3d"></a>
-
-### <code><i>class</i></code> torch.nn.AdaptiveAvgPool3d
+### <code><i>class</i></code> torch.nn.AdaptiveAvgPool3d<a class="method_anchor" id="torch_nn_AdaptiveAvgPool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2913,9 +2963,7 @@
 
 ## Padding Layers
 
-<a class="method_anchor" id="torch_nn_ReflectionPad1d"></a>
-
-### <code><i>class</i></code> torch.nn.ReflectionPad1d
+### <code><i>class</i></code> torch.nn.ReflectionPad1d<a class="method_anchor" id="torch_nn_ReflectionPad1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2937,9 +2985,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ReflectionPad2d"></a>
-
-### <code><i>class</i></code> torch.nn.ReflectionPad2d
+### <code><i>class</i></code> torch.nn.ReflectionPad2d<a class="method_anchor" id="torch_nn_ReflectionPad2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2961,9 +3007,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ReflectionPad3d"></a>
-
-### <code><i>class</i></code> torch.nn.ReflectionPad3d
+### <code><i>class</i></code> torch.nn.ReflectionPad3d<a class="method_anchor" id="torch_nn_ReflectionPad3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2983,9 +3027,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ReplicationPad1d"></a>
-
-### <code><i>class</i></code> torch.nn.ReplicationPad1d
+### <code><i>class</i></code> torch.nn.ReplicationPad1d<a class="method_anchor" id="torch_nn_ReplicationPad1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3007,9 +3049,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ReplicationPad2d"></a>
-
-### <code><i>class</i></code> torch.nn.ReplicationPad2d
+### <code><i>class</i></code> torch.nn.ReplicationPad2d<a class="method_anchor" id="torch_nn_ReplicationPad2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3031,9 +3071,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ReplicationPad3d"></a>
-
-### <code><i>class</i></code> torch.nn.ReplicationPad3d
+### <code><i>class</i></code> torch.nn.ReplicationPad3d<a class="method_anchor" id="torch_nn_ReplicationPad3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3053,9 +3091,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ZeroPad1d"></a>
-
-### <code><i>class</i></code> torch.nn.ZeroPad1d
+### <code><i>class</i></code> torch.nn.ZeroPad1d<a class="method_anchor" id="torch_nn_ZeroPad1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3080,9 +3116,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ZeroPad2d"></a>
-
-### <code><i>class</i></code> torch.nn.ZeroPad2d
+### <code><i>class</i></code> torch.nn.ZeroPad2d<a class="method_anchor" id="torch_nn_ZeroPad2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3104,9 +3138,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ZeroPad3d"></a>
-
-### <code><i>class</i></code> torch.nn.ZeroPad3d
+### <code><i>class</i></code> torch.nn.ZeroPad3d<a class="method_anchor" id="torch_nn_ZeroPad3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3131,9 +3163,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ConstantPad1d"></a>
-
-### <code><i>class</i></code> torch.nn.ConstantPad1d
+### <code><i>class</i></code> torch.nn.ConstantPad1d<a class="method_anchor" id="torch_nn_ConstantPad1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3158,9 +3188,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ConstantPad2d"></a>
-
-### <code><i>class</i></code> torch.nn.ConstantPad2d
+### <code><i>class</i></code> torch.nn.ConstantPad2d<a class="method_anchor" id="torch_nn_ConstantPad2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3185,9 +3213,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ConstantPad3d"></a>
-
-### <code><i>class</i></code> torch.nn.ConstantPad3d
+### <code><i>class</i></code> torch.nn.ConstantPad3d<a class="method_anchor" id="torch_nn_ConstantPad3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3212,9 +3238,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_CircularPad1d"></a>
-
-### <code><i>class</i></code> torch.nn.CircularPad1d
+### <code><i>class</i></code> torch.nn.CircularPad1d<a class="method_anchor" id="torch_nn_CircularPad1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3234,9 +3258,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_CircularPad2d"></a>
-
-### <code><i>class</i></code> torch.nn.CircularPad2d
+### <code><i>class</i></code> torch.nn.CircularPad2d<a class="method_anchor" id="torch_nn_CircularPad2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3256,9 +3278,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_CircularPad3d"></a>
-
-### <code><i>class</i></code> torch.nn.CircularPad3d
+### <code><i>class</i></code> torch.nn.CircularPad3d<a class="method_anchor" id="torch_nn_CircularPad3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3280,9 +3300,7 @@
 
 ## Non-linear Activations (weighted sum, nonlinearity)
 
-<a class="method_anchor" id="torch_nn_ELU"></a>
-
-### <code><i>class</i></code> torch.nn.ELU
+### <code><i>class</i></code> torch.nn.ELU<a class="method_anchor" id="torch_nn_ELU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3304,9 +3322,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Hardshrink"></a>
-
-### <code><i>class</i></code> torch.nn.Hardshrink
+### <code><i>class</i></code> torch.nn.Hardshrink<a class="method_anchor" id="torch_nn_Hardshrink"></a>
 
 <div style="margin-left: 2em">
 
@@ -3331,9 +3347,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Hardsigmoid"></a>
-
-### <code><i>class</i></code> torch.nn.Hardsigmoid
+### <code><i>class</i></code> torch.nn.Hardsigmoid<a class="method_anchor" id="torch_nn_Hardsigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -3358,9 +3372,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Hardtanh"></a>
-
-### <code><i>class</i></code> torch.nn.Hardtanh
+### <code><i>class</i></code> torch.nn.Hardtanh<a class="method_anchor" id="torch_nn_Hardtanh"></a>
 
 <div style="margin-left: 2em">
 
@@ -3382,9 +3394,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Hardswish"></a>
-
-### <code><i>class</i></code> torch.nn.Hardswish
+### <code><i>class</i></code> torch.nn.Hardswish<a class="method_anchor" id="torch_nn_Hardswish"></a>
 
 <div style="margin-left: 2em">
 
@@ -3406,9 +3416,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LeakyReLU"></a>
-
-### <code><i>class</i></code> torch.nn.LeakyReLU
+### <code><i>class</i></code> torch.nn.LeakyReLU<a class="method_anchor" id="torch_nn_LeakyReLU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3430,9 +3438,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LogSigmoid"></a>
-
-### <code><i>class</i></code> torch.nn.LogSigmoid
+### <code><i>class</i></code> torch.nn.LogSigmoid<a class="method_anchor" id="torch_nn_LogSigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -3454,9 +3460,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MultiheadAttention"></a>
-
-### <code><i>class</i></code> torch.nn.MultiheadAttention
+### <code><i>class</i></code> torch.nn.MultiheadAttention<a class="method_anchor" id="torch_nn_MultiheadAttention"></a>
 
 <div style="margin-left: 2em">
 
@@ -3482,7 +3486,9 @@
 - 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1150 -->
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_MultiheadAttention_forward"></a>
+<a class="method_anchor" id="torch_nn_MultiheadAttention_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -3506,9 +3512,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_PReLU"></a>
-
-### <code><i>class</i></code> torch.nn.PReLU
+### <code><i>class</i></code> torch.nn.PReLU<a class="method_anchor" id="torch_nn_PReLU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3530,9 +3534,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ReLU"></a>
-
-### <code><i>class</i></code> torch.nn.ReLU
+### <code><i>class</i></code> torch.nn.ReLU<a class="method_anchor" id="torch_nn_ReLU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3554,9 +3556,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_ReLU6"></a>
-
-### <code><i>class</i></code> torch.nn.ReLU6
+### <code><i>class</i></code> torch.nn.ReLU6<a class="method_anchor" id="torch_nn_ReLU6"></a>
 
 <div style="margin-left: 2em">
 
@@ -3579,9 +3579,7 @@
 </div>
 
 <!-- npu="910b,A3" id1030 -->
-<a class="method_anchor" id="torch_nn_RReLU"></a>
-
-### <code><i>class</i></code> torch.nn.RReLU
+### <code><i>class</i></code> torch.nn.RReLU<a class="method_anchor" id="torch_nn_RReLU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3602,9 +3600,7 @@
 </div>
 <!-- end id1030 -->
 
-<a class="method_anchor" id="torch_nn_SELU"></a>
-
-### <code><i>class</i></code> torch.nn.SELU
+### <code><i>class</i></code> torch.nn.SELU<a class="method_anchor" id="torch_nn_SELU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3626,9 +3622,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_CELU"></a>
-
-### <code><i>class</i></code> torch.nn.CELU
+### <code><i>class</i></code> torch.nn.CELU<a class="method_anchor" id="torch_nn_CELU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3650,9 +3644,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_GELU"></a>
-
-### <code><i>class</i></code> torch.nn.GELU
+### <code><i>class</i></code> torch.nn.GELU<a class="method_anchor" id="torch_nn_GELU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3681,9 +3673,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Sigmoid"></a>
-
-### <code><i>class</i></code> torch.nn.Sigmoid
+### <code><i>class</i></code> torch.nn.Sigmoid<a class="method_anchor" id="torch_nn_Sigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -3705,9 +3695,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_SiLU"></a>
-
-### <code><i>class</i></code> torch.nn.SiLU
+### <code><i>class</i></code> torch.nn.SiLU<a class="method_anchor" id="torch_nn_SiLU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3729,9 +3717,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Mish"></a>
-
-### <code><i>class</i></code> torch.nn.Mish
+### <code><i>class</i></code> torch.nn.Mish<a class="method_anchor" id="torch_nn_Mish"></a>
 
 <div style="margin-left: 2em">
 
@@ -3753,9 +3739,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Softplus"></a>
-
-### <code><i>class</i></code> torch.nn.Softplus
+### <code><i>class</i></code> torch.nn.Softplus<a class="method_anchor" id="torch_nn_Softplus"></a>
 
 <div style="margin-left: 2em">
 
@@ -3777,9 +3761,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Softshrink"></a>
-
-### <code><i>class</i></code> torch.nn.Softshrink
+### <code><i>class</i></code> torch.nn.Softshrink<a class="method_anchor" id="torch_nn_Softshrink"></a>
 
 <div style="margin-left: 2em">
 
@@ -3801,9 +3783,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Softsign"></a>
-
-### <code><i>class</i></code> torch.nn.Softsign
+### <code><i>class</i></code> torch.nn.Softsign<a class="method_anchor" id="torch_nn_Softsign"></a>
 
 <div style="margin-left: 2em">
 
@@ -3825,9 +3805,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Tanh"></a>
-
-### <code><i>class</i></code> torch.nn.Tanh
+### <code><i>class</i></code> torch.nn.Tanh<a class="method_anchor" id="torch_nn_Tanh"></a>
 
 <div style="margin-left: 2em">
 
@@ -3849,9 +3827,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Tanhshrink"></a>
-
-### <code><i>class</i></code> torch.nn.Tanhshrink
+### <code><i>class</i></code> torch.nn.Tanhshrink<a class="method_anchor" id="torch_nn_Tanhshrink"></a>
 
 <div style="margin-left: 2em">
 
@@ -3876,9 +3852,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Threshold"></a>
-
-### <code><i>class</i></code> torch.nn.Threshold
+### <code><i>class</i></code> torch.nn.Threshold<a class="method_anchor" id="torch_nn_Threshold"></a>
 
 <div style="margin-left: 2em">
 
@@ -3900,9 +3874,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_GLU"></a>
-
-### <code><i>class</i></code> torch.nn.GLU
+### <code><i>class</i></code> torch.nn.GLU<a class="method_anchor" id="torch_nn_GLU"></a>
 
 <div style="margin-left: 2em">
 
@@ -3926,9 +3898,7 @@
 
 ## Non-linear Activations (other)
 
-<a class="method_anchor" id="torch_nn_Softmin"></a>
-
-### <code><i>class</i></code> torch.nn.Softmin
+### <code><i>class</i></code> torch.nn.Softmin<a class="method_anchor" id="torch_nn_Softmin"></a>
 
 <div style="margin-left: 2em">
 
@@ -3950,9 +3920,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Softmax"></a>
-
-### <code><i>class</i></code> torch.nn.Softmax
+### <code><i>class</i></code> torch.nn.Softmax<a class="method_anchor" id="torch_nn_Softmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -3974,9 +3942,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Softmax2d"></a>
-
-### <code><i>class</i></code> torch.nn.Softmax2d
+### <code><i>class</i></code> torch.nn.Softmax2d<a class="method_anchor" id="torch_nn_Softmax2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -3998,9 +3964,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LogSoftmax"></a>
-
-### <code><i>class</i></code> torch.nn.LogSoftmax
+### <code><i>class</i></code> torch.nn.LogSoftmax<a class="method_anchor" id="torch_nn_LogSoftmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -4022,9 +3986,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AdaptiveLogSoftmaxWithLoss"></a>
-
-### <code><i>class</i></code> torch.nn.AdaptiveLogSoftmaxWithLoss
+### <code><i>class</i></code> torch.nn.AdaptiveLogSoftmaxWithLoss<a class="method_anchor" id="torch_nn_AdaptiveLogSoftmaxWithLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -4042,7 +4004,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id506 -->
 
-> <font size="3">log_prob()</font><a class="method_anchor" id="torch_nn_AdaptiveLogSoftmaxWithLoss_log_prob"></a>
+<a class="method_anchor" id="torch_nn_AdaptiveLogSoftmaxWithLoss_log_prob"></a>
+
+> <font size="3">log_prob()</font>
 
 <div style="margin-left: 2em">
 
@@ -4062,7 +4026,9 @@
 
 </div>
 
-> <font size="3">predict()</font><a class="method_anchor" id="torch_nn_AdaptiveLogSoftmaxWithLoss_predict"></a>
+<a class="method_anchor" id="torch_nn_AdaptiveLogSoftmaxWithLoss_predict"></a>
+
+> <font size="3">predict()</font>
 
 <div style="margin-left: 2em">
 
@@ -4086,9 +4052,7 @@
 
 ## Normalization Layers
 
-<a class="method_anchor" id="torch_nn_BatchNorm1d"></a>
-
-### <code><i>class</i></code> torch.nn.BatchNorm1d
+### <code><i>class</i></code> torch.nn.BatchNorm1d<a class="method_anchor" id="torch_nn_BatchNorm1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4110,9 +4074,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_BatchNorm2d"></a>
-
-### <code><i>class</i></code> torch.nn.BatchNorm2d
+### <code><i>class</i></code> torch.nn.BatchNorm2d<a class="method_anchor" id="torch_nn_BatchNorm2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4134,9 +4096,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_BatchNorm3d"></a>
-
-### <code><i>class</i></code> torch.nn.BatchNorm3d
+### <code><i>class</i></code> torch.nn.BatchNorm3d<a class="method_anchor" id="torch_nn_BatchNorm3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4158,9 +4118,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyBatchNorm1d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyBatchNorm1d
+### <code><i>class</i></code> torch.nn.LazyBatchNorm1d<a class="method_anchor" id="torch_nn_LazyBatchNorm1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4178,7 +4136,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1096 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyBatchNorm1d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyBatchNorm1d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -4200,9 +4160,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyBatchNorm2d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyBatchNorm2d
+### <code><i>class</i></code> torch.nn.LazyBatchNorm2d<a class="method_anchor" id="torch_nn_LazyBatchNorm2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4220,7 +4178,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1099 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyBatchNorm2d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyBatchNorm2d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -4242,9 +4202,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyBatchNorm3d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyBatchNorm3d
+### <code><i>class</i></code> torch.nn.LazyBatchNorm3d<a class="method_anchor" id="torch_nn_LazyBatchNorm3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4262,7 +4220,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1120 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyBatchNorm3d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyBatchNorm3d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -4284,9 +4244,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_GroupNorm"></a>
-
-### <code><i>class</i></code> torch.nn.GroupNorm
+### <code><i>class</i></code> torch.nn.GroupNorm<a class="method_anchor" id="torch_nn_GroupNorm"></a>
 
 <div style="margin-left: 2em">
 
@@ -4313,9 +4271,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_SyncBatchNorm"></a>
-
-### <code><i>class</i></code> torch.nn.SyncBatchNorm
+### <code><i>class</i></code> torch.nn.SyncBatchNorm<a class="method_anchor" id="torch_nn_SyncBatchNorm"></a>
 
 <div style="margin-left: 2em">
 
@@ -4335,7 +4291,9 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">convert_sync_batchnorm()</font><a class="method_anchor" id="torch_nn_SyncBatchNorm_convert_sync_batchnorm"></a>
+<a class="method_anchor" id="torch_nn_SyncBatchNorm_convert_sync_batchnorm"></a>
+
+> <font size="3">convert_sync_batchnorm()</font>
 
 <div style="margin-left: 2em">
 
@@ -4357,9 +4315,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_InstanceNorm1d"></a>
-
-### <code><i>class</i></code> torch.nn.InstanceNorm1d
+### <code><i>class</i></code> torch.nn.InstanceNorm1d<a class="method_anchor" id="torch_nn_InstanceNorm1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4379,9 +4335,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_InstanceNorm2d"></a>
-
-### <code><i>class</i></code> torch.nn.InstanceNorm2d
+### <code><i>class</i></code> torch.nn.InstanceNorm2d<a class="method_anchor" id="torch_nn_InstanceNorm2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4401,9 +4355,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_InstanceNorm3d"></a>
-
-### <code><i>class</i></code> torch.nn.InstanceNorm3d
+### <code><i>class</i></code> torch.nn.InstanceNorm3d<a class="method_anchor" id="torch_nn_InstanceNorm3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4423,9 +4375,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyInstanceNorm1d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyInstanceNorm1d
+### <code><i>class</i></code> torch.nn.LazyInstanceNorm1d<a class="method_anchor" id="torch_nn_LazyInstanceNorm1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4443,7 +4393,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1102 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyInstanceNorm1d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyInstanceNorm1d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -4465,9 +4417,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyInstanceNorm2d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyInstanceNorm2d
+### <code><i>class</i></code> torch.nn.LazyInstanceNorm2d<a class="method_anchor" id="torch_nn_LazyInstanceNorm2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4485,7 +4435,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1123 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyInstanceNorm2d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyInstanceNorm2d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -4507,9 +4459,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyInstanceNorm3d"></a>
-
-### <code><i>class</i></code> torch.nn.LazyInstanceNorm3d
+### <code><i>class</i></code> torch.nn.LazyInstanceNorm3d<a class="method_anchor" id="torch_nn_LazyInstanceNorm3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -4527,7 +4477,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1105 -->
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyInstanceNorm3d_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyInstanceNorm3d_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -4549,9 +4501,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LayerNorm"></a>
-
-### <code><i>class</i></code> torch.nn.LayerNorm
+### <code><i>class</i></code> torch.nn.LayerNorm<a class="method_anchor" id="torch_nn_LayerNorm"></a>
 
 <div style="margin-left: 2em">
 
@@ -4581,9 +4531,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LocalResponseNorm"></a>
-
-### <code><i>class</i></code> torch.nn.LocalResponseNorm
+### <code><i>class</i></code> torch.nn.LocalResponseNorm<a class="method_anchor" id="torch_nn_LocalResponseNorm"></a>
 
 <div style="margin-left: 2em">
 
@@ -4603,9 +4551,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_RMSNorm"></a>
-
-### <code><i>class</i></code> torch.nn.RMSNorm
+### <code><i>class</i></code> torch.nn.RMSNorm<a class="method_anchor" id="torch_nn_RMSNorm"></a>
 
 <div style="margin-left: 2em">
 
@@ -4623,7 +4569,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1069 -->
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_RMSNorm_forward"></a>
+<a class="method_anchor" id="torch_nn_RMSNorm_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -4643,7 +4591,9 @@
 
 </div>
 
-> <font size="3">reset_parameters()</font><a class="method_anchor" id="torch_nn_RMSNorm_reset_parameters"></a>
+<a class="method_anchor" id="torch_nn_RMSNorm_reset_parameters"></a>
+
+> <font size="3">reset_parameters()</font>
 
 <div style="margin-left: 2em">
 
@@ -4667,9 +4617,7 @@
 
 ## Recurrent Layers
 
-<a class="method_anchor" id="torch_nn_RNNBase"></a>
-
-### <code><i>class</i></code> torch.nn.RNNBase
+### <code><i>class</i></code> torch.nn.RNNBase<a class="method_anchor" id="torch_nn_RNNBase"></a>
 
 <div style="margin-left: 2em">
 
@@ -4687,7 +4635,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id554 -->
 
-> <font size="3">flatten_parameters()</font><a class="method_anchor" id="torch_nn_RNNBase_flatten_parameters"></a>
+<a class="method_anchor" id="torch_nn_RNNBase_flatten_parameters"></a>
+
+> <font size="3">flatten_parameters()</font>
 
 <div style="margin-left: 2em">
 
@@ -4709,9 +4659,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_RNN"></a>
-
-### <code><i>class</i></code> torch.nn.RNN
+### <code><i>class</i></code> torch.nn.RNN<a class="method_anchor" id="torch_nn_RNN"></a>
 
 <div style="margin-left: 2em">
 
@@ -4731,9 +4679,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LSTM"></a>
-
-### <code><i>class</i></code> torch.nn.LSTM
+### <code><i>class</i></code> torch.nn.LSTM<a class="method_anchor" id="torch_nn_LSTM"></a>
 
 <div style="margin-left: 2em">
 
@@ -4760,9 +4706,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_GRU"></a>
-
-### <code><i>class</i></code> torch.nn.GRU
+### <code><i>class</i></code> torch.nn.GRU<a class="method_anchor" id="torch_nn_GRU"></a>
 
 <div style="margin-left: 2em">
 
@@ -4787,9 +4731,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_RNNCell"></a>
-
-### <code><i>class</i></code> torch.nn.RNNCell
+### <code><i>class</i></code> torch.nn.RNNCell<a class="method_anchor" id="torch_nn_RNNCell"></a>
 
 <div style="margin-left: 2em">
 
@@ -4810,9 +4752,7 @@
 </div>
 
 <!-- npu="910b,A3" id1026 -->
-<a class="method_anchor" id="torch_nn_LSTMCell"></a>
-
-### <code><i>class</i></code> torch.nn.LSTMCell
+### <code><i>class</i></code> torch.nn.LSTMCell<a class="method_anchor" id="torch_nn_LSTMCell"></a>
 
 <div style="margin-left: 2em">
 
@@ -4834,9 +4774,7 @@
 </div>
 <!-- end id1027 -->
 
-<a class="method_anchor" id="torch_nn_GRUCell"></a>
-
-### <code><i>class</i></code> torch.nn.GRUCell
+### <code><i>class</i></code> torch.nn.GRUCell<a class="method_anchor" id="torch_nn_GRUCell"></a>
 
 <div style="margin-left: 2em">
 
@@ -4860,9 +4798,7 @@
 
 ## Transformer Layers
 
-<a class="method_anchor" id="torch_nn_Transformer"></a>
-
-### <code><i>class</i></code> torch.nn.Transformer
+### <code><i>class</i></code> torch.nn.Transformer<a class="method_anchor" id="torch_nn_Transformer"></a>
 
 <div style="margin-left: 2em">
 
@@ -4882,7 +4818,9 @@
 
 **限制与说明**： `src`、`tgt`仅支持fp16，fp32
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_Transformer_forward"></a>
+<a class="method_anchor" id="torch_nn_Transformer_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -4902,7 +4840,9 @@
 
 </div>
 
-> <font size="3">generate_square_subsequent_mask()</font><a class="method_anchor" id="torch_nn_Transformer_generate_square_subsequent_mask"></a>
+<a class="method_anchor" id="torch_nn_Transformer_generate_square_subsequent_mask"></a>
+
+> <font size="3">generate_square_subsequent_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -4924,9 +4864,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_TransformerEncoder"></a>
-
-### <code><i>class</i></code> torch.nn.TransformerEncoder
+### <code><i>class</i></code> torch.nn.TransformerEncoder<a class="method_anchor" id="torch_nn_TransformerEncoder"></a>
 
 <div style="margin-left: 2em">
 
@@ -4944,7 +4882,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id584 -->
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_TransformerEncoder_forward"></a>
+<a class="method_anchor" id="torch_nn_TransformerEncoder_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -4974,9 +4914,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_TransformerDecoder"></a>
-
-### <code><i>class</i></code> torch.nn.TransformerDecoder
+### <code><i>class</i></code> torch.nn.TransformerDecoder<a class="method_anchor" id="torch_nn_TransformerDecoder"></a>
 
 <div style="margin-left: 2em">
 
@@ -4996,9 +4934,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_TransformerEncoderLayer"></a>
-
-### <code><i>class</i></code> torch.nn.TransformerEncoderLayer
+### <code><i>class</i></code> torch.nn.TransformerEncoderLayer<a class="method_anchor" id="torch_nn_TransformerEncoderLayer"></a>
 
 <div style="margin-left: 2em">
 
@@ -5016,7 +4952,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1111 -->
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_TransformerEncoderLayer_forward"></a>
+<a class="method_anchor" id="torch_nn_TransformerEncoderLayer_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -5038,9 +4976,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_TransformerDecoderLayer"></a>
-
-### <code><i>class</i></code> torch.nn.TransformerDecoderLayer
+### <code><i>class</i></code> torch.nn.TransformerDecoderLayer<a class="method_anchor" id="torch_nn_TransformerDecoderLayer"></a>
 
 <div style="margin-left: 2em">
 
@@ -5058,7 +4994,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1108 -->
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_TransformerDecoderLayer_forward"></a>
+<a class="method_anchor" id="torch_nn_TransformerDecoderLayer_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -5082,9 +5020,7 @@
 
 ## Linear Layers
 
-<a class="method_anchor" id="torch_nn_Identity"></a>
-
-### <code><i>class</i></code> torch.nn.Identity
+### <code><i>class</i></code> torch.nn.Identity<a class="method_anchor" id="torch_nn_Identity"></a>
 
 <div style="margin-left: 2em">
 
@@ -5106,9 +5042,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Linear"></a>
-
-### <code><i>class</i></code> torch.nn.Linear
+### <code><i>class</i></code> torch.nn.Linear<a class="method_anchor" id="torch_nn_Linear"></a>
 
 <div style="margin-left: 2em">
 
@@ -5136,9 +5070,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Bilinear"></a>
-
-### <code><i>class</i></code> torch.nn.Bilinear
+### <code><i>class</i></code> torch.nn.Bilinear<a class="method_anchor" id="torch_nn_Bilinear"></a>
 
 <div style="margin-left: 2em">
 
@@ -5160,9 +5092,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_LazyLinear"></a>
-
-### <code><i>class</i></code> torch.nn.LazyLinear
+### <code><i>class</i></code> torch.nn.LazyLinear<a class="method_anchor" id="torch_nn_LazyLinear"></a>
 
 <div style="margin-left: 2em">
 
@@ -5182,7 +5112,9 @@
 
 **限制与说明**： `input`仅支持fp16，fp32
 
-> <font size="3">cls_to_become()</font><a class="method_anchor" id="torch_nn_LazyLinear_cls_to_become"></a>
+<a class="method_anchor" id="torch_nn_LazyLinear_cls_to_become"></a>
+
+> <font size="3">cls_to_become()</font>
 
 <div style="margin-left: 2em">
 
@@ -5206,9 +5138,7 @@
 
 ## Dropout Layers
 
-<a class="method_anchor" id="torch_nn_Dropout"></a>
-
-### <code><i>class</i></code> torch.nn.Dropout
+### <code><i>class</i></code> torch.nn.Dropout<a class="method_anchor" id="torch_nn_Dropout"></a>
 
 <div style="margin-left: 2em">
 
@@ -5230,9 +5160,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Dropout1d"></a>
-
-### <code><i>class</i></code> torch.nn.Dropout1d
+### <code><i>class</i></code> torch.nn.Dropout1d<a class="method_anchor" id="torch_nn_Dropout1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -5252,9 +5180,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Dropout2d"></a>
-
-### <code><i>class</i></code> torch.nn.Dropout2d
+### <code><i>class</i></code> torch.nn.Dropout2d<a class="method_anchor" id="torch_nn_Dropout2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -5276,9 +5202,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Dropout3d"></a>
-
-### <code><i>class</i></code> torch.nn.Dropout3d
+### <code><i>class</i></code> torch.nn.Dropout3d<a class="method_anchor" id="torch_nn_Dropout3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -5298,9 +5222,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_AlphaDropout"></a>
-
-### <code><i>class</i></code> torch.nn.AlphaDropout
+### <code><i>class</i></code> torch.nn.AlphaDropout<a class="method_anchor" id="torch_nn_AlphaDropout"></a>
 
 <div style="margin-left: 2em">
 
@@ -5322,9 +5244,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_FeatureAlphaDropout"></a>
-
-### <code><i>class</i></code> torch.nn.FeatureAlphaDropout
+### <code><i>class</i></code> torch.nn.FeatureAlphaDropout<a class="method_anchor" id="torch_nn_FeatureAlphaDropout"></a>
 
 <div style="margin-left: 2em">
 
@@ -5348,9 +5268,7 @@
 
 ## Sparse Layers
 
-<a class="method_anchor" id="torch_nn_Embedding"></a>
-
-### <code><i>class</i></code> torch.nn.Embedding
+### <code><i>class</i></code> torch.nn.Embedding<a class="method_anchor" id="torch_nn_Embedding"></a>
 
 <div style="margin-left: 2em">
 
@@ -5373,7 +5291,9 @@
 - `input`仅支持int32，int64
 - 属性`max_norm`仅支持非负值，不支持nan
 
-> <font size="3">from_pretrained()</font><a class="method_anchor" id="torch_nn_Embedding_from_pretrained"></a>
+<a class="method_anchor" id="torch_nn_Embedding_from_pretrained"></a>
+
+> <font size="3">from_pretrained()</font>
 
 <div style="margin-left: 2em">
 
@@ -5397,9 +5317,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_EmbeddingBag"></a>
-
-### <code><i>class</i></code> torch.nn.EmbeddingBag
+### <code><i>class</i></code> torch.nn.EmbeddingBag<a class="method_anchor" id="torch_nn_EmbeddingBag"></a>
 
 <div style="margin-left: 2em">
 
@@ -5422,7 +5340,9 @@
 - `input`仅支持int32，int64
 - 仅支持`max_norm`大于等于0
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_nn_EmbeddingBag_forward"></a>
+<a class="method_anchor" id="torch_nn_EmbeddingBag_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -5444,7 +5364,9 @@
 
 </div>
 
-> <font size="3">from_pretrained()</font><a class="method_anchor" id="torch_nn_EmbeddingBag_from_pretrained"></a>
+<a class="method_anchor" id="torch_nn_EmbeddingBag_from_pretrained"></a>
+
+> <font size="3">from_pretrained()</font>
 
 <div style="margin-left: 2em">
 
@@ -5468,9 +5390,7 @@
 
 ## Distance Functions
 
-<a class="method_anchor" id="torch_nn_CosineSimilarity"></a>
-
-### <code><i>class</i></code> torch.nn.CosineSimilarity
+### <code><i>class</i></code> torch.nn.CosineSimilarity<a class="method_anchor" id="torch_nn_CosineSimilarity"></a>
 
 <div style="margin-left: 2em">
 
@@ -5490,9 +5410,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_PairwiseDistance"></a>
-
-### <code><i>class</i></code> torch.nn.PairwiseDistance
+### <code><i>class</i></code> torch.nn.PairwiseDistance<a class="method_anchor" id="torch_nn_PairwiseDistance"></a>
 
 <div style="margin-left: 2em">
 
@@ -5514,9 +5432,7 @@
 
 ## Loss Functions
 
-<a class="method_anchor" id="torch_nn_L1Loss"></a>
-
-### <code><i>class</i></code> torch.nn.L1Loss
+### <code><i>class</i></code> torch.nn.L1Loss<a class="method_anchor" id="torch_nn_L1Loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5538,9 +5454,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MSELoss"></a>
-
-### <code><i>class</i></code> torch.nn.MSELoss
+### <code><i>class</i></code> torch.nn.MSELoss<a class="method_anchor" id="torch_nn_MSELoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5562,9 +5476,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_CrossEntropyLoss"></a>
-
-### <code><i>class</i></code> torch.nn.CrossEntropyLoss
+### <code><i>class</i></code> torch.nn.CrossEntropyLoss<a class="method_anchor" id="torch_nn_CrossEntropyLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5586,9 +5498,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_CTCLoss"></a>
-
-### <code><i>class</i></code> torch.nn.CTCLoss
+### <code><i>class</i></code> torch.nn.CTCLoss<a class="method_anchor" id="torch_nn_CTCLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5613,9 +5523,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_NLLLoss"></a>
-
-### <code><i>class</i></code> torch.nn.NLLLoss
+### <code><i>class</i></code> torch.nn.NLLLoss<a class="method_anchor" id="torch_nn_NLLLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5640,9 +5548,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_PoissonNLLLoss"></a>
-
-### <code><i>class</i></code> torch.nn.PoissonNLLLoss
+### <code><i>class</i></code> torch.nn.PoissonNLLLoss<a class="method_anchor" id="torch_nn_PoissonNLLLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5664,9 +5570,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_GaussianNLLLoss"></a>
-
-### <code><i>class</i></code> torch.nn.GaussianNLLLoss
+### <code><i>class</i></code> torch.nn.GaussianNLLLoss<a class="method_anchor" id="torch_nn_GaussianNLLLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5688,9 +5592,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_KLDivLoss"></a>
-
-### <code><i>class</i></code> torch.nn.KLDivLoss
+### <code><i>class</i></code> torch.nn.KLDivLoss<a class="method_anchor" id="torch_nn_KLDivLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5715,9 +5617,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_BCELoss"></a>
-
-### <code><i>class</i></code> torch.nn.BCELoss
+### <code><i>class</i></code> torch.nn.BCELoss<a class="method_anchor" id="torch_nn_BCELoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5739,9 +5639,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_BCEWithLogitsLoss"></a>
-
-### <code><i>class</i></code> torch.nn.BCEWithLogitsLoss
+### <code><i>class</i></code> torch.nn.BCEWithLogitsLoss<a class="method_anchor" id="torch_nn_BCEWithLogitsLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5766,9 +5664,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MarginRankingLoss"></a>
-
-### <code><i>class</i></code> torch.nn.MarginRankingLoss
+### <code><i>class</i></code> torch.nn.MarginRankingLoss<a class="method_anchor" id="torch_nn_MarginRankingLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5790,9 +5686,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_HingeEmbeddingLoss"></a>
-
-### <code><i>class</i></code> torch.nn.HingeEmbeddingLoss
+### <code><i>class</i></code> torch.nn.HingeEmbeddingLoss<a class="method_anchor" id="torch_nn_HingeEmbeddingLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5814,9 +5708,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MultiLabelMarginLoss"></a>
-
-### <code><i>class</i></code> torch.nn.MultiLabelMarginLoss
+### <code><i>class</i></code> torch.nn.MultiLabelMarginLoss<a class="method_anchor" id="torch_nn_MultiLabelMarginLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5836,9 +5728,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_HuberLoss"></a>
-
-### <code><i>class</i></code> torch.nn.HuberLoss
+### <code><i>class</i></code> torch.nn.HuberLoss<a class="method_anchor" id="torch_nn_HuberLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5864,9 +5754,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_SmoothL1Loss"></a>
-
-### <code><i>class</i></code> torch.nn.SmoothL1Loss
+### <code><i>class</i></code> torch.nn.SmoothL1Loss<a class="method_anchor" id="torch_nn_SmoothL1Loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5888,9 +5776,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_SoftMarginLoss"></a>
-
-### <code><i>class</i></code> torch.nn.SoftMarginLoss
+### <code><i>class</i></code> torch.nn.SoftMarginLoss<a class="method_anchor" id="torch_nn_SoftMarginLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5910,9 +5796,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MultiLabelSoftMarginLoss"></a>
-
-### <code><i>class</i></code> torch.nn.MultiLabelSoftMarginLoss
+### <code><i>class</i></code> torch.nn.MultiLabelSoftMarginLoss<a class="method_anchor" id="torch_nn_MultiLabelSoftMarginLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5934,9 +5818,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_CosineEmbeddingLoss"></a>
-
-### <code><i>class</i></code> torch.nn.CosineEmbeddingLoss
+### <code><i>class</i></code> torch.nn.CosineEmbeddingLoss<a class="method_anchor" id="torch_nn_CosineEmbeddingLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5956,9 +5838,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_MultiMarginLoss"></a>
-
-### <code><i>class</i></code> torch.nn.MultiMarginLoss
+### <code><i>class</i></code> torch.nn.MultiMarginLoss<a class="method_anchor" id="torch_nn_MultiMarginLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -5984,9 +5864,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_TripletMarginLoss"></a>
-
-### <code><i>class</i></code> torch.nn.TripletMarginLoss
+### <code><i>class</i></code> torch.nn.TripletMarginLoss<a class="method_anchor" id="torch_nn_TripletMarginLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -6011,9 +5889,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_TripletMarginWithDistanceLoss"></a>
-
-### <code><i>class</i></code> torch.nn.TripletMarginWithDistanceLoss
+### <code><i>class</i></code> torch.nn.TripletMarginWithDistanceLoss<a class="method_anchor" id="torch_nn_TripletMarginWithDistanceLoss"></a>
 
 <div style="margin-left: 2em">
 
@@ -6037,9 +5913,7 @@
 
 ## Vision Layers
 
-<a class="method_anchor" id="torch_nn_PixelShuffle"></a>
-
-### <code><i>class</i></code> torch.nn.PixelShuffle
+### <code><i>class</i></code> torch.nn.PixelShuffle<a class="method_anchor" id="torch_nn_PixelShuffle"></a>
 
 <div style="margin-left: 2em">
 
@@ -6061,9 +5935,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_PixelUnshuffle"></a>
-
-### <code><i>class</i></code> torch.nn.PixelUnshuffle
+### <code><i>class</i></code> torch.nn.PixelUnshuffle<a class="method_anchor" id="torch_nn_PixelUnshuffle"></a>
 
 <div style="margin-left: 2em">
 
@@ -6085,9 +5957,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_Upsample"></a>
-
-### <code><i>class</i></code> torch.nn.Upsample
+### <code><i>class</i></code> torch.nn.Upsample<a class="method_anchor" id="torch_nn_Upsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -6115,9 +5985,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_UpsamplingNearest2d"></a>
-
-### <code><i>class</i></code> torch.nn.UpsamplingNearest2d
+### <code><i>class</i></code> torch.nn.UpsamplingNearest2d<a class="method_anchor" id="torch_nn_UpsamplingNearest2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -6144,9 +6012,7 @@
 
 ## Shuffle Layers
 
-<a class="method_anchor" id="torch_nn_ChannelShuffle"></a>
-
-### <code><i>class</i></code> torch.nn.ChannelShuffle
+### <code><i>class</i></code> torch.nn.ChannelShuffle<a class="method_anchor" id="torch_nn_ChannelShuffle"></a>
 
 <div style="margin-left: 2em">
 
@@ -6170,9 +6036,7 @@
 
 ## DataParallel Layers (multi-GPU, distributed)
 
-<a class="method_anchor" id="torch_nn_DataParallel"></a>
-
-### <code><i>class</i></code> torch.nn.DataParallel
+### <code><i>class</i></code> torch.nn.DataParallel<a class="method_anchor" id="torch_nn_DataParallel"></a>
 
 <div style="margin-left: 2em">
 
@@ -6192,9 +6056,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel"></a>
-
-### <code><i>class</i></code> torch.nn.parallel.DistributedDataParallel
+### <code><i>class</i></code> torch.nn.parallel.DistributedDataParallel<a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel"></a>
 
 <div style="margin-left: 2em">
 
@@ -6212,7 +6074,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id722 -->
 
-> <font size="3">join()</font><a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_join"></a>
+<a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_join"></a>
+
+> <font size="3">join()</font>
 
 <div style="margin-left: 2em">
 
@@ -6232,7 +6096,9 @@
 
 </div>
 
-> <font size="3">join_hook()</font><a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_join_hook"></a>
+<a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_join_hook"></a>
+
+> <font size="3">join_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -6252,7 +6118,9 @@
 
 </div>
 
-> <font size="3">no_sync()</font><a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_no_sync"></a>
+<a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_no_sync"></a>
+
+> <font size="3">no_sync()</font>
 
 <div style="margin-left: 2em">
 
@@ -6272,7 +6140,9 @@
 
 </div>
 
-> <font size="3">register_comm_hook()</font><a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_register_comm_hook"></a>
+<a class="method_anchor" id="torch_nn_parallel_DistributedDataParallel_register_comm_hook"></a>
+
+> <font size="3">register_comm_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -6296,9 +6166,7 @@
 
 ## Utilities
 
-<a class="method_anchor" id="torch_nn_utils_clip_grad_norm_"></a>
-
-### torch.nn.utils.clip_grad_norm_
+### torch.nn.utils.clip_grad_norm_<a class="method_anchor" id="torch_nn_utils_clip_grad_norm_"></a>
 
 <div style="margin-left: 2em">
 
@@ -6320,9 +6188,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_clip_grad_norm"></a>
-
-### torch.nn.utils.clip_grad_norm
+### torch.nn.utils.clip_grad_norm<a class="method_anchor" id="torch_nn_utils_clip_grad_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -6342,9 +6208,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_clip_grad_value_"></a>
-
-### torch.nn.utils.clip_grad_value_
+### torch.nn.utils.clip_grad_value_<a class="method_anchor" id="torch_nn_utils_clip_grad_value_"></a>
 
 <div style="margin-left: 2em">
 
@@ -6366,9 +6230,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_get_total_norm"></a>
-
-### torch.nn.utils.get_total_norm
+### torch.nn.utils.get_total_norm<a class="method_anchor" id="torch_nn_utils_get_total_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -6388,9 +6250,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_clip_grads_with_norm_"></a>
-
-### torch.nn.utils.clip_grads_with_norm_
+### torch.nn.utils.clip_grads_with_norm_<a class="method_anchor" id="torch_nn_utils_clip_grads_with_norm_"></a>
 
 <div style="margin-left: 2em">
 
@@ -6410,9 +6270,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_parameters_to_vector"></a>
-
-### torch.nn.utils.parameters\_to\_vector
+### torch.nn.utils.parameters\_to\_vector<a class="method_anchor" id="torch_nn_utils_parameters_to_vector"></a>
 
 <div style="margin-left: 2em">
 
@@ -6432,9 +6290,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_vector_to_parameters"></a>
-
-### torch.nn.utils.vector_to_parameters
+### torch.nn.utils.vector_to_parameters<a class="method_anchor" id="torch_nn_utils_vector_to_parameters"></a>
 
 <div style="margin-left: 2em">
 
@@ -6456,9 +6312,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_fuse_conv_bn_eval"></a>
-
-### torch.nn.utils.fuse\_conv\_bn\_eval
+### torch.nn.utils.fuse\_conv\_bn\_eval<a class="method_anchor" id="torch_nn_utils_fuse_conv_bn_eval"></a>
 
 <div style="margin-left: 2em">
 
@@ -6478,9 +6332,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_fuse_conv_bn_weights"></a>
-
-### torch.nn.utils.fuse_conv_bn_weights
+### torch.nn.utils.fuse_conv_bn_weights<a class="method_anchor" id="torch_nn_utils_fuse_conv_bn_weights"></a>
 
 <div style="margin-left: 2em">
 
@@ -6500,9 +6352,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_fuse_linear_bn_weights"></a>
-
-### torch.nn.utils.fuse\_linear\_bn\_weights
+### torch.nn.utils.fuse\_linear\_bn\_weights<a class="method_anchor" id="torch_nn_utils_fuse_linear_bn_weights"></a>
 
 <div style="margin-left: 2em">
 
@@ -6522,9 +6372,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_convert_conv2d_weight_memory_format"></a>
-
-### torch.nn.utils.convert\_conv2d\_weight\_memory\_format
+### torch.nn.utils.convert\_conv2d\_weight\_memory\_format<a class="method_anchor" id="torch_nn_utils_convert_conv2d_weight_memory_format"></a>
 
 <div style="margin-left: 2em">
 
@@ -6544,9 +6392,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_convert_conv3d_weight_memory_format"></a>
-
-### torch.nn.utils.convert\_conv3d\_weight\_memory\_format
+### torch.nn.utils.convert\_conv3d\_weight\_memory\_format<a class="method_anchor" id="torch_nn_utils_convert_conv3d_weight_memory_format"></a>
 
 <div style="margin-left: 2em">
 
@@ -6566,9 +6412,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_weight_norm"></a>
-
-### torch.nn.utils.weight_norm
+### torch.nn.utils.weight_norm<a class="method_anchor" id="torch_nn_utils_weight_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -6588,9 +6432,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_remove_weight_norm"></a>
-
-### torch.nn.utils.remove_weight_norm
+### torch.nn.utils.remove_weight_norm<a class="method_anchor" id="torch_nn_utils_remove_weight_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -6610,9 +6452,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_spectral_norm"></a>
-
-### torch.nn.utils.spectral_norm
+### torch.nn.utils.spectral_norm<a class="method_anchor" id="torch_nn_utils_spectral_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -6632,9 +6472,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_remove_spectral_norm"></a>
-
-### torch.nn.utils.remove_spectral_norm
+### torch.nn.utils.remove_spectral_norm<a class="method_anchor" id="torch_nn_utils_remove_spectral_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -6654,9 +6492,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_skip_init"></a>
-
-### torch.nn.utils.skip_init
+### torch.nn.utils.skip_init<a class="method_anchor" id="torch_nn_utils_skip_init"></a>
 
 <div style="margin-left: 2em">
 
@@ -6676,9 +6512,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.BasePruningMethod
+### <code><i>class</i></code> torch.nn.utils.prune.BasePruningMethod<a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod"></a>
 
 <div style="margin-left: 2em">
 
@@ -6696,7 +6530,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id764 -->
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -6716,7 +6552,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -6738,7 +6576,9 @@
 
 </div>
 
-> <font size="3">compute_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_compute_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_compute_mask"></a>
+
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -6758,7 +6598,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -6780,7 +6622,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_BasePruningMethod_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -6804,9 +6648,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.PruningContainer
+### <code><i>class</i></code> torch.nn.utils.prune.PruningContainer<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer"></a>
 
 <div style="margin-left: 2em">
 
@@ -6824,7 +6666,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id782 -->
 
-> <font size="3">add_pruning_method()</font><a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_add_pruning_method"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_add_pruning_method"></a>
+
+> <font size="3">add_pruning_method()</font>
 
 <div style="margin-left: 2em">
 
@@ -6844,7 +6688,9 @@
 
 </div>
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -6864,7 +6710,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -6884,7 +6732,9 @@
 
 </div>
 
-> <font size="3">compute_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_compute_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_compute_mask"></a>
+
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -6906,7 +6756,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -6928,7 +6780,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_PruningContainer_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -6952,9 +6806,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_Identity"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.Identity
+### <code><i>class</i></code> torch.nn.utils.prune.Identity<a class="method_anchor" id="torch_nn_utils_prune_Identity"></a>
 
 <div style="margin-left: 2em">
 
@@ -6962,7 +6814,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_Identity_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_Identity_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -6984,7 +6838,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_Identity_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_Identity_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7006,7 +6862,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_Identity_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_Identity_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -7028,7 +6886,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_Identity_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_Identity_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -7052,9 +6912,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.RandomUnstructured
+### <code><i>class</i></code> torch.nn.utils.prune.RandomUnstructured<a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7074,7 +6932,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -7096,7 +6956,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7118,7 +6980,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -7140,7 +7004,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomUnstructured_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -7162,9 +7028,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.L1Unstructured
+### <code><i>class</i></code> torch.nn.utils.prune.L1Unstructured<a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7184,7 +7048,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -7206,7 +7072,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7228,7 +7096,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -7250,7 +7120,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_L1Unstructured_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -7274,9 +7146,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_RandomStructured"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.RandomStructured
+### <code><i>class</i></code> torch.nn.utils.prune.RandomStructured<a class="method_anchor" id="torch_nn_utils_prune_RandomStructured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7296,7 +7166,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -7318,7 +7190,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7340,7 +7214,9 @@
 
 </div>
 
-> <font size="3">compute_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_compute_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_compute_mask"></a>
+
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7362,7 +7238,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -7382,7 +7260,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_RandomStructured_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -7404,9 +7284,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_LnStructured"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.LnStructured
+### <code><i>class</i></code> torch.nn.utils.prune.LnStructured<a class="method_anchor" id="torch_nn_utils_prune_LnStructured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7426,7 +7304,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_LnStructured_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_LnStructured_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -7448,7 +7328,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_LnStructured_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_LnStructured_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7470,7 +7352,9 @@
 
 </div>
 
-> <font size="3">compute_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_LnStructured_compute_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_LnStructured_compute_mask"></a>
+
+> <font size="3">compute_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7492,7 +7376,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_LnStructured_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_LnStructured_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -7514,7 +7400,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_LnStructured_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_LnStructured_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -7538,9 +7426,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask"></a>
-
-### <code><i>class</i></code> torch.nn.utils.prune.CustomFromMask
+### <code><i>class</i></code> torch.nn.utils.prune.CustomFromMask<a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask"></a>
 
 <div style="margin-left: 2em">
 
@@ -7560,7 +7446,9 @@
 
 **限制与说明**： `input`仅支持int64
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_apply"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -7582,7 +7470,9 @@
 
 </div>
 
-> <font size="3">apply_mask()</font><a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_apply_mask"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_apply_mask"></a>
+
+> <font size="3">apply_mask()</font>
 
 <div style="margin-left: 2em">
 
@@ -7602,7 +7492,9 @@
 
 </div>
 
-> <font size="3">prune()</font><a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_prune"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_prune"></a>
+
+> <font size="3">prune()</font>
 
 <div style="margin-left: 2em">
 
@@ -7622,7 +7514,9 @@
 
 </div>
 
-> <font size="3">remove()</font><a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_remove"></a>
+<a class="method_anchor" id="torch_nn_utils_prune_CustomFromMask_remove"></a>
+
+> <font size="3">remove()</font>
 
 <div style="margin-left: 2em">
 
@@ -7644,9 +7538,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_identity"></a>
-
-### torch.nn.utils.prune.identity
+### torch.nn.utils.prune.identity<a class="method_anchor" id="torch_nn_utils_prune_identity"></a>
 
 <div style="margin-left: 2em">
 
@@ -7666,9 +7558,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_random_unstructured"></a>
-
-### torch.nn.utils.prune.random_unstructured
+### torch.nn.utils.prune.random_unstructured<a class="method_anchor" id="torch_nn_utils_prune_random_unstructured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7688,9 +7578,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_l1_unstructured"></a>
-
-### torch.nn.utils.prune.l1_unstructured
+### torch.nn.utils.prune.l1_unstructured<a class="method_anchor" id="torch_nn_utils_prune_l1_unstructured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7710,9 +7598,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_random_structured"></a>
-
-### torch.nn.utils.prune.random_structured
+### torch.nn.utils.prune.random_structured<a class="method_anchor" id="torch_nn_utils_prune_random_structured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7732,9 +7618,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_ln_structured"></a>
-
-### torch.nn.utils.prune.ln_structured
+### torch.nn.utils.prune.ln_structured<a class="method_anchor" id="torch_nn_utils_prune_ln_structured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7754,9 +7638,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_global_unstructured"></a>
-
-### torch.nn.utils.prune.global_unstructured
+### torch.nn.utils.prune.global_unstructured<a class="method_anchor" id="torch_nn_utils_prune_global_unstructured"></a>
 
 <div style="margin-left: 2em">
 
@@ -7776,9 +7658,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_custom_from_mask"></a>
-
-### torch.nn.utils.prune.custom_from_mask
+### torch.nn.utils.prune.custom_from_mask<a class="method_anchor" id="torch_nn_utils_prune_custom_from_mask"></a>
 
 <div style="margin-left: 2em">
 
@@ -7800,9 +7680,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_remove"></a>
-
-### torch.nn.utils.prune.remove
+### torch.nn.utils.prune.remove<a class="method_anchor" id="torch_nn_utils_prune_remove"></a>
 
 <div style="margin-left: 2em">
 
@@ -7822,9 +7700,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_prune_is_pruned"></a>
-
-### torch.nn.utils.prune.is_pruned
+### torch.nn.utils.prune.is_pruned<a class="method_anchor" id="torch_nn_utils_prune_is_pruned"></a>
 
 <div style="margin-left: 2em">
 
@@ -7845,9 +7721,7 @@
 </div>
 
 <!-- npu="910b,A3" id1028 -->
-<a class="method_anchor" id="torch_nn_utils_parametrizations_orthogonal"></a>
-
-### torch.nn.utils.parametrizations.orthogonal
+### torch.nn.utils.parametrizations.orthogonal<a class="method_anchor" id="torch_nn_utils_parametrizations_orthogonal"></a>
 
 <div style="margin-left: 2em">
 
@@ -7867,9 +7741,7 @@
 </div>
 <!-- end id1029 -->
 
-<a class="method_anchor" id="torch_nn_utils_parametrizations_weight_norm"></a>
-
-### torch.nn.utils.parametrizations.weight_norm
+### torch.nn.utils.parametrizations.weight_norm<a class="method_anchor" id="torch_nn_utils_parametrizations_weight_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -7889,9 +7761,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_parametrizations_spectral_norm"></a>
-
-### torch.nn.utils.parametrizations.spectral_norm
+### torch.nn.utils.parametrizations.spectral_norm<a class="method_anchor" id="torch_nn_utils_parametrizations_spectral_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -7911,9 +7781,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_parametrize_register_parametrization"></a>
-
-### torch.nn.utils.parametrize.register_parametrization
+### torch.nn.utils.parametrize.register_parametrization<a class="method_anchor" id="torch_nn_utils_parametrize_register_parametrization"></a>
 
 <div style="margin-left: 2em">
 
@@ -7933,9 +7801,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_parametrize_remove_parametrizations"></a>
-
-### torch.nn.utils.parametrize.remove_parametrizations
+### torch.nn.utils.parametrize.remove_parametrizations<a class="method_anchor" id="torch_nn_utils_parametrize_remove_parametrizations"></a>
 
 <div style="margin-left: 2em">
 
@@ -7955,9 +7821,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_parametrize_cached"></a>
-
-### torch.nn.utils.parametrize.cached
+### torch.nn.utils.parametrize.cached<a class="method_anchor" id="torch_nn_utils_parametrize_cached"></a>
 
 <div style="margin-left: 2em">
 
@@ -7977,9 +7841,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_parametrize_is_parametrized"></a>
-
-### torch.nn.utils.parametrize.is_parametrized
+### torch.nn.utils.parametrize.is_parametrized<a class="method_anchor" id="torch_nn_utils_parametrize_is_parametrized"></a>
 
 <div style="margin-left: 2em">
 
@@ -7999,9 +7861,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_parametrize_ParametrizationList"></a>
-
-### <code><i>class</i></code> torch.nn.utils.parametrize.ParametrizationList
+### <code><i>class</i></code> torch.nn.utils.parametrize.ParametrizationList<a class="method_anchor" id="torch_nn_utils_parametrize_ParametrizationList"></a>
 
 <div style="margin-left: 2em">
 
@@ -8019,7 +7879,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id944 -->
 
-> <font size="3">right_inverse()</font><a class="method_anchor" id="torch_nn_utils_parametrize_ParametrizationList_right_inverse"></a>
+<a class="method_anchor" id="torch_nn_utils_parametrize_ParametrizationList_right_inverse"></a>
+
+> <font size="3">right_inverse()</font>
 
 <div style="margin-left: 2em">
 
@@ -8043,9 +7905,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_stateless_functional_call"></a>
-
-### torch.nn.utils.stateless.functional_call
+### torch.nn.utils.stateless.functional_call<a class="method_anchor" id="torch_nn_utils_stateless_functional_call"></a>
 
 <div style="margin-left: 2em">
 
@@ -8065,9 +7925,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence"></a>
-
-### <code><i>class</i></code> torch.nn.utils.rnn.PackedSequence
+### <code><i>class</i></code> torch.nn.utils.rnn.PackedSequence<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence"></a>
 
 <div style="margin-left: 2em">
 
@@ -8087,7 +7945,9 @@
 
 **限制与说明**： `input`仅支持fp32，int64
 
-> <font size="3">batch_sizes()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_batch_sizes"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_batch_sizes"></a>
+
+> <font size="3">batch_sizes()</font>
 
 <div style="margin-left: 2em">
 
@@ -8107,7 +7967,9 @@
 
 </div>
 
-> <font size="3">count()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_count"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_count"></a>
+
+> <font size="3">count()</font>
 
 <div style="margin-left: 2em">
 
@@ -8129,7 +7991,9 @@
 
 </div>
 
-> <font size="3">data()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_data"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_data"></a>
+
+> <font size="3">data()</font>
 
 <div style="margin-left: 2em">
 
@@ -8149,7 +8013,9 @@
 
 </div>
 
-> <font size="3">index()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_index"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_index"></a>
+
+> <font size="3">index()</font>
 
 <div style="margin-left: 2em">
 
@@ -8171,7 +8037,9 @@
 
 </div>
 
-> <font size="3">is_cuda()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_is_cuda"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_is_cuda"></a>
+
+> <font size="3">is_cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -8191,7 +8059,9 @@
 
 </div>
 
-> <font size="3">is_pinned()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_is_pinned"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_is_pinned"></a>
+
+> <font size="3">is_pinned()</font>
 
 <div style="margin-left: 2em">
 
@@ -8211,7 +8081,9 @@
 
 </div>
 
-> <font size="3">sorted_indices()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_sorted_indices"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_sorted_indices"></a>
+
+> <font size="3">sorted_indices()</font>
 
 <div style="margin-left: 2em">
 
@@ -8231,7 +8103,9 @@
 
 </div>
 
-> <font size="3">to()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_to"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_to"></a>
+
+> <font size="3">to()</font>
 
 <div style="margin-left: 2em">
 
@@ -8253,7 +8127,9 @@
 
 </div>
 
-> <font size="3">unsorted_indices()</font><a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_unsorted_indices"></a>
+<a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_unsorted_indices"></a>
+
+> <font size="3">unsorted_indices()</font>
 
 <div style="margin-left: 2em">
 
@@ -8275,9 +8151,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_rnn_pack_padded_sequence"></a>
-
-### torch.nn.utils.rnn.pack_padded_sequence
+### torch.nn.utils.rnn.pack_padded_sequence<a class="method_anchor" id="torch_nn_utils_rnn_pack_padded_sequence"></a>
 
 <div style="margin-left: 2em">
 
@@ -8297,9 +8171,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_rnn_pad_packed_sequence"></a>
-
-### torch.nn.utils.rnn.pad_packed_sequence
+### torch.nn.utils.rnn.pad_packed_sequence<a class="method_anchor" id="torch_nn_utils_rnn_pad_packed_sequence"></a>
 
 <div style="margin-left: 2em">
 
@@ -8319,9 +8191,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_rnn_pad_sequence"></a>
-
-### torch.nn.utils.rnn.pad_sequence
+### torch.nn.utils.rnn.pad_sequence<a class="method_anchor" id="torch_nn_utils_rnn_pad_sequence"></a>
 
 <div style="margin-left: 2em">
 
@@ -8343,9 +8213,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_rnn_pack_sequence"></a>
-
-### torch.nn.utils.rnn.pack_sequence
+### torch.nn.utils.rnn.pack_sequence<a class="method_anchor" id="torch_nn_utils_rnn_pack_sequence"></a>
 
 <div style="margin-left: 2em">
 
@@ -8365,9 +8233,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_rnn_unpack_sequence"></a>
-
-### torch.nn.utils.rnn.unpack_sequence
+### torch.nn.utils.rnn.unpack_sequence<a class="method_anchor" id="torch_nn_utils_rnn_unpack_sequence"></a>
 
 <div style="margin-left: 2em">
 
@@ -8387,9 +8253,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_utils_rnn_unpad_sequence"></a>
-
-### torch.nn.utils.rnn.unpad_sequence
+### torch.nn.utils.rnn.unpad_sequence<a class="method_anchor" id="torch_nn_utils_rnn_unpad_sequence"></a>
 
 <div style="margin-left: 2em">
 
@@ -8409,9 +8273,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_parameter_is_lazy"></a>
-
-### torch.nn.parameter.is_lazy
+### torch.nn.parameter.is_lazy<a class="method_anchor" id="torch_nn_parameter_is_lazy"></a>
 
 <div style="margin-left: 2em">
 
@@ -8431,9 +8293,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_flatten_Flatten"></a>
-
-### <code><i>class</i></code> torch.nn.modules.flatten.Flatten
+### <code><i>class</i></code> torch.nn.modules.flatten.Flatten<a class="method_anchor" id="torch_nn_modules_flatten_Flatten"></a>
 
 <div style="margin-left: 2em">
 
@@ -8455,9 +8315,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_modules_flatten_Unflatten"></a>
-
-### <code><i>class</i></code> torch.nn.modules.flatten.Unflatten
+### <code><i>class</i></code> torch.nn.modules.flatten.Unflatten<a class="method_anchor" id="torch_nn_modules_flatten_Unflatten"></a>
 
 <div style="margin-left: 2em">
 
@@ -8481,9 +8339,7 @@
 
 ## Lazy Modules Initialization
 
-<a class="method_anchor" id="torch_nn_modules_lazy_LazyModuleMixin"></a>
-
-### <code><i>class</i></code> torch.nn.modules.lazy.LazyModuleMixin
+### <code><i>class</i></code> torch.nn.modules.lazy.LazyModuleMixin<a class="method_anchor" id="torch_nn_modules_lazy_LazyModuleMixin"></a>
 
 <div style="margin-left: 2em">
 
@@ -8503,7 +8359,9 @@
 
 **限制与说明**： `input`仅支持fp32
 
-> <font size="3">has_uninitialized_params()</font><a class="method_anchor" id="torch_nn_modules_lazy_LazyModuleMixin_has_uninitialized_params"></a>
+<a class="method_anchor" id="torch_nn_modules_lazy_LazyModuleMixin_has_uninitialized_params"></a>
+
+> <font size="3">has_uninitialized_params()</font>
 
 <div style="margin-left: 2em">
 
@@ -8525,7 +8383,9 @@
 
 </div>
 
-> <font size="3">initialize_parameters()</font><a class="method_anchor" id="torch_nn_modules_lazy_LazyModuleMixin_initialize_parameters"></a>
+<a class="method_anchor" id="torch_nn_modules_lazy_LazyModuleMixin_initialize_parameters"></a>
+
+> <font size="3">initialize_parameters()</font>
 
 <div style="margin-left: 2em">
 

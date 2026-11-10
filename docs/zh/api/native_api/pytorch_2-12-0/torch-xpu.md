@@ -9,9 +9,7 @@
 
 ## Random Number Generator
 
-<a class="method_anchor" id="torch_xpu_set_rng_state"></a>
-
-### torch.xpu.set\_rng\_state
+### torch.xpu.set\_rng\_state<a class="method_anchor" id="torch_xpu_set_rng_state"></a>
 
 <div style="margin-left: 2em">
 

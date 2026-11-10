@@ -23,9 +23,7 @@
 
 ## torch.finfo
 
-<a class="method_anchor" id="torch_finfo"></a>
-
-### <code><i>class</i></code> torch.finfo
+### <code><i>class</i></code> torch.finfo<a class="method_anchor" id="torch_finfo"></a>
 
 <div style="margin-left: 2em">
 
@@ -47,9 +45,7 @@
 
 ## torch.iinfo
 
-<a class="method_anchor" id="torch_iinfo"></a>
-
-### <code><i>class</i></code> torch.iinfo
+### <code><i>class</i></code> torch.iinfo<a class="method_anchor" id="torch_iinfo"></a>
 
 <div style="margin-left: 2em">
 

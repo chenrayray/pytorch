@@ -27,9 +27,7 @@
 ## torch.onnx APIs
 
 <!-- npu="910b,A3,950" id43 -->
-<a class="method_anchor" id="torch_onnx_ONNXProgram"></a>
-
-### <code><i>class</i></code> torch.onnx.ONNXProgram
+### <code><i>class</i></code> torch.onnx.ONNXProgram<a class="method_anchor" id="torch_onnx_ONNXProgram"></a>
 <!-- end id43 -->
 
 <div style="margin-left: 2em">
@@ -47,7 +45,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
-> <font size="3">model_proto()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
+<a class="method_anchor" id="torch_onnx_ONNXProgram_model_proto"></a>
+
+> <font size="3">model_proto()</font>
 
 <div style="margin-left: 2em">
 
@@ -67,7 +67,9 @@
 
 </div>
 
-> <font size="3">save()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
+<a class="method_anchor" id="torch_onnx_ONNXProgram_save"></a>
+
+> <font size="3">save()</font>
 
 <div style="margin-left: 2em">
 
@@ -87,7 +89,9 @@
 
 </div>
 
-> <font size="3">initialize_inference_session()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
+<a class="method_anchor" id="torch_onnx_ONNXProgram_initialize_inference_session"></a>
+
+> <font size="3">initialize_inference_session()</font>
 
 <div style="margin-left: 2em">
 
@@ -107,7 +111,9 @@
 
 </div>
 
-> <font size="3">release()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_release"></a>
+<a class="method_anchor" id="torch_onnx_ONNXProgram_release"></a>
+
+> <font size="3">release()</font>
 
 <div style="margin-left: 2em">
 
@@ -127,7 +133,9 @@
 
 </div>
 
-> <font size="3">optimize()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_optimize"></a>
+<a class="method_anchor" id="torch_onnx_ONNXProgram_optimize"></a>
+
+> <font size="3">optimize()</font>
 
 <div style="margin-left: 2em">
 
@@ -149,9 +157,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_OnnxExporterError"></a>
-
-### <code><i>class</i></code> torch.onnx.OnnxExporterError
+### <code><i>class</i></code> torch.onnx.OnnxExporterError<a class="method_anchor" id="torch_onnx_OnnxExporterError"></a>
 
 <div style="margin-left: 2em">
 
@@ -171,9 +177,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_export"></a>
-
-### torch.onnx.export
+### torch.onnx.export<a class="method_anchor" id="torch_onnx_export"></a>
 
 <div style="margin-left: 2em">
 
@@ -193,9 +197,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_register_custom_op_symbolic"></a>
-
-### torch.onnx.register_custom_op_symbolic
+### torch.onnx.register_custom_op_symbolic<a class="method_anchor" id="torch_onnx_register_custom_op_symbolic"></a>
 
 <div style="margin-left: 2em">
 
@@ -215,9 +217,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_unregister_custom_op_symbolic"></a>
-
-### torch.onnx.unregister_custom_op_symbolic
+### torch.onnx.unregister_custom_op_symbolic<a class="method_anchor" id="torch_onnx_unregister_custom_op_symbolic"></a>
 
 <div style="margin-left: 2em">
 
@@ -237,9 +237,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_select_model_mode_for_export"></a>
-
-### torch.onnx.select_model_mode_for_export
+### torch.onnx.select_model_mode_for_export<a class="method_anchor" id="torch_onnx_select_model_mode_for_export"></a>
 
 <div style="margin-left: 2em">
 
@@ -259,9 +257,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_is_in_onnx_export"></a>
-
-### torch.onnx.is_in_onnx_export
+### torch.onnx.is_in_onnx_export<a class="method_anchor" id="torch_onnx_is_in_onnx_export"></a>
 
 <div style="margin-left: 2em">
 
@@ -285,7 +281,9 @@
 
 <div style="margin-left: 2em">
 
-> <font size="3">apply_weights()</font><a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
+<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
+
+> <font size="3">apply_weights()</font>
 
 <div style="margin-left: 2em">
 
@@ -307,9 +305,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_verification_verify_onnx_program"></a>
-
-### torch.onnx.verification.verify_onnx_program
+### torch.onnx.verification.verify_onnx_program<a class="method_anchor" id="torch_onnx_verification_verify_onnx_program"></a>
 
 <div style="margin-left: 2em">
 
@@ -329,9 +325,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_onnx_verification_VerificationInfo"></a>
-
-### <code><i>class</i></code> torch.onnx.verification.VerificationInfo
+### <code><i>class</i></code> torch.onnx.verification.VerificationInfo<a class="method_anchor" id="torch_onnx_verification_VerificationInfo"></a>
 
 <div style="margin-left: 2em">
 
@@ -349,7 +343,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id47 -->
 
-> <font size="3"><code><i>classmethod</i></code> from_tensors()</font><a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
+<a class="method_anchor" id="torch_onnx_verification_VerificationInfo_from_tensors"></a>
+
+> <font size="3"><code><i>classmethod</i></code> from_tensors()</font>
 
 <div style="margin-left: 2em">
 

@@ -22,9 +22,7 @@
 
 ## API Reference
 
-<a class="method_anchor" id="torch_distributed_pipelining_SplitPoint"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.SplitPoint
+### <code><i>class</i></code> torch.distributed.pipelining.SplitPoint<a class="method_anchor" id="torch_distributed_pipelining_SplitPoint"></a>
 
 <div style="margin-left: 2em">
 
@@ -44,9 +42,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_pipeline"></a>
-
-### torch.distributed.pipelining.pipeline
+### torch.distributed.pipelining.pipeline<a class="method_anchor" id="torch_distributed_pipelining_pipeline"></a>
 
 <div style="margin-left: 2em">
 
@@ -66,9 +62,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_Pipe"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.Pipe
+### <code><i>class</i></code> torch.distributed.pipelining.Pipe<a class="method_anchor" id="torch_distributed_pipelining_Pipe"></a>
 
 <div style="margin-left: 2em">
 
@@ -88,9 +82,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_pipe_split"></a>
-
-### torch.distributed.pipelining.pipe_split
+### torch.distributed.pipelining.pipe_split<a class="method_anchor" id="torch_distributed_pipelining_pipe_split"></a>
 
 <div style="margin-left: 2em">
 
@@ -110,9 +102,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_microbatch_TensorChunkSpec"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.microbatch.TensorChunkSpec
+### <code><i>class</i></code> torch.distributed.pipelining.microbatch.TensorChunkSpec<a class="method_anchor" id="torch_distributed_pipelining_microbatch_TensorChunkSpec"></a>
 
 <div style="margin-left: 2em">
 
@@ -132,9 +122,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_microbatch_split_args_kwargs_into_chunks"></a>
-
-### torch.distributed.pipelining.microbatch.split_args_kwargs_into_chunks
+### torch.distributed.pipelining.microbatch.split_args_kwargs_into_chunks<a class="method_anchor" id="torch_distributed_pipelining_microbatch_split_args_kwargs_into_chunks"></a>
 
 <div style="margin-left: 2em">
 
@@ -154,9 +142,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_microbatch_merge_chunks"></a>
-
-### torch.distributed.pipelining.microbatch.merge_chunks
+### torch.distributed.pipelining.microbatch.merge_chunks<a class="method_anchor" id="torch_distributed_pipelining_microbatch_merge_chunks"></a>
 
 <div style="margin-left: 2em">
 
@@ -176,9 +162,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_stage_PipelineStage"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.stage.PipelineStage
+### <code><i>class</i></code> torch.distributed.pipelining.stage.PipelineStage<a class="method_anchor" id="torch_distributed_pipelining_stage_PipelineStage"></a>
 
 <div style="margin-left: 2em">
 
@@ -198,9 +182,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_stage_build_stage"></a>
-
-### torch.distributed.pipelining.stage.build_stage
+### torch.distributed.pipelining.stage.build_stage<a class="method_anchor" id="torch_distributed_pipelining_stage_build_stage"></a>
 
 <div style="margin-left: 2em">
 
@@ -220,9 +202,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleGPipe"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleGPipe
+### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleGPipe<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleGPipe"></a>
 
 <div style="margin-left: 2em">
 
@@ -242,9 +222,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_schedules_Schedule1F1B"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.schedules.Schedule1F1B
+### <code><i>class</i></code> torch.distributed.pipelining.schedules.Schedule1F1B<a class="method_anchor" id="torch_distributed_pipelining_schedules_Schedule1F1B"></a>
 
 <div style="margin-left: 2em">
 
@@ -264,9 +242,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleInterleaved1F1B"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleInterleaved1F1B
+### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleInterleaved1F1B<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleInterleaved1F1B"></a>
 
 <div style="margin-left: 2em">
 
@@ -286,9 +262,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleLoopedBFS"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleLoopedBFS
+### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleLoopedBFS<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleLoopedBFS"></a>
 
 <div style="margin-left: 2em">
 
@@ -308,9 +282,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleInterleavedZeroBubble"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleInterleavedZeroBubble
+### <code><i>class</i></code> torch.distributed.pipelining.schedules.ScheduleInterleavedZeroBubble<a class="method_anchor" id="torch_distributed_pipelining_schedules_ScheduleInterleavedZeroBubble"></a>
 
 <div style="margin-left: 2em">
 
@@ -330,9 +302,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleSingle"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.schedules.PipelineScheduleSingle
+### <code><i>class</i></code> torch.distributed.pipelining.schedules.PipelineScheduleSingle<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleSingle"></a>
 
 <div style="margin-left: 2em">
 
@@ -350,7 +320,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id36 -->
 
-> <font size="3">step()</font><a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleSingle_step"></a>
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleSingle_step"></a>
+
+> <font size="3">step()</font>
 
 <div style="margin-left: 2em">
 
@@ -372,9 +344,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleMulti"></a>
-
-### <code><i>class</i></code> torch.distributed.pipelining.schedules.PipelineScheduleMulti
+### <code><i>class</i></code> torch.distributed.pipelining.schedules.PipelineScheduleMulti<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleMulti"></a>
 
 <div style="margin-left: 2em">
 
@@ -392,7 +362,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id42 -->
 
-> <font size="3">step()</font><a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleMulti_step"></a>
+<a class="method_anchor" id="torch_distributed_pipelining_schedules_PipelineScheduleMulti_step"></a>
+
+> <font size="3">step()</font>
 
 <div style="margin-left: 2em">
 

@@ -24,9 +24,7 @@
 
 ## Special cases
 
-<a class="method_anchor" id="torch_UntypedStorage"></a>
-
-### <code><i>class</i></code> torch.UntypedStorage
+### <code><i>class</i></code> torch.UntypedStorage<a class="method_anchor" id="torch_UntypedStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -45,7 +43,9 @@
 <!-- end id3 -->
 
 <!-- npu="910b,A3" id376 -->
-> <font size="3">bfloat16()</font><a class="method_anchor" id="torch_UntypedStorage_bfloat16"></a>
+<a class="method_anchor" id="torch_UntypedStorage_bfloat16"></a>
+
+> <font size="3">bfloat16()</font>
 
 <div style="margin-left: 2em">
 
@@ -65,7 +65,9 @@
 </div>
 <!-- end id377 -->
 
-> <font size="3">bool()</font><a class="method_anchor" id="torch_UntypedStorage_bool"></a>
+<a class="method_anchor" id="torch_UntypedStorage_bool"></a>
+
+> <font size="3">bool()</font>
 
 <div style="margin-left: 2em">
 
@@ -85,7 +87,9 @@
 
 </div>
 
-> <font size="3">byte()</font><a class="method_anchor" id="torch_UntypedStorage_byte"></a>
+<a class="method_anchor" id="torch_UntypedStorage_byte"></a>
+
+> <font size="3">byte()</font>
 
 <div style="margin-left: 2em">
 
@@ -106,7 +110,9 @@
 </div>
 
 <!-- npu="910b,A3" id378 -->
-> <font size="3">byteswap()</font><a class="method_anchor" id="torch_UntypedStorage_byteswap"></a>
+<a class="method_anchor" id="torch_UntypedStorage_byteswap"></a>
+
+> <font size="3">byteswap()</font>
 
 <div style="margin-left: 2em">
 
@@ -126,7 +132,9 @@
 </div>
 <!-- end id379 -->
 
-> <font size="3">char()</font><a class="method_anchor" id="torch_UntypedStorage_char"></a>
+<a class="method_anchor" id="torch_UntypedStorage_char"></a>
+
+> <font size="3">char()</font>
 
 <div style="margin-left: 2em">
 
@@ -146,7 +154,9 @@
 
 </div>
 
-> <font size="3">clone()</font><a class="method_anchor" id="torch_UntypedStorage_clone"></a>
+<a class="method_anchor" id="torch_UntypedStorage_clone"></a>
+
+> <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
 
@@ -167,7 +177,9 @@
 </div>
 
 <!-- npu="910b,A3" id380 -->
-> <font size="3">complex_double()</font><a class="method_anchor" id="torch_UntypedStorage_complex_double"></a>
+<a class="method_anchor" id="torch_UntypedStorage_complex_double"></a>
+
+> <font size="3">complex_double()</font>
 
 <div style="margin-left: 2em">
 
@@ -188,7 +200,9 @@
 <!-- end id381 -->
 
 <!-- npu="910b,A3" id382 -->
-> <font size="3">complex_float()</font><a class="method_anchor" id="torch_UntypedStorage_complex_float"></a>
+<a class="method_anchor" id="torch_UntypedStorage_complex_float"></a>
+
+> <font size="3">complex_float()</font>
 
 <div style="margin-left: 2em">
 
@@ -208,7 +222,9 @@
 </div>
 <!-- end id383 -->
 
-> <font size="3">copy_()</font><a class="method_anchor" id="torch_UntypedStorage_copy_"></a>
+<a class="method_anchor" id="torch_UntypedStorage_copy_"></a>
+
+> <font size="3">copy_()</font>
 
 <div style="margin-left: 2em">
 
@@ -228,7 +244,9 @@
 
 </div>
 
-> <font size="3">cpu()</font><a class="method_anchor" id="torch_UntypedStorage_cpu"></a>
+<a class="method_anchor" id="torch_UntypedStorage_cpu"></a>
+
+> <font size="3">cpu()</font>
 
 <div style="margin-left: 2em">
 
@@ -248,7 +266,9 @@
 
 </div>
 
-> <font size="3">cuda()</font><a class="method_anchor" id="torch_UntypedStorage_cuda"></a>
+<a class="method_anchor" id="torch_UntypedStorage_cuda"></a>
+
+> <font size="3">cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -268,7 +288,9 @@
 
 </div>
 
-> <font size="3">data_ptr()</font><a class="method_anchor" id="torch_UntypedStorage_data_ptr"></a>
+<a class="method_anchor" id="torch_UntypedStorage_data_ptr"></a>
+
+> <font size="3">data_ptr()</font>
 
 <div style="margin-left: 2em">
 
@@ -288,7 +310,9 @@
 
 </div>
 
-> <font size="3">device()</font><a class="method_anchor" id="torch_UntypedStorage_device"></a>
+<a class="method_anchor" id="torch_UntypedStorage_device"></a>
+
+> <font size="3">device()</font>
 
 <div style="margin-left: 2em">
 
@@ -308,7 +332,9 @@
 
 </div>
 
-> <font size="3">double()</font><a class="method_anchor" id="torch_UntypedStorage_double"></a>
+<a class="method_anchor" id="torch_UntypedStorage_double"></a>
+
+> <font size="3">double()</font>
 
 <div style="margin-left: 2em">
 
@@ -328,7 +354,9 @@
 
 </div>
 
-> <font size="3">element_size()</font><a class="method_anchor" id="torch_UntypedStorage_element_size"></a>
+<a class="method_anchor" id="torch_UntypedStorage_element_size"></a>
+
+> <font size="3">element_size()</font>
 
 <div style="margin-left: 2em">
 
@@ -348,7 +376,9 @@
 
 </div>
 
-> <font size="3">filename()</font><a class="method_anchor" id="torch_UntypedStorage_filename"></a>
+<a class="method_anchor" id="torch_UntypedStorage_filename"></a>
+
+> <font size="3">filename()</font>
 
 <div style="margin-left: 2em">
 
@@ -368,7 +398,9 @@
 
 </div>
 
-> <font size="3">fill_()</font><a class="method_anchor" id="torch_UntypedStorage_fill_"></a>
+<a class="method_anchor" id="torch_UntypedStorage_fill_"></a>
+
+> <font size="3">fill_()</font>
 
 <div style="margin-left: 2em">
 
@@ -388,7 +420,9 @@
 
 </div>
 
-> <font size="3">float()</font><a class="method_anchor" id="torch_UntypedStorage_float"></a>
+<a class="method_anchor" id="torch_UntypedStorage_float"></a>
+
+> <font size="3">float()</font>
 
 <div style="margin-left: 2em">
 
@@ -408,7 +442,9 @@
 
 </div>
 
-> <font size="3">from_buffer()</font><a class="method_anchor" id="torch_UntypedStorage_from_buffer"></a>
+<a class="method_anchor" id="torch_UntypedStorage_from_buffer"></a>
+
+> <font size="3">from_buffer()</font>
 
 <div style="margin-left: 2em">
 
@@ -428,7 +464,9 @@
 
 </div>
 
-> <font size="3">from_file()</font><a class="method_anchor" id="torch_UntypedStorage_from_file"></a>
+<a class="method_anchor" id="torch_UntypedStorage_from_file"></a>
+
+> <font size="3">from_file()</font>
 
 <div style="margin-left: 2em">
 
@@ -448,7 +486,9 @@
 
 </div>
 
-> <font size="3">get_device()</font><a class="method_anchor" id="torch_UntypedStorage_get_device"></a>
+<a class="method_anchor" id="torch_UntypedStorage_get_device"></a>
+
+> <font size="3">get_device()</font>
 
 <div style="margin-left: 2em">
 
@@ -468,7 +508,9 @@
 
 </div>
 
-> <font size="3">half()</font><a class="method_anchor" id="torch_UntypedStorage_half"></a>
+<a class="method_anchor" id="torch_UntypedStorage_half"></a>
+
+> <font size="3">half()</font>
 
 <div style="margin-left: 2em">
 
@@ -488,7 +530,9 @@
 
 </div>
 
-> <font size="3">int()</font><a class="method_anchor" id="torch_UntypedStorage_int"></a>
+<a class="method_anchor" id="torch_UntypedStorage_int"></a>
+
+> <font size="3">int()</font>
 
 <div style="margin-left: 2em">
 
@@ -508,7 +552,9 @@
 
 </div>
 
-> <font size="3">is_cuda()</font><a class="method_anchor" id="torch_UntypedStorage_is_cuda"></a>
+<a class="method_anchor" id="torch_UntypedStorage_is_cuda"></a>
+
+> <font size="3">is_cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -528,7 +574,9 @@
 
 </div>
 
-> <font size="3">is_pinned()</font><a class="method_anchor" id="torch_UntypedStorage_is_pinned"></a>
+<a class="method_anchor" id="torch_UntypedStorage_is_pinned"></a>
+
+> <font size="3">is_pinned()</font>
 
 <div style="margin-left: 2em">
 
@@ -549,7 +597,9 @@
 </div>
 
 <!-- npu="910b,A3" id384 -->
-> <font size="3">is_shared()</font><a class="method_anchor" id="torch_UntypedStorage_is_shared"></a>
+<a class="method_anchor" id="torch_UntypedStorage_is_shared"></a>
+
+> <font size="3">is_shared()</font>
 
 <div style="margin-left: 2em">
 
@@ -570,7 +620,9 @@
 <!-- end id385 -->
 
 <!-- npu="910b,A3" id386 -->
-> <font size="3">is_sparse()</font><a class="method_anchor" id="torch_UntypedStorage_is_sparse"></a>
+<a class="method_anchor" id="torch_UntypedStorage_is_sparse"></a>
+
+> <font size="3">is_sparse()</font>
 
 <div style="margin-left: 2em">
 
@@ -591,7 +643,9 @@
 <!-- end id387 -->
 
 <!-- npu="910b,A3" id388 -->
-> <font size="3">is_sparse_csr()</font><a class="method_anchor" id="torch_UntypedStorage_is_sparse_csr"></a>
+<a class="method_anchor" id="torch_UntypedStorage_is_sparse_csr"></a>
+
+> <font size="3">is_sparse_csr()</font>
 
 <div style="margin-left: 2em">
 
@@ -611,7 +665,9 @@
 </div>
 <!-- end id389 -->
 
-> <font size="3">long()</font><a class="method_anchor" id="torch_UntypedStorage_long"></a>
+<a class="method_anchor" id="torch_UntypedStorage_long"></a>
+
+> <font size="3">long()</font>
 
 <div style="margin-left: 2em">
 
@@ -631,7 +687,9 @@
 
 </div>
 
-> <font size="3">nbytes()</font><a class="method_anchor" id="torch_UntypedStorage_nbytes"></a>
+<a class="method_anchor" id="torch_UntypedStorage_nbytes"></a>
+
+> <font size="3">nbytes()</font>
 
 <div style="margin-left: 2em">
 
@@ -651,7 +709,9 @@
 
 </div>
 
-> <font size="3">new()</font><a class="method_anchor" id="torch_UntypedStorage_new"></a>
+<a class="method_anchor" id="torch_UntypedStorage_new"></a>
+
+> <font size="3">new()</font>
 
 <div style="margin-left: 2em">
 
@@ -671,7 +731,9 @@
 
 </div>
 
-> <font size="3">pin_memory()</font><a class="method_anchor" id="torch_UntypedStorage_pin_memory"></a>
+<a class="method_anchor" id="torch_UntypedStorage_pin_memory"></a>
+
+> <font size="3">pin_memory()</font>
 
 <div style="margin-left: 2em">
 
@@ -691,7 +753,9 @@
 
 </div>
 
-> <font size="3">resizable()</font><a class="method_anchor" id="torch_UntypedStorage_resizable"></a>
+<a class="method_anchor" id="torch_UntypedStorage_resizable"></a>
+
+> <font size="3">resizable()</font>
 
 <div style="margin-left: 2em">
 
@@ -711,7 +775,9 @@
 
 </div>
 
-> <font size="3">resize_()</font><a class="method_anchor" id="torch_UntypedStorage_resize_"></a>
+<a class="method_anchor" id="torch_UntypedStorage_resize_"></a>
+
+> <font size="3">resize_()</font>
 
 <div style="margin-left: 2em">
 
@@ -732,7 +798,9 @@
 </div>
 
 <!-- npu="910b,A3" id390 -->
-> <font size="3">share_memory_()</font><a class="method_anchor" id="torch_UntypedStorage_share_memory_"></a>
+<a class="method_anchor" id="torch_UntypedStorage_share_memory_"></a>
+
+> <font size="3">share_memory_()</font>
 
 <div style="margin-left: 2em">
 
@@ -752,7 +820,9 @@
 </div>
 <!-- end id391 -->
 
-> <font size="3">short()</font><a class="method_anchor" id="torch_UntypedStorage_short"></a>
+<a class="method_anchor" id="torch_UntypedStorage_short"></a>
+
+> <font size="3">short()</font>
 
 <div style="margin-left: 2em">
 
@@ -772,7 +842,9 @@
 
 </div>
 
-> <font size="3">size()</font><a class="method_anchor" id="torch_UntypedStorage_size"></a>
+<a class="method_anchor" id="torch_UntypedStorage_size"></a>
+
+> <font size="3">size()</font>
 
 <div style="margin-left: 2em">
 
@@ -792,7 +864,9 @@
 
 </div>
 
-> <font size="3">to()</font><a class="method_anchor" id="torch_UntypedStorage_to"></a>
+<a class="method_anchor" id="torch_UntypedStorage_to"></a>
+
+> <font size="3">to()</font>
 
 <div style="margin-left: 2em">
 
@@ -813,7 +887,9 @@
 </div>
 
 <!-- npu="910b,A3" id392 -->
-> <font size="3">tolist()</font><a class="method_anchor" id="torch_UntypedStorage_tolist"></a>
+<a class="method_anchor" id="torch_UntypedStorage_tolist"></a>
+
+> <font size="3">tolist()</font>
 
 <div style="margin-left: 2em">
 
@@ -833,7 +909,9 @@
 </div>
 <!-- end id393 -->
 
-> <font size="3">type()</font><a class="method_anchor" id="torch_UntypedStorage_type"></a>
+<a class="method_anchor" id="torch_UntypedStorage_type"></a>
+
+> <font size="3">type()</font>
 
 <div style="margin-left: 2em">
 
@@ -853,7 +931,9 @@
 
 </div>
 
-> <font size="3">untyped()</font><a class="method_anchor" id="torch_UntypedStorage_untyped"></a>
+<a class="method_anchor" id="torch_UntypedStorage_untyped"></a>
+
+> <font size="3">untyped()</font>
 
 <div style="margin-left: 2em">
 
@@ -877,9 +957,7 @@
 
 ## Legacy Typed Storage
 
-<a class="method_anchor" id="torch_TypedStorage"></a>
-
-### <code><i>class</i></code> torch.TypedStorage
+### <code><i>class</i></code> torch.TypedStorage<a class="method_anchor" id="torch_TypedStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -898,7 +976,9 @@
 <!-- end id234 -->
 
 <!-- npu="910b,A3" id420 -->
-> <font size="3">bfloat16()</font><a class="method_anchor" id="torch_TypedStorage_bfloat16"></a>
+<a class="method_anchor" id="torch_TypedStorage_bfloat16"></a>
+
+> <font size="3">bfloat16()</font>
 
 <div style="margin-left: 2em">
 
@@ -918,7 +998,9 @@
 </div>
 <!-- end id421 -->
 
-> <font size="3">bool()</font><a class="method_anchor" id="torch_TypedStorage_bool"></a>
+<a class="method_anchor" id="torch_TypedStorage_bool"></a>
+
+> <font size="3">bool()</font>
 
 <div style="margin-left: 2em">
 
@@ -938,7 +1020,9 @@
 
 </div>
 
-> <font size="3">byte()</font><a class="method_anchor" id="torch_TypedStorage_byte"></a>
+<a class="method_anchor" id="torch_TypedStorage_byte"></a>
+
+> <font size="3">byte()</font>
 
 <div style="margin-left: 2em">
 
@@ -958,7 +1042,9 @@
 
 </div>
 
-> <font size="3">char()</font><a class="method_anchor" id="torch_TypedStorage_char"></a>
+<a class="method_anchor" id="torch_TypedStorage_char"></a>
+
+> <font size="3">char()</font>
 
 <div style="margin-left: 2em">
 
@@ -978,7 +1064,9 @@
 
 </div>
 
-> <font size="3">clone()</font><a class="method_anchor" id="torch_TypedStorage_clone"></a>
+<a class="method_anchor" id="torch_TypedStorage_clone"></a>
+
+> <font size="3">clone()</font>
 
 <div style="margin-left: 2em">
 
@@ -999,7 +1087,9 @@
 </div>
 
 <!-- npu="910b,A3" id422 -->
-> <font size="3">complex_double()</font><a class="method_anchor" id="torch_TypedStorage_complex_double"></a>
+<a class="method_anchor" id="torch_TypedStorage_complex_double"></a>
+
+> <font size="3">complex_double()</font>
 
 <div style="margin-left: 2em">
 
@@ -1020,7 +1110,9 @@
 <!-- end id423 -->
 
 <!-- npu="910b,A3" id424 -->
-> <font size="3">complex_float()</font><a class="method_anchor" id="torch_TypedStorage_complex_float"></a>
+<a class="method_anchor" id="torch_TypedStorage_complex_float"></a>
+
+> <font size="3">complex_float()</font>
 
 <div style="margin-left: 2em">
 
@@ -1040,7 +1132,9 @@
 </div>
 <!-- end id425 -->
 
-> <font size="3">copy_()</font><a class="method_anchor" id="torch_TypedStorage_copy_"></a>
+<a class="method_anchor" id="torch_TypedStorage_copy_"></a>
+
+> <font size="3">copy_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1060,7 +1154,9 @@
 
 </div>
 
-> <font size="3">cpu()</font><a class="method_anchor" id="torch_TypedStorage_cpu"></a>
+<a class="method_anchor" id="torch_TypedStorage_cpu"></a>
+
+> <font size="3">cpu()</font>
 
 <div style="margin-left: 2em">
 
@@ -1080,7 +1176,9 @@
 
 </div>
 
-> <font size="3">cuda()</font><a class="method_anchor" id="torch_TypedStorage_cuda"></a>
+<a class="method_anchor" id="torch_TypedStorage_cuda"></a>
+
+> <font size="3">cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -1100,7 +1198,9 @@
 
 </div>
 
-> <font size="3">data_ptr()</font><a class="method_anchor" id="torch_TypedStorage_data_ptr"></a>
+<a class="method_anchor" id="torch_TypedStorage_data_ptr"></a>
+
+> <font size="3">data_ptr()</font>
 
 <div style="margin-left: 2em">
 
@@ -1120,7 +1220,9 @@
 
 </div>
 
-> <font size="3">device()</font><a class="method_anchor" id="torch_TypedStorage_device"></a>
+<a class="method_anchor" id="torch_TypedStorage_device"></a>
+
+> <font size="3">device()</font>
 
 <div style="margin-left: 2em">
 
@@ -1140,7 +1242,9 @@
 
 </div>
 
-> <font size="3">double()</font><a class="method_anchor" id="torch_TypedStorage_double"></a>
+<a class="method_anchor" id="torch_TypedStorage_double"></a>
+
+> <font size="3">double()</font>
 
 <div style="margin-left: 2em">
 
@@ -1160,7 +1264,9 @@
 
 </div>
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_TypedStorage_dtype"></a>
+<a class="method_anchor" id="torch_TypedStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1180,7 +1286,9 @@
 
 </div>
 
-> <font size="3">element_size()</font><a class="method_anchor" id="torch_TypedStorage_element_size"></a>
+<a class="method_anchor" id="torch_TypedStorage_element_size"></a>
+
+> <font size="3">element_size()</font>
 
 <div style="margin-left: 2em">
 
@@ -1201,7 +1309,9 @@
 </div>
 
 <!-- npu="910b,A3" id426 -->
-> <font size="3">filename()</font><a class="method_anchor" id="torch_TypedStorage_filename"></a>
+<a class="method_anchor" id="torch_TypedStorage_filename"></a>
+
+> <font size="3">filename()</font>
 
 <div style="margin-left: 2em">
 
@@ -1221,7 +1331,9 @@
 </div>
 <!-- end id427 -->
 
-> <font size="3">fill_()</font><a class="method_anchor" id="torch_TypedStorage_fill_"></a>
+<a class="method_anchor" id="torch_TypedStorage_fill_"></a>
+
+> <font size="3">fill_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1241,7 +1353,9 @@
 
 </div>
 
-> <font size="3">float()</font><a class="method_anchor" id="torch_TypedStorage_float"></a>
+<a class="method_anchor" id="torch_TypedStorage_float"></a>
+
+> <font size="3">float()</font>
 
 <div style="margin-left: 2em">
 
@@ -1261,7 +1375,9 @@
 
 </div>
 
-> <font size="3">from_buffer()</font><a class="method_anchor" id="torch_TypedStorage_from_buffer"></a>
+<a class="method_anchor" id="torch_TypedStorage_from_buffer"></a>
+
+> <font size="3">from_buffer()</font>
 
 <div style="margin-left: 2em">
 
@@ -1281,7 +1397,9 @@
 
 </div>
 
-> <font size="3">from_file()</font><a class="method_anchor" id="torch_TypedStorage_from_file"></a>
+<a class="method_anchor" id="torch_TypedStorage_from_file"></a>
+
+> <font size="3">from_file()</font>
 
 <div style="margin-left: 2em">
 
@@ -1301,7 +1419,9 @@
 
 </div>
 
-> <font size="3">get_device()</font><a class="method_anchor" id="torch_TypedStorage_get_device"></a>
+<a class="method_anchor" id="torch_TypedStorage_get_device"></a>
+
+> <font size="3">get_device()</font>
 
 <div style="margin-left: 2em">
 
@@ -1321,7 +1441,9 @@
 
 </div>
 
-> <font size="3">half()</font><a class="method_anchor" id="torch_TypedStorage_half"></a>
+<a class="method_anchor" id="torch_TypedStorage_half"></a>
+
+> <font size="3">half()</font>
 
 <div style="margin-left: 2em">
 
@@ -1341,7 +1463,9 @@
 
 </div>
 
-> <font size="3">int()</font><a class="method_anchor" id="torch_TypedStorage_int"></a>
+<a class="method_anchor" id="torch_TypedStorage_int"></a>
+
+> <font size="3">int()</font>
 
 <div style="margin-left: 2em">
 
@@ -1361,7 +1485,9 @@
 
 </div>
 
-> <font size="3">is_cuda()</font><a class="method_anchor" id="torch_TypedStorage_is_cuda"></a>
+<a class="method_anchor" id="torch_TypedStorage_is_cuda"></a>
+
+> <font size="3">is_cuda()</font>
 
 <div style="margin-left: 2em">
 
@@ -1381,7 +1507,9 @@
 
 </div>
 
-> <font size="3">is_pinned()</font><a class="method_anchor" id="torch_TypedStorage_is_pinned"></a>
+<a class="method_anchor" id="torch_TypedStorage_is_pinned"></a>
+
+> <font size="3">is_pinned()</font>
 
 <div style="margin-left: 2em">
 
@@ -1402,7 +1530,9 @@
 </div>
 
 <!-- npu="910b,A3" id428 -->
-> <font size="3">is_shared()</font><a class="method_anchor" id="torch_TypedStorage_is_shared"></a>
+<a class="method_anchor" id="torch_TypedStorage_is_shared"></a>
+
+> <font size="3">is_shared()</font>
 
 <div style="margin-left: 2em">
 
@@ -1422,7 +1552,9 @@
 </div>
 <!-- end id429 -->
 
-> <font size="3">is_sparse()</font><a class="method_anchor" id="torch_TypedStorage_is_sparse"></a>
+<a class="method_anchor" id="torch_TypedStorage_is_sparse"></a>
+
+> <font size="3">is_sparse()</font>
 
 <div style="margin-left: 2em">
 
@@ -1442,7 +1574,9 @@
 
 </div>
 
-> <font size="3">long()</font><a class="method_anchor" id="torch_TypedStorage_long"></a>
+<a class="method_anchor" id="torch_TypedStorage_long"></a>
+
+> <font size="3">long()</font>
 
 <div style="margin-left: 2em">
 
@@ -1462,7 +1596,9 @@
 
 </div>
 
-> <font size="3">nbytes()</font><a class="method_anchor" id="torch_TypedStorage_nbytes"></a>
+<a class="method_anchor" id="torch_TypedStorage_nbytes"></a>
+
+> <font size="3">nbytes()</font>
 
 <div style="margin-left: 2em">
 
@@ -1482,7 +1618,9 @@
 
 </div>
 
-> <font size="3">pickle_storage_type()</font><a class="method_anchor" id="torch_TypedStorage_pickle_storage_type"></a>
+<a class="method_anchor" id="torch_TypedStorage_pickle_storage_type"></a>
+
+> <font size="3">pickle_storage_type()</font>
 
 <div style="margin-left: 2em">
 
@@ -1502,7 +1640,9 @@
 
 </div>
 
-> <font size="3">pin_memory()</font><a class="method_anchor" id="torch_TypedStorage_pin_memory"></a>
+<a class="method_anchor" id="torch_TypedStorage_pin_memory"></a>
+
+> <font size="3">pin_memory()</font>
 
 <div style="margin-left: 2em">
 
@@ -1522,7 +1662,9 @@
 
 </div>
 
-> <font size="3">resizable()</font><a class="method_anchor" id="torch_TypedStorage_resizable"></a>
+<a class="method_anchor" id="torch_TypedStorage_resizable"></a>
+
+> <font size="3">resizable()</font>
 
 <div style="margin-left: 2em">
 
@@ -1542,7 +1684,9 @@
 
 </div>
 
-> <font size="3">resize_()</font><a class="method_anchor" id="torch_TypedStorage_resize_"></a>
+<a class="method_anchor" id="torch_TypedStorage_resize_"></a>
+
+> <font size="3">resize_()</font>
 
 <div style="margin-left: 2em">
 
@@ -1562,7 +1706,9 @@
 
 </div>
 
-> <font size="3">short()</font><a class="method_anchor" id="torch_TypedStorage_short"></a>
+<a class="method_anchor" id="torch_TypedStorage_short"></a>
+
+> <font size="3">short()</font>
 
 <div style="margin-left: 2em">
 
@@ -1582,7 +1728,9 @@
 
 </div>
 
-> <font size="3">size()</font><a class="method_anchor" id="torch_TypedStorage_size"></a>
+<a class="method_anchor" id="torch_TypedStorage_size"></a>
+
+> <font size="3">size()</font>
 
 <div style="margin-left: 2em">
 
@@ -1602,7 +1750,9 @@
 
 </div>
 
-> <font size="3">tolist()</font><a class="method_anchor" id="torch_TypedStorage_tolist"></a>
+<a class="method_anchor" id="torch_TypedStorage_tolist"></a>
+
+> <font size="3">tolist()</font>
 
 <div style="margin-left: 2em">
 
@@ -1622,7 +1772,9 @@
 
 </div>
 
-> <font size="3">type()</font><a class="method_anchor" id="torch_TypedStorage_type"></a>
+<a class="method_anchor" id="torch_TypedStorage_type"></a>
+
+> <font size="3">type()</font>
 
 <div style="margin-left: 2em">
 
@@ -1642,7 +1794,9 @@
 
 </div>
 
-> <font size="3">untyped()</font><a class="method_anchor" id="torch_TypedStorage_untyped"></a>
+<a class="method_anchor" id="torch_TypedStorage_untyped"></a>
+
+> <font size="3">untyped()</font>
 
 <div style="margin-left: 2em">
 
@@ -1664,9 +1818,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_DoubleStorage"></a>
-
-### <code><i>class</i></code> torch.DoubleStorage
+### <code><i>class</i></code> torch.DoubleStorage<a class="method_anchor" id="torch_DoubleStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -1684,7 +1836,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id144 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_DoubleStorage_dtype"></a>
+<a class="method_anchor" id="torch_DoubleStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1706,9 +1860,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_FloatStorage"></a>
-
-### <code><i>class</i></code> torch.FloatStorage
+### <code><i>class</i></code> torch.FloatStorage<a class="method_anchor" id="torch_FloatStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -1726,7 +1878,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id363 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_FloatStorage_dtype"></a>
+<a class="method_anchor" id="torch_FloatStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1748,9 +1902,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_HalfStorage"></a>
-
-### <code><i>class</i></code> torch.HalfStorage
+### <code><i>class</i></code> torch.HalfStorage<a class="method_anchor" id="torch_HalfStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -1768,7 +1920,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id150 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_HalfStorage_dtype"></a>
+<a class="method_anchor" id="torch_HalfStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1790,9 +1944,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_LongStorage"></a>
-
-### <code><i>class</i></code> torch.LongStorage
+### <code><i>class</i></code> torch.LongStorage<a class="method_anchor" id="torch_LongStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -1810,7 +1962,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id156 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_LongStorage_dtype"></a>
+<a class="method_anchor" id="torch_LongStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1832,9 +1986,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_IntStorage"></a>
-
-### <code><i>class</i></code> torch.IntStorage
+### <code><i>class</i></code> torch.IntStorage<a class="method_anchor" id="torch_IntStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -1852,7 +2004,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id369 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_IntStorage_dtype"></a>
+<a class="method_anchor" id="torch_IntStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1874,9 +2028,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ShortStorage"></a>
-
-### <code><i>class</i></code> torch.ShortStorage
+### <code><i>class</i></code> torch.ShortStorage<a class="method_anchor" id="torch_ShortStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -1894,7 +2046,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id162 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_ShortStorage_dtype"></a>
+<a class="method_anchor" id="torch_ShortStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1918,9 +2072,7 @@
 
 <!-- npu="910b,A3" id430 -->
 <!-- npu="910b,A3" id394 -->
-<a class="method_anchor" id="torch_BFloat16Storage"></a>
-
-### <code><i>class</i></code> torch.BFloat16Storage
+### <code><i>class</i></code> torch.BFloat16Storage<a class="method_anchor" id="torch_BFloat16Storage"></a>
 <!-- end id394 -->
 
 <div style="margin-left: 2em">
@@ -1939,7 +2091,9 @@
 <!-- end id185 -->
 
 <!-- npu="910b,A3" id396 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_BFloat16Storage_dtype"></a>
+<a class="method_anchor" id="torch_BFloat16Storage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -1964,9 +2118,7 @@
 
 <!-- npu="910b,A3" id431 -->
 <!-- npu="910b,A3" id398 -->
-<a class="method_anchor" id="torch_ComplexDoubleStorage"></a>
-
-### <code><i>class</i></code> torch.ComplexDoubleStorage
+### <code><i>class</i></code> torch.ComplexDoubleStorage<a class="method_anchor" id="torch_ComplexDoubleStorage"></a>
 <!-- end id398 -->
 
 <div style="margin-left: 2em">
@@ -1985,7 +2137,9 @@
 <!-- end id191 -->
 
 <!-- npu="910b,A3" id400 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_ComplexDoubleStorage_dtype"></a>
+<a class="method_anchor" id="torch_ComplexDoubleStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2010,9 +2164,7 @@
 
 <!-- npu="910b,A3" id432 -->
 <!-- npu="910b,A3" id402 -->
-<a class="method_anchor" id="torch_ComplexFloatStorage"></a>
-
-### <code><i>class</i></code> torch.ComplexFloatStorage
+### <code><i>class</i></code> torch.ComplexFloatStorage<a class="method_anchor" id="torch_ComplexFloatStorage"></a>
 <!-- end id402 -->
 
 <div style="margin-left: 2em">
@@ -2031,7 +2183,9 @@
 <!-- end id197 -->
 
 <!-- npu="910b,A3" id404 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_ComplexFloatStorage_dtype"></a>
+<a class="method_anchor" id="torch_ComplexFloatStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2056,9 +2210,7 @@
 
 <!-- npu="910b,A3" id433 -->
 <!-- npu="910b,A3" id406 -->
-<a class="method_anchor" id="torch_QUInt8Storage"></a>
-
-### <code><i>class</i></code> torch.QUInt8Storage
+### <code><i>class</i></code> torch.QUInt8Storage<a class="method_anchor" id="torch_QUInt8Storage"></a>
 <!-- end id406 -->
 
 <div style="margin-left: 2em">
@@ -2077,7 +2229,9 @@
 <!-- end id203 -->
 
 <!-- npu="910b,A3" id408 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_QUInt8Storage_dtype"></a>
+<a class="method_anchor" id="torch_QUInt8Storage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2104,9 +2258,7 @@
 
 <!-- npu="910b,A3" id434 -->
 <!-- npu="910b,A3" id410 -->
-<a class="method_anchor" id="torch_QInt8Storage"></a>
-
-### <code><i>class</i></code> torch.QInt8Storage
+### <code><i>class</i></code> torch.QInt8Storage<a class="method_anchor" id="torch_QInt8Storage"></a>
 <!-- end id410 -->
 
 <div style="margin-left: 2em">
@@ -2125,7 +2277,9 @@
 <!-- end id209 -->
 
 <!-- npu="910b,A3" id412 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_QInt8Storage_dtype"></a>
+<a class="method_anchor" id="torch_QInt8Storage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2150,9 +2304,7 @@
 </div>
 <!-- end id434 -->
 
-<a class="method_anchor" id="torch_CharStorage"></a>
-
-### <code><i>class</i></code> torch.CharStorage
+### <code><i>class</i></code> torch.CharStorage<a class="method_anchor" id="torch_CharStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -2170,7 +2322,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id168 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_CharStorage_dtype"></a>
+<a class="method_anchor" id="torch_CharStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2192,9 +2346,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_ByteStorage"></a>
-
-### <code><i>class</i></code> torch.ByteStorage
+### <code><i>class</i></code> torch.ByteStorage<a class="method_anchor" id="torch_ByteStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -2212,7 +2364,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id174 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_ByteStorage_dtype"></a>
+<a class="method_anchor" id="torch_ByteStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2234,9 +2388,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_BoolStorage"></a>
-
-### <code><i>class</i></code> torch.BoolStorage
+### <code><i>class</i></code> torch.BoolStorage<a class="method_anchor" id="torch_BoolStorage"></a>
 
 <div style="margin-left: 2em">
 
@@ -2254,7 +2406,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id180 -->
 
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_BoolStorage_dtype"></a>
+<a class="method_anchor" id="torch_BoolStorage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2277,16 +2431,16 @@
 </div>
 
 <!-- npu="910b,A3" id435 -->
-<a class="method_anchor" id="torch_QInt32Storage"></a>
-
-### <code><i>class</i></code> torch.QInt32Storage
+### <code><i>class</i></code> torch.QInt32Storage<a class="method_anchor" id="torch_QInt32Storage"></a>
 
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.QInt32Storage](https://pytorch.org/docs/2.14/storage.html#torch.QInt32Storage)
 
 <!-- npu="910b,A3" id414 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_QInt32Storage_dtype"></a>
+<a class="method_anchor" id="torch_QInt32Storage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2311,9 +2465,7 @@
 </div>
 <!-- end id435 -->
 
-<a class="method_anchor" id="torch_QUInt4x2Storage"></a>
-
-### <code><i>class</i></code> torch.QUInt4x2Storage
+### <code><i>class</i></code> torch.QUInt4x2Storage<a class="method_anchor" id="torch_QUInt4x2Storage"></a>
 
 <div style="margin-left: 2em">
 
@@ -2332,7 +2484,9 @@
 <!-- end id222 -->
 
 <!-- npu="910b,A3" id416 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_QUInt4x2Storage_dtype"></a>
+<a class="method_anchor" id="torch_QUInt4x2Storage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 
@@ -2356,9 +2510,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_QUInt2x4Storage"></a>
-
-### <code><i>class</i></code> torch.QUInt2x4Storage
+### <code><i>class</i></code> torch.QUInt2x4Storage<a class="method_anchor" id="torch_QUInt2x4Storage"></a>
 
 <div style="margin-left: 2em">
 
@@ -2377,7 +2529,9 @@
 <!-- end id228 -->
 
 <!-- npu="910b,A3" id418 -->
-> <font size="3">dtype()</font><a class="method_anchor" id="torch_QUInt2x4Storage_dtype"></a>
+<a class="method_anchor" id="torch_QUInt2x4Storage_dtype"></a>
+
+> <font size="3">dtype()</font>
 
 <div style="margin-left: 2em">
 

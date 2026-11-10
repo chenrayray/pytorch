@@ -14,9 +14,7 @@
 </div>
 
 <!-- npu="910b,A3" id3 -->
-<a class="method_anchor" id="torch_utils_model_zoo_load_url"></a>
-
-### torch.utils.model_zoo.load_url
+### torch.utils.model_zoo.load_url<a class="method_anchor" id="torch_utils_model_zoo_load_url"></a>
 
 <div style="margin-left: 2em">
 

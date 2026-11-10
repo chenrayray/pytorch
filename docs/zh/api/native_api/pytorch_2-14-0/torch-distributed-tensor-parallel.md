@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_parallel_parallelize_module"></a>
-
-### torch.distributed.tensor.parallel.parallelize_module
+### torch.distributed.tensor.parallel.parallelize_module<a class="method_anchor" id="torch_distributed_tensor_parallel_parallelize_module"></a>
 
 <div style="margin-left: 2em">
 
@@ -35,9 +33,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_parallel_ColwiseParallel"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.parallel.ColwiseParallel
+### <code><i>class</i></code> torch.distributed.tensor.parallel.ColwiseParallel<a class="method_anchor" id="torch_distributed_tensor_parallel_ColwiseParallel"></a>
 
 <div style="margin-left: 2em">
 
@@ -59,9 +55,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_parallel_RowwiseParallel"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.parallel.RowwiseParallel
+### <code><i>class</i></code> torch.distributed.tensor.parallel.RowwiseParallel<a class="method_anchor" id="torch_distributed_tensor_parallel_RowwiseParallel"></a>
 
 <div style="margin-left: 2em">
 
@@ -81,9 +75,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_tensor_parallel_SequenceParallel"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.parallel.SequenceParallel
+### <code><i>class</i></code> torch.distributed.tensor.parallel.SequenceParallel<a class="method_anchor" id="torch_distributed_tensor_parallel_SequenceParallel"></a>
 
 <div style="margin-left: 2em">
 
@@ -104,9 +96,7 @@
 </div>
 
 <!-- npu="910b,A3" id20 -->
-<a class="method_anchor" id="torch_distributed_tensor_parallel_PrepareModuleOutput"></a>
-
-### <code><i>class</i></code> torch.distributed.tensor.parallel.PrepareModuleOutput
+### <code><i>class</i></code> torch.distributed.tensor.parallel.PrepareModuleOutput<a class="method_anchor" id="torch_distributed_tensor_parallel_PrepareModuleOutput"></a>
 
 <div style="margin-left: 2em">
 
@@ -126,9 +116,7 @@
 </div>
 <!-- end id21 -->
 
-<a class="method_anchor" id="torch_distributed_tensor_parallel_loss_parallel"></a>
-
-### torch.distributed.tensor.parallel.loss_parallel
+### torch.distributed.tensor.parallel.loss_parallel<a class="method_anchor" id="torch_distributed_tensor_parallel_loss_parallel"></a>
 
 <div style="margin-left: 2em">
 

@@ -22,9 +22,7 @@
 
 ## API Reference
 
-<a class="method_anchor" id="torch_package_PackagingError"></a>
-
-### <code><i>class</i></code> torch.package.PackagingError
+### <code><i>class</i></code> torch.package.PackagingError<a class="method_anchor" id="torch_package_PackagingError"></a>
 
 <div style="margin-left: 2em">
 
@@ -44,9 +42,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_package_EmptyMatchError"></a>
-
-### <code><i>class</i></code> torch.package.EmptyMatchError
+### <code><i>class</i></code> torch.package.EmptyMatchError<a class="method_anchor" id="torch_package_EmptyMatchError"></a>
 
 <div style="margin-left: 2em">
 
@@ -66,9 +62,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_package_PackageExporter"></a>
-
-### <code><i>class</i></code> torch.package.PackageExporter
+### <code><i>class</i></code> torch.package.PackageExporter<a class="method_anchor" id="torch_package_PackageExporter"></a>
 
 <div style="margin-left: 2em">
 
@@ -86,7 +80,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
-> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_package_PackageExporter___init__"></a>
+<a class="method_anchor" id="torch_package_PackageExporter___init__"></a>
+
+> <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
 
@@ -106,7 +102,9 @@
 
 </div>
 
-> <font size="3">add_dependency()</font><a class="method_anchor" id="torch_package_PackageExporter_add_dependency"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_add_dependency"></a>
+
+> <font size="3">add_dependency()</font>
 
 <div style="margin-left: 2em">
 
@@ -126,7 +124,9 @@
 
 </div>
 
-> <font size="3">all_paths()</font><a class="method_anchor" id="torch_package_PackageExporter_all_paths"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_all_paths"></a>
+
+> <font size="3">all_paths()</font>
 
 <div style="margin-left: 2em">
 
@@ -146,7 +146,9 @@
 
 </div>
 
-> <font size="3">close()</font><a class="method_anchor" id="torch_package_PackageExporter_close"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_close"></a>
+
+> <font size="3">close()</font>
 
 <div style="margin-left: 2em">
 
@@ -166,7 +168,9 @@
 
 </div>
 
-> <font size="3">denied_modules()</font><a class="method_anchor" id="torch_package_PackageExporter_denied_modules"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_denied_modules"></a>
+
+> <font size="3">denied_modules()</font>
 
 <div style="margin-left: 2em">
 
@@ -186,7 +190,9 @@
 
 </div>
 
-> <font size="3">deny()</font><a class="method_anchor" id="torch_package_PackageExporter_deny"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_deny"></a>
+
+> <font size="3">deny()</font>
 
 <div style="margin-left: 2em">
 
@@ -206,7 +212,9 @@
 
 </div>
 
-> <font size="3">dependency_graph_string()</font><a class="method_anchor" id="torch_package_PackageExporter_dependency_graph_string"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_dependency_graph_string"></a>
+
+> <font size="3">dependency_graph_string()</font>
 
 <div style="margin-left: 2em">
 
@@ -226,7 +234,9 @@
 
 </div>
 
-> <font size="3">extern()</font><a class="method_anchor" id="torch_package_PackageExporter_extern"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_extern"></a>
+
+> <font size="3">extern()</font>
 
 <div style="margin-left: 2em">
 
@@ -246,7 +256,9 @@
 
 </div>
 
-> <font size="3">externed_modules()</font><a class="method_anchor" id="torch_package_PackageExporter_externed_modules"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_externed_modules"></a>
+
+> <font size="3">externed_modules()</font>
 
 <div style="margin-left: 2em">
 
@@ -266,7 +278,9 @@
 
 </div>
 
-> <font size="3">get_rdeps()</font><a class="method_anchor" id="torch_package_PackageExporter_get_rdeps"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_get_rdeps"></a>
+
+> <font size="3">get_rdeps()</font>
 
 <div style="margin-left: 2em">
 
@@ -286,7 +300,9 @@
 
 </div>
 
-> <font size="3">get_unique_id()</font><a class="method_anchor" id="torch_package_PackageExporter_get_unique_id"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_get_unique_id"></a>
+
+> <font size="3">get_unique_id()</font>
 
 <div style="margin-left: 2em">
 
@@ -306,7 +322,9 @@
 
 </div>
 
-> <font size="3">intern()</font><a class="method_anchor" id="torch_package_PackageExporter_intern"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_intern"></a>
+
+> <font size="3">intern()</font>
 
 <div style="margin-left: 2em">
 
@@ -326,7 +344,9 @@
 
 </div>
 
-> <font size="3">interned_modules()</font><a class="method_anchor" id="torch_package_PackageExporter_interned_modules"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_interned_modules"></a>
+
+> <font size="3">interned_modules()</font>
 
 <div style="margin-left: 2em">
 
@@ -346,7 +366,9 @@
 
 </div>
 
-> <font size="3">mock()</font><a class="method_anchor" id="torch_package_PackageExporter_mock"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_mock"></a>
+
+> <font size="3">mock()</font>
 
 <div style="margin-left: 2em">
 
@@ -366,7 +388,9 @@
 
 </div>
 
-> <font size="3">mocked_modules()</font><a class="method_anchor" id="torch_package_PackageExporter_mocked_modules"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_mocked_modules"></a>
+
+> <font size="3">mocked_modules()</font>
 
 <div style="margin-left: 2em">
 
@@ -386,7 +410,9 @@
 
 </div>
 
-> <font size="3">register_extern_hook()</font><a class="method_anchor" id="torch_package_PackageExporter_register_extern_hook"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_register_extern_hook"></a>
+
+> <font size="3">register_extern_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -406,7 +432,9 @@
 
 </div>
 
-> <font size="3">register_intern_hook()</font><a class="method_anchor" id="torch_package_PackageExporter_register_intern_hook"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_register_intern_hook"></a>
+
+> <font size="3">register_intern_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -426,7 +454,9 @@
 
 </div>
 
-> <font size="3">register_mock_hook()</font><a class="method_anchor" id="torch_package_PackageExporter_register_mock_hook"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_register_mock_hook"></a>
+
+> <font size="3">register_mock_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -446,7 +476,9 @@
 
 </div>
 
-> <font size="3">save_binary()</font><a class="method_anchor" id="torch_package_PackageExporter_save_binary"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_save_binary"></a>
+
+> <font size="3">save_binary()</font>
 
 <div style="margin-left: 2em">
 
@@ -466,7 +498,9 @@
 
 </div>
 
-> <font size="3">save_module()</font><a class="method_anchor" id="torch_package_PackageExporter_save_module"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_save_module"></a>
+
+> <font size="3">save_module()</font>
 
 <div style="margin-left: 2em">
 
@@ -486,7 +520,9 @@
 
 </div>
 
-> <font size="3">save_pickle()</font><a class="method_anchor" id="torch_package_PackageExporter_save_pickle"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_save_pickle"></a>
+
+> <font size="3">save_pickle()</font>
 
 <div style="margin-left: 2em">
 
@@ -506,7 +542,9 @@
 
 </div>
 
-> <font size="3">save_source_file()</font><a class="method_anchor" id="torch_package_PackageExporter_save_source_file"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_save_source_file"></a>
+
+> <font size="3">save_source_file()</font>
 
 <div style="margin-left: 2em">
 
@@ -526,7 +564,9 @@
 
 </div>
 
-> <font size="3">save_source_string()</font><a class="method_anchor" id="torch_package_PackageExporter_save_source_string"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_save_source_string"></a>
+
+> <font size="3">save_source_string()</font>
 
 <div style="margin-left: 2em">
 
@@ -546,7 +586,9 @@
 
 </div>
 
-> <font size="3">save_text()</font><a class="method_anchor" id="torch_package_PackageExporter_save_text"></a>
+<a class="method_anchor" id="torch_package_PackageExporter_save_text"></a>
+
+> <font size="3">save_text()</font>
 
 <div style="margin-left: 2em">
 
@@ -568,9 +610,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_package_PackageImporter"></a>
-
-### <code><i>class</i></code> torch.package.PackageImporter
+### <code><i>class</i></code> torch.package.PackageImporter<a class="method_anchor" id="torch_package_PackageImporter"></a>
 
 <div style="margin-left: 2em">
 
@@ -588,7 +628,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id84 -->
 
-> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_package_PackageImporter___init__"></a>
+<a class="method_anchor" id="torch_package_PackageImporter___init__"></a>
+
+> <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
 
@@ -609,7 +651,9 @@
 </div>
 
 <!-- npu="910b,A3" id115 -->
-> <font size="3">file_structure()</font><a class="method_anchor" id="torch_package_PackageImporter_file_structure"></a>
+<a class="method_anchor" id="torch_package_PackageImporter_file_structure"></a>
+
+> <font size="3">file_structure()</font>
 
 <div style="margin-left: 2em">
 
@@ -629,7 +673,9 @@
 </div>
 <!-- end id116 -->
 
-> <font size="3">id()</font><a class="method_anchor" id="torch_package_PackageImporter_id"></a>
+<a class="method_anchor" id="torch_package_PackageImporter_id"></a>
+
+> <font size="3">id()</font>
 
 <div style="margin-left: 2em">
 
@@ -649,7 +695,9 @@
 
 </div>
 
-> <font size="3">import_module()</font><a class="method_anchor" id="torch_package_PackageImporter_import_module"></a>
+<a class="method_anchor" id="torch_package_PackageImporter_import_module"></a>
+
+> <font size="3">import_module()</font>
 
 <div style="margin-left: 2em">
 
@@ -669,7 +717,9 @@
 
 </div>
 
-> <font size="3">load_binary()</font><a class="method_anchor" id="torch_package_PackageImporter_load_binary"></a>
+<a class="method_anchor" id="torch_package_PackageImporter_load_binary"></a>
+
+> <font size="3">load_binary()</font>
 
 <div style="margin-left: 2em">
 
@@ -689,7 +739,9 @@
 
 </div>
 
-> <font size="3">load_pickle()</font><a class="method_anchor" id="torch_package_PackageImporter_load_pickle"></a>
+<a class="method_anchor" id="torch_package_PackageImporter_load_pickle"></a>
+
+> <font size="3">load_pickle()</font>
 
 <div style="margin-left: 2em">
 
@@ -709,7 +761,9 @@
 
 </div>
 
-> <font size="3">load_text()</font><a class="method_anchor" id="torch_package_PackageImporter_load_text"></a>
+<a class="method_anchor" id="torch_package_PackageImporter_load_text"></a>
+
+> <font size="3">load_text()</font>
 
 <div style="margin-left: 2em">
 
@@ -730,7 +784,9 @@
 </div>
 
 <!-- npu="910b,A3" id117 -->
-> <font size="3">python_version()</font><a class="method_anchor" id="torch_package_PackageImporter_python_version"></a>
+<a class="method_anchor" id="torch_package_PackageImporter_python_version"></a>
+
+> <font size="3">python_version()</font>
 
 <div style="margin-left: 2em">
 
@@ -752,9 +808,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_package_Directory"></a>
-
-### <code><i>class</i></code> torch.package.Directory
+### <code><i>class</i></code> torch.package.Directory<a class="method_anchor" id="torch_package_Directory"></a>
 
 <div style="margin-left: 2em">
 
@@ -772,7 +826,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id111 -->
 
-> <font size="3">has_file()</font><a class="method_anchor" id="torch_package_Directory_has_file"></a>
+<a class="method_anchor" id="torch_package_Directory_has_file"></a>
+
+> <font size="3">has_file()</font>
 
 <div style="margin-left: 2em">
 

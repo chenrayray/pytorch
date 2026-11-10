@@ -14,9 +14,7 @@
 </div>
 
 <!-- npu="910b,A3" id4 -->
-<a class="method_anchor" id="torch__logging_set_logs"></a>
-
-### torch.\_logging.set\_logs
+### torch.\_logging.set\_logs<a class="method_anchor" id="torch__logging_set_logs"></a>
 
 <div style="margin-left: 2em">
 

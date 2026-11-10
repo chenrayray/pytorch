@@ -22,9 +22,7 @@
 
 ## API Reference
 
-<a class="method_anchor" id="torch_monitor_Aggregation"></a>
-
-### <code><i>class</i></code> torch.monitor.Aggregation
+### <code><i>class</i></code> torch.monitor.Aggregation<a class="method_anchor" id="torch_monitor_Aggregation"></a>
 
 <div style="margin-left: 2em">
 
@@ -42,7 +40,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">name()</font><a class="method_anchor" id="torch_monitor_Aggregation_name"></a>
+<a class="method_anchor" id="torch_monitor_Aggregation_name"></a>
+
+> <font size="3">name()</font>
 
 <div style="margin-left: 2em">
 
@@ -64,9 +64,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_Stat"></a>
-
-### <code><i>class</i></code> torch.monitor.Stat
+### <code><i>class</i></code> torch.monitor.Stat<a class="method_anchor" id="torch_monitor_Stat"></a>
 
 <div style="margin-left: 2em">
 
@@ -84,7 +82,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
-> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_monitor_Stat___init__"></a>
+<a class="method_anchor" id="torch_monitor_Stat___init__"></a>
+
+> <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
 
@@ -104,7 +104,9 @@
 
 </div>
 
-> <font size="3">add()</font><a class="method_anchor" id="torch_monitor_Stat_add"></a>
+<a class="method_anchor" id="torch_monitor_Stat_add"></a>
+
+> <font size="3">add()</font>
 
 <div style="margin-left: 2em">
 
@@ -124,7 +126,9 @@
 
 </div>
 
-> <font size="3">count()</font><a class="method_anchor" id="torch_monitor_Stat_count"></a>
+<a class="method_anchor" id="torch_monitor_Stat_count"></a>
+
+> <font size="3">count()</font>
 
 <div style="margin-left: 2em">
 
@@ -144,7 +148,9 @@
 
 </div>
 
-> <font size="3">get()</font><a class="method_anchor" id="torch_monitor_Stat_get"></a>
+<a class="method_anchor" id="torch_monitor_Stat_get"></a>
+
+> <font size="3">get()</font>
 
 <div style="margin-left: 2em">
 
@@ -164,7 +170,9 @@
 
 </div>
 
-> <font size="3">name()</font><a class="method_anchor" id="torch_monitor_Stat_name"></a>
+<a class="method_anchor" id="torch_monitor_Stat_name"></a>
+
+> <font size="3">name()</font>
 
 <div style="margin-left: 2em">
 
@@ -186,9 +194,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_data_value_t"></a>
-
-### torch.monitor.data_value_t
+### torch.monitor.data_value_t<a class="method_anchor" id="torch_monitor_data_value_t"></a>
 
 <div style="margin-left: 2em">
 
@@ -208,9 +214,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_Event"></a>
-
-### <code><i>class</i></code> torch.monitor.Event
+### <code><i>class</i></code> torch.monitor.Event<a class="method_anchor" id="torch_monitor_Event"></a>
 
 <div style="margin-left: 2em">
 
@@ -228,7 +232,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id27 -->
 
-> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_monitor_Event___init__"></a>
+<a class="method_anchor" id="torch_monitor_Event___init__"></a>
+
+> <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
 
@@ -248,7 +254,9 @@
 
 </div>
 
-> <font size="3">data()</font><a class="method_anchor" id="torch_monitor_Event_data"></a>
+<a class="method_anchor" id="torch_monitor_Event_data"></a>
+
+> <font size="3">data()</font>
 
 <div style="margin-left: 2em">
 
@@ -268,7 +276,9 @@
 
 </div>
 
-> <font size="3">name()</font><a class="method_anchor" id="torch_monitor_Event_name"></a>
+<a class="method_anchor" id="torch_monitor_Event_name"></a>
+
+> <font size="3">name()</font>
 
 <div style="margin-left: 2em">
 
@@ -288,7 +298,9 @@
 
 </div>
 
-> <font size="3">timestamp()</font><a class="method_anchor" id="torch_monitor_Event_timestamp"></a>
+<a class="method_anchor" id="torch_monitor_Event_timestamp"></a>
+
+> <font size="3">timestamp()</font>
 
 <div style="margin-left: 2em">
 
@@ -310,9 +322,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_EventHandlerHandle"></a>
-
-### <code><i>class</i></code> torch.monitor.EventHandlerHandle
+### <code><i>class</i></code> torch.monitor.EventHandlerHandle<a class="method_anchor" id="torch_monitor_EventHandlerHandle"></a>
 
 <div style="margin-left: 2em">
 
@@ -332,9 +342,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_log_event"></a>
-
-### torch.monitor.log_event
+### torch.monitor.log_event<a class="method_anchor" id="torch_monitor_log_event"></a>
 
 <div style="margin-left: 2em">
 
@@ -354,9 +362,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_register_event_handler"></a>
-
-### torch.monitor.register_event_handler
+### torch.monitor.register_event_handler<a class="method_anchor" id="torch_monitor_register_event_handler"></a>
 
 <div style="margin-left: 2em">
 
@@ -376,9 +382,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_unregister_event_handler"></a>
-
-### torch.monitor.unregister_event_handler
+### torch.monitor.unregister_event_handler<a class="method_anchor" id="torch_monitor_unregister_event_handler"></a>
 
 <div style="margin-left: 2em">
 
@@ -398,9 +402,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_monitor_TensorboardEventHandler"></a>
-
-### <code><i>class</i></code> torch.monitor.TensorboardEventHandler
+### <code><i>class</i></code> torch.monitor.TensorboardEventHandler<a class="method_anchor" id="torch_monitor_TensorboardEventHandler"></a>
 
 <div style="margin-left: 2em">
 
@@ -418,7 +420,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id54 -->
 
-> <font size="3">\_\_init\_\_()</font><a class="method_anchor" id="torch_monitor_TensorboardEventHandler___init__"></a>
+<a class="method_anchor" id="torch_monitor_TensorboardEventHandler___init__"></a>
+
+> <font size="3">\_\_init\_\_()</font>
 
 <div style="margin-left: 2em">
 

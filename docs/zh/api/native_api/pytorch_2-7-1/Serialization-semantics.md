@@ -23,9 +23,7 @@
 
 ## Utility functions
 
-<a class="method_anchor" id="torch_serialization_clear_safe_globals"></a>
-
-### torch.serialization.clear_safe_globals
+### torch.serialization.clear_safe_globals<a class="method_anchor" id="torch_serialization_clear_safe_globals"></a>
 
 <div style="margin-left: 2em">
 

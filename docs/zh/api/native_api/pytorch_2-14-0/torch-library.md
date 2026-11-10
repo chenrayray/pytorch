@@ -22,9 +22,7 @@
 
 ## Low-level APIs
 
-<a class="method_anchor" id="torch_library_Library"></a>
-
-### <code><i>class</i></code> torch.library.Library
+### <code><i>class</i></code> torch.library.Library<a class="method_anchor" id="torch_library_Library"></a>
 
 <div style="margin-left: 2em">
 
@@ -42,7 +40,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">define()</font><a class="method_anchor" id="torch_library_Library_define"></a>
+<a class="method_anchor" id="torch_library_Library_define"></a>
+
+> <font size="3">define()</font>
 
 <div style="margin-left: 2em">
 
@@ -62,7 +62,9 @@
 
 </div>
 
-> <font size="3">impl()</font><a class="method_anchor" id="torch_library_Library_impl"></a>
+<a class="method_anchor" id="torch_library_Library_impl"></a>
+
+> <font size="3">impl()</font>
 
 <div style="margin-left: 2em">
 
@@ -85,9 +87,7 @@
 </div>
 
 <!-- npu="910b,A3" id12 -->
-<a class="method_anchor" id="torch_library_fallthrough_kernel"></a>
-
-### torch.library.fallthrough_kernel
+### torch.library.fallthrough_kernel<a class="method_anchor" id="torch_library_fallthrough_kernel"></a>
 
 <div style="margin-left: 2em">
 
@@ -107,9 +107,7 @@
 </div>
 <!-- end id13 -->
 
-<a class="method_anchor" id="torch_library_impl"></a>
-
-### torch.library.impl
+### torch.library.impl<a class="method_anchor" id="torch_library_impl"></a>
 
 <div style="margin-left: 2em">
 

@@ -32,9 +32,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_parallel_data_parallel"></a>
-
-### torch.nn.parallel.data_parallel
+### torch.nn.parallel.data_parallel<a class="method_anchor" id="torch_nn_parallel_data_parallel"></a>
 
 <div style="margin-left: 2em">
 
@@ -56,9 +54,7 @@
 
 ## Convolution functions
 
-<a class="method_anchor" id="torch_nn_functional_conv1d"></a>
-
-### torch.nn.functional.conv1d
+### torch.nn.functional.conv1d<a class="method_anchor" id="torch_nn_functional_conv1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -84,9 +80,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_conv2d"></a>
-
-### torch.nn.functional.conv2d
+### torch.nn.functional.conv2d<a class="method_anchor" id="torch_nn_functional_conv2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -113,9 +107,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_conv3d"></a>
-
-### torch.nn.functional.conv3d
+### torch.nn.functional.conv3d<a class="method_anchor" id="torch_nn_functional_conv3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -137,9 +129,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_conv_transpose1d"></a>
-
-### torch.nn.functional.conv_transpose1d
+### torch.nn.functional.conv_transpose1d<a class="method_anchor" id="torch_nn_functional_conv_transpose1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -161,9 +151,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_conv_transpose2d"></a>
-
-### torch.nn.functional.conv_transpose2d
+### torch.nn.functional.conv_transpose2d<a class="method_anchor" id="torch_nn_functional_conv_transpose2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -185,9 +173,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_conv_transpose3d"></a>
-
-### torch.nn.functional.conv_transpose3d
+### torch.nn.functional.conv_transpose3d<a class="method_anchor" id="torch_nn_functional_conv_transpose3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -209,9 +195,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_unfold"></a>
-
-### torch.nn.functional.unfold
+### torch.nn.functional.unfold<a class="method_anchor" id="torch_nn_functional_unfold"></a>
 
 <div style="margin-left: 2em">
 
@@ -233,9 +217,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_fold"></a>
-
-### torch.nn.functional.fold
+### torch.nn.functional.fold<a class="method_anchor" id="torch_nn_functional_fold"></a>
 
 <div style="margin-left: 2em">
 
@@ -259,9 +241,7 @@
 
 ## Pooling functions
 
-<a class="method_anchor" id="torch_nn_functional_avg_pool1d"></a>
-
-### torch.nn.functional.avg_pool1d
+### torch.nn.functional.avg_pool1d<a class="method_anchor" id="torch_nn_functional_avg_pool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -283,9 +263,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_avg_pool2d"></a>
-
-### torch.nn.functional.avg_pool2d
+### torch.nn.functional.avg_pool2d<a class="method_anchor" id="torch_nn_functional_avg_pool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -307,9 +285,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_avg_pool3d"></a>
-
-### torch.nn.functional.avg_pool3d
+### torch.nn.functional.avg_pool3d<a class="method_anchor" id="torch_nn_functional_avg_pool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -329,9 +305,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_max_pool1d"></a>
-
-### torch.nn.functional.max_pool1d
+### torch.nn.functional.max_pool1d<a class="method_anchor" id="torch_nn_functional_max_pool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -364,9 +338,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_max_pool2d"></a>
-
-### torch.nn.functional.max_pool2d
+### torch.nn.functional.max_pool2d<a class="method_anchor" id="torch_nn_functional_max_pool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -403,9 +375,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_max_pool3d"></a>
-
-### torch.nn.functional.max_pool3d
+### torch.nn.functional.max_pool3d<a class="method_anchor" id="torch_nn_functional_max_pool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -431,9 +401,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_max_unpool1d"></a>
-
-### torch.nn.functional.max_unpool1d
+### torch.nn.functional.max_unpool1d<a class="method_anchor" id="torch_nn_functional_max_unpool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -455,9 +423,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_max_unpool2d"></a>
-
-### torch.nn.functional.max_unpool2d
+### torch.nn.functional.max_unpool2d<a class="method_anchor" id="torch_nn_functional_max_unpool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -482,9 +448,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_max_unpool3d"></a>
-
-### torch.nn.functional.max_unpool3d
+### torch.nn.functional.max_unpool3d<a class="method_anchor" id="torch_nn_functional_max_unpool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -504,9 +468,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_lp_pool1d"></a>
-
-### torch.nn.functional.lp_pool1d
+### torch.nn.functional.lp_pool1d<a class="method_anchor" id="torch_nn_functional_lp_pool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -528,9 +490,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_lp_pool2d"></a>
-
-### torch.nn.functional.lp_pool2d
+### torch.nn.functional.lp_pool2d<a class="method_anchor" id="torch_nn_functional_lp_pool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -552,9 +512,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_lp_pool3d"></a>
-
-### torch.nn.functional.lp\_pool3d
+### torch.nn.functional.lp\_pool3d<a class="method_anchor" id="torch_nn_functional_lp_pool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -574,9 +532,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool1d"></a>
-
-### torch.nn.functional.adaptive_max_pool1d
+### torch.nn.functional.adaptive_max_pool1d<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -596,9 +552,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool2d"></a>
-
-### torch.nn.functional.adaptive_max_pool2d
+### torch.nn.functional.adaptive_max_pool2d<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -618,9 +572,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool3d"></a>
-
-### torch.nn.functional.adaptive_max_pool3d
+### torch.nn.functional.adaptive_max_pool3d<a class="method_anchor" id="torch_nn_functional_adaptive_max_pool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -642,9 +594,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool1d"></a>
-
-### torch.nn.functional.adaptive_avg_pool1d
+### torch.nn.functional.adaptive_avg_pool1d<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -666,9 +616,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool2d"></a>
-
-### torch.nn.functional.adaptive_avg_pool2d
+### torch.nn.functional.adaptive_avg_pool2d<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -690,9 +638,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool3d"></a>
-
-### torch.nn.functional.adaptive_avg_pool3d
+### torch.nn.functional.adaptive_avg_pool3d<a class="method_anchor" id="torch_nn_functional_adaptive_avg_pool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -714,9 +660,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_fractional_max_pool2d"></a>
-
-### torch.nn.functional.fractional_max_pool2d
+### torch.nn.functional.fractional_max_pool2d<a class="method_anchor" id="torch_nn_functional_fractional_max_pool2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -738,9 +682,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_fractional_max_pool3d"></a>
-
-### torch.nn.functional.fractional_max_pool3d
+### torch.nn.functional.fractional_max_pool3d<a class="method_anchor" id="torch_nn_functional_fractional_max_pool3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -762,9 +704,7 @@
 
 ## Attention Mechanisms
 
-<a class="method_anchor" id="torch_nn_functional_scaled_dot_product_attention"></a>
-
-### torch.nn.functional.scaled_dot_product_attention
+### torch.nn.functional.scaled_dot_product_attention<a class="method_anchor" id="torch_nn_functional_scaled_dot_product_attention"></a>
 
 <div style="margin-left: 2em">
 
@@ -812,9 +752,7 @@
 
 ## Non-linear activation functions
 
-<a class="method_anchor" id="torch_nn_functional_threshold"></a>
-
-### torch.nn.functional.threshold
+### torch.nn.functional.threshold<a class="method_anchor" id="torch_nn_functional_threshold"></a>
 
 <div style="margin-left: 2em">
 
@@ -839,9 +777,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_threshold_"></a>
-
-### torch.nn.functional.threshold_
+### torch.nn.functional.threshold_<a class="method_anchor" id="torch_nn_functional_threshold_"></a>
 
 <div style="margin-left: 2em">
 
@@ -866,9 +802,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_relu"></a>
-
-### torch.nn.functional.relu
+### torch.nn.functional.relu<a class="method_anchor" id="torch_nn_functional_relu"></a>
 
 <div style="margin-left: 2em">
 
@@ -890,9 +824,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_relu_"></a>
-
-### torch.nn.functional.relu_
+### torch.nn.functional.relu_<a class="method_anchor" id="torch_nn_functional_relu_"></a>
 
 <div style="margin-left: 2em">
 
@@ -914,9 +846,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_hardtanh"></a>
-
-### torch.nn.functional.hardtanh
+### torch.nn.functional.hardtanh<a class="method_anchor" id="torch_nn_functional_hardtanh"></a>
 
 <div style="margin-left: 2em">
 
@@ -938,9 +868,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_hardtanh_"></a>
-
-### torch.nn.functional.hardtanh_
+### torch.nn.functional.hardtanh_<a class="method_anchor" id="torch_nn_functional_hardtanh_"></a>
 
 <div style="margin-left: 2em">
 
@@ -962,9 +890,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_hardswish"></a>
-
-### torch.nn.functional.hardswish
+### torch.nn.functional.hardswish<a class="method_anchor" id="torch_nn_functional_hardswish"></a>
 
 <div style="margin-left: 2em">
 
@@ -989,9 +915,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_relu6"></a>
-
-### torch.nn.functional.relu6
+### torch.nn.functional.relu6<a class="method_anchor" id="torch_nn_functional_relu6"></a>
 
 <div style="margin-left: 2em">
 
@@ -1013,9 +937,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_elu"></a>
-
-### torch.nn.functional.elu
+### torch.nn.functional.elu<a class="method_anchor" id="torch_nn_functional_elu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1037,9 +959,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_elu_"></a>
-
-### torch.nn.functional.elu_
+### torch.nn.functional.elu_<a class="method_anchor" id="torch_nn_functional_elu_"></a>
 
 <div style="margin-left: 2em">
 
@@ -1061,9 +981,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_selu"></a>
-
-### torch.nn.functional.selu
+### torch.nn.functional.selu<a class="method_anchor" id="torch_nn_functional_selu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1089,9 +1007,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_celu"></a>
-
-### torch.nn.functional.celu
+### torch.nn.functional.celu<a class="method_anchor" id="torch_nn_functional_celu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1113,9 +1029,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_leaky_relu"></a>
-
-### torch.nn.functional.leaky_relu
+### torch.nn.functional.leaky_relu<a class="method_anchor" id="torch_nn_functional_leaky_relu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1137,9 +1051,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_leaky_relu_"></a>
-
-### torch.nn.functional.leaky_relu_
+### torch.nn.functional.leaky_relu_<a class="method_anchor" id="torch_nn_functional_leaky_relu_"></a>
 
 <div style="margin-left: 2em">
 
@@ -1161,9 +1073,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_prelu"></a>
-
-### torch.nn.functional.prelu
+### torch.nn.functional.prelu<a class="method_anchor" id="torch_nn_functional_prelu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1188,9 +1098,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_rrelu"></a>
-
-### torch.nn.functional.rrelu
+### torch.nn.functional.rrelu<a class="method_anchor" id="torch_nn_functional_rrelu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1212,9 +1120,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_rrelu_"></a>
-
-### torch.nn.functional.rrelu\_
+### torch.nn.functional.rrelu\_<a class="method_anchor" id="torch_nn_functional_rrelu_"></a>
 
 <div style="margin-left: 2em">
 
@@ -1234,9 +1140,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_glu"></a>
-
-### torch.nn.functional.glu
+### torch.nn.functional.glu<a class="method_anchor" id="torch_nn_functional_glu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1258,9 +1162,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_gelu"></a>
-
-### torch.nn.functional.gelu
+### torch.nn.functional.gelu<a class="method_anchor" id="torch_nn_functional_gelu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1289,9 +1191,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_logsigmoid"></a>
-
-### torch.nn.functional.logsigmoid
+### torch.nn.functional.logsigmoid<a class="method_anchor" id="torch_nn_functional_logsigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -1313,9 +1213,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_hardshrink"></a>
-
-### torch.nn.functional.hardshrink
+### torch.nn.functional.hardshrink<a class="method_anchor" id="torch_nn_functional_hardshrink"></a>
 
 <div style="margin-left: 2em">
 
@@ -1337,9 +1235,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_tanhshrink"></a>
-
-### torch.nn.functional.tanhshrink
+### torch.nn.functional.tanhshrink<a class="method_anchor" id="torch_nn_functional_tanhshrink"></a>
 
 <div style="margin-left: 2em">
 
@@ -1359,9 +1255,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_softsign"></a>
-
-### torch.nn.functional.softsign
+### torch.nn.functional.softsign<a class="method_anchor" id="torch_nn_functional_softsign"></a>
 
 <div style="margin-left: 2em">
 
@@ -1383,9 +1277,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_softplus"></a>
-
-### torch.nn.functional.softplus
+### torch.nn.functional.softplus<a class="method_anchor" id="torch_nn_functional_softplus"></a>
 
 <div style="margin-left: 2em">
 
@@ -1407,9 +1299,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_softmin"></a>
-
-### torch.nn.functional.softmin
+### torch.nn.functional.softmin<a class="method_anchor" id="torch_nn_functional_softmin"></a>
 
 <div style="margin-left: 2em">
 
@@ -1429,9 +1319,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_softmax"></a>
-
-### torch.nn.functional.softmax
+### torch.nn.functional.softmax<a class="method_anchor" id="torch_nn_functional_softmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -1453,9 +1341,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_softshrink"></a>
-
-### torch.nn.functional.softshrink
+### torch.nn.functional.softshrink<a class="method_anchor" id="torch_nn_functional_softshrink"></a>
 
 <div style="margin-left: 2em">
 
@@ -1477,9 +1363,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_gumbel_softmax"></a>
-
-### torch.nn.functional.gumbel_softmax
+### torch.nn.functional.gumbel_softmax<a class="method_anchor" id="torch_nn_functional_gumbel_softmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -1499,9 +1383,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_log_softmax"></a>
-
-### torch.nn.functional.log_softmax
+### torch.nn.functional.log_softmax<a class="method_anchor" id="torch_nn_functional_log_softmax"></a>
 
 <div style="margin-left: 2em">
 
@@ -1523,9 +1405,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_tanh"></a>
-
-### torch.nn.functional.tanh
+### torch.nn.functional.tanh<a class="method_anchor" id="torch_nn_functional_tanh"></a>
 
 <div style="margin-left: 2em">
 
@@ -1547,9 +1427,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_sigmoid"></a>
-
-### torch.nn.functional.sigmoid
+### torch.nn.functional.sigmoid<a class="method_anchor" id="torch_nn_functional_sigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -1571,9 +1449,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_hardsigmoid"></a>
-
-### torch.nn.functional.hardsigmoid
+### torch.nn.functional.hardsigmoid<a class="method_anchor" id="torch_nn_functional_hardsigmoid"></a>
 
 <div style="margin-left: 2em">
 
@@ -1595,9 +1471,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_silu"></a>
-
-### torch.nn.functional.silu
+### torch.nn.functional.silu<a class="method_anchor" id="torch_nn_functional_silu"></a>
 
 <div style="margin-left: 2em">
 
@@ -1619,9 +1493,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_mish"></a>
-
-### torch.nn.functional.mish
+### torch.nn.functional.mish<a class="method_anchor" id="torch_nn_functional_mish"></a>
 
 <div style="margin-left: 2em">
 
@@ -1643,9 +1515,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_batch_norm"></a>
-
-### torch.nn.functional.batch_norm
+### torch.nn.functional.batch_norm<a class="method_anchor" id="torch_nn_functional_batch_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -1671,9 +1541,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_group_norm"></a>
-
-### torch.nn.functional.group_norm
+### torch.nn.functional.group_norm<a class="method_anchor" id="torch_nn_functional_group_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -1699,9 +1567,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_instance_norm"></a>
-
-### torch.nn.functional.instance_norm
+### torch.nn.functional.instance_norm<a class="method_anchor" id="torch_nn_functional_instance_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -1721,9 +1587,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_layer_norm"></a>
-
-### torch.nn.functional.layer_norm
+### torch.nn.functional.layer_norm<a class="method_anchor" id="torch_nn_functional_layer_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -1745,9 +1609,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_local_response_norm"></a>
-
-### torch.nn.functional.local\_response\_norm
+### torch.nn.functional.local\_response\_norm<a class="method_anchor" id="torch_nn_functional_local_response_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -1767,9 +1629,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_rms_norm"></a>
-
-### torch.nn.functional.rms_norm
+### torch.nn.functional.rms_norm<a class="method_anchor" id="torch_nn_functional_rms_norm"></a>
 
 <div style="margin-left: 2em">
 
@@ -1789,9 +1649,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_normalize"></a>
-
-### torch.nn.functional.normalize
+### torch.nn.functional.normalize<a class="method_anchor" id="torch_nn_functional_normalize"></a>
 
 <div style="margin-left: 2em">
 
@@ -1815,9 +1673,7 @@
 
 ## Linear functions
 
-<a class="method_anchor" id="torch_nn_functional_linear"></a>
-
-### torch.nn.functional.linear
+### torch.nn.functional.linear<a class="method_anchor" id="torch_nn_functional_linear"></a>
 
 <div style="margin-left: 2em">
 
@@ -1843,9 +1699,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_bilinear"></a>
-
-### torch.nn.functional.bilinear
+### torch.nn.functional.bilinear<a class="method_anchor" id="torch_nn_functional_bilinear"></a>
 
 <div style="margin-left: 2em">
 
@@ -1873,9 +1727,7 @@
 
 ## Dropout functions
 
-<a class="method_anchor" id="torch_nn_functional_dropout"></a>
-
-### torch.nn.functional.dropout
+### torch.nn.functional.dropout<a class="method_anchor" id="torch_nn_functional_dropout"></a>
 
 <div style="margin-left: 2em">
 
@@ -1897,9 +1749,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_alpha_dropout"></a>
-
-### torch.nn.functional.alpha_dropout
+### torch.nn.functional.alpha_dropout<a class="method_anchor" id="torch_nn_functional_alpha_dropout"></a>
 
 <div style="margin-left: 2em">
 
@@ -1921,9 +1771,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_feature_alpha_dropout"></a>
-
-### torch.nn.functional.feature_alpha_dropout
+### torch.nn.functional.feature_alpha_dropout<a class="method_anchor" id="torch_nn_functional_feature_alpha_dropout"></a>
 
 <div style="margin-left: 2em">
 
@@ -1945,9 +1793,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_dropout1d"></a>
-
-### torch.nn.functional.dropout1d
+### torch.nn.functional.dropout1d<a class="method_anchor" id="torch_nn_functional_dropout1d"></a>
 
 <div style="margin-left: 2em">
 
@@ -1971,9 +1817,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_dropout2d"></a>
-
-### torch.nn.functional.dropout2d
+### torch.nn.functional.dropout2d<a class="method_anchor" id="torch_nn_functional_dropout2d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2001,9 +1845,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_dropout3d"></a>
-
-### torch.nn.functional.dropout3d
+### torch.nn.functional.dropout3d<a class="method_anchor" id="torch_nn_functional_dropout3d"></a>
 
 <div style="margin-left: 2em">
 
@@ -2025,9 +1867,7 @@
 
 ## Sparse functions
 
-<a class="method_anchor" id="torch_nn_functional_embedding"></a>
-
-### torch.nn.functional.embedding
+### torch.nn.functional.embedding<a class="method_anchor" id="torch_nn_functional_embedding"></a>
 
 <div style="margin-left: 2em">
 
@@ -2052,9 +1892,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_embedding_bag"></a>
-
-### torch.nn.functional.embedding_bag
+### torch.nn.functional.embedding_bag<a class="method_anchor" id="torch_nn_functional_embedding_bag"></a>
 
 <div style="margin-left: 2em">
 
@@ -2074,9 +1912,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_one_hot"></a>
-
-### torch.nn.functional.one_hot
+### torch.nn.functional.one_hot<a class="method_anchor" id="torch_nn_functional_one_hot"></a>
 
 <div style="margin-left: 2em">
 
@@ -2100,9 +1936,7 @@
 
 ## Distance functions
 
-<a class="method_anchor" id="torch_nn_functional_pairwise_distance"></a>
-
-### torch.nn.functional.pairwise_distance
+### torch.nn.functional.pairwise_distance<a class="method_anchor" id="torch_nn_functional_pairwise_distance"></a>
 
 <div style="margin-left: 2em">
 
@@ -2122,9 +1956,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_cosine_similarity"></a>
-
-### torch.nn.functional.cosine_similarity
+### torch.nn.functional.cosine_similarity<a class="method_anchor" id="torch_nn_functional_cosine_similarity"></a>
 
 <div style="margin-left: 2em">
 
@@ -2146,9 +1978,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_pdist"></a>
-
-### torch.nn.functional.pdist
+### torch.nn.functional.pdist<a class="method_anchor" id="torch_nn_functional_pdist"></a>
 
 <div style="margin-left: 2em">
 
@@ -2170,9 +2000,7 @@
 
 ## Loss functions
 
-<a class="method_anchor" id="torch_nn_functional_binary_cross_entropy"></a>
-
-### torch.nn.functional.binary_cross_entropy
+### torch.nn.functional.binary_cross_entropy<a class="method_anchor" id="torch_nn_functional_binary_cross_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -2194,9 +2022,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_binary_cross_entropy_with_logits"></a>
-
-### torch.nn.functional.binary_cross_entropy_with_logits
+### torch.nn.functional.binary_cross_entropy_with_logits<a class="method_anchor" id="torch_nn_functional_binary_cross_entropy_with_logits"></a>
 
 <div style="margin-left: 2em">
 
@@ -2218,9 +2044,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_poisson_nll_loss"></a>
-
-### torch.nn.functional.poisson_nll_loss
+### torch.nn.functional.poisson_nll_loss<a class="method_anchor" id="torch_nn_functional_poisson_nll_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2245,9 +2069,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_cosine_embedding_loss"></a>
-
-### torch.nn.functional.cosine_embedding_loss
+### torch.nn.functional.cosine_embedding_loss<a class="method_anchor" id="torch_nn_functional_cosine_embedding_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2267,9 +2089,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_cross_entropy"></a>
-
-### torch.nn.functional.cross_entropy
+### torch.nn.functional.cross_entropy<a class="method_anchor" id="torch_nn_functional_cross_entropy"></a>
 
 <div style="margin-left: 2em">
 
@@ -2291,9 +2111,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_ctc_loss"></a>
-
-### torch.nn.functional.ctc_loss
+### torch.nn.functional.ctc_loss<a class="method_anchor" id="torch_nn_functional_ctc_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2318,9 +2136,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_gaussian_nll_loss"></a>
-
-### torch.nn.functional.gaussian_nll_loss
+### torch.nn.functional.gaussian_nll_loss<a class="method_anchor" id="torch_nn_functional_gaussian_nll_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2342,9 +2158,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_hinge_embedding_loss"></a>
-
-### torch.nn.functional.hinge_embedding_loss
+### torch.nn.functional.hinge_embedding_loss<a class="method_anchor" id="torch_nn_functional_hinge_embedding_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2364,9 +2178,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_kl_div"></a>
-
-### torch.nn.functional.kl_div
+### torch.nn.functional.kl_div<a class="method_anchor" id="torch_nn_functional_kl_div"></a>
 
 <div style="margin-left: 2em">
 
@@ -2392,9 +2204,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_l1_loss"></a>
-
-### torch.nn.functional.l1_loss
+### torch.nn.functional.l1_loss<a class="method_anchor" id="torch_nn_functional_l1_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2416,9 +2226,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_mse_loss"></a>
-
-### torch.nn.functional.mse_loss
+### torch.nn.functional.mse_loss<a class="method_anchor" id="torch_nn_functional_mse_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2440,9 +2248,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_margin_ranking_loss"></a>
-
-### torch.nn.functional.margin_ranking_loss
+### torch.nn.functional.margin_ranking_loss<a class="method_anchor" id="torch_nn_functional_margin_ranking_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2464,9 +2270,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_multilabel_margin_loss"></a>
-
-### torch.nn.functional.multilabel_margin_loss
+### torch.nn.functional.multilabel_margin_loss<a class="method_anchor" id="torch_nn_functional_multilabel_margin_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2491,9 +2295,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_multilabel_soft_margin_loss"></a>
-
-### torch.nn.functional.multilabel_soft_margin_loss
+### torch.nn.functional.multilabel_soft_margin_loss<a class="method_anchor" id="torch_nn_functional_multilabel_soft_margin_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2515,9 +2317,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_multi_margin_loss"></a>
-
-### torch.nn.functional.multi\_margin\_loss
+### torch.nn.functional.multi\_margin\_loss<a class="method_anchor" id="torch_nn_functional_multi_margin_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2537,9 +2337,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_nll_loss"></a>
-
-### torch.nn.functional.nll_loss
+### torch.nn.functional.nll_loss<a class="method_anchor" id="torch_nn_functional_nll_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2564,9 +2362,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_huber_loss"></a>
-
-### torch.nn.functional.huber_loss
+### torch.nn.functional.huber_loss<a class="method_anchor" id="torch_nn_functional_huber_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2586,9 +2382,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_smooth_l1_loss"></a>
-
-### torch.nn.functional.smooth_l1_loss
+### torch.nn.functional.smooth_l1_loss<a class="method_anchor" id="torch_nn_functional_smooth_l1_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2610,9 +2404,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_soft_margin_loss"></a>
-
-### torch.nn.functional.soft_margin_loss
+### torch.nn.functional.soft_margin_loss<a class="method_anchor" id="torch_nn_functional_soft_margin_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2634,9 +2426,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_triplet_margin_loss"></a>
-
-### torch.nn.functional.triplet_margin_loss
+### torch.nn.functional.triplet_margin_loss<a class="method_anchor" id="torch_nn_functional_triplet_margin_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2656,9 +2446,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_triplet_margin_with_distance_loss"></a>
-
-### torch.nn.functional.triplet_margin_with_distance_loss
+### torch.nn.functional.triplet_margin_with_distance_loss<a class="method_anchor" id="torch_nn_functional_triplet_margin_with_distance_loss"></a>
 
 <div style="margin-left: 2em">
 
@@ -2680,9 +2468,7 @@
 
 ## Vision functions
 
-<a class="method_anchor" id="torch_nn_functional_pixel_shuffle"></a>
-
-### torch.nn.functional.pixel_shuffle
+### torch.nn.functional.pixel_shuffle<a class="method_anchor" id="torch_nn_functional_pixel_shuffle"></a>
 
 <div style="margin-left: 2em">
 
@@ -2704,9 +2490,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_pixel_unshuffle"></a>
-
-### torch.nn.functional.pixel_unshuffle
+### torch.nn.functional.pixel_unshuffle<a class="method_anchor" id="torch_nn_functional_pixel_unshuffle"></a>
 
 <div style="margin-left: 2em">
 
@@ -2728,9 +2512,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_pad"></a>
-
-### torch.nn.functional.pad
+### torch.nn.functional.pad<a class="method_anchor" id="torch_nn_functional_pad"></a>
 
 <div style="margin-left: 2em">
 
@@ -2756,9 +2538,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_interpolate"></a>
-
-### torch.nn.functional.interpolate
+### torch.nn.functional.interpolate<a class="method_anchor" id="torch_nn_functional_interpolate"></a>
 
 <div style="margin-left: 2em">
 
@@ -2788,9 +2568,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_upsample"></a>
-
-### torch.nn.functional.upsample
+### torch.nn.functional.upsample<a class="method_anchor" id="torch_nn_functional_upsample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2819,9 +2597,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_upsample_nearest"></a>
-
-### torch.nn.functional.upsample_nearest
+### torch.nn.functional.upsample_nearest<a class="method_anchor" id="torch_nn_functional_upsample_nearest"></a>
 
 <div style="margin-left: 2em">
 
@@ -2846,9 +2622,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_upsample_bilinear"></a>
-
-### torch.nn.functional.upsample_bilinear
+### torch.nn.functional.upsample_bilinear<a class="method_anchor" id="torch_nn_functional_upsample_bilinear"></a>
 
 <div style="margin-left: 2em">
 
@@ -2870,9 +2644,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_grid_sample"></a>
-
-### torch.nn.functional.grid_sample
+### torch.nn.functional.grid_sample<a class="method_anchor" id="torch_nn_functional_grid_sample"></a>
 
 <div style="margin-left: 2em">
 
@@ -2894,9 +2666,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_functional_affine_grid"></a>
-
-### torch.nn.functional.affine_grid
+### torch.nn.functional.affine_grid<a class="method_anchor" id="torch_nn_functional_affine_grid"></a>
 
 <div style="margin-left: 2em">
 
@@ -2922,9 +2692,7 @@
 ## Low-Precision functions
 
 <!-- npu="910b,A3" id327 -->
-<a class="method_anchor" id="torch_nn_functional_scaled_mm"></a>
-
-### torch.nn.functional.scaled_mm
+### torch.nn.functional.scaled_mm<a class="method_anchor" id="torch_nn_functional_scaled_mm"></a>
 
 <div style="margin-left: 2em">
 
@@ -2947,9 +2715,7 @@
 <!-- end id328 -->
 
 <!-- npu="910b,A3" id329 -->
-<a class="method_anchor" id="torch_nn_functional_scaled_grouped_mm"></a>
-
-### torch.nn.functional.scaled_grouped_mm
+### torch.nn.functional.scaled_grouped_mm<a class="method_anchor" id="torch_nn_functional_scaled_grouped_mm"></a>
 
 <div style="margin-left: 2em">
 

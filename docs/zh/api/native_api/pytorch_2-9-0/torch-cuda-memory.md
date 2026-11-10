@@ -9,9 +9,7 @@
 
 ## Snapshot API Reference
 
-<a class="method_anchor" id="torch_cuda_memory__snapshot"></a>
-
-### torch.cuda.memory.\_snapshot
+### torch.cuda.memory.\_snapshot<a class="method_anchor" id="torch_cuda_memory__snapshot"></a>
 
 <div style="margin-left: 2em">
 
@@ -31,9 +29,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_cuda_memory__dump_snapshot"></a>
-
-### torch.cuda.memory.\_dump\_snapshot
+### torch.cuda.memory.\_dump\_snapshot<a class="method_anchor" id="torch_cuda_memory__dump_snapshot"></a>
 
 <div style="margin-left: 2em">
 

@@ -27,7 +27,9 @@
 <div style="margin-left: 2em">
 
 <!-- npu="910b,A3" id45 -->
-> <font size="3">is_sparse_csr()</font><a class="method_anchor" id="Tensor_is_sparse_csr"></a>
+<a class="method_anchor" id="Tensor_is_sparse_csr"></a>
+
+> <font size="3">is_sparse_csr()</font>
 
 <div style="margin-left: 2em">
 
@@ -48,7 +50,9 @@
 <!-- end id46 -->
 
 <!-- npu="910b,A3" id47 -->
-> <font size="3">to_sparse_coo()</font><a class="method_anchor" id="Tensor_to_sparse_coo"></a>
+<a class="method_anchor" id="Tensor_to_sparse_coo"></a>
+
+> <font size="3">to_sparse_coo()</font>
 
 <div style="margin-left: 2em">
 
@@ -68,7 +72,9 @@
 </div>
 <!-- end id48 -->
 
-> <font size="3">coalesce()</font><a class="method_anchor" id="Tensor_coalesce"></a>
+<a class="method_anchor" id="Tensor_coalesce"></a>
+
+> <font size="3">coalesce()</font>
 
 <div style="margin-left: 2em">
 
@@ -88,7 +94,9 @@
 
 </div>
 
-> <font size="3">sparse_resize_()</font><a class="method_anchor" id="Tensor_sparse_resize_"></a>
+<a class="method_anchor" id="Tensor_sparse_resize_"></a>
+
+> <font size="3">sparse_resize_()</font>
 
 <div style="margin-left: 2em">
 
@@ -108,7 +116,9 @@
 
 </div>
 
-> <font size="3">sparse_resize_and_clear_()</font><a class="method_anchor" id="Tensor_sparse_resize_and_clear_"></a>
+<a class="method_anchor" id="Tensor_sparse_resize_and_clear_"></a>
+
+> <font size="3">sparse_resize_and_clear_()</font>
 
 <div style="margin-left: 2em">
 
@@ -128,7 +138,9 @@
 
 </div>
 
-> <font size="3">is_coalesced()</font><a class="method_anchor" id="Tensor_is_coalesced"></a>
+<a class="method_anchor" id="Tensor_is_coalesced"></a>
+
+> <font size="3">is_coalesced()</font>
 
 <div style="margin-left: 2em">
 
@@ -149,7 +161,9 @@
 </div>
 
 <!-- npu="910b,A3" id49 -->
-> <font size="3">crow_indices()</font><a class="method_anchor" id="Tensor_crow_indices"></a>
+<a class="method_anchor" id="Tensor_crow_indices"></a>
+
+> <font size="3">crow_indices()</font>
 
 <div style="margin-left: 2em">
 
@@ -170,7 +184,9 @@
 <!-- end id50 -->
 
 <!-- npu="910b,A3" id51 -->
-> <font size="3">col_indices()</font><a class="method_anchor" id="Tensor_col_indices"></a>
+<a class="method_anchor" id="Tensor_col_indices"></a>
+
+> <font size="3">col_indices()</font>
 
 <div style="margin-left: 2em">
 
@@ -191,7 +207,9 @@
 <!-- end id52 -->
 
 <!-- npu="910b,A3" id53 -->
-> <font size="3">row_indices()</font><a class="method_anchor" id="Tensor_row_indices"></a>
+<a class="method_anchor" id="Tensor_row_indices"></a>
+
+> <font size="3">row_indices()</font>
 
 <div style="margin-left: 2em">
 
@@ -212,7 +230,9 @@
 <!-- end id54 -->
 
 <!-- npu="910b,A3" id55 -->
-> <font size="3">ccol_indices()</font><a class="method_anchor" id="Tensor_ccol_indices"></a>
+<a class="method_anchor" id="Tensor_ccol_indices"></a>
+
+> <font size="3">ccol_indices()</font>
 
 <div style="margin-left: 2em">
 
@@ -234,9 +254,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sparse_mm"></a>
-
-### torch.sparse.mm
+### torch.sparse.mm<a class="method_anchor" id="torch_sparse_mm"></a>
 
 <div style="margin-left: 2em">
 
@@ -257,9 +275,7 @@
 </div>
 
 <!-- npu="910b,A3" id65 -->
-<a class="method_anchor" id="torch_sparse_compressed_tensor"></a>
-
-### torch.sparse_compressed_tensor
+### torch.sparse_compressed_tensor<a class="method_anchor" id="torch_sparse_compressed_tensor"></a>
 
 <div style="margin-left: 2em">
 
@@ -279,9 +295,7 @@
 </div>
 <!-- end id58 -->
 
-<a class="method_anchor" id="torch_sparse_sum"></a>
-
-### torch.sparse.sum
+### torch.sparse.sum<a class="method_anchor" id="torch_sparse_sum"></a>
 
 <div style="margin-left: 2em">
 
@@ -301,9 +315,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants"></a>
-
-### <code><i>class</i></code> torch.sparse.check_sparse_tensor_invariants
+### <code><i>class</i></code> torch.sparse.check_sparse_tensor_invariants<a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants"></a>
 
 <div style="margin-left: 2em">
 
@@ -321,7 +333,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id33 -->
 
-> <font size="3">disable()</font><a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants_disable"></a>
+<a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants_disable"></a>
+
+> <font size="3">disable()</font>
 
 <div style="margin-left: 2em">
 
@@ -341,7 +355,9 @@
 
 </div>
 
-> <font size="3">enable()</font><a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants_enable"></a>
+<a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants_enable"></a>
+
+> <font size="3">enable()</font>
 
 <div style="margin-left: 2em">
 
@@ -361,7 +377,9 @@
 
 </div>
 
-> <font size="3">is_enabled()</font><a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants_is_enabled"></a>
+<a class="method_anchor" id="torch_sparse_check_sparse_tensor_invariants_is_enabled"></a>
+
+> <font size="3">is_enabled()</font>
 
 <div style="margin-left: 2em">
 

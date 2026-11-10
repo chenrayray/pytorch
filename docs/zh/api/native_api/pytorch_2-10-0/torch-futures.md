@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_futures_Future"></a>
-
-### <code><i>class</i></code> torch.futures.Future
+### <code><i>class</i></code> torch.futures.Future<a class="method_anchor" id="torch_futures_Future"></a>
 
 <div style="margin-left: 2em">
 
@@ -33,7 +31,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-> <font size="3">add_done_callback()</font><a class="method_anchor" id="torch_futures_Future_add_done_callback"></a>
+<a class="method_anchor" id="torch_futures_Future_add_done_callback"></a>
+
+> <font size="3">add_done_callback()</font>
 
 <div style="margin-left: 2em">
 
@@ -53,7 +53,9 @@
 
 </div>
 
-> <font size="3">done()</font><a class="method_anchor" id="torch_futures_Future_done"></a>
+<a class="method_anchor" id="torch_futures_Future_done"></a>
+
+> <font size="3">done()</font>
 
 <div style="margin-left: 2em">
 
@@ -73,7 +75,9 @@
 
 </div>
 
-> <font size="3">set_exception()</font><a class="method_anchor" id="torch_futures_Future_set_exception"></a>
+<a class="method_anchor" id="torch_futures_Future_set_exception"></a>
+
+> <font size="3">set_exception()</font>
 
 <div style="margin-left: 2em">
 
@@ -93,7 +97,9 @@
 
 </div>
 
-> <font size="3">set_result()</font><a class="method_anchor" id="torch_futures_Future_set_result"></a>
+<a class="method_anchor" id="torch_futures_Future_set_result"></a>
+
+> <font size="3">set_result()</font>
 
 <div style="margin-left: 2em">
 
@@ -113,7 +119,9 @@
 
 </div>
 
-> <font size="3">then()</font><a class="method_anchor" id="torch_futures_Future_then"></a>
+<a class="method_anchor" id="torch_futures_Future_then"></a>
+
+> <font size="3">then()</font>
 
 <div style="margin-left: 2em">
 
@@ -133,7 +141,9 @@
 
 </div>
 
-> <font size="3">value()</font><a class="method_anchor" id="torch_futures_Future_value"></a>
+<a class="method_anchor" id="torch_futures_Future_value"></a>
+
+> <font size="3">value()</font>
 
 <div style="margin-left: 2em">
 
@@ -153,7 +163,9 @@
 
 </div>
 
-> <font size="3">wait()</font><a class="method_anchor" id="torch_futures_Future_wait"></a>
+<a class="method_anchor" id="torch_futures_Future_wait"></a>
+
+> <font size="3">wait()</font>
 
 <div style="margin-left: 2em">
 
@@ -175,9 +187,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_futures_collect_all"></a>
-
-### torch.futures.collect_all
+### torch.futures.collect_all<a class="method_anchor" id="torch_futures_collect_all"></a>
 
 <div style="margin-left: 2em">
 
@@ -197,9 +207,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_futures_wait_all"></a>
-
-### torch.futures.wait_all
+### torch.futures.wait_all<a class="method_anchor" id="torch_futures_wait_all"></a>
 
 <div style="margin-left: 2em">
 

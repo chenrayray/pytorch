@@ -15,9 +15,7 @@
 
 <!-- npu="910b,A3" id41 -->
 <!-- npu="910b,A3" id27 -->
-<a class="method_anchor" id="torch_distributed_algorithms_Join"></a>
-
-### <code><i>class</i></code> torch.distributed.algorithms.Join
+### <code><i>class</i></code> torch.distributed.algorithms.Join<a class="method_anchor" id="torch_distributed_algorithms_Join"></a>
 <!-- end id27 -->
 
 <div style="margin-left: 2em">
@@ -36,7 +34,9 @@
 <!-- end id2 -->
 
 <!-- npu="910b,A3" id29 -->
-> <font size="3">notify_join_context()</font><a class="method_anchor" id="torch_distributed_algorithms_Join_notify_join_context"></a>
+<a class="method_anchor" id="torch_distributed_algorithms_Join_notify_join_context"></a>
+
+> <font size="3">notify_join_context()</font>
 
 <div style="margin-left: 2em">
 
@@ -60,9 +60,7 @@
 <!-- end id41 -->
 
 <!-- npu="910b,A3,950" id31 -->
-<a class="method_anchor" id="torch_distributed_algorithms_Joinable"></a>
-
-### <code><i>class</i></code> torch.distributed.algorithms.Joinable
+### <code><i>class</i></code> torch.distributed.algorithms.Joinable<a class="method_anchor" id="torch_distributed_algorithms_Joinable"></a>
 <!-- end id31 -->
 
 <div style="margin-left: 2em">
@@ -80,7 +78,9 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
-> <font size="3">join_device()</font><a class="method_anchor" id="torch_distributed_algorithms_Joinable_join_device"></a>
+<a class="method_anchor" id="torch_distributed_algorithms_Joinable_join_device"></a>
+
+> <font size="3">join_device()</font>
 
 <div style="margin-left: 2em">
 
@@ -100,7 +100,9 @@
 
 </div>
 
-> <font size="3">join_hook()</font><a class="method_anchor" id="torch_distributed_algorithms_Joinable_join_hook"></a>
+<a class="method_anchor" id="torch_distributed_algorithms_Joinable_join_hook"></a>
+
+> <font size="3">join_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -121,7 +123,9 @@
 </div>
 
 <!-- npu="910b,A3" id33 -->
-> <font size="3">join_process_group()</font><a class="method_anchor" id="torch_distributed_algorithms_Joinable_join_process_group"></a>
+<a class="method_anchor" id="torch_distributed_algorithms_Joinable_join_process_group"></a>
+
+> <font size="3">join_process_group()</font>
 
 <div style="margin-left: 2em">
 
@@ -145,9 +149,7 @@
 
 <!-- npu="910b,A3" id42 -->
 <!-- npu="910b,A3" id35 -->
-<a class="method_anchor" id="torch_distributed_algorithms_JoinHook"></a>
-
-### <code><i>class</i></code> torch.distributed.algorithms.JoinHook
+### <code><i>class</i></code> torch.distributed.algorithms.JoinHook<a class="method_anchor" id="torch_distributed_algorithms_JoinHook"></a>
 <!-- end id35 -->
 
 <div style="margin-left: 2em">
@@ -166,7 +168,9 @@
 <!-- end id20 -->
 
 <!-- npu="910b,A3" id37 -->
-> <font size="3">main_hook()</font><a class="method_anchor" id="torch_distributed_algorithms_JoinHook_main_hook"></a>
+<a class="method_anchor" id="torch_distributed_algorithms_JoinHook_main_hook"></a>
+
+> <font size="3">main_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -187,7 +191,9 @@
 <!-- end id38 -->
 
 <!-- npu="910b,A3" id39 -->
-> <font size="3">post_hook()</font><a class="method_anchor" id="torch_distributed_algorithms_JoinHook_post_hook"></a>
+<a class="method_anchor" id="torch_distributed_algorithms_JoinHook_post_hook"></a>
+
+> <font size="3">post_hook()</font>
 
 <div style="margin-left: 2em">
 

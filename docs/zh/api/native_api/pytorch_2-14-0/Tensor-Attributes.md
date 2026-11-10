@@ -25,9 +25,7 @@
 
 ## torch.dtype
 
-<a class="method_anchor" id="torch_dtype"></a>
-
-### torch.dtype
+### torch.dtype<a class="method_anchor" id="torch_dtype"></a>
 
 <div style="margin-left: 2em">
 
@@ -49,9 +47,7 @@
 
 ## torch.device
 
-<a class="method_anchor" id="torch_device"></a>
-
-### torch.device
+### torch.device<a class="method_anchor" id="torch_device"></a>
 
 <div style="margin-left: 2em">
 
@@ -73,9 +69,7 @@
 
 ## torch.layout
 
-<a class="method_anchor" id="torch_layout"></a>
-
-### torch.layout
+### torch.layout<a class="method_anchor" id="torch_layout"></a>
 
 <div style="margin-left: 2em">
 
@@ -97,9 +91,7 @@
 
 ## torch.memory_format
 
-<a class="method_anchor" id="torch_memory_format"></a>
-
-### <code><i>class</i></code> torch.memory_format
+### <code><i>class</i></code> torch.memory_format<a class="method_anchor" id="torch_memory_format"></a>
 
 <div style="margin-left: 2em">
 

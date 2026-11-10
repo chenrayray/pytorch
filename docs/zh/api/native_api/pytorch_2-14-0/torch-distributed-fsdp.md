@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.FullyShardedDataParallel
+### <code><i>class</i></code> torch.distributed.fsdp.FullyShardedDataParallel<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel"></a>
 
 <div style="margin-left: 2em">
 
@@ -38,7 +36,9 @@
 - `input`仅支持bf16，fp16，fp32
 - 在昇腾NPU场景中使用FSDP，推荐传入`device_id=torch.device("npu:0")`设备相关参数
 
-> <font size="3">apply()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_apply"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_apply"></a>
+
+> <font size="3">apply()</font>
 
 <div style="margin-left: 2em">
 
@@ -59,7 +59,9 @@
 </div>
 
 <!-- npu="910b,A3" id108 -->
-> <font size="3">check_is_root()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_check_is_root"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_check_is_root"></a>
+
+> <font size="3">check_is_root()</font>
 
 <div style="margin-left: 2em">
 
@@ -79,7 +81,9 @@
 </div>
 <!-- end id109 -->
 
-> <font size="3">clip_grad_norm_()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_clip_grad_norm_"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_clip_grad_norm_"></a>
+
+> <font size="3">clip_grad_norm_()</font>
 
 <div style="margin-left: 2em">
 
@@ -99,7 +103,9 @@
 
 </div>
 
-> <font size="3">forward()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_forward"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_forward"></a>
+
+> <font size="3">forward()</font>
 
 <div style="margin-left: 2em">
 
@@ -120,7 +126,9 @@
 </div>
 
 <!-- npu="910b,A3" id110 -->
-> <font size="3">fsdp_modules()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_fsdp_modules"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_fsdp_modules"></a>
+
+> <font size="3">fsdp_modules()</font>
 
 <div style="margin-left: 2em">
 
@@ -141,7 +149,9 @@
 <!-- end id111 -->
 
 <!-- npu="910b,A3" id112 -->
-> <font size="3">full_optim_state_dict()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_full_optim_state_dict"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_full_optim_state_dict"></a>
+
+> <font size="3">full_optim_state_dict()</font>
 
 <div style="margin-left: 2em">
 
@@ -161,7 +171,9 @@
 </div>
 <!-- end id113 -->
 
-> <font size="3">named_buffers()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_named_buffers"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_named_buffers"></a>
+
+> <font size="3">named_buffers()</font>
 
 <div style="margin-left: 2em">
 
@@ -181,7 +193,9 @@
 
 </div>
 
-> <font size="3">named_parameters()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_named_parameters"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_named_parameters"></a>
+
+> <font size="3">named_parameters()</font>
 
 <div style="margin-left: 2em">
 
@@ -201,7 +215,9 @@
 
 </div>
 
-> <font size="3">no_sync()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_no_sync"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_no_sync"></a>
+
+> <font size="3">no_sync()</font>
 
 <div style="margin-left: 2em">
 
@@ -222,7 +238,9 @@
 </div>
 
 <!-- npu="910b,A3" id114 -->
-> <font size="3">optim_state_dict_to_load()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_optim_state_dict_to_load"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_optim_state_dict_to_load"></a>
+
+> <font size="3">optim_state_dict_to_load()</font>
 
 <div style="margin-left: 2em">
 
@@ -242,7 +260,9 @@
 </div>
 <!-- end id115 -->
 
-> <font size="3">register_comm_hook()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_register_comm_hook"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_register_comm_hook"></a>
+
+> <font size="3">register_comm_hook()</font>
 
 <div style="margin-left: 2em">
 
@@ -263,7 +283,9 @@
 </div>
 
 <!-- npu="910b,A3" id116 -->
-> <font size="3">state_dict_type()</font><a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_state_dict_type"></a>
+<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_state_dict_type"></a>
+
+> <font size="3">state_dict_type()</font>
 
 <div style="margin-left: 2em">
 
@@ -285,9 +307,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_fsdp_BackwardPrefetch"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.BackwardPrefetch
+### <code><i>class</i></code> torch.distributed.fsdp.BackwardPrefetch<a class="method_anchor" id="torch_distributed_fsdp_BackwardPrefetch"></a>
 
 <div style="margin-left: 2em">
 
@@ -307,9 +327,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_fsdp_ShardingStrategy"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.ShardingStrategy
+### <code><i>class</i></code> torch.distributed.fsdp.ShardingStrategy<a class="method_anchor" id="torch_distributed_fsdp_ShardingStrategy"></a>
 
 <div style="margin-left: 2em">
 
@@ -329,9 +347,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_fsdp_MixedPrecision"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.MixedPrecision
+### <code><i>class</i></code> torch.distributed.fsdp.MixedPrecision<a class="method_anchor" id="torch_distributed_fsdp_MixedPrecision"></a>
 
 <div style="margin-left: 2em">
 
@@ -351,9 +367,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_distributed_fsdp_CPUOffload"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.CPUOffload
+### <code><i>class</i></code> torch.distributed.fsdp.CPUOffload<a class="method_anchor" id="torch_distributed_fsdp_CPUOffload"></a>
 
 <div style="margin-left: 2em">
 
@@ -374,9 +388,7 @@
 </div>
 
 <!-- npu="910b,A3" id118 -->
-<a class="method_anchor" id="torch_distributed_fsdp_StateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.StateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.StateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_StateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -397,9 +409,7 @@
 <!-- end id119 -->
 
 <!-- npu="910b,A3" id120 -->
-<a class="method_anchor" id="torch_distributed_fsdp_FullStateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.FullStateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.FullStateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_FullStateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -420,9 +430,7 @@
 <!-- end id121 -->
 
 <!-- npu="910b,A3" id122 -->
-<a class="method_anchor" id="torch_distributed_fsdp_ShardedStateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.ShardedStateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.ShardedStateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_ShardedStateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -443,9 +451,7 @@
 <!-- end id123 -->
 
 <!-- npu="910b,A3" id124 -->
-<a class="method_anchor" id="torch_distributed_fsdp_LocalStateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.LocalStateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.LocalStateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_LocalStateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -466,9 +472,7 @@
 <!-- end id125 -->
 
 <!-- npu="910b,A3" id126 -->
-<a class="method_anchor" id="torch_distributed_fsdp_OptimStateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.OptimStateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.OptimStateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_OptimStateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -489,9 +493,7 @@
 <!-- end id127 -->
 
 <!-- npu="910b,A3" id128 -->
-<a class="method_anchor" id="torch_distributed_fsdp_FullOptimStateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.FullOptimStateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.FullOptimStateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_FullOptimStateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -512,9 +514,7 @@
 <!-- end id129 -->
 
 <!-- npu="910b,A3" id130 -->
-<a class="method_anchor" id="torch_distributed_fsdp_ShardedOptimStateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.ShardedOptimStateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.ShardedOptimStateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_ShardedOptimStateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -535,9 +535,7 @@
 <!-- end id131 -->
 
 <!-- npu="910b,A3" id132 -->
-<a class="method_anchor" id="torch_distributed_fsdp_LocalOptimStateDictConfig"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.LocalOptimStateDictConfig
+### <code><i>class</i></code> torch.distributed.fsdp.LocalOptimStateDictConfig<a class="method_anchor" id="torch_distributed_fsdp_LocalOptimStateDictConfig"></a>
 
 <div style="margin-left: 2em">
 
@@ -558,9 +556,7 @@
 <!-- end id133 -->
 
 <!-- npu="910b,A3" id134 -->
-<a class="method_anchor" id="torch_distributed_fsdp_StateDictSettings"></a>
-
-### <code><i>class</i></code> torch.distributed.fsdp.StateDictSettings
+### <code><i>class</i></code> torch.distributed.fsdp.StateDictSettings<a class="method_anchor" id="torch_distributed_fsdp_StateDictSettings"></a>
 
 <div style="margin-left: 2em">
 

@@ -13,9 +13,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_calculate_gain"></a>
-
-### torch.nn.init.calculate_gain
+### torch.nn.init.calculate_gain<a class="method_anchor" id="torch_nn_init_calculate_gain"></a>
 
 <div style="margin-left: 2em">
 
@@ -35,9 +33,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_uniform_"></a>
-
-### torch.nn.init.uniform_
+### torch.nn.init.uniform_<a class="method_anchor" id="torch_nn_init_uniform_"></a>
 
 <div style="margin-left: 2em">
 
@@ -59,9 +55,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_normal_"></a>
-
-### torch.nn.init.normal_
+### torch.nn.init.normal_<a class="method_anchor" id="torch_nn_init_normal_"></a>
 
 <div style="margin-left: 2em">
 
@@ -83,9 +77,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_constant_"></a>
-
-### torch.nn.init.constant_
+### torch.nn.init.constant_<a class="method_anchor" id="torch_nn_init_constant_"></a>
 
 <div style="margin-left: 2em">
 
@@ -107,9 +99,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_ones_"></a>
-
-### torch.nn.init.ones_
+### torch.nn.init.ones_<a class="method_anchor" id="torch_nn_init_ones_"></a>
 
 <div style="margin-left: 2em">
 
@@ -131,9 +121,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_zeros_"></a>
-
-### torch.nn.init.zeros_
+### torch.nn.init.zeros_<a class="method_anchor" id="torch_nn_init_zeros_"></a>
 
 <div style="margin-left: 2em">
 
@@ -155,9 +143,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_eye_"></a>
-
-### torch.nn.init.eye_
+### torch.nn.init.eye_<a class="method_anchor" id="torch_nn_init_eye_"></a>
 
 <div style="margin-left: 2em">
 
@@ -179,9 +165,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_dirac_"></a>
-
-### torch.nn.init.dirac_
+### torch.nn.init.dirac_<a class="method_anchor" id="torch_nn_init_dirac_"></a>
 
 <div style="margin-left: 2em">
 
@@ -201,9 +185,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_xavier_uniform_"></a>
-
-### torch.nn.init.xavier_uniform_
+### torch.nn.init.xavier_uniform_<a class="method_anchor" id="torch_nn_init_xavier_uniform_"></a>
 
 <div style="margin-left: 2em">
 
@@ -225,9 +207,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_xavier_normal_"></a>
-
-### torch.nn.init.xavier_normal_
+### torch.nn.init.xavier_normal_<a class="method_anchor" id="torch_nn_init_xavier_normal_"></a>
 
 <div style="margin-left: 2em">
 
@@ -249,9 +229,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_kaiming_uniform_"></a>
-
-### torch.nn.init.kaiming_uniform_
+### torch.nn.init.kaiming_uniform_<a class="method_anchor" id="torch_nn_init_kaiming_uniform_"></a>
 
 <div style="margin-left: 2em">
 
@@ -273,9 +251,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_kaiming_normal_"></a>
-
-### torch.nn.init.kaiming_normal_
+### torch.nn.init.kaiming_normal_<a class="method_anchor" id="torch_nn_init_kaiming_normal_"></a>
 
 <div style="margin-left: 2em">
 
@@ -297,9 +273,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_trunc_normal_"></a>
-
-### torch.nn.init.trunc_normal_
+### torch.nn.init.trunc_normal_<a class="method_anchor" id="torch_nn_init_trunc_normal_"></a>
 
 <div style="margin-left: 2em">
 
@@ -319,9 +293,7 @@
 
 </div>
 
-<a class="method_anchor" id="torch_nn_init_orthogonal_"></a>
-
-### torch.nn.init.orthogonal_
+### torch.nn.init.orthogonal_<a class="method_anchor" id="torch_nn_init_orthogonal_"></a>
 
 <div style="margin-left: 2em">
 
@@ -344,9 +316,7 @@
 </div>
 
 <!-- npu="910b,A3" id45 -->
-<a class="method_anchor" id="torch_nn_init_sparse_"></a>
-
-### torch.nn.init.sparse_
+### torch.nn.init.sparse_<a class="method_anchor" id="torch_nn_init_sparse_"></a>
 
 <div style="margin-left: 2em">
 
