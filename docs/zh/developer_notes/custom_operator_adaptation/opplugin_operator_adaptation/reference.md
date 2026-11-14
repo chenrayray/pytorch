@@ -26,7 +26,8 @@
 TorchNPU算子操作基础接口可参见[LINK](https://gitcode.com/Ascend/pytorch/blob/master/torch_npu/csrc/framework/utils/OpPreparation.h)。常见接口如下：
 
 - **`at_npu::native::OpPreparation::apply_tensor`**  
-   - 功能：创建与输入张量属性（设备、数据类型、格式）一致的输出张量，适用于大多数算子的输出初始化。  
+   - 功能：创建与输入张量属性（设备、数据类型、格式）一致的输出张量，适用于大多数算子的输出初始化。
+   - 参数：rois是提供设备、数据类型和格式的输入张量，output_size是所需输出形状，各维大小须为非负整数。
    - 示例：  
 
      ```cpp
@@ -55,7 +56,7 @@ TorchNPU算子操作基础接口可参见[LINK](https://gitcode.com/Ascend/pytor
 
      ```cpp
      at::Scalar scalar = 2.0f;
-     at::Tensor device_scalar = copy_scalar_to_device(scalar, input.device());
+     at::Tensor device_scalar = at_npu::native::OpPreparation::copy_scalar_to_device(scalar, input.scalar_type(), input.device());
      ```
 
 - **`binary_op_check`**  
@@ -63,7 +64,7 @@ TorchNPU算子操作基础接口可参见[LINK](https://gitcode.com/Ascend/pytor
    - 示例（参考逻辑）：  
 
      ```cpp
-     binary_op_check(input1, input2, "add");
+     at_npu::native::OpPreparation::binary_op_check(output, input1, input2, true);
      // 确保input1和input2在设备、数据类型等方面符合add算子的要求
      ```
 
@@ -92,7 +93,7 @@ TorchNPU算子操作基础接口可参见[LINK](https://gitcode.com/Ascend/pytor
    - 示例：  
 
      ```cpp
-     TORCH_CHECK(src.is_sparse(), "add(sparse, dense) is not supported. Use add(dense, sparse) instead.", OPS_ERROR(ErrCode::VALUE));
+     TORCH_CHECK(!src.is_sparse(), "add(sparse, dense) is not supported. Use add(dense, sparse) instead.", OPS_ERROR(ErrCode::VALUE));
      ```
 
 - **`VERSION_BETWEEN`**  
