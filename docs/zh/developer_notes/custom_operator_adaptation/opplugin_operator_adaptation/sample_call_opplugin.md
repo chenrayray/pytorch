@@ -5,7 +5,7 @@
 ## 适配前准备
 
 1. 安装PyTorch和TorchNPU，具体请参见[源码编译](../../../installation_guide/building_from_source.md)。
-2. 适配前需执行如下命令拉取TorchNPU仓对应分支的代码并进入OpPlugin目录。
+2. 适配前需执行如下命令拉取TorchNPU仓对应分支的代码并进入OpPlugin目录：
 
     ```bash
     git clone https://gitcode.com/ascend/pytorch.git -b master --recursive
@@ -23,11 +23,11 @@
 1. 对自定义算子进行yaml配置。
    1. 执行如下命令打开op\_plugin\_functions.yaml文件进行算子yaml配置。
 
-        ```yaml
+        ```bash
         vi op_plugin/config/op_plugin_functions.yaml
         ```
 
-        将如下信息拷贝至op\_plugin\_functions.yaml中的custom节点下。
+        将如下信息拷贝至op\_plugin\_functions.yaml中的custom节点下：
 
         ```yaml
         - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
@@ -48,11 +48,11 @@
 
    2. 打开derivatives.yaml文件，进行自定义算子的前反向注册绑定。
 
-        ```yaml
+        ```bash
         vi op_plugin/config/derivatives.yaml
         ```
 
-        将如下信息拷贝至derivatives.yaml文件的backward节点中。
+        将如下信息拷贝至derivatives.yaml文件的backward节点中：
 
         ```yaml
         - name: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
@@ -69,7 +69,7 @@
           version: v2.7
         ```
 
-2. 正向接口可选择结构化或通用化适配。两种方式均需实现下文的反向接口。为简化示例，两个输入张量须具有相同形状。
+2. 正向接口可选择结构化或通用化适配。两种方式均需实现下文的反向接口。为简化示例，两个输入张量须具有相同形状。正向适配方法如下：
    - 在op\_plugin\_functions.yaml中进行结构化算子适配。
 
       > [!NOTE]  
@@ -95,7 +95,7 @@
           vi op_plugin/ops/opapi/AddCustomKernelNpuOpApi.cpp
           ```
 
-      2. 完成算子适配，完整的AddCustomKernelNpuOpApi.cpp文件如下。选择结构化适配时，在该文件中保留反向接口及其所需的头文件和命名空间，正向接口由代码生成。
+      2. 完成算子适配，选择结构化适配时，在AddCustomKernelNpuOpApi.cpp中保留反向接口及其所需的头文件和命名空间，正向接口由代码生成。完整文件如下：
 
           ```cpp
           #include <ATen/ops/mul.h>
@@ -155,7 +155,7 @@
       )
       ```
 
-   2. 对外公开接口需在如下文档中进行配置。
+   2. 对外公开接口需在如下文档中进行配置：
 
       - 在test/allowlist\_for\_publicAPI.json中新增：
 
@@ -201,13 +201,13 @@
 
 ## 编译验证
 
-1. 编译TorchNPU插件并安装，推荐使用容器场景进行编译，具体操作可参考[源码安装](../../../installation_guide/building_from_source.md)章节的“方式一（推荐）：容器场景”。
+1. 编译TorchNPU插件并安装，推荐使用容器场景进行编译，具体操作可参考[源码编译](../../../installation_guide/building_from_source.md)章节的“方式一（推荐）：容器场景”。
 
 2. 上述开发过程完成后，调用开发者测试脚本，验证基本功能是否正常。
 
    1. 在test/test\_custom\_ops目录下，新增开发者测试文件test\_npu\_add\_custom.py，新增如下内容：
 
-      ```Python
+      ```python
       import torch
       import torch_npu
       from torch_npu.testing.testcase import TestCase, run_tests
@@ -246,9 +246,9 @@
       python op-plugin/test/test_custom_ops/test_npu_add_custom.py -v
       ```
 
-      输出如下打印，说明执行正确：
+      打印输出如下，说明执行正确：
 
-      ```text
+      ```output
       test_add_custom (__main__.TestCustomAdd) ... ok
       test_add_custom_backward (__main__.TestCustomAdd) ... ok
 

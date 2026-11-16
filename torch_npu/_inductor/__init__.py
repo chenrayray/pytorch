@@ -24,7 +24,6 @@ os.environ["TORCH_DEVICE_BACKEND_AUTOLOAD"] = ORG_AUTOLOAD
 from torch_npu.utils._dynamo import (
     _dynamo_register_interface_for_device,
     _inject_inductor_npu_backend_config,
-    _is_inductor_compile_worker,
 )
 from .utils import patch_cse_rand_ops, patch_device_supports_tma, patch_is_gpu
 # All backends need npu/cpu/mps device_op_overrides.
@@ -151,12 +150,9 @@ def _load_dvm_backend():
     # in the main process so the hybrid path observes one consistent state.
     _configure_dvm_compile_threads()
 
-    from .lowering_patch import apply_mlir_inductor_patch
-    from .ascend_npu_ir.ascend_npu_ir.npu.npu_inductor_plugin import (
-        register_mlir_codegen_backend,
-    )
-    apply_mlir_inductor_patch()
-    register_mlir_codegen_backend()
+    from .dvm.initialization import _initialize_dvm
+
+    _initialize_dvm()
     from .dvm import mlir_fusion
     has_triton = torch_npu.utils._dynamo.has_triton()
     if has_triton:
@@ -482,11 +478,5 @@ def _load_backend():
     from ..utils._dynamo import _InductorNpuRegistry
     _InductorNpuRegistry._loaded_backend = backend
 
-if _is_inductor_compile_worker():
-    # Runtime workers still need the host-extension C++ standard patch.
-    from .triton_compat import patch_triton_extension_cxx_standard
-
-    patch_triton_extension_cxx_standard()
-else:
-    _load_backend()
+_load_backend()
 _inject_inductor_npu_backend_config()
