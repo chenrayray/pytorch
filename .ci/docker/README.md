@@ -102,8 +102,8 @@ Test 镜像仅使用系统 Python 3.10。
 
 ## CANN 芯片映射
 
-| CANN_CHIP | 芯片或产品系列 | CANN 版本 |
+| CANN_CHIP | 芯片 | CANN 版本 |
 |-----------|------|----------|
 | A1 | Ascend 910 | 9.1.0-beta.3 |
 | A2 | Ascend 910b | 9.1.0-beta.3 |
-| A3 | Atlas A3系列产品 | 9.1.0-beta.3 |
+| A3 | Ascend A3 | 9.1.0-beta.3 |

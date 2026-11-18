@@ -42,8 +42,6 @@ Tags follow the format:
 | `soc_series`     | 310p / 910 / 910b / a3 / 950       | Short names for the SoC series supported by the image |
 | OS               | manylinux_2_28                     | Base image OS distribution used                   |
 
-The tag uses short names for series such as `Ascend910b`, `Ascend910_93`, and `Ascend950`. A `soc_version` identifies a specific chip bin, such as `Ascend910B1`, `Ascend910_9372`, or `Ascend950PR_9589`.
-
 > The Python version (default `3.10`) is specified via the `PY_VERSION` build arg and is not part of the tag.
 
 ### Latest Version (Pre-installed PyTorch 2.14.0)

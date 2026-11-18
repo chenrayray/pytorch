@@ -42,8 +42,6 @@ Tag 遵循以下格式：
 | `soc_series`   | 310p / 910 / 910b / a3 / 950 | 镜像适用的 SoC 系列简称      |
 | 操作系统        | manylinux_2_28              | 基础镜像所使用的操作系统发行版 |
 
-镜像标签使用 `Ascend910b`、`Ascend910_93`、`Ascend950` 等系列的简称。`soc_version` 表示具体的芯片分 bin 型号，例如 `Ascend910B1`、`Ascend910_9372`、`Ascend950PR_9589`。
-
 > Python 版本（默认 `3.10`）通过 `PY_VERSION` 构建参数指定，不体现在 tag 中。
 
 ### 最新版本（预装 PyTorch 2.14.0）
