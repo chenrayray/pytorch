@@ -24,10 +24,10 @@
 <!-- end id3 -->
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2系列产品</term>（训练型号）：支持
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3系列产品</term>（训练型号）：支持
 <!-- end id2 -->
 
 <!-- npu="910b,A3" id4 -->

@@ -31,10 +31,10 @@
 **Support Status**:
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 training products</term>: Supported
+- <term>Atlas A2 series products</term> (training models): Supported
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3 training products</term>: Supported
+- <term>Atlas A3 series products</term> (training models): Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
 - <term>Ascend 950DT products</term>: Supported
@@ -53,10 +53,10 @@
 **Support Status**:
 
 <!-- npu="910b" id4 -->
-- <term>Atlas A2 training products</term>: Supported
+- <term>Atlas A2 series products</term> (training models): Supported
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3 training products</term>: Supported
+- <term>Atlas A3 series products</term> (training models): Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
 - <term>Ascend 950DT products</term>: Supported
@@ -75,10 +75,10 @@
 **Support Status**:
 
 <!-- npu="910b" id7 -->
-- <term>Atlas A2 training products</term>: Supported
+- <term>Atlas A2 series products</term> (training models): Supported
 <!-- end id7 -->
 <!-- npu="A3" id8 -->
-- <term>Atlas A3 training products</term>: Supported
+- <term>Atlas A3 series products</term> (training models): Supported
 <!-- end id8 -->
 <!-- npu="950" id9 -->
 - <term>Ascend 950DT products</term>: Supported
@@ -95,10 +95,10 @@
 **Support Status**:
 
 <!-- npu="910b" id10 -->
-- <term>Atlas A2 training products</term>: Supported
+- <term>Atlas A2 series products</term> (training models): Supported
 <!-- end id10 -->
 <!-- npu="A3" id11 -->
-- <term>Atlas A3 training products</term>: Supported
+- <term>Atlas A3 series products</term> (training models): Supported
 <!-- end id11 -->
 <!-- npu="950" id12 -->
 - <term>Ascend 950DT products</term>: Supported
@@ -115,10 +115,10 @@
 **Support Status**:
 
 <!-- npu="910b" id13 -->
-- <term>Atlas A2 training products</term>: Supported
+- <term>Atlas A2 series products</term> (training models): Supported
 <!-- end id13 -->
 <!-- npu="A3" id14 -->
-- <term>Atlas A3 training products</term>: Supported
+- <term>Atlas A3 series products</term> (training models): Supported
 <!-- end id14 -->
 <!-- npu="950" id15 -->
 - <term>Ascend 950DT products</term>: Supported
@@ -135,10 +135,10 @@
 **Support Status**:
 
 <!-- npu="910b" id16 -->
-- <term>Atlas A2 training products</term>: Supported
+- <term>Atlas A2 series products</term> (training models): Supported
 <!-- end id16 -->
 <!-- npu="A3" id17 -->
-- <term>Atlas A3 training products</term>: Supported
+- <term>Atlas A3 series products</term> (training models): Supported
 <!-- end id17 -->
 <!-- npu="950" id18 -->
 - <term>Ascend 950DT products</term>: Supported

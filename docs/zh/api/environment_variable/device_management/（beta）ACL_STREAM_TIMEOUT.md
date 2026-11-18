@@ -30,10 +30,10 @@ export ACL_STREAM_TIMEOUT=300000
 ## 支持的型号
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2训练系列产品</term>
+- <term>Atlas A2系列产品</term>（训练型号）
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>
+- <term>Atlas A3系列产品</term>（训练型号）
 <!-- end id2 -->
 <!-- npu="950" id3 -->
 - <term>Ascend 950DT系列产品</term>

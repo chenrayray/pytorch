@@ -35,8 +35,8 @@ unset ROOTINFO_SCALABLE_ENABLE
 ## Supported Products
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 training products</term>
+- <term>Atlas A2 series products</term> (training models)
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3 training products</term>
+- <term>Atlas A3 series products</term> (training models)
 <!-- end id2 -->

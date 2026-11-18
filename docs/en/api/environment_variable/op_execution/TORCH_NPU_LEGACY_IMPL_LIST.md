@@ -21,7 +21,7 @@ The currently supported configuration items are as follows:
 | Parameter initialization APIs | `torch.nn.init.uniform_`, `torch.nn.init.normal_`, `torch.nn.init.trunc_normal_`, `torch.nn.init.xavier_uniform_`, `torch.nn.init.xavier_normal_`, `torch.nn.init.kaiming_uniform_`, `torch.nn.init.kaiming_normal_`, `torch.nn.init.orthogonal_`, `torch.nn.init.sparse_` |
 
 <!-- npu="950,A3,910b" id2 -->
-On <term>Ascend 950DT products</term>, the aforementioned random number APIs use implementations fully aligned with the PyTorch native community by default. After `randomness` is configured, the related APIs switch to the random number implementation consistent with <term>Atlas A2 training products</term> and <term>Atlas A3 training products</term>.
+On <term>Ascend 950DT products</term>, the aforementioned random number APIs use implementations fully aligned with the PyTorch native community by default. After `randomness` is configured, the related APIs switch to the random number implementation consistent with <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
 <!-- end id2 -->
 
 This environment variable is provided by TorchNPU. PyTorch does not have a directly corresponding environment variable.

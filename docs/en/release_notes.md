@@ -421,7 +421,7 @@ The API change description in this section covers added, modified, deprecated, a
     <tr>
       <td rowspan="2">TorchNPU</td>
       <!-- npu="950,A3,910b" id3 -->
-      <td>Due to the architecture change of <term>Ascend 950DT products</term>, some operators and communication APIs have been adjusted. Therefore, when calling related APIs, pay attention to the differences in API constraints between <term>Ascend 950DT products</term> and <term>Atlas A2 training products</term>/<term>Atlas A3 training products</term>. For details, refer to <a href="../en/api/native_api/pytorch_2-12-0/overview.md">Native API</a>.</td>
+      <td>Due to the architecture change of <term>Ascend 950DT products</term>, some operators and communication APIs have been adjusted. Therefore, when calling related APIs, pay attention to the differences in API constraints between <term>Ascend 950DT products</term> and <term>Atlas A2 series products</term> (training models)/<term>Atlas A3 series products</term> (training models). For details, refer to <a href="../en/api/native_api/pytorch_2-12-0/overview.md">Native API</a>.</td>
       <!-- end id3 -->
     </tr>
     <tr>

@@ -22,10 +22,10 @@ None
 - <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
-- <term>Atlas A2 training products</term>
+- <term>Atlas A2 series products</term> (training models)
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3 training products</term>
+- <term>Atlas A3 series products</term> (training models)
 <!-- end id3 -->
 <!-- npu="310p" id4 -->
 - <term>Atlas inference products</term>

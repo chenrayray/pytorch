@@ -97,5 +97,5 @@ The core binding feature is disabled by default. If you need to improve performa
 <!-- npu="910b" id5 -->
 ## Constraints
 
-Affinity core binding only supports <term>Atlas A2 training products</term>.
+Affinity core binding only supports <term>Atlas A2 series products</term> (training models).
 <!-- end id5 -->

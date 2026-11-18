@@ -276,10 +276,10 @@ export PYTORCH_NPU_ALLOC_CONF="expandable_segments:False,mem_malloc_policy:huge_
 - page\_size特性要求在Ascend HDK 25.0.RC1及以上版本、CANN商用8.1.RC1及以上版本使用，支持如下产品：
 
     <!-- npu="910b" id1 -->
-    - <term>Atlas A2训练系列产品</term>
+    - <term>Atlas A2系列产品</term>（训练型号）
     <!-- end id1 -->
     <!-- npu="A3" id2 -->
-    - <term>Atlas A3训练系列产品</term>
+    - <term>Atlas A3系列产品</term>（训练型号）
     <!-- end id2 -->
     <!-- npu="950" id22 -->
     - <term>Ascend 950DT系列产品</term>
@@ -311,10 +311,10 @@ export PYTORCH_NPU_ALLOC_CONF="expandable_segments:False,mem_malloc_policy:huge_
 - <term>Atlas训练系列产品</term>
 <!-- end id3 -->
 <!-- npu="910b" id4 -->
-- <term>Atlas A2训练系列产品</term>
+- <term>Atlas A2系列产品</term>（训练型号）
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3训练系列产品</term>
+- <term>Atlas A3系列产品</term>（训练型号）
 <!-- end id5 -->
 <!-- npu="310p" id6 -->
 - <term>Atlas推理系列产品</term>

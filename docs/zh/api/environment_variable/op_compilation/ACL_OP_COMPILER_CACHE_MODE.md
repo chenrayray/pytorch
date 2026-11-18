@@ -30,10 +30,10 @@ export ACL_OP_COMPILER_CACHE_MODE=enable
 - <term>Atlas训练系列产品</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
-- <term>Atlas A2训练系列产品</term>
+- <term>Atlas A2系列产品</term>（训练型号）
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3训练系列产品</term>
+- <term>Atlas A3系列产品</term>（训练型号）
 <!-- end id3 -->
 <!-- npu="910b" id4 -->
 - <term>Atlas 800I A2推理服务器</term>

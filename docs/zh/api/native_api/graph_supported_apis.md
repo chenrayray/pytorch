@@ -197,19 +197,19 @@
 特殊说明：
 
 <!-- npu="910b" id1 -->
-- \* `torch.device`：在<term>Atlas A2训练系列产品</term>上，PyTorch版本为2.7.1时不支持入图。
+- \* `torch.device`：在<term>Atlas A2系列产品</term>（训练型号）上，PyTorch版本为2.7.1时不支持入图。
 <!-- end id1 -->
 
 <!-- npu="A3" id2 -->
-- \* `torch.device`：在<term>Atlas A3训练系列产品</term>上，PyTorch版本为2.7.1时不支持入图。
+- \* `torch.device`：在<term>Atlas A3系列产品</term>（训练型号）上，PyTorch版本为2.7.1时不支持入图。
 <!-- end id2 -->
 
 <!-- npu="910b" id3 -->
-- \* `torch.nn.functional.cross_entropy`：在<term>Atlas A2训练系列产品</term>上，PyTorch版本为2.7.1时不支持入图。
+- \* `torch.nn.functional.cross_entropy`：在<term>Atlas A2系列产品</term>（训练型号）上，PyTorch版本为2.7.1时不支持入图。
 <!-- end id3 -->
 
 <!-- npu="A3" id4 -->
-- \* `torch.nn.functional.cross_entropy`：在<term>Atlas A3训练系列产品</term>上，PyTorch版本为2.7.1时不支持入图。
+- \* `torch.nn.functional.cross_entropy`：在<term>Atlas A3系列产品</term>（训练型号）上，PyTorch版本为2.7.1时不支持入图。
 <!-- end id4 -->
 
 <!-- npu="950" id5 -->

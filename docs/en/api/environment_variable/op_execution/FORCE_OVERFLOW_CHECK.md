@@ -10,7 +10,7 @@ This environment variable enables the overflow check switch in non-saturation mo
 When the environment variable is enabled, the overflow check APIs ([get\_npu\_overflow\_flag](https://gitcode.com/Ascend/op-plugin/blob/master/docs/en/custom_APIs/torch_npu-npu/（beta）torch_npu-npu-get_npu_overflow_flag.md), [npu\_check\_overflow](https://gitcode.com/Ascend/op-plugin/blob/master/docs/en/custom_APIs/torch_npu-npu/（beta）torch_npu-npu-utils-npu_check_overflow.md), [clear\_npu\_overflow\_flag](https://gitcode.com/Ascend/op-plugin/blob/master/docs/en/custom_APIs/torch_npu-npu/（beta）torch_npu-npu-clear_npu_overflow_flag.md)) are available in INF_NAN mode. You can use the overflow status flag to determine whether a value overflows, without moving gradients to the Host side to determine whether the value is Inf/NaN, avoiding synchronous waiting. This is suitable for overflow location scenarios that are sensitive to execution timing.
 
 <!-- npu="A3,910b" id5 -->
-The following is an example of using get\_npu\_overflow\_flag on <term>Atlas A2 training products</term>/<term>Atlas A3 training products</term> (other overflow check APIs are used in a similar way):
+The following is an example of using get\_npu\_overflow\_flag on <term>Atlas A2 series products</term> (training models)/<term>Atlas A3 series products</term> (training models) (other overflow check APIs are used in a similar way):
 
 ```python
 import torch
@@ -46,10 +46,10 @@ export FORCE_OVERFLOW_CHECK=1
 ## Supported Products
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 training products</term>
+- <term>Atlas A2 series products</term> (training models)
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3 training products</term>
+- <term>Atlas A3 series products</term> (training models)
 <!-- end id2 -->
 <!-- npu="950" id3 -->
 - <term>Ascend 950DT products</term>

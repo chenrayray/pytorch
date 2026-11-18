@@ -10,16 +10,16 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3系列产品</term>（训练型号）：支持
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3推理系列产品</term>：不支持
+- <term>Atlas A3系列产品</term>（推理型号）：不支持
 <!-- end id3 -->
 <!-- npu="910b" id4 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2系列产品</term>（训练型号）：支持
 <!-- end id4 -->
 <!-- npu="910b" id5 -->
-- <term>Atlas A2推理系列产品</term>：不支持
+- <term>Atlas A2系列产品</term>（推理型号）：不支持
 <!-- end id5 -->
 <!-- npu="910" id6 -->
 - <term>Atlas训练系列产品</term>：支持
@@ -82,7 +82,7 @@
 
             TorchNPU提供了最新的PyTorch 2.14.0版本配套CANN9.2.0的开发镜像，镜像具体信息及拉取请参考[torch-npu-devel](https://www.hiascend.com/developer/ascendhub/detail/3b0ca76864884546acd07845f6153ee6)。
 
-            以Atlas A2 训练系列产品为例，拉取镜像的命令为：
+            以Atlas A2系列产品（训练型号）为例，拉取镜像的命令为：
 
             ```bash
             docker pull swr.cn-south-1.myhuaweicloud.com/ascendhub/torch-npu-devel:2.14.0-cann9.2.0-910b-manylinux_2_28

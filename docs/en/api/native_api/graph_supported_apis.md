@@ -197,19 +197,19 @@ For the list of Ascend APIs that support graph mode, see [Table 1](#list-of-asce
 Special Notes:
 
 <!-- npu="910b" id1 -->
-- \* `torch.device`: On <term>Atlas A2 training products</term>, graph mode is not supported when the PyTorch version is 2.7.1.
+- \* `torch.device`: On <term>Atlas A2 series products</term> (training models), graph mode is not supported when the PyTorch version is 2.7.1.
 <!-- end id1 -->
 
 <!-- npu="A3" id2 -->
-- \* `torch.device`: On <term>Atlas A3 training products</term>, graph mode is not supported when the PyTorch version is 2.7.1.
+- \* `torch.device`: On <term>Atlas A3 series products</term> (training models), graph mode is not supported when the PyTorch version is 2.7.1.
 <!-- end id2 -->
 
 <!-- npu="910b" id3 -->
-- \* `torch.nn.functional.cross_entropy`: On <term>Atlas A2 training products</term>, graph mode is not supported when the PyTorch version is 2.7.1.
+- \* `torch.nn.functional.cross_entropy`: On <term>Atlas A2 series products</term> (training models), graph mode is not supported when the PyTorch version is 2.7.1.
 <!-- end id3 -->
 
 <!-- npu="A3" id4 -->
-- \* `torch.nn.functional.cross_entropy`: On <term>Atlas A3 training products</term>, graph mode is not supported when the PyTorch version is 2.7.1.
+- \* `torch.nn.functional.cross_entropy`: On <term>Atlas A3 series products</term> (training models), graph mode is not supported when the PyTorch version is 2.7.1.
 <!-- end id4 -->
 
 <!-- npu="950" id5 -->

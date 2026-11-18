@@ -32,5 +32,5 @@ export TORCH_HCCL_ZERO_COPY=1
 ## Supported Products
 
 <!-- npu="A3" id1 -->
-<term>Atlas A3 training products</term>
+<term>Atlas A3 series products</term> (training models)
 <!-- end id1 -->
