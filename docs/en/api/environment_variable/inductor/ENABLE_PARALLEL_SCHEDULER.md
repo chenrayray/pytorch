@@ -28,7 +28,7 @@ It only takes effect for NPU wrapper code generation (NPUPythonWrapperCodeGen).
 ## Supported Products
 
 <!-- npu="910" id1 -->
-- <term>Atlas training products</term>
+- <term>Atlas training series products</term>
 <!-- end id1 -->
 <!-- npu="950" id2 -->
 - <term>Ascend 950PR&950DT series products</term>

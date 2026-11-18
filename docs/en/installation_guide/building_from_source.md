@@ -22,10 +22,10 @@ Source-code installation applies to secondary development scenarios. For example
 - <term>Atlas A2 series products</term> (inference models): Not supported
 <!-- end id5 -->
 <!-- npu="910" id6 -->
-- <term>Atlas training products</term>: Supported
+- <term>Atlas training series products</term>: Supported
 <!-- end id6 -->
 <!-- npu="310p" id7 -->
-- <term>Atlas inference products</term>: Not supported
+- <term>Atlas inference series products</term>: Not supported
 <!-- end id7 -->
 <!-- npu="310b" id8 -->
 - <term>Atlas 200I/500 A2 inference products</term>: Not supported

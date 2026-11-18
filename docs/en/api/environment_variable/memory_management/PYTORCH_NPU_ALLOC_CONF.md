@@ -270,7 +270,7 @@ export PYTORCH_NPU_ALLOC_CONF=release_lock_on_npumalloc:True
 ## Supported Products
 
 <!-- npu="910" id3 -->
-- <term>Atlas training products</term>
+- <term>Atlas training series products</term>
 <!-- end id3 -->
 <!-- npu="910b" id4 -->
 - <term>Atlas A2 series products</term>
@@ -279,7 +279,7 @@ export PYTORCH_NPU_ALLOC_CONF=release_lock_on_npumalloc:True
 - <term>Atlas A3 series products</term>
 <!-- end id5 -->
 <!-- npu="310p" id6 -->
-- <term>Atlas inference products</term>
+- <term>Atlas inference series products</term>
 <!-- end id6 -->
 <!-- npu="950" id7 -->
 - <term>Ascend 950PR&950DT series products</term>

@@ -102,7 +102,7 @@ docker build -t manylinux-builder:v1 \
 bash builder.sh                                          # 默认：Python 3.10，不含CANN
 bash builder.sh -p 3.11                                  # 使用Python 3.11
 bash builder.sh --cann                                   # 含CANN（默认910b ops）
-bash builder.sh --cann --cann-product A3                 # 含CANN for Atlas A3
+bash builder.sh --cann --cann-product A3                 # 含CANN for Atlas A3系列产品
 bash builder.sh --cann --cann-version 9.0.0 \
     --cann-release-train CANN%209.0.0 \
                                                          # 指定CANN版本（须同时给出对应release train）
