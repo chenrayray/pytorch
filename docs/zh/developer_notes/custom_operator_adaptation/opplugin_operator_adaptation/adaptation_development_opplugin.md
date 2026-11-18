@@ -401,7 +401,7 @@ yaml配置有以下两种方式，可根据实际情况进行选择。每个结�
 <!-- npu="950" id4 -->
 > [!NOTE]
 >
-> <term>Ascend 950PR&950DT系列产品</term>暂不支持aclop算子适配。
+> <term>Ascend 950DT系列产品</term>暂不支持aclop算子适配。
 <!-- end id4 -->
 
 <!-- npu="A3,910b,910" id3 -->

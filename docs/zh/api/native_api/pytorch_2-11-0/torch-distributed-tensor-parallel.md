@@ -22,13 +22,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Ascend 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
 </div>
@@ -42,13 +42,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id4 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Ascend 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
@@ -64,13 +64,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id7 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id7 -->
 <!-- npu="A3" id8 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Ascend 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
 </div>
@@ -84,13 +84,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id22 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id22 -->
 <!-- npu="A3" id23 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 <!-- npu="950" id24 -->
-- <term>Ascend 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id24 -->
 
 </div>
@@ -106,10 +106,10 @@
 <!-- end id20 -->
 
 <!-- npu="910b" id13 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id13 -->
 <!-- npu="A3" id14 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
 <!-- npu="910b,A3" id21 -->
@@ -125,13 +125,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id16 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id16 -->
 <!-- npu="A3" id17 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Ascend 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id18 -->
 
 **限制与说明**：
@@ -139,7 +139,7 @@
 - `input`仅支持bf16，fp16，fp32，int64
 
 <!-- npu="950,A3,910b" id19 -->
-- 针对<term>Ascend 950PR&950DT系列产品</term>，当logits数值特别大时，精度可能和<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>存在差异
+- 针对<term>Ascend 950DT系列产品</term>，当logits数值特别大时，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
 <!-- end id19 -->
 
 </div>

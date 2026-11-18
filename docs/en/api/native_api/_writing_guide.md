@@ -47,13 +47,13 @@ The following is a structural example. Content in angle brackets must be replace
 **Support Status**:
 
 <!-- npu="910b" id<unused number in this file> -->
-- <term>Atlas A2 series products</term>: <verified support status>
+- <term>Atlas A2 training products</term>: <verified support status>
 <!-- end id<same number> -->
 <!-- npu="A3" id<another unused number> -->
-- <term>Atlas A3 series products</term>: <verified support status>
+- <term>Atlas A3 training products</term>: <verified support status>
 <!-- end id<same number> -->
 <!-- npu="950" id<another unused number> -->
-- <term>Ascend 950PR&950DT series products</term>: <verified support status>
+- <term>Ascend 950DT products</term>: <verified support status>
 <!-- end id<same number> -->
 
 **Constraints & Notes**:
@@ -92,19 +92,19 @@ Correct example:
 
 ```markdown
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 series products</term>: Supported
+- <term>Atlas A2 training products</term>: Supported
 <!-- end id1 -->
 ```
 
 Incorrect example (inline filtering is not supported):
 
 ```markdown
-- Support Status: <!-- npu="910b" id1 --><term>Atlas A2 series products</term>: Supported<!-- end id1 -->
+- Support Status: <!-- npu="910b" id1 --><term>Atlas A2 training products</term>: Supported<!-- end id1 -->
 ```
 
 If a sentence contains different constraints for multiple products and each needs to be filtered separately, split them into complete lines or list items and wrap each with tags separately; keep the common conditions and the original semantics.
 
-The current sample mapping is `910b` → Atlas A2 series products, `A3` → Atlas A3 series products, and `950` → Ascend 950PR&950DT series products. Case is meaningful. For future products, confirm the codes from the samples of the target branch or processing tools; do not invent codes by yourself.
+The current sample mapping is `910b` → Atlas A2 training products, `A3` → Atlas A3 training products, and `950` → Ascend 950DT products. Case is meaningful. For future products, confirm the codes from the samples of the target branch or processing tools; do not invent codes by yourself.
 
 - The start comment and end comment of each pair must use the same ID. When editing an existing entry, do not change existing IDs or move comment boundaries to expand or narrow the scope.
 - For new blocks, first scan the existing IDs in the whole file and assign an unused number; do not copy the ID of an adjacent entry. Existing samples are numbered by file; check for conflicts within the same file. If repository tools have additional scope requirements, follow the tools.

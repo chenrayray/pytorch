@@ -196,19 +196,19 @@
 ### 硬件配套
 
 <!-- npu="950" id1 -->
-- <term>Ascend 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3系列产品</term>（推理型号）：不支持
+- <term>Atlas A3推理系列产品</term>：不支持
 <!-- end id3 -->
 <!-- npu="910b" id4 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id4 -->
 <!-- npu="910b" id5 -->
-- <term>Atlas A2系列产品</term>（推理型号）：不支持
+- <term>Atlas A2推理系列产品</term>：不支持
 <!-- end id5 -->
 <!-- npu="910" id6 -->
 - <term>Atlas训练系列产品</term>：支持

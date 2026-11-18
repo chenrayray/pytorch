@@ -1525,7 +1525,7 @@ The field information is shown in Table 1.
 |Duration(us)|Execution duration of the current operator, in us.|
 |Wait Time(us)|Waiting time for operator execution, in us.|
 |Block Num|Number of running splits, corresponding to the number of cores used when the task is executed.|
-|Mix Block Num|Some operators are executed on both the AI Core and Vector Core. The Block Num of the primary accelerator is described in the Block Num field, and the Block Num of the secondary accelerator is described in this field. This field is not collected by default at Level0.<br>Supported only on Atlas A2 series products and Atlas A3 series products.|
+|Mix Block Num|Some operators are executed on both the AI Core and Vector Core. The Block Num of the primary accelerator is described in the Block Num field, and the Block Num of the secondary accelerator is described in this field. This field is not collected by default at Level0.<br>Supported only on Atlas A2 products and Atlas A3 products.|
 |HF32 Eligible|Indicates whether the HF32 precision mark is used. YES indicates used, and NO indicates not used.|
 |Input Shapes|Shape of the operator input.|
 |Input Data Types|Data type of the operator input.|

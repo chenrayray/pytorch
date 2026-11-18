@@ -276,13 +276,13 @@ export PYTORCH_NPU_ALLOC_CONF="expandable_segments:False,mem_malloc_policy:huge_
 - page\_size特性要求在Ascend HDK 25.0.RC1及以上版本、CANN商用8.1.RC1及以上版本使用，支持如下产品：
 
     <!-- npu="910b" id1 -->
-    - <term>Atlas A2系列产品</term>
+    - <term>Atlas A2训练系列产品</term>
     <!-- end id1 -->
     <!-- npu="A3" id2 -->
-    - <term>Atlas A3系列产品</term>
+    - <term>Atlas A3训练系列产品</term>
     <!-- end id2 -->
     <!-- npu="950" id22 -->
-    - <term>Ascend 950PR&950DT系列产品</term>
+    - <term>Ascend 950DT系列产品</term>
     <!-- end id22 -->
 - page\_size与控制内存申请粒度的其他配置同时设置时，生效的1GB页配置优先。`page_size`与`mem_malloc_policy`并存：仅在非虚拟内存场景下由显式配置的`mem_malloc_policy`优先；虚拟内存的页大小仍由`page_size`独立控制。以下粒度说明适用于`page_size:1g`生效时：
     - 当申请内存大于1MB时：
@@ -311,14 +311,14 @@ export PYTORCH_NPU_ALLOC_CONF="expandable_segments:False,mem_malloc_policy:huge_
 - <term>Atlas训练系列产品</term>
 <!-- end id3 -->
 <!-- npu="910b" id4 -->
-- <term>Atlas A2系列产品</term>
+- <term>Atlas A2训练系列产品</term>
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3系列产品</term>
+- <term>Atlas A3训练系列产品</term>
 <!-- end id5 -->
 <!-- npu="310p" id6 -->
 - <term>Atlas推理系列产品</term>
 <!-- end id6 -->
 <!-- npu="950" id7 -->
-- <term>Ascend 950PR&950DT系列产品</term>
+- <term>Ascend 950DT系列产品</term>
 <!-- end id7 -->

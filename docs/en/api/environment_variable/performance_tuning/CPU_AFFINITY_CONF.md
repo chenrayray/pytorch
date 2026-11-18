@@ -93,7 +93,7 @@ export CPU_AFFINITY_CONF=1,npu_affine:1
 <!-- npu="910b" id8 -->
 ## Usage Constraints
 
-Affinity binding is supported only on <term>Atlas A2 series products</term>.
+Affinity binding is supported only on <term>Atlas A2 training products</term>.
 <!-- end id8 -->
 
 ## Supported Products
@@ -102,11 +102,11 @@ Affinity binding is supported only on <term>Atlas A2 series products</term>.
 - <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
-- <term>Atlas A2 series products</term>
+- <term>Atlas A2 training products</term>
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3 series products</term>
+- <term>Atlas A3 training products</term>
 <!-- end id3 -->
 <!-- npu="950" id4 -->
-- <term>Ascend 950PR&950DT series products</term>
+- <term>Ascend 950DT products</term>
 <!-- end id4 -->

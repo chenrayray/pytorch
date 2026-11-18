@@ -29,5 +29,5 @@ export TORCHNPU_PRECOMPILE_THREADS=16
 - <term>Atlas训练系列产品</term>
 <!-- end id1 -->
 <!-- npu="950" id2 -->
-- <term>Ascend 950PR&950DT系列产品</term>
+- <term>Ascend 950DT系列产品</term>
 <!-- end id2 -->

@@ -39,10 +39,10 @@
 <!-- end id223 -->
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
 <!-- npu="910b,A3" id224 -->
@@ -58,10 +58,10 @@
 <!-- end id224 -->
 
 <!-- npu="910b" id4 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 
 <!-- npu="910b,A3" id225 -->
@@ -81,10 +81,10 @@
 <!-- end id226 -->
 
 <!-- npu="910b" id7 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id7 -->
 <!-- npu="A3" id8 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
 <!-- npu="910b,A3" id227 -->
@@ -104,10 +104,10 @@
 <!-- end id228 -->
 
 <!-- npu="910b" id10 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id10 -->
 <!-- npu="A3" id11 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
 <!-- npu="910b,A3" id229 -->
@@ -127,10 +127,10 @@
 <!-- end id230 -->
 
 <!-- npu="910b" id13 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id13 -->
 <!-- npu="A3" id14 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
 <!-- npu="910b,A3" id231 -->
@@ -150,10 +150,10 @@
 <!-- end id232 -->
 
 <!-- npu="910b" id16 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id16 -->
 <!-- npu="A3" id17 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
 
 <!-- npu="910b,A3" id233 -->
@@ -173,10 +173,10 @@
 <!-- end id234 -->
 
 <!-- npu="910b" id19 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id19 -->
 <!-- npu="A3" id20 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
 
 <!-- npu="910b,A3" id235 -->
@@ -196,10 +196,10 @@
 <!-- end id236 -->
 
 <!-- npu="910b" id22 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id22 -->
 <!-- npu="A3" id23 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
 <!-- npu="910b,A3" id237 -->
@@ -219,10 +219,10 @@
 <!-- end id238 -->
 
 <!-- npu="910b" id25 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id25 -->
 <!-- npu="A3" id26 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
 
 <!-- npu="910b,A3" id239 -->
@@ -242,10 +242,10 @@
 <!-- end id240 -->
 
 <!-- npu="910b" id28 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id28 -->
 <!-- npu="A3" id29 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
 
 <!-- npu="910b,A3" id241 -->
@@ -265,10 +265,10 @@
 <!-- end id242 -->
 
 <!-- npu="910b" id31 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id31 -->
 <!-- npu="A3" id32 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id32 -->
 
 <!-- npu="910b,A3" id243 -->
@@ -288,10 +288,10 @@
 <!-- end id244 -->
 
 <!-- npu="910b" id34 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id34 -->
 <!-- npu="A3" id35 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id35 -->
 
 <!-- npu="910b,A3" id245 -->
@@ -311,10 +311,10 @@
 <!-- end id246 -->
 
 <!-- npu="910b" id37 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id37 -->
 <!-- npu="A3" id38 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id38 -->
 
 <!-- npu="910b,A3" id247 -->
@@ -334,10 +334,10 @@
 <!-- end id248 -->
 
 <!-- npu="910b" id40 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id40 -->
 <!-- npu="A3" id41 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id41 -->
 
 <!-- npu="910b,A3" id249 -->
@@ -357,10 +357,10 @@
 <!-- end id250 -->
 
 <!-- npu="910b" id43 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id43 -->
 <!-- npu="A3" id44 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
 <!-- npu="910b,A3" id251 -->
@@ -380,10 +380,10 @@
 <!-- end id252 -->
 
 <!-- npu="910b" id46 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id46 -->
 <!-- npu="A3" id47 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id47 -->
 
 <!-- npu="910b,A3" id253 -->
@@ -403,10 +403,10 @@
 <!-- end id254 -->
 
 <!-- npu="910b" id49 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id49 -->
 <!-- npu="A3" id50 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id50 -->
 
 <!-- npu="910b,A3" id255 -->
@@ -426,10 +426,10 @@
 <!-- end id256 -->
 
 <!-- npu="910b" id52 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id52 -->
 <!-- npu="A3" id53 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id53 -->
 
 <!-- npu="910b,A3" id257 -->
@@ -449,10 +449,10 @@
 <!-- end id258 -->
 
 <!-- npu="910b" id55 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id55 -->
 <!-- npu="A3" id56 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id56 -->
 
 <!-- npu="910b,A3" id259 -->
@@ -472,10 +472,10 @@
 <!-- end id260 -->
 
 <!-- npu="910b" id58 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id58 -->
 <!-- npu="A3" id59 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id59 -->
 
 <!-- npu="910b,A3" id261 -->
@@ -497,10 +497,10 @@
 <!-- end id262 -->
 
 <!-- npu="910b" id64 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id64 -->
 <!-- npu="A3" id65 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id65 -->
 
 <!-- npu="910b,A3" id263 -->
@@ -520,10 +520,10 @@
 <!-- end id264 -->
 
 <!-- npu="910b" id67 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id67 -->
 <!-- npu="A3" id68 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id68 -->
 
 <!-- npu="910b,A3" id265 -->
@@ -543,10 +543,10 @@
 <!-- end id266 -->
 
 <!-- npu="910b" id70 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id70 -->
 <!-- npu="A3" id71 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id71 -->
 
 <!-- npu="910b,A3" id267 -->
@@ -566,10 +566,10 @@
 <!-- end id268 -->
 
 <!-- npu="910b" id73 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id73 -->
 <!-- npu="A3" id74 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id74 -->
 
 <!-- npu="910b,A3" id269 -->
@@ -589,10 +589,10 @@
 <!-- end id270 -->
 
 <!-- npu="910b" id76 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id76 -->
 <!-- npu="A3" id77 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id77 -->
 
 <!-- npu="910b,A3" id271 -->
@@ -612,10 +612,10 @@
 <!-- end id272 -->
 
 <!-- npu="910b" id79 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id79 -->
 <!-- npu="A3" id80 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id80 -->
 
 <!-- npu="910b,A3" id273 -->
@@ -633,13 +633,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id82 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id82 -->
 <!-- npu="A3" id83 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id83 -->
 <!-- npu="950" id84 -->
-- <term>Ascend 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id84 -->
 
 </div>
@@ -657,10 +657,10 @@
 <!-- end id348 -->
 
 <!-- npu="910b" id196 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id196 -->
 <!-- npu="A3" id197 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id197 -->
 
 <!-- npu="910b,A3" id349 -->
@@ -678,10 +678,10 @@
 <!-- end id308 -->
 
 <!-- npu="910b" id136 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id136 -->
 <!-- npu="A3" id137 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id137 -->
 
 <!-- npu="910b,A3" id309 -->
@@ -699,10 +699,10 @@
 <!-- end id280 -->
 
 <!-- npu="910b" id94 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id94 -->
 <!-- npu="A3" id95 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id95 -->
 
 <!-- npu="910b,A3" id281 -->
@@ -720,10 +720,10 @@
 <!-- end id278 -->
 
 <!-- npu="910b" id91 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id91 -->
 <!-- npu="A3" id92 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id92 -->
 
 <!-- npu="910b,A3" id279 -->
@@ -741,10 +741,10 @@
 <!-- end id298 -->
 
 <!-- npu="910b" id121 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id121 -->
 <!-- npu="A3" id122 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id122 -->
 
 <!-- npu="910b,A3" id299 -->
@@ -769,10 +769,10 @@
 <!-- end id340 -->
 
 <!-- npu="910b" id184 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id184 -->
 <!-- npu="A3" id185 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id185 -->
 
 <!-- npu="910b,A3" id341 -->
@@ -792,10 +792,10 @@
 <!-- end id342 -->
 
 <!-- npu="910b" id187 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id187 -->
 <!-- npu="A3" id188 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id188 -->
 
 <!-- npu="910b,A3" id343 -->
@@ -815,10 +815,10 @@
 <!-- end id344 -->
 
 <!-- npu="910b" id190 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id190 -->
 <!-- npu="A3" id191 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id191 -->
 
 <!-- npu="910b,A3" id345 -->
@@ -838,10 +838,10 @@
 <!-- end id346 -->
 
 <!-- npu="910b" id193 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id193 -->
 <!-- npu="A3" id194 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id194 -->
 
 <!-- npu="910b,A3" id347 -->
@@ -862,10 +862,10 @@
 <!-- end id276 -->
 
 <!-- npu="910b" id88 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id88 -->
 <!-- npu="A3" id89 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
 
 <!-- npu="910b,A3" id277 -->
@@ -890,10 +890,10 @@
 <!-- end id314 -->
 
 <!-- npu="910b" id145 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id145 -->
 <!-- npu="A3" id146 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id146 -->
 
 <!-- npu="910b,A3" id315 -->
@@ -913,10 +913,10 @@
 <!-- end id316 -->
 
 <!-- npu="910b" id148 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id148 -->
 <!-- npu="A3" id149 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id149 -->
 
 <!-- npu="910b,A3" id317 -->
@@ -936,10 +936,10 @@
 <!-- end id318 -->
 
 <!-- npu="910b" id151 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id151 -->
 <!-- npu="A3" id152 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id152 -->
 
 <!-- npu="910b,A3" id319 -->
@@ -959,10 +959,10 @@
 <!-- end id320 -->
 
 <!-- npu="910b" id154 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id154 -->
 <!-- npu="A3" id155 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id155 -->
 
 <!-- npu="910b,A3" id321 -->
@@ -982,10 +982,10 @@
 <!-- end id322 -->
 
 <!-- npu="910b" id157 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id157 -->
 <!-- npu="A3" id158 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id158 -->
 
 <!-- npu="910b,A3" id323 -->
@@ -1005,10 +1005,10 @@
 <!-- end id324 -->
 
 <!-- npu="910b" id160 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id160 -->
 <!-- npu="A3" id161 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id161 -->
 
 <!-- npu="910b,A3" id325 -->
@@ -1028,10 +1028,10 @@
 <!-- end id326 -->
 
 <!-- npu="910b" id163 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id163 -->
 <!-- npu="A3" id164 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id164 -->
 
 <!-- npu="910b,A3" id327 -->
@@ -1051,10 +1051,10 @@
 <!-- end id328 -->
 
 <!-- npu="910b" id166 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id166 -->
 <!-- npu="A3" id167 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id167 -->
 
 <!-- npu="910b,A3" id329 -->
@@ -1075,10 +1075,10 @@
 <!-- end id292 -->
 
 <!-- npu="910b" id112 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id112 -->
 <!-- npu="A3" id113 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id113 -->
 
 <!-- npu="910b,A3" id293 -->
@@ -1096,10 +1096,10 @@
 <!-- end id288 -->
 
 <!-- npu="910b" id106 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id106 -->
 <!-- npu="A3" id107 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id107 -->
 
 <!-- npu="910b,A3" id289 -->
@@ -1120,10 +1120,10 @@
 <!-- end id295 -->
 
 <!-- npu="910b" id115 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id115 -->
 <!-- npu="A3" id116 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id116 -->
 
 <!-- npu="910b,A3" id296 -->
@@ -1139,10 +1139,10 @@
 <!-- end id296 -->
 
 <!-- npu="910b" id118 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id118 -->
 <!-- npu="A3" id119 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id119 -->
 
 <!-- npu="910b,A3" id297 -->
@@ -1163,10 +1163,10 @@
 <!-- end id290 -->
 
 <!-- npu="910b" id109 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id109 -->
 <!-- npu="A3" id110 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id110 -->
 
 <!-- npu="910b,A3" id291 -->
@@ -1184,10 +1184,10 @@
 <!-- end id312 -->
 
 <!-- npu="910b" id142 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id142 -->
 <!-- npu="A3" id143 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id143 -->
 
 <!-- npu="910b,A3" id313 -->
@@ -1205,10 +1205,10 @@
 <!-- end id310 -->
 
 <!-- npu="910b" id139 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id139 -->
 <!-- npu="A3" id140 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id140 -->
 
 <!-- npu="910b,A3" id311 -->
@@ -1229,10 +1229,10 @@
 <!-- end id305 -->
 
 <!-- npu="910b" id130 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id130 -->
 <!-- npu="A3" id131 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id131 -->
 
 <!-- npu="910b,A3" id306 -->
@@ -1248,10 +1248,10 @@
 <!-- end id306 -->
 
 <!-- npu="910b" id133 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id133 -->
 <!-- npu="A3" id134 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id134 -->
 
 <!-- npu="910b,A3" id307 -->
@@ -1272,10 +1272,10 @@
 <!-- end id300 -->
 
 <!-- npu="910b" id124 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id124 -->
 <!-- npu="A3" id125 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id125 -->
 
 <!-- npu="910b,A3" id301 -->
@@ -1293,10 +1293,10 @@
 <!-- end id332 -->
 
 <!-- npu="910b" id172 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id172 -->
 <!-- npu="A3" id173 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id173 -->
 
 <!-- npu="910b,A3" id333 -->
@@ -1316,10 +1316,10 @@
 <!-- end id334 -->
 
 <!-- npu="910b" id175 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id175 -->
 <!-- npu="A3" id176 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id176 -->
 
 <!-- npu="910b,A3" id335 -->
@@ -1339,10 +1339,10 @@
 <!-- end id282 -->
 
 <!-- npu="910b" id97 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id97 -->
 <!-- npu="A3" id98 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id98 -->
 
 <!-- npu="910b,A3" id283 -->
@@ -1360,10 +1360,10 @@
 <!-- end id302 -->
 
 <!-- npu="910b" id127 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id127 -->
 <!-- npu="A3" id128 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id128 -->
 
 <!-- npu="910b,A3" id303 -->
@@ -1381,10 +1381,10 @@
 <!-- end id274 -->
 
 <!-- npu="910b" id85 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id85 -->
 <!-- npu="A3" id86 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id86 -->
 
 <!-- npu="910b,A3" id275 -->
@@ -1402,10 +1402,10 @@
 <!-- end id284 -->
 
 <!-- npu="910b" id100 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id100 -->
 <!-- npu="A3" id101 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id101 -->
 
 <!-- npu="910b,A3" id285 -->
@@ -1426,10 +1426,10 @@
 <!-- end id337 -->
 
 <!-- npu="910b" id178 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id178 -->
 <!-- npu="A3" id179 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id179 -->
 
 <!-- npu="910b,A3" id338 -->
@@ -1445,10 +1445,10 @@
 <!-- end id338 -->
 
 <!-- npu="910b" id181 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id181 -->
 <!-- npu="A3" id182 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id182 -->
 
 <!-- npu="910b,A3" id339 -->
@@ -1469,10 +1469,10 @@
 <!-- end id330 -->
 
 <!-- npu="910b" id169 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id169 -->
 <!-- npu="A3" id170 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id170 -->
 
 <!-- npu="910b,A3" id331 -->
@@ -1490,10 +1490,10 @@
 <!-- end id286 -->
 
 <!-- npu="910b" id103 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id103 -->
 <!-- npu="A3" id104 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id104 -->
 
 <!-- npu="910b,A3" id287 -->
@@ -1514,10 +1514,10 @@
 <!-- end id351 -->
 
 <!-- npu="910b" id199 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id199 -->
 <!-- npu="A3" id200 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id200 -->
 
 <!-- npu="910b,A3" id352 -->
@@ -1533,10 +1533,10 @@
 <!-- end id352 -->
 
 <!-- npu="910b" id202 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id202 -->
 <!-- npu="A3" id203 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id203 -->
 
 <!-- npu="910b,A3" id353 -->
@@ -1557,10 +1557,10 @@
 <!-- end id354 -->
 
 <!-- npu="910b" id205 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id205 -->
 <!-- npu="A3" id206 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id206 -->
 
 <!-- npu="910b,A3" id355 -->
@@ -1581,10 +1581,10 @@
 <!-- end id360 -->
 
 <!-- npu="910b" id214 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id214 -->
 <!-- npu="A3" id215 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id215 -->
 
 <!-- npu="910b,A3" id361 -->
@@ -1602,10 +1602,10 @@
 <!-- end id358 -->
 
 <!-- npu="910b" id211 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id211 -->
 <!-- npu="A3" id212 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id212 -->
 
 <!-- npu="910b,A3" id359 -->
@@ -1623,10 +1623,10 @@
 <!-- end id356 -->
 
 <!-- npu="910b" id208 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id208 -->
 <!-- npu="A3" id209 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id209 -->
 
 <!-- npu="910b,A3" id357 -->
@@ -1644,10 +1644,10 @@
 <!-- end id364 -->
 
 <!-- npu="910b" id220 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id220 -->
 <!-- npu="A3" id221 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id221 -->
 
 <!-- npu="910b,A3" id365 -->
@@ -1665,10 +1665,10 @@
 <!-- end id362 -->
 
 <!-- npu="910b" id217 -->
-- <term>Atlas A2系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id217 -->
 <!-- npu="A3" id218 -->
-- <term>Atlas A3系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id218 -->
 
 <!-- npu="910b,A3" id363 -->

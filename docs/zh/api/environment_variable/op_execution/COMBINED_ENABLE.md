@@ -29,10 +29,10 @@ export COMBINED_ENABLE=1
 - <term>Atlas训练系列产品</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
-- <term>Atlas A2系列产品</term>
+- <term>Atlas A2训练系列产品</term>
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3系列产品</term>
+- <term>Atlas A3训练系列产品</term>
 <!-- end id3 -->
 <!-- npu="310p" id4 -->
 - <term>Atlas推理系列产品</term>

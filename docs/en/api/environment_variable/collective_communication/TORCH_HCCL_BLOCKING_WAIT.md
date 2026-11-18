@@ -39,14 +39,14 @@ export HCCL_BLOCKING_WAIT=1
 - <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
-- <term>Atlas A2 series products</term>
+- <term>Atlas A2 training products</term>
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3 series products</term>
+- <term>Atlas A3 training products</term>
 <!-- end id3 -->
 <!-- npu="310p" id4 -->
 - <term>Atlas inference products</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Ascend 950PR&950DT series products</term>
+- <term>Ascend 950DT products</term>
 <!-- end id5 -->

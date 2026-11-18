@@ -29,5 +29,5 @@ None
 ## Supported Products
 
 <!-- npu="950" id1 -->
-<term>Ascend 950PR&950DT series products</term>
+<term>Ascend 950DT products</term>
 <!-- end id1 -->

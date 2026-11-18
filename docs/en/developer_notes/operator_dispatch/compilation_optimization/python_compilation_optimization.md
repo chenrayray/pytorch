@@ -3,7 +3,7 @@
 > [!NOTE]
 >
 > <!-- npu="950" id1 -->
-> <term>Ascend 950PR&950DT series products</term> do not yet support Python compilation optimization.
+> <term>Ascend 950DT products</term> do not yet support Python compilation optimization.
 > <!-- end id1 -->
 
 Starting with Python 3.6, Link-Time Optimization (LTO) and Profile-Guided Optimization (PGO) are supported and can be enabled at compile time.
