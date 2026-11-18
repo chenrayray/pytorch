@@ -136,10 +136,6 @@ Torch NPU supports the following Ascend product families:
 
 |        Product range         |
 |----------------------------|
-| Ascend 950DT series products |
-| Atlas A3 series products |
-| Atlas A2 series products |
-| Atlas training series products |
-| Atlas inference series products |
-| Atlas 200I/500 A2 inference products |
-| Atlas 200/300/500 inference products |
+| Ascend 950PR&950DT products |
+| Atlas A3 products |
+| Atlas A2 products |
