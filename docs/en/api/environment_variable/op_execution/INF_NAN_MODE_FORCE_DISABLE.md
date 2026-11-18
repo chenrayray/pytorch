@@ -14,7 +14,7 @@
 <!-- end id2 -->
 
 <!-- npu="950,910,310p,310b" id6 -->
-For <term>Atlas training series products</term>/<term>Atlas inference series products</term>/<term>Atlas 200I/500 A2 inference products</term>/<term>Ascend 950PR&950DT series products</term>, this environment variable does not take effect.
+For <term>Atlas training products</term>/<term>Atlas inference products</term>/<term>Atlas 200I/500 A2 inference products</term>/<term>Ascend 950PR&950DT series products</term>, this environment variable does not take effect.
 <!-- end id6 -->
 
 This environment variable is provided by TorchNPU. PyTorch does not have a directly corresponding environment variable.

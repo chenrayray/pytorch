@@ -766,7 +766,7 @@
 - <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>: `self` only supports bf16, fp16, fp32, and fp64
 <!-- end id105 -->
 <!-- npu="910" id106 -->
-- <term>Atlas training series products</term>: `self` only supports fp16, fp32, and fp64
+- <term>Atlas training products</term>: `self` only supports fp16, fp32, and fp64
 <!-- end id106 -->
 - The int64 type does not support simultaneous broadcasting of three `tensor`s
 
@@ -821,7 +821,7 @@
 - <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>: `self` only supports bf16, fp16, fp32, fp64, uint8, int8, int32, and int64
 <!-- end id113 -->
 <!-- npu="910" id114 -->
-- <term>Atlas training series products</term>: `self` only supports fp16, fp32, fp64, uint8, int8, int32, and int64
+- <term>Atlas training products</term>: `self` only supports fp16, fp32, fp64, uint8, int8, int32, and int64
 <!-- end id114 -->
 - The int64 type does not support simultaneous broadcasting of three `tensor`s
 
@@ -9143,7 +9143,7 @@
 - Current NPU devices only support setting `memory_format` to torch.contiguous_format or torch.preserve_format
 
 <!-- npu="310p" id1241 -->
-- <term>Atlas inference series products</term> do not support cross-NPU copy
+- <term>Atlas inference products</term> do not support cross-NPU copy
 <!-- end id1241 -->
 
 <!-- npu="950" id1411 -->

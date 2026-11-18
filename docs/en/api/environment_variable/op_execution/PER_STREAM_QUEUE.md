@@ -25,7 +25,7 @@ This environment variable takes effect only when [TASK_QUEUE_ENABLE](TASK_QUEUE_
 ## Supported Products
 
 <!-- npu="910" id1 -->
-- <term>Atlas training series products</term>
+- <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
 - <term>Atlas A2 series products</term>
@@ -37,7 +37,7 @@ This environment variable takes effect only when [TASK_QUEUE_ENABLE](TASK_QUEUE_
 - <term>Atlas 800I A2</term>
 <!-- end id6 -->
 <!-- npu="310p" id4 -->
-- <term>Atlas inference series products</term>
+- <term>Atlas inference products</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
 - <term>Ascend 950PR&950DT series products</term>

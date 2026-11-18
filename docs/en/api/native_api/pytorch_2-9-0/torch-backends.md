@@ -568,7 +568,7 @@
 **Support Status**:
 
 <!-- npu="910" id76 -->
-- <term>Atlas training series products</term>: supported
+- <term>Atlas training products</term>: supported
 <!-- end id76 -->
 <!-- npu="910b" id77 -->
 - <term>Atlas A2 series products</term>: Supported

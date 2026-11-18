@@ -7,7 +7,7 @@ This environment variable controls the AI processor's handling of Inf/NaN input 
 - 0: Saturation mode. When an overflow occurs during computation (Inf), the computation result saturates to the floating-point extreme value (±MAX). When an uncomputable value occurs (NaN), the computation result becomes `0`.
 - 1: INF_NAN mode. The computation result of Inf/NaN is output according to its definition.
 <!-- npu="910,310p,310b" id3 -->
-For <term>Atlas training series products</term>/<term>Atlas inference series products</term>/<term>Atlas 200I/500 A2 inference products</term>, only saturation mode is supported, and this environment variable does not take effect.
+For <term>Atlas training products</term>/<term>Atlas inference products</term>/<term>Atlas 200I/500 A2 inference products</term>, only saturation mode is supported, and this environment variable does not take effect.
 <!-- end id3 -->
 
 <!-- npu="A3,910b" id4 -->
@@ -53,7 +53,7 @@ torch.sqrt(torch.tensor([-1.0], dtype=torch.float16).npu())
 <!-- npu="A3,910b,910" id7 -->
 > [!NOTE]  
 >
-> For <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>, if precision alignment with <term>Atlas training series products</term> is required, you can configure it to "0" saturation mode. In saturation mode, Inf and NaN are converted to the maximum value and 0 of the corresponding data type during computation, which may cause differences in subsequent calculation results. You are advised not to configure it except in special circumstances. <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> have an interception mechanism for the saturation mode configuration. If you need to forcibly enable saturation mode, configure [INF\_NAN\_MODE\_FORCE\_DISABLE](INF_NAN_MODE_FORCE_DISABLE.md)=1.
+> For <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>, if precision alignment with <term>Atlas training products</term> is required, you can configure it to "0" saturation mode. In saturation mode, Inf and NaN are converted to the maximum value and 0 of the corresponding data type during computation, which may cause differences in subsequent calculation results. You are advised not to configure it except in special circumstances. <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> have an interception mechanism for the saturation mode configuration. If you need to forcibly enable saturation mode, configure [INF\_NAN\_MODE\_FORCE\_DISABLE](INF_NAN_MODE_FORCE_DISABLE.md)=1.
 <!-- end id7 -->
 
 This environment variable is provided by TorchNPU. PyTorch does not have a directly corresponding environment variable.

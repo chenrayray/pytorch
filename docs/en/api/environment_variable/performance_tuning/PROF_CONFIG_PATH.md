@@ -34,7 +34,7 @@ export PROF_CONFIG_PATH="/path/to/profiler_config_path"
 ## Supported Products
 
 <!-- npu="910" id1 -->
-- <term>Atlas training series products</term>
+- <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
 - <term>Atlas A2 series products</term>

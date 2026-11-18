@@ -33,7 +33,7 @@ export NPU_ASD_CONFIG=enable:true,with_checksum:true,cooldown:5,strikes_num:3,st
 ## Supported Products
 
 <!-- npu="910" id1 -->
-- <term>Atlas training series products</term>
+- <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
 - <term>Atlas A2 series products</term>

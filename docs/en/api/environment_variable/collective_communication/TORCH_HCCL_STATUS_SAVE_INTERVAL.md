@@ -26,7 +26,7 @@ It takes effect only when `TORCH_HCCL_STATUS_SAVE_ENABLE=1`.
 ## Supported Products
 
 <!-- npu="910" id1 -->
-- <term>Atlas training series products</term>
+- <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
 - <term>Atlas A2 series products</term>

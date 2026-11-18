@@ -2083,7 +2083,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="910b,910" id287 -->
-- For <term>Atlas training series products</term>/<term>Atlas A2 series products</term>, you need to manually set `torch.npu.config.allow_internal_format` to False to support 3-dimensional input.
+- For <term>Atlas training products</term>/<term>Atlas A2 series products</term>, you need to manually set `torch.npu.config.allow_internal_format` to False to support 3-dimensional input.
 <!-- end id287 -->
 
 </div>

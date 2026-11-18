@@ -77,8 +77,8 @@ See dockerfile: [dockerfile](https://gitcode.com/Ascend/pytorch/blob/master/dock
 | Product Code | Corresponding Product     |
 |--------------|---------------------------|
 | `910b`       | Atlas A2 series products           |
-| `910`        | Atlas training series products     |
-| `310p`       | Atlas inference series products    |
+| `910`        | Atlas training series     |
+| `310p`       | Atlas inference series    |
 | `A3`         | Atlas A3 series products           |
 | `950`        | Ascend 950PR&950DT series products |
 
