@@ -29,5 +29,5 @@ export INDUCTOR_ASCEND_SYMBOLIC_GROUP_TEMPLATES=pointwise
 ## 支持的型号
 
 <!-- npu="950" id1 -->
-<term>Ascend 950PR&950DT系列产品</term>
+<term>Atlas 950PR&950DT系列产品</term>
 <!-- end id1 -->

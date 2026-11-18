@@ -34,10 +34,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id15 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id15 -->
 <!-- npu="A3" id16 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id16 -->
 
 </div>
@@ -53,10 +53,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id3 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id3 -->
 <!-- npu="A3" id4 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id4 -->
 
 </div>
@@ -72,10 +72,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id21 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id21 -->
 <!-- npu="A3" id22 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id22 -->
 
 </div>
@@ -89,10 +89,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id17 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id17 -->
 <!-- npu="A3" id18 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id18 -->
 
 </div>
@@ -106,10 +106,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id19 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id19 -->
 <!-- npu="A3" id20 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id20 -->
 
 </div>
@@ -123,10 +123,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id25 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id25 -->
 <!-- npu="A3" id26 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id26 -->
 
 </div>
@@ -140,10 +140,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id7 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id7 -->
 <!-- npu="A3" id8 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id8 -->
 
 </div>
@@ -157,10 +157,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id23 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id23 -->
 <!-- npu="A3" id24 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id24 -->
 
 </div>
@@ -174,10 +174,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id13 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id13 -->
 <!-- npu="A3" id14 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id14 -->
 
 </div>
@@ -193,13 +193,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id2 -->
 <!-- npu="950" id35 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Atlas 950PR&950DT系列产品</term>：支持
 <!-- end id35 -->
 
 <a class="method_anchor" id="torch_library_Library_define"></a>
@@ -215,13 +215,13 @@
 <!-- end id43 -->
 
 <!-- npu="910b" id27 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id27 -->
 <!-- npu="A3" id28 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id28 -->
 <!-- npu="950" id36 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Atlas 950PR&950DT系列产品</term>：支持
 <!-- end id36 -->
 
 <!-- npu="910b,A3,950" id44 -->
@@ -241,10 +241,10 @@
 <!-- end id41 -->
 
 <!-- npu="910b" id29 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id29 -->
 <!-- npu="A3" id30 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id30 -->
 
 <!-- npu="910b,A3" id42 -->
@@ -264,13 +264,13 @@
 <!-- end id39 -->
 
 <!-- npu="910b" id31 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id31 -->
 <!-- npu="A3" id32 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id32 -->
 <!-- npu="950" id37 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Atlas 950PR&950DT系列产品</term>：支持
 <!-- end id37 -->
 
 <!-- npu="910b,A3,950" id40 -->
@@ -288,10 +288,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id5 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id5 -->
 <!-- npu="A3" id6 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id6 -->
 
 </div>
@@ -305,14 +305,14 @@
 **产品支持情况**：
 
 <!-- npu="910b" id9 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id9 -->
 <!-- npu="A3" id10 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id10 -->
 
 <!-- npu="950" id38 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Atlas 950PR&950DT系列产品</term>：支持
 <!-- end id38 -->
 
 </div>
@@ -326,10 +326,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id33 -->
-- <term>Atlas A2系列产品</term>（训练型号）：支持
+- <term>Atlas A2系列产品</term>：支持
 <!-- end id33 -->
 <!-- npu="A3" id34 -->
-- <term>Atlas A3系列产品</term>（训练型号）：支持
+- <term>Atlas A3系列产品</term>：支持
 <!-- end id34 -->
 
 </div>

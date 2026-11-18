@@ -127,10 +127,10 @@ TorchNPU code branch names follow the naming rule **\{PyTorch version\}-\{TorchN
     </tr>
     <tr>
       <!-- npu="950" id1 -->
-      <td class="cellrowborder" valign="top"  headers="mcps1.1.4.1.1">Supports the <term>Ascend 950DT products</term>.</td>
+      <td class="cellrowborder" valign="top"  headers="mcps1.1.4.1.1">Supports the <term>Atlas 950PR&950DT series products</term>.</td>
       <!-- end id1 -->
       <!-- npu="950" id2 -->
-      <td class="cellrowborder" valign="top"  headers="mcps1.1.4.1.2">Adapts the existing TorchNPU capabilities to <term>Ascend 950DT products</term>.</td>
+      <td class="cellrowborder" valign="top"  headers="mcps1.1.4.1.2">Adapts the existing TorchNPU capabilities to <term>Atlas 950PR&950DT series products</term>.</td>
       <!-- end id2 -->
     </tr>
     <tr>
@@ -407,7 +407,7 @@ The API change description in this section covers added, modified, deprecated, a
 > TorchNPU adds support for some APIs and features. For details, refer to the [Custom API](https://gitcode.com/Ascend/op-plugin/blob/master/docs/en/custom_APIs/overview.md) or the [Native API](../en/api/native_api/pytorch_2-12-0/overview.md).
 
 <!-- npu="950" id5 -->
-### Incompatible Change Descriptions of the Ascend 950DT Products
+### Incompatible Change Descriptions of the Atlas 950PR&950DT series products
 <!-- end id5 -->
 
 <table>
@@ -421,12 +421,12 @@ The API change description in this section covers added, modified, deprecated, a
     <tr>
       <td rowspan="2">TorchNPU</td>
       <!-- npu="950,A3,910b" id3 -->
-      <td>Due to the architecture change of <term>Ascend 950DT products</term>, some operators and communication APIs have been adjusted. Therefore, when calling related APIs, pay attention to the differences in API constraints between <term>Ascend 950DT products</term> and <term>Atlas A2 series products</term> (training models)/<term>Atlas A3 series products</term> (training models). For details, refer to <a href="../en/api/native_api/pytorch_2-12-0/overview.md">Native API</a>.</td>
+      <td>Due to the architecture change of <term>Atlas 950PR&950DT series products</term>, some operators and communication APIs have been adjusted. Therefore, when calling related APIs, pay attention to the differences in API constraints between <term>Atlas 950PR&950DT series products</term> and <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>. For details, refer to <a href="../en/api/native_api/pytorch_2-12-0/overview.md">Native API</a>.</td>
       <!-- end id3 -->
     </tr>
     <tr>
       <!-- npu="950" id4 -->
-      <td><term>Ascend 950DT products</term> currently supports only the Triton and DVM modes in the Inductor backend compiler and does not currently support the MLIR mode. For details, refer to <a href="../en/user_guide/torch_compile/compilation_backend/inductor.md">Inductor</a>.</td>
+      <td><term>Atlas 950PR&950DT series products</term> currently supports only the Triton and DVM modes in the Inductor backend compiler and does not currently support the MLIR mode. For details, refer to <a href="../en/user_guide/torch_compile/compilation_backend/inductor.md">Inductor</a>.</td>
       <!-- end id4 -->
     </tr>
   </tbody>
@@ -487,17 +487,17 @@ None
 
 |Document Name|Description|Update Description|
 |---|---|---|
-|[Installation Guide](../en/installation_guide/building_from_source.md)|Describes how to install the PyTorch framework training environment on Ascend devices, as well as operations such as upgrade and uninstallation.|&#8226; Added adaptation for PyTorch 2.11.0 and PyTorch 2.12.0.<br>&#8226; Added the software installation FAQ.<br>&#8226; Added content about supporting <term>Ascend 950DT products</term>. |
-|[TorchNPU Overview](../en/user_guide/product_overview.md)|The TorchNPU plugin is a deep learning adaptation framework based on Ascend. It enables the Ascend NPU to support the PyTorch framework and provides PyTorch framework users with the powerful computing power of Ascend AI processors.|&#8226; Updated content about the software architecture.<br>&#8226; Added content about the initialization process during the startup phase of the TorchNPU plugin.<br>&#8226; Added content about supporting <term>Ascend 950DT products</term>. |
-|[Quick Start](../en/user_guide/quick_start.md)|Provides a simple model migration example that uses the simplest automatic migration method to help users quickly experience the process of migrating GPU model scripts to the Ascend NPU.|Added content about supporting <term>Ascend 950DT products</term>. |
+|[Installation Guide](../en/installation_guide/building_from_source.md)|Describes how to install the PyTorch framework training environment on Ascend devices, as well as operations such as upgrade and uninstallation.|&#8226; Added adaptation for PyTorch 2.11.0 and PyTorch 2.12.0.<br>&#8226; Added the software installation FAQ.<br>&#8226; Added content about supporting <term>Atlas 950PR&950DT series products</term>. |
+|[TorchNPU Overview](../en/user_guide/product_overview.md)|The TorchNPU plugin is a deep learning adaptation framework based on Ascend. It enables the Ascend NPU to support the PyTorch framework and provides PyTorch framework users with the powerful computing power of Ascend AI processors.|&#8226; Updated content about the software architecture.<br>&#8226; Added content about the initialization process during the startup phase of the TorchNPU plugin.<br>&#8226; Added content about supporting <term>Atlas 950PR&950DT series products</term>. |
+|[Quick Start](../en/user_guide/quick_start.md)|Provides a simple model migration example that uses the simplest automatic migration method to help users quickly experience the process of migrating GPU model scripts to the Ascend NPU.|Added content about supporting <term>Atlas 950PR&950DT series products</term>. |
 |[Torch.compile](../en/user_guide/torch_compile/overview.md)|Significantly accelerates model training and inference tasks through the approach of "dynamic graph capture + static graph optimization + efficient code generation".|The content is independent and optimized.|
 |[Compatible Software Libraries](./user_guide/libraries.md)|Compatible software libraries that extend the capabilities of TorchNPU.|&#8226; Only the "self-developed plugins provided by Ascend" part in the original Suites and Third-Party Libraries Support List is retained.<br>&#8226; Added the HyperParallel and AKG components.|
 |[Troubleshooting](../en/user_guide/troubleshooting/troubleshooting_process.md)|Uses various abnormal fault phenomena that developers may encounter during inference and training as the entry point, and provides self-service problem locating and handling methods to help developers quickly locate and resolve faults.|Added content about "accuracy exceptions after using the NZ format".|
-|[Native API](../en/api/native_api/pytorch_2-12-0/overview.md)|Describes the support of the native APIs of PyTorch 2.12.0/2.11.0/2.10.0/2.9.0/2.7.1 on Ascend devices.|&#8226; Added the native API support lists for PyTorch 2.11.0 and PyTorch 2.12.0.<br>&#8226; Added content about supporting <term>Ascend 950DT products</term>. |
-|[Custom API](https://gitcode.com/Ascend/op-plugin/blob/master/docs/en/custom_APIs/overview.md)|Provides function prototypes, function descriptions, parameter descriptions, and usage examples of TorchNPU custom APIs.|&#8226; Added adaptation for PyTorch 2.11.0 and PyTorch 2.12.0.<br>&#8226; Added content about supporting <term>Ascend 950DT products</term>.<br>&#8226; For specific API changes, refer to [API Change Description](#api-change-description).|
-|[Environment Variables](../en/api/environment_variable/env_variable_list.md)|Environment variables that can be used during TorchNPU training and online inference.|&#8226; Added "TORCHINDUCTOR_USE_AKG".<br>&#8226; Added "(beta) TORCHINDUCTOR_ENABLE_MFUSION".<br>&#8226; Added "TORCH_NPU_LAZY_FUSION".<br>&#8226; Added "TORCH_HCCL_BLOCKING_WAIT".<br>&#8226; Added content about supporting <term>Ascend 950DT products</term>.|
+|[Native API](../en/api/native_api/pytorch_2-12-0/overview.md)|Describes the support of the native APIs of PyTorch 2.12.0/2.11.0/2.10.0/2.9.0/2.7.1 on Ascend devices.|&#8226; Added the native API support lists for PyTorch 2.11.0 and PyTorch 2.12.0.<br>&#8226; Added content about supporting <term>Atlas 950PR&950DT series products</term>. |
+|[Custom API](https://gitcode.com/Ascend/op-plugin/blob/master/docs/en/custom_APIs/overview.md)|Provides function prototypes, function descriptions, parameter descriptions, and usage examples of TorchNPU custom APIs.|&#8226; Added adaptation for PyTorch 2.11.0 and PyTorch 2.12.0.<br>&#8226; Added content about supporting <term>Atlas 950PR&950DT series products</term>.<br>&#8226; For specific API changes, refer to [API Change Description](#api-change-description).|
+|[Environment Variables](../en/api/environment_variable/env_variable_list.md)|Environment variables that can be used during TorchNPU training and online inference.|&#8226; Added "TORCHINDUCTOR_USE_AKG".<br>&#8226; Added "(beta) TORCHINDUCTOR_ENABLE_MFUSION".<br>&#8226; Added "TORCH_NPU_LAZY_FUSION".<br>&#8226; Added "TORCH_HCCL_BLOCKING_WAIT".<br>&#8226; Added content about supporting <term>Atlas 950PR&950DT series products</term>.|
 |[Framework Features](../en/developer_notes/memory_management/memory_resource_overview.md)|Based on TorchNPU, provides the powerful computing power of Ascend AI processors and creates a series of unique features in aspects such as memory optimization, error locating, and high-performance computing.|Updated content about "torch_npu.npu.NPUGraph".|
-|[TorchAir](https://gitcode.com/Ascend/torchair/blob/master/docs/en/overview.md)|As the graph mode capability extension library of Ascend TorchNPU, provides a torch.compile graph mode backend friendly to Ascend devices, implementing graph mode inference acceleration and optimization of PyTorch networks on the Ascend NPU.|&#8226; npugraph_ex function enhancement: Added support for the SuperKernel fusion optimization function, the force_recapture function, graph capture security policy configuration, and so on.<br>&#8226; GE graph mode function enhancement: Extended the npu_stream_switch API to support specifying concurrency policies and so on.<br>&#8226; Added content about supporting <term>Ascend 950DT products</term>.|
+|[TorchAir](https://gitcode.com/Ascend/torchair/blob/master/docs/en/overview.md)|As the graph mode capability extension library of Ascend TorchNPU, provides a torch.compile graph mode backend friendly to Ascend devices, implementing graph mode inference acceleration and optimization of PyTorch networks on the Ascend NPU.|&#8226; npugraph_ex function enhancement: Added support for the SuperKernel fusion optimization function, the force_recapture function, graph capture security policy configuration, and so on.<br>&#8226; GE graph mode function enhancement: Extended the npu_stream_switch API to support specifying concurrency policies and so on.<br>&#8226; Added content about supporting <term>Atlas 950PR&950DT series products</term>.|
 |[Security Statement](../en/reference/security_statement.md)|Provides the software versions, system hardening requirements, security configurations (data storage, debugging APIs, running environments, and so on), permission configurations, and firewall settings of the TorchNPU, OpPlugin, TorchAir, and Ascend Extension for TensorPipe components.|Routine update.|
 
 ## Virus Scan and Vulnerability Patching List

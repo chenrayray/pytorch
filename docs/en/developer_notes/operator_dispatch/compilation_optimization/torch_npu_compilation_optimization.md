@@ -3,7 +3,7 @@
 <!-- npu="950" id1 -->
 > [!NOTE]
 >
-> <term>Ascend 950DT products</term> do not yet support compilation optimization (TorchNPU).
+> <term>Atlas 950PR&950DT series products</term> do not yet support compilation optimization (TorchNPU).
 <!-- end id1 -->
 
 1. Dependency installation.

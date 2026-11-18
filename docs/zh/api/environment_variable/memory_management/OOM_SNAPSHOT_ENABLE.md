@@ -26,10 +26,10 @@ export OOM_SNAPSHOT_ENABLE=1
 - <term>Atlas训练系列产品</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
-- <term>Atlas A2系列产品</term>（训练型号）
+- <term>Atlas A2系列产品</term>
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3系列产品</term>（训练型号）
+- <term>Atlas A3系列产品</term>
 <!-- end id3 -->
 <!-- npu="910b" id6 -->
 - <term>Atlas 800I A2推理服务器</term>
@@ -38,5 +38,5 @@ export OOM_SNAPSHOT_ENABLE=1
 - <term>Atlas推理系列产品</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Ascend 950DT系列产品</term>
+- <term>Atlas 950PR&950DT系列产品</term>
 <!-- end id5 -->

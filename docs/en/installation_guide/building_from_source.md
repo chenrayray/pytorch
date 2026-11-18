@@ -7,7 +7,7 @@ Source-code installation applies to secondary development scenarios. For example
 ### Hardware Compatibility
 
 <!-- npu="950" id1 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
 - <term>Atlas A3 series products</term> (training models): Supported
@@ -82,7 +82,7 @@ The following steps use the installation of PyTorch 2.14.0 and Python 3.10.0 as 
 
             TorchNPU provides the latest development image pairing PyTorch 2.14.0 with CANN 9.2.0. For specific image details and pull instructions, please refer to [torch-npu-devel](https://www.hiascend.com/developer/ascendhub/detail/3b0ca76864884546acd07845f6153ee6).
 
-            Taking Atlas A2 series products (training models) as an example, the command to pull the image is as follows:
+            Taking Atlas A2 series products as an example, the command to pull the image is as follows:
 
             ```bash
             docker pull swr.cn-south-1.myhuaweicloud.com/ascendhub/torch-npu-devel:2.14.0-cann9.2.0-910b-manylinux_2_28

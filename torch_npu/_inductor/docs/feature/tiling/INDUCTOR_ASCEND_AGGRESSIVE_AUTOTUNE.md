@@ -19,6 +19,6 @@ export INDUCTOR_ASCEND_AGGRESSIVE_AUTOTUNE=1
 
 ## 支持型号
 
-- <term>Atlas A2系列产品</term>（推理型号）
-- <term>Atlas A3系列产品</term>（推理型号）
-- <term>Ascend 950PR&950DT系列产品</term>
+- <term>Atlas A2系列产品</term>
+- <term>Atlas A3系列产品</term>
+- <term>Atlas 950PR&950DT系列产品</term>

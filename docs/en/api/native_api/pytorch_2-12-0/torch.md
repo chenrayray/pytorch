@@ -39,13 +39,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1104 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1104 -->
 <!-- npu="A3" id1105 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1105 -->
 <!-- npu="950" id1106 -->
-- <term>Ascend 950DT</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1106 -->
 
 **Constraints & Notes**: This API depends on the torchvision GPU decoder extension. Currently, the Ascend/aarch64 environment does not provide gpu_decoder.so, so it cannot be registered to torch.classes.torchvision
@@ -63,13 +63,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 </div>
@@ -83,13 +83,13 @@
 **Support Status**:
 
 <!-- npu="910b" id4 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id6 -->
 
 </div>
@@ -103,13 +103,13 @@
 **Support Status**:
 
 <!-- npu="910b" id7 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id7 -->
 <!-- npu="A3" id8 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id9 -->
 
 **Constraints & Notes**: `input` only supports complex64, complex128
@@ -125,13 +125,13 @@
 **Support Status**:
 
 <!-- npu="910b" id10 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id10 -->
 <!-- npu="A3" id11 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id12 -->
 
 </div>
@@ -145,13 +145,13 @@
 **Support Status**:
 
 <!-- npu="910b" id13 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id13 -->
 <!-- npu="A3" id14 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id14 -->
 <!-- npu="950" id15 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id15 -->
 
 </div>
@@ -165,13 +165,13 @@
 **Support Status**:
 
 <!-- npu="910b" id16 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id16 -->
 <!-- npu="A3" id17 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id18 -->
 
 </div>
@@ -185,13 +185,13 @@
 **Support Status**:
 
 <!-- npu="910b" id19 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id19 -->
 <!-- npu="A3" id20 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id20 -->
 <!-- npu="950" id21 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id21 -->
 
 </div>
@@ -205,13 +205,13 @@
 **Support Status**:
 
 <!-- npu="910b" id22 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id22 -->
 <!-- npu="A3" id23 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id23 -->
 <!-- npu="950" id24 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id24 -->
 
 </div>
@@ -225,13 +225,13 @@
 **Support Status**:
 
 <!-- npu="910b" id25 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id25 -->
 <!-- npu="A3" id26 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id26 -->
 <!-- npu="950" id27 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id27 -->
 
 </div>
@@ -245,13 +245,13 @@
 **Support Status**:
 
 <!-- npu="910b" id28 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id28 -->
 <!-- npu="A3" id29 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id29 -->
 <!-- npu="950" id30 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id30 -->
 
 **Constraints & Notes**: Does not support passing in the `torch.npu.DtypeTensor` type.
@@ -267,13 +267,13 @@
 **Support Status**:
 
 <!-- npu="910b" id31 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id31 -->
 <!-- npu="A3" id32 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id32 -->
 <!-- npu="950" id33 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id33 -->
 
 </div>
@@ -287,13 +287,13 @@
 **Support Status**:
 
 <!-- npu="910b" id34 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id34 -->
 <!-- npu="A3" id35 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id35 -->
 <!-- npu="950" id36 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id36 -->
 
 </div>
@@ -307,13 +307,13 @@
 **Support Status**:
 
 <!-- npu="910b" id37 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id37 -->
 <!-- npu="A3" id38 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id38 -->
 <!-- npu="950" id39 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id39 -->
 
 </div>
@@ -327,13 +327,13 @@
 **Support Status**:
 
 <!-- npu="910b" id40 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id40 -->
 <!-- npu="A3" id41 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id41 -->
 <!-- npu="950" id42 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id42 -->
 
 </div>
@@ -347,13 +347,13 @@
 **Support Status**:
 
 <!-- npu="910b" id43 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id43 -->
 <!-- npu="A3" id44 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id44 -->
 <!-- npu="950" id45 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id45 -->
 
 **Constraints & Notes**:
@@ -373,13 +373,13 @@
 **Support Status**:
 
 <!-- npu="910b" id46 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id46 -->
 <!-- npu="A3" id47 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id47 -->
 <!-- npu="950" id48 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id48 -->
 
 </div>
@@ -393,13 +393,13 @@
 **Support Status**:
 
 <!-- npu="910b" id49 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id49 -->
 <!-- npu="A3" id50 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id50 -->
 <!-- npu="950" id51 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id51 -->
 
 </div>
@@ -413,13 +413,13 @@
 **Support Status**:
 
 <!-- npu="910b" id52 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id52 -->
 <!-- npu="A3" id53 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id53 -->
 <!-- npu="950" id54 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id54 -->
 
 </div>
@@ -433,13 +433,13 @@
 **Support Status**:
 
 <!-- npu="910b" id55 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id55 -->
 <!-- npu="A3" id56 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id56 -->
 <!-- npu="950" id57 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id57 -->
 
 </div>
@@ -453,13 +453,13 @@
 **Support Status**:
 
 <!-- npu="910b" id58 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id58 -->
 <!-- npu="A3" id59 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id59 -->
 <!-- npu="950" id60 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id60 -->
 
 **Constraints & Notes**: `obj` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -475,13 +475,13 @@
 **Support Status**:
 
 <!-- npu="910b" id61 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id61 -->
 <!-- npu="A3" id62 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id62 -->
 <!-- npu="950" id63 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id63 -->
 
 **Constraints & Notes**: `data` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -497,13 +497,13 @@
 **Support Status**:
 
 <!-- npu="910b" id64 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id64 -->
 <!-- npu="A3" id65 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id65 -->
 <!-- npu="950" id66 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id66 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -519,13 +519,13 @@
 **Support Status**:
 
 <!-- npu="910b" id67 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id67 -->
 <!-- npu="A3" id68 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id68 -->
 <!-- npu="950" id69 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id69 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -541,13 +541,13 @@
 **Support Status**:
 
 <!-- npu="910b" id70 -->
-- <term>Atlas A2 series products</term> (training models): Not Supported
+- <term>Atlas A2 series products</term>: Not Supported
 <!-- end id70 -->
 <!-- npu="A3" id71 -->
-- <term>Atlas A3 series products</term> (training models): Not Supported
+- <term>Atlas A3 series products</term>: Not Supported
 <!-- end id71 -->
 <!-- npu="950" id72 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id72 -->
 
 </div>
@@ -561,13 +561,13 @@
 **Support Status**:
 
 <!-- npu="910b" id73 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id73 -->
 <!-- npu="A3" id74 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id74 -->
 <!-- npu="950" id75 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id75 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -583,13 +583,13 @@
 **Support Status**:
 
 <!-- npu="910b" id76 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id76 -->
 <!-- npu="A3" id77 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id77 -->
 <!-- npu="950" id78 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id78 -->
 
 </div>
@@ -603,13 +603,13 @@
 **Support Status**:
 
 <!-- npu="910b" id79 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id79 -->
 <!-- npu="A3" id80 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id80 -->
 <!-- npu="950" id81 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id81 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -625,13 +625,13 @@
 **Support Status**:
 
 <!-- npu="910b" id82 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id82 -->
 <!-- npu="A3" id83 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id83 -->
 <!-- npu="950" id84 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id84 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -647,13 +647,13 @@
 **Support Status**:
 
 <!-- npu="910b" id85 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id85 -->
 <!-- npu="A3" id86 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id86 -->
 <!-- npu="950" id87 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id87 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -669,13 +669,13 @@
 **Support Status**:
 
 <!-- npu="910b" id88 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id88 -->
 <!-- npu="A3" id89 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id89 -->
 <!-- npu="950" id90 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id90 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, int32, int64
@@ -691,13 +691,13 @@
 **Support Status**:
 
 <!-- npu="910b" id91 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id91 -->
 <!-- npu="A3" id92 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id92 -->
 <!-- npu="950" id93 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id93 -->
 
 </div>
@@ -711,13 +711,13 @@
 **Support Status**:
 
 <!-- npu="910b" id94 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id94 -->
 <!-- npu="A3" id95 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id95 -->
 <!-- npu="950" id96 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id96 -->
 
 **Constraints & Notes**:
@@ -736,13 +736,13 @@
 **Support Status**:
 
 <!-- npu="910b" id97 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id97 -->
 <!-- npu="A3" id98 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id98 -->
 <!-- npu="950" id99 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id99 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -758,13 +758,13 @@
 **Support Status**:
 
 <!-- npu="910b" id100 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id100 -->
 <!-- npu="A3" id101 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id101 -->
 <!-- npu="950" id102 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id102 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -780,13 +780,13 @@
 **Support Status**:
 
 <!-- npu="910b" id103 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id103 -->
 <!-- npu="A3" id104 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id104 -->
 <!-- npu="950" id105 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id105 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -802,13 +802,13 @@
 **Support Status**:
 
 <!-- npu="910b" id106 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id106 -->
 <!-- npu="A3" id107 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id107 -->
 <!-- npu="950" id108 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id108 -->
 
 </div>
@@ -822,13 +822,13 @@
 **Support Status**:
 
 <!-- npu="910b" id109 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id109 -->
 <!-- npu="A3" id110 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id110 -->
 <!-- npu="950" id111 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id111 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -844,13 +844,13 @@
 **Support Status**:
 
 <!-- npu="910b" id112 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id112 -->
 <!-- npu="A3" id113 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id113 -->
 <!-- npu="950" id114 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id114 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -866,13 +866,13 @@
 **Support Status**:
 
 <!-- npu="910b" id115 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id115 -->
 <!-- npu="A3" id116 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id116 -->
 <!-- npu="950" id117 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id117 -->
 
 </div>
@@ -886,13 +886,13 @@
 **Support Status**:
 
 <!-- npu="910b" id118 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id118 -->
 <!-- npu="A3" id119 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id119 -->
 <!-- npu="950" id120 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id120 -->
 
 </div>
@@ -906,13 +906,13 @@
 **Support Status**:
 
 <!-- npu="910b" id121 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id121 -->
 <!-- npu="A3" id122 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id122 -->
 <!-- npu="950" id123 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id123 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -928,13 +928,13 @@
 **Support Status**:
 
 <!-- npu="910b" id124 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id124 -->
 <!-- npu="A3" id125 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id125 -->
 <!-- npu="950" id126 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id126 -->
 
 </div>
@@ -948,13 +948,13 @@
 **Support Status**:
 
 <!-- npu="910b" id127 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id127 -->
 <!-- npu="A3" id128 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id128 -->
 <!-- npu="950" id129 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id129 -->
 
 **Constraints & Notes**:
@@ -973,13 +973,13 @@
 **Support Status**:
 
 <!-- npu="910b" id130 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id130 -->
 <!-- npu="A3" id131 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id131 -->
 <!-- npu="950" id132 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id132 -->
 
 </div>
@@ -993,13 +993,13 @@
 **Support Status**:
 
 <!-- npu="910b" id133 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id133 -->
 <!-- npu="A3" id134 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id134 -->
 <!-- npu="950" id135 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id135 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1015,13 +1015,13 @@
 **Support Status**:
 
 <!-- npu="910b" id136 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id136 -->
 <!-- npu="A3" id137 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id137 -->
 <!-- npu="950" id138 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id138 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1037,13 +1037,13 @@
 **Support Status**:
 
 <!-- npu="910b" id139 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id139 -->
 <!-- npu="A3" id140 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id140 -->
 <!-- npu="950" id141 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id141 -->
 
 **Constraints & Notes**:
@@ -1051,7 +1051,7 @@
 - `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64
 
 <!-- npu="950" id142 -->
-- <term>Ascend 950DT products</term>: Not Supported for complex64
+- <term>Atlas 950PR&950DT series products</term>: Not Supported for complex64
 <!-- end id142 -->
 
 </div>
@@ -1065,13 +1065,13 @@
 **Support Status**:
 
 <!-- npu="910b" id143 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id143 -->
 <!-- npu="A3" id144 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id144 -->
 <!-- npu="950" id145 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id145 -->
 
 **Constraints & Notes**:
@@ -1079,11 +1079,11 @@
 - `tensors` only supports bf16, fp16, fp32, int64, bool, complex64
 
 <!-- npu="950" id146 -->
-- <term>Ascend 950DT products</term>: Not Supported for complex64
+- <term>Atlas 950PR&950DT series products</term>: Not Supported for complex64
 <!-- end id146 -->
 
 <!-- npu="950" id1114 -->
-- On <term>Ascend 950DT products</term>, the `complex` data type is not supported.
+- On <term>Atlas 950PR&950DT series products</term>, the `complex` data type is not supported.
 <!-- end id1114 -->
 
 </div>
@@ -1097,13 +1097,13 @@
 **Support Status**:
 
 <!-- npu="910b" id147 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id147 -->
 <!-- npu="A3" id148 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id148 -->
 <!-- npu="950" id149 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id149 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -1119,13 +1119,13 @@
 **Support Status**:
 
 <!-- npu="910b" id150 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id150 -->
 <!-- npu="A3" id151 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id151 -->
 <!-- npu="950" id152 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id152 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1141,13 +1141,13 @@
 **Support Status**:
 
 <!-- npu="910b" id153 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id153 -->
 <!-- npu="A3" id154 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id154 -->
 <!-- npu="950" id155 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id155 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1163,13 +1163,13 @@
 **Support Status**:
 
 <!-- npu="910b" id156 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id156 -->
 <!-- npu="A3" id157 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id157 -->
 <!-- npu="950" id158 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id158 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -1185,13 +1185,13 @@
 **Support Status**:
 
 <!-- npu="910b" id159 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id159 -->
 <!-- npu="A3" id160 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id160 -->
 <!-- npu="950" id161 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id161 -->
 
 **Constraints & Notes**:
@@ -1200,10 +1200,10 @@
 - The number of dimensions of `index` must be the same as that of `input`
 
 <!-- npu="950,A3,910b" id162 -->
-- For <term>Ascend 950DT products</term>, due to hardware differences, when there are duplicate indices, the precision may differ from that of <term>Atlas A2 series products</term> (training models)/<term>Atlas A3 series products</term> (training models). For example:
+- For <term>Atlas 950PR&950DT series products</term>, due to hardware differences, when there are duplicate indices, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>. For example:
 
   ```python
-  # Example of duplicate indexes in index: index 0 is used multiple times. On Ascend 950DT products, the results may differ in accuracy from those on A2/A3.
+  # Example of duplicate indexes in index: index 0 is used multiple times. On Atlas 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   index = torch.tensor([[0], [0]], device='npu')  # Index 0 appears repeatedly.
   out = torch.gather(x, 0, index)
@@ -1221,13 +1221,13 @@
 **Support Status**:
 
 <!-- npu="910b" id163 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id163 -->
 <!-- npu="A3" id164 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id164 -->
 <!-- npu="950" id165 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id165 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1243,13 +1243,13 @@
 **Support Status**:
 
 <!-- npu="910b" id166 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id166 -->
 <!-- npu="A3" id167 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id167 -->
 <!-- npu="950" id168 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id168 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64
@@ -1265,13 +1265,13 @@
 **Support Status**:
 
 <!-- npu="910b" id169 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id169 -->
 <!-- npu="A3" id170 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id170 -->
 <!-- npu="950" id171 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id171 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int64, bool
@@ -1287,13 +1287,13 @@
 **Support Status**:
 
 <!-- npu="910b" id172 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id172 -->
 <!-- npu="A3" id173 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id173 -->
 <!-- npu="950" id174 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id174 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -1309,13 +1309,13 @@
 **Support Status**:
 
 <!-- npu="910b" id175 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id175 -->
 <!-- npu="A3" id176 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id176 -->
 <!-- npu="950" id177 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id177 -->
 
 **Constraints & Notes**: May fall back to CPU execution
@@ -1331,13 +1331,13 @@
 **Support Status**:
 
 <!-- npu="910b" id178 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id178 -->
 <!-- npu="A3" id179 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id179 -->
 <!-- npu="950" id180 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id180 -->
 
 **Constraints & Notes**:
@@ -1345,10 +1345,10 @@
 - `input` only supports bf16, fp16, fp32, int16, int32, int64, bool
 
 <!-- npu="950,A3,910b" id181 -->
-- For <term>Ascend 950DT products</term>, due to hardware differences, when there are duplicate indices, the precision may differ from that of <term>Atlas A2 series products</term> (training models)/<term>Atlas A3 series products</term> (training models). For example:
+- For <term>Atlas 950PR&950DT series products</term>, due to hardware differences, when there are duplicate indices, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>. For example:
 
   ```python
-  # Example of duplicate indexes in index: index 0 is used multiple times. On Ascend 950DT products, the results may differ in accuracy from those on A2/A3.
+  # Example of duplicate indexes in index: index 0 is used multiple times. On Atlas 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   index = torch.tensor([0, 0], device='npu')  # Index 0 appears repeatedly.
   out = torch.index_select(x, 0, index)
@@ -1366,13 +1366,13 @@
 **Support Status**:
 
 <!-- npu="910b" id182 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id182 -->
 <!-- npu="A3" id183 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id183 -->
 <!-- npu="950" id184 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id184 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int16, int32, int64, bool
@@ -1388,13 +1388,13 @@
 **Support Status**:
 
 <!-- npu="910b" id185 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id185 -->
 <!-- npu="A3" id186 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id186 -->
 <!-- npu="950" id187 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id187 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1410,13 +1410,13 @@
 **Support Status**:
 
 <!-- npu="910b" id188 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id188 -->
 <!-- npu="A3" id189 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id189 -->
 <!-- npu="950" id190 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id190 -->
 
 **Constraints & Notes**: `input` only supports fp32, int64, complex128
@@ -1432,13 +1432,13 @@
 **Support Status**:
 
 <!-- npu="910b" id191 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id191 -->
 <!-- npu="A3" id192 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id192 -->
 <!-- npu="950" id193 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id193 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1454,13 +1454,13 @@
 **Support Status**:
 
 <!-- npu="910b" id194 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id194 -->
 <!-- npu="A3" id195 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id195 -->
 <!-- npu="950" id196 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id196 -->
 
 **Constraints & Notes**:
@@ -1479,13 +1479,13 @@
 **Support Status**:
 
 <!-- npu="910b" id197 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id197 -->
 <!-- npu="A3" id198 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id198 -->
 <!-- npu="950" id199 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id199 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -1501,13 +1501,13 @@
 **Support Status**:
 
 <!-- npu="910b" id200 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id200 -->
 <!-- npu="A3" id201 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id201 -->
 <!-- npu="950" id202 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id202 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1523,13 +1523,13 @@
 **Support Status**:
 
 <!-- npu="910b" id203 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id203 -->
 <!-- npu="A3" id204 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id204 -->
 <!-- npu="950" id205 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id205 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1545,13 +1545,13 @@
 **Support Status**:
 
 <!-- npu="910b" id206 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id206 -->
 <!-- npu="A3" id207 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id207 -->
 <!-- npu="950" id208 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id208 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -1567,13 +1567,13 @@
 **Support Status**:
 
 <!-- npu="910b" id209 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id209 -->
 <!-- npu="A3" id210 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id210 -->
 <!-- npu="950" id211 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id211 -->
 
 **Constraints & Notes**:
@@ -1582,10 +1582,10 @@
 - May fall back to CPU execution
 
 <!-- npu="950,A3,910b" id212 -->
-- For <term>Ascend 950DT products</term>, due to hardware differences, when there are duplicate indices, the precision may differ from that of <term>Atlas A2 series products</term> (training models)/<term>Atlas A3 series products</term> (training models). For example:
+- For <term>Atlas 950PR&950DT series products</term>, due to hardware differences, when there are duplicate indices, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>. For example:
 
   ```python
-  # Example of duplicate indexes in index: index 0 is used multiple times and the same position is written multiple times. On Ascend 950DT products, the results may differ in accuracy from those on A2/A3.
+  # Example of duplicate indexes in index: index 0 is used multiple times and the same position is written multiple times. On Atlas 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   src = torch.tensor([[10, 20], [30, 40]], device='npu')
   index = torch.tensor([[0], [0]], device='npu')  # Index 0 appears repeatedly.
@@ -1604,13 +1604,13 @@
 **Support Status**:
 
 <!-- npu="910b" id213 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id213 -->
 <!-- npu="A3" id214 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id214 -->
 <!-- npu="950" id215 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id215 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int16, int32, int64, bool
@@ -1626,13 +1626,13 @@
 **Support Status**:
 
 <!-- npu="910b" id216 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id216 -->
 <!-- npu="A3" id217 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id217 -->
 <!-- npu="950" id218 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id218 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -1648,13 +1648,13 @@
 **Support Status**:
 
 <!-- npu="910b" id219 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id219 -->
 <!-- npu="A3" id220 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id220 -->
 <!-- npu="950" id221 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id221 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1670,13 +1670,13 @@
 **Support Status**:
 
 <!-- npu="910b" id222 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id222 -->
 <!-- npu="A3" id223 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id223 -->
 <!-- npu="950" id224 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id224 -->
 
 </div>
@@ -1690,13 +1690,13 @@
 **Support Status**:
 
 <!-- npu="910b" id225 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id225 -->
 <!-- npu="A3" id226 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id226 -->
 <!-- npu="950" id227 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id227 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1712,13 +1712,13 @@
 **Support Status**:
 
 <!-- npu="910b" id228 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id228 -->
 <!-- npu="A3" id229 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id229 -->
 <!-- npu="950" id230 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id230 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1734,13 +1734,13 @@
 **Support Status**:
 
 <!-- npu="910b" id231 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id231 -->
 <!-- npu="A3" id232 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id232 -->
 <!-- npu="950" id233 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id233 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1756,13 +1756,13 @@
 **Support Status**:
 
 <!-- npu="910b" id234 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id234 -->
 <!-- npu="A3" id235 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id235 -->
 <!-- npu="950" id236 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id236 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1778,13 +1778,13 @@
 **Support Status**:
 
 <!-- npu="910b" id237 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id237 -->
 <!-- npu="A3" id238 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id238 -->
 <!-- npu="950" id239 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id239 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1800,13 +1800,13 @@
 **Support Status**:
 
 <!-- npu="910b" id240 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id240 -->
 <!-- npu="A3" id241 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id241 -->
 <!-- npu="950" id242 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id242 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1822,13 +1822,13 @@
 **Support Status**:
 
 <!-- npu="910b" id243 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id243 -->
 <!-- npu="A3" id244 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id244 -->
 <!-- npu="950" id245 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id245 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int16, int32, int64, bool
@@ -1844,13 +1844,13 @@
 **Support Status**:
 
 <!-- npu="910b" id246 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id246 -->
 <!-- npu="A3" id247 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id247 -->
 <!-- npu="950" id248 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id248 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -1866,13 +1866,13 @@
 **Support Status**:
 
 <!-- npu="910b" id249 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id249 -->
 <!-- npu="A3" id250 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id250 -->
 <!-- npu="950" id251 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id251 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1888,13 +1888,13 @@
 **Support Status**:
 
 <!-- npu="910b" id252 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id252 -->
 <!-- npu="A3" id253 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id253 -->
 <!-- npu="950" id254 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id254 -->
 
 **Constraints & Notes**:
@@ -1916,13 +1916,13 @@
 **Support Status**:
 
 <!-- npu="910b" id255 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id255 -->
 <!-- npu="A3" id256 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id256 -->
 <!-- npu="950" id257 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id257 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1938,13 +1938,13 @@
 **Support Status**:
 
 <!-- npu="910b" id258 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id258 -->
 <!-- npu="A3" id259 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id259 -->
 <!-- npu="950" id260 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id260 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1960,13 +1960,13 @@
 **Support Status**:
 
 <!-- npu="910b" id261 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id261 -->
 <!-- npu="A3" id262 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id262 -->
 <!-- npu="950" id263 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id263 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1982,13 +1982,13 @@
 **Support Status**:
 
 <!-- npu="910b" id264 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id264 -->
 <!-- npu="A3" id265 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id265 -->
 <!-- npu="950" id266 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id266 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64
@@ -2004,13 +2004,13 @@
 **Support Status**:
 
 <!-- npu="910b" id267 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id267 -->
 <!-- npu="A3" id268 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id268 -->
 <!-- npu="950" id269 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id269 -->
 
 **Constraints & Notes**:
@@ -2031,13 +2031,13 @@
 **Support Status**:
 
 <!-- npu="910b" id270 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id270 -->
 <!-- npu="A3" id271 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id271 -->
 <!-- npu="950" id272 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id272 -->
 
 > <font size="3">device()</font>
@@ -2049,13 +2049,13 @@
 **Support Status**:
 
 <!-- npu="910b" id273 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id273 -->
 <!-- npu="A3" id274 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id274 -->
 <!-- npu="950" id275 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id275 -->
 
 </div>
@@ -2069,13 +2069,13 @@
 **Support Status**:
 
 <!-- npu="910b" id276 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id276 -->
 <!-- npu="A3" id277 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id277 -->
 <!-- npu="950" id278 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id278 -->
 
 </div>
@@ -2089,13 +2089,13 @@
 **Support Status**:
 
 <!-- npu="910b" id279 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id279 -->
 <!-- npu="A3" id280 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id280 -->
 <!-- npu="950" id281 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id281 -->
 
 </div>
@@ -2109,13 +2109,13 @@
 **Support Status**:
 
 <!-- npu="910b" id282 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id282 -->
 <!-- npu="A3" id283 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id283 -->
 <!-- npu="950" id284 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id284 -->
 
 </div>
@@ -2129,13 +2129,13 @@
 **Support Status**:
 
 <!-- npu="910b" id285 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id285 -->
 <!-- npu="A3" id286 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id286 -->
 <!-- npu="950" id287 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id287 -->
 
 </div>
@@ -2149,13 +2149,13 @@
 **Support Status**:
 
 <!-- npu="910b" id288 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id288 -->
 <!-- npu="A3" id289 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id289 -->
 <!-- npu="950" id290 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id290 -->
 
 </div>
@@ -2169,13 +2169,13 @@
 **Support Status**:
 
 <!-- npu="910b" id291 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id291 -->
 <!-- npu="A3" id292 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id292 -->
 <!-- npu="950" id293 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id293 -->
 
 </div>
@@ -2189,13 +2189,13 @@
 **Support Status**:
 
 <!-- npu="910b" id294 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id294 -->
 <!-- npu="A3" id295 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id295 -->
 <!-- npu="950" id296 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id296 -->
 
 </div>
@@ -2213,13 +2213,13 @@
 **Support Status**:
 
 <!-- npu="910b" id297 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id297 -->
 <!-- npu="A3" id298 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id298 -->
 <!-- npu="950" id299 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id299 -->
 
 </div>
@@ -2233,19 +2233,19 @@
 **Support Status**:
 
 <!-- npu="910b" id300 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id300 -->
 <!-- npu="A3" id301 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id301 -->
 <!-- npu="950" id302 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id302 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1118 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1118 -->
 
 </div>
@@ -2259,13 +2259,13 @@
 **Support Status**:
 
 <!-- npu="910b" id303 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id303 -->
 <!-- npu="A3" id304 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id304 -->
 <!-- npu="950" id305 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id305 -->
 
 **Constraints & Notes**:
@@ -2274,7 +2274,7 @@
 - Following the PyTorch community convention, processing bool-type data is no longer supported. For existing bool-type data, use the following replacement methods: if all True values are required, use `torch.bernoulli(input, 1)`. If uniformly distributed bool values are required, use `torch.bernoulli(input, 0.5)`.
 
 <!-- npu="950" id1119 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1119 -->
 
 </div>
@@ -2288,19 +2288,19 @@
 **Support Status**:
 
 <!-- npu="910b" id306 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id306 -->
 <!-- npu="A3" id307 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id307 -->
 <!-- npu="950" id308 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id308 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1120 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1120 -->
 
 </div>
@@ -2314,13 +2314,13 @@
 **Support Status**:
 
 <!-- npu="910b" id309 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id309 -->
 <!-- npu="A3" id310 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id310 -->
 <!-- npu="950" id311 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id311 -->
 
 **Constraints & Notes**:
@@ -2328,7 +2328,7 @@
 - `input` only supports fp16, fp32, int64
 
 <!-- npu="950" id1121 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1121 -->
 
 </div>
@@ -2342,19 +2342,19 @@
 **Support Status**:
 
 <!-- npu="910b" id312 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id312 -->
 <!-- npu="A3" id313 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id313 -->
 <!-- npu="950" id314 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id314 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1122 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1122 -->
 
 </div>
@@ -2368,19 +2368,19 @@
 **Support Status**:
 
 <!-- npu="910b" id315 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id315 -->
 <!-- npu="A3" id316 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id316 -->
 <!-- npu="950" id317 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id317 -->
 
 **Constraints & Notes**: `input` only supports fp32
 
 <!-- npu="950" id1123 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1123 -->
 
 </div>
@@ -2394,19 +2394,19 @@
 **Support Status**:
 
 <!-- npu="910b" id318 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id318 -->
 <!-- npu="A3" id319 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id319 -->
 <!-- npu="950" id320 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id320 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1124 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1124 -->
 
 </div>
@@ -2420,13 +2420,13 @@
 **Support Status**:
 
 <!-- npu="910b" id321 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id321 -->
 <!-- npu="A3" id322 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id322 -->
 <!-- npu="950" id323 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id323 -->
 
 </div>
@@ -2440,13 +2440,13 @@
 **Support Status**:
 
 <!-- npu="910b" id324 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id324 -->
 <!-- npu="A3" id325 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id325 -->
 <!-- npu="950" id326 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id326 -->
 
 </div>
@@ -2460,13 +2460,13 @@
 **Support Status**:
 
 <!-- npu="910b" id327 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id327 -->
 <!-- npu="A3" id328 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id328 -->
 <!-- npu="950" id329 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id329 -->
 
 </div>
@@ -2480,13 +2480,13 @@
 **Support Status**:
 
 <!-- npu="910b" id330 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id330 -->
 <!-- npu="A3" id331 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id331 -->
 <!-- npu="950" id332 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id332 -->
 
 </div>
@@ -2500,13 +2500,13 @@
 **Support Status**:
 
 <!-- npu="910b" id333 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id333 -->
 <!-- npu="A3" id334 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id334 -->
 <!-- npu="950" id335 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id335 -->
 
 </div>
@@ -2520,13 +2520,13 @@
 **Support Status**:
 
 <!-- npu="910b" id336 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id336 -->
 <!-- npu="A3" id337 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id337 -->
 <!-- npu="950" id338 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id338 -->
 
 **Constraints & Notes**:
@@ -2534,7 +2534,7 @@
 - `input` only supports fp16, fp32, fp64
 
 <!-- npu="950" id1125 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1125 -->
 
 </div>
@@ -2548,13 +2548,13 @@
 **Support Status**:
 
 <!-- npu="910b" id339 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id339 -->
 <!-- npu="A3" id340 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id340 -->
 <!-- npu="950" id341 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id341 -->
 
 **Constraints & Notes**:
@@ -2562,7 +2562,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1126 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1126 -->
 
 </div>
@@ -2576,13 +2576,13 @@
 **Support Status**:
 
 <!-- npu="910b" id342 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id342 -->
 <!-- npu="A3" id343 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id343 -->
 <!-- npu="950" id344 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id344 -->
 
 **Constraints & Notes**:
@@ -2590,7 +2590,7 @@
 - `mean` and `std` only support fp16, fp32
 
 <!-- npu="950" id1127 -->
-- On <term>Ascend 950DT products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> (training models) and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1127 -->
 
 </div>
@@ -2604,13 +2604,13 @@
 **Support Status**:
 
 <!-- npu="910b" id345 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id345 -->
 <!-- npu="A3" id346 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id346 -->
 <!-- npu="950" id347 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id347 -->
 
 </div>
@@ -2628,13 +2628,13 @@
 **Support Status**:
 
 <!-- npu="910b" id348 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id348 -->
 <!-- npu="A3" id349 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id349 -->
 <!-- npu="950" id350 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id350 -->
 
 **Constraints & Notes**: `self` only supports fp32, fp64
@@ -2654,13 +2654,13 @@
 **Support Status**:
 
 <!-- npu="910b" id351 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id351 -->
 <!-- npu="A3" id352 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id352 -->
 <!-- npu="950" id353 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id353 -->
 
 </div>
@@ -2674,13 +2674,13 @@
 **Support Status**:
 
 <!-- npu="910b" id354 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id354 -->
 <!-- npu="A3" id355 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id355 -->
 <!-- npu="950" id356 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id356 -->
 
 </div>
@@ -2694,13 +2694,13 @@
 **Support Status**:
 
 <!-- npu="910b" id357 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id357 -->
 <!-- npu="A3" id358 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id358 -->
 <!-- npu="950" id359 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id359 -->
 
 </div>
@@ -2714,13 +2714,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1107 -->
-<term>Atlas A2 series products</term> (training models): Supported
+<term>Atlas A2 series products</term>: Supported
 <!-- end id1107 -->
 <!-- npu="A3" id1108 -->
-<term>Atlas A3 series products</term> (training models): Supported
+<term>Atlas A3 series products</term>: Supported
 <!-- end id1108 -->
 <!-- npu="950" id1109 -->
-<term>Ascend 950DT products</term>: Supported
+<term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1109 -->
 
 </div>
@@ -2734,13 +2734,13 @@
 **Support Status**:
 
 <!-- npu="910b" id360 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id360 -->
 <!-- npu="A3" id361 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id361 -->
 <!-- npu="950" id362 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id362 -->
 
 </div>
@@ -2754,13 +2754,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1110 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1110 -->
 <!-- npu="A3" id1111 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1111 -->
 <!-- npu="950" id1112 -->
-- <term>Ascend 950DT</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1112 -->
 
 </div>
@@ -2776,13 +2776,13 @@
 **Support Status**:
 
 <!-- npu="910b" id363 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id363 -->
 <!-- npu="A3" id364 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id364 -->
 <!-- npu="950" id365 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id365 -->
 
 </div>
@@ -2796,13 +2796,13 @@
 **Support Status**:
 
 <!-- npu="910b" id366 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id366 -->
 <!-- npu="A3" id367 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id367 -->
 <!-- npu="950" id368 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id368 -->
 
 </div>
@@ -2816,13 +2816,13 @@
 **Support Status**:
 
 <!-- npu="910b" id369 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id369 -->
 <!-- npu="A3" id370 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id370 -->
 <!-- npu="950" id371 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id371 -->
 
 </div>
@@ -2836,13 +2836,13 @@
 **Support Status**:
 
 <!-- npu="910b" id372 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id372 -->
 <!-- npu="A3" id373 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id373 -->
 <!-- npu="950" id374 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id374 -->
 
 </div>
@@ -2858,13 +2858,13 @@
 **Support Status**:
 
 <!-- npu="910b" id375 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id375 -->
 <!-- npu="A3" id376 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id376 -->
 <!-- npu="950" id377 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id377 -->
 
 </div>
@@ -2878,13 +2878,13 @@
 **Support Status**:
 
 <!-- npu="910b" id378 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id378 -->
 <!-- npu="A3" id379 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id379 -->
 <!-- npu="950" id380 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id380 -->
 
 </div>
@@ -2898,13 +2898,13 @@
 **Support Status**:
 
 <!-- npu="910b" id381 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id381 -->
 <!-- npu="A3" id382 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id382 -->
 <!-- npu="950" id383 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id383 -->
 
 > <font size="3">clone()</font>
@@ -2916,13 +2916,13 @@
 **Support Status**:
 
 <!-- npu="910b" id384 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id384 -->
 <!-- npu="A3" id385 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id385 -->
 <!-- npu="950" id386 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id386 -->
 
 </div>
@@ -2938,13 +2938,13 @@
 **Support Status**:
 
 <!-- npu="910b" id387 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id387 -->
 <!-- npu="A3" id388 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id388 -->
 <!-- npu="950" id389 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id389 -->
 
 </div>
@@ -2958,13 +2958,13 @@
 **Support Status**:
 
 <!-- npu="910b" id390 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id390 -->
 <!-- npu="A3" id391 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id391 -->
 <!-- npu="950" id392 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id392 -->
 
 > <font size="3">clone()</font>
@@ -2976,13 +2976,13 @@
 **Support Status**:
 
 <!-- npu="910b" id393 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id393 -->
 <!-- npu="A3" id394 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id394 -->
 <!-- npu="950" id395 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id395 -->
 
 </div>
@@ -2998,13 +2998,13 @@
 **Support Status**:
 
 <!-- npu="910b" id396 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id396 -->
 <!-- npu="A3" id397 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id397 -->
 <!-- npu="950" id398 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id398 -->
 
 </div>
@@ -3012,11 +3012,11 @@
 ## Math operations
 
 <!-- npu="950" id1142 -->
-- On <term>Ascend 950DT products</term>, `torch._foreach_abs` does not support the `complex` data type.
+- On <term>Atlas 950PR&950DT series products</term>, `torch._foreach_abs` does not support the `complex` data type.
 <!-- end id1142 -->
 
 <!-- npu="950" id1143 -->
-- On <term>Ascend 950DT products</term>, when the input of `torch.scatter_add` contains duplicate indices, the computation results may differ in precision from the GPU implementation, <term>Atlas A2 series products</term> (training models), and <term>Atlas A3 series products</term> (training models).
+- On <term>Atlas 950PR&950DT series products</term>, when the input of `torch.scatter_add` contains duplicate indices, the computation results may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>.
 <!-- end id1143 -->
 
 ### torch.abs
@@ -3028,13 +3028,13 @@
 **Support Status**:
 
 <!-- npu="910b" id399 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id399 -->
 <!-- npu="A3" id400 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id400 -->
 <!-- npu="950" id401 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id401 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3050,13 +3050,13 @@
 **Support Status**:
 
 <!-- npu="910b" id402 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id402 -->
 <!-- npu="A3" id403 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id403 -->
 <!-- npu="950" id404 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id404 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -3072,13 +3072,13 @@
 **Support Status**:
 
 <!-- npu="910b" id405 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id405 -->
 <!-- npu="A3" id406 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id406 -->
 <!-- npu="950" id407 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id407 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, complex64, complex128
@@ -3094,13 +3094,13 @@
 **Support Status**:
 
 <!-- npu="910b" id408 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id408 -->
 <!-- npu="A3" id409 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id409 -->
 <!-- npu="950" id410 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id410 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -3116,13 +3116,13 @@
 **Support Status**:
 
 <!-- npu="910b" id411 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id411 -->
 <!-- npu="A3" id412 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id412 -->
 <!-- npu="950" id413 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id413 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3138,13 +3138,13 @@
 **Support Status**:
 
 <!-- npu="910b" id414 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id414 -->
 <!-- npu="A3" id415 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id415 -->
 <!-- npu="950" id416 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id416 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3160,13 +3160,13 @@
 **Support Status**:
 
 <!-- npu="910b" id417 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id417 -->
 <!-- npu="A3" id418 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id418 -->
 <!-- npu="950" id419 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id419 -->
 
 **Constraints & Notes**:
@@ -3185,13 +3185,13 @@
 **Support Status**:
 
 <!-- npu="910b" id420 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id420 -->
 <!-- npu="A3" id421 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id421 -->
 <!-- npu="950" id422 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id422 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3207,13 +3207,13 @@
 **Support Status**:
 
 <!-- npu="910b" id423 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id423 -->
 <!-- npu="A3" id424 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id424 -->
 <!-- npu="950" id425 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id425 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3229,13 +3229,13 @@
 **Support Status**:
 
 <!-- npu="910b" id426 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id426 -->
 <!-- npu="A3" id427 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id427 -->
 <!-- npu="950" id428 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id428 -->
 
 **Constraints & Notes**:
@@ -3253,13 +3253,13 @@
 **Support Status**:
 
 <!-- npu="910b" id429 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id429 -->
 <!-- npu="A3" id430 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id430 -->
 <!-- npu="950" id431 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id431 -->
 
 **Constraints & Notes**:
@@ -3278,13 +3278,13 @@
 **Support Status**:
 
 <!-- npu="910b" id432 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id432 -->
 <!-- npu="A3" id433 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id433 -->
 <!-- npu="950" id434 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id434 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3300,13 +3300,13 @@
 **Support Status**:
 
 <!-- npu="910b" id435 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id435 -->
 <!-- npu="A3" id436 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id436 -->
 <!-- npu="950" id437 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id437 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3322,13 +3322,13 @@
 **Support Status**:
 
 <!-- npu="910b" id438 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id438 -->
 <!-- npu="A3" id439 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id439 -->
 <!-- npu="950" id440 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id440 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3344,13 +3344,13 @@
 **Support Status**:
 
 <!-- npu="910b" id441 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id441 -->
 <!-- npu="A3" id442 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id442 -->
 <!-- npu="950" id443 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id443 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3366,13 +3366,13 @@
 **Support Status**:
 
 <!-- npu="910b" id444 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id444 -->
 <!-- npu="A3" id445 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id445 -->
 <!-- npu="950" id446 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id446 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3388,13 +3388,13 @@
 **Support Status**:
 
 <!-- npu="910b" id447 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id447 -->
 <!-- npu="A3" id448 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id448 -->
 <!-- npu="950" id449 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id449 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3410,13 +3410,13 @@
 **Support Status**:
 
 <!-- npu="910b" id450 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id450 -->
 <!-- npu="A3" id451 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id451 -->
 <!-- npu="950" id452 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id452 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3432,13 +3432,13 @@
 **Support Status**:
 
 <!-- npu="910b" id453 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id453 -->
 <!-- npu="A3" id454 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id454 -->
 <!-- npu="950" id455 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id455 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3454,13 +3454,13 @@
 **Support Status**:
 
 <!-- npu="910b" id456 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id456 -->
 <!-- npu="A3" id457 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id457 -->
 <!-- npu="950" id458 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id458 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3476,13 +3476,13 @@
 **Support Status**:
 
 <!-- npu="910b" id459 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id459 -->
 <!-- npu="A3" id460 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id460 -->
 <!-- npu="950" id461 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id461 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3498,13 +3498,13 @@
 **Support Status**:
 
 <!-- npu="910b" id462 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id462 -->
 <!-- npu="A3" id463 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id463 -->
 <!-- npu="950" id464 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id464 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3520,13 +3520,13 @@
 **Support Status**:
 
 <!-- npu="910b" id465 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id465 -->
 <!-- npu="A3" id466 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id466 -->
 <!-- npu="950" id467 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id467 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3542,13 +3542,13 @@
 **Support Status**:
 
 <!-- npu="910b" id468 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id468 -->
 <!-- npu="A3" id469 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id469 -->
 <!-- npu="950" id470 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id470 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3564,13 +3564,13 @@
 **Support Status**:
 
 <!-- npu="910b" id471 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id471 -->
 <!-- npu="A3" id472 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id472 -->
 <!-- npu="950" id473 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id473 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3586,13 +3586,13 @@
 **Support Status**:
 
 <!-- npu="910b" id474 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id474 -->
 <!-- npu="A3" id475 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id475 -->
 <!-- npu="950" id476 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id476 -->
 
 **Constraints & Notes**:
@@ -3612,13 +3612,13 @@
 **Support Status**:
 
 <!-- npu="910b" id477 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id477 -->
 <!-- npu="A3" id478 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id478 -->
 <!-- npu="950" id479 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id479 -->
 
 **Constraints & Notes**:
@@ -3638,13 +3638,13 @@
 **Support Status**:
 
 <!-- npu="910b" id480 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id480 -->
 <!-- npu="A3" id481 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id481 -->
 <!-- npu="950" id482 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id482 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -3660,13 +3660,13 @@
 **Support Status**:
 
 <!-- npu="910b" id483 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id483 -->
 <!-- npu="A3" id484 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id484 -->
 <!-- npu="950" id485 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id485 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -3682,13 +3682,13 @@
 **Support Status**:
 
 <!-- npu="910b" id486 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id486 -->
 <!-- npu="A3" id487 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id487 -->
 <!-- npu="950" id488 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id488 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -3704,13 +3704,13 @@
 **Support Status**:
 
 <!-- npu="910b" id489 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id489 -->
 <!-- npu="A3" id490 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id490 -->
 <!-- npu="950" id491 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id491 -->
 
 **Constraints & Notes**:
@@ -3729,13 +3729,13 @@
 **Support Status**:
 
 <!-- npu="910b" id492 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id492 -->
 <!-- npu="A3" id493 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id493 -->
 <!-- npu="950" id494 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id494 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3751,13 +3751,13 @@
 **Support Status**:
 
 <!-- npu="910b" id495 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id495 -->
 <!-- npu="A3" id496 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id496 -->
 <!-- npu="950" id497 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id497 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3773,13 +3773,13 @@
 **Support Status**:
 
 <!-- npu="910b" id498 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id498 -->
 <!-- npu="A3" id499 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id499 -->
 <!-- npu="950" id500 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id500 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3795,13 +3795,13 @@
 **Support Status**:
 
 <!-- npu="910b" id501 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id501 -->
 <!-- npu="A3" id502 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id502 -->
 <!-- npu="950" id503 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id503 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3817,13 +3817,13 @@
 **Support Status**:
 
 <!-- npu="910b" id504 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id504 -->
 <!-- npu="A3" id505 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id505 -->
 <!-- npu="950" id506 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id506 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3839,13 +3839,13 @@
 **Support Status**:
 
 <!-- npu="910b" id507 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id507 -->
 <!-- npu="A3" id508 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id508 -->
 <!-- npu="950" id509 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id509 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int64, bool
@@ -3861,13 +3861,13 @@
 **Support Status**:
 
 <!-- npu="910b" id510 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id510 -->
 <!-- npu="A3" id511 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id511 -->
 <!-- npu="950" id512 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id512 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int64, bool
@@ -3883,13 +3883,13 @@
 **Support Status**:
 
 <!-- npu="910b" id513 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id513 -->
 <!-- npu="A3" id514 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id514 -->
 <!-- npu="950" id515 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id515 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3905,13 +3905,13 @@
 **Support Status**:
 
 <!-- npu="910b" id516 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id516 -->
 <!-- npu="A3" id517 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id517 -->
 <!-- npu="950" id518 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id518 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int64, bool, complex64, complex128
@@ -3927,13 +3927,13 @@
 **Support Status**:
 
 <!-- npu="910b" id519 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id519 -->
 <!-- npu="A3" id520 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id520 -->
 <!-- npu="950" id521 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id521 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3949,13 +3949,13 @@
 **Support Status**:
 
 <!-- npu="910b" id522 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id522 -->
 <!-- npu="A3" id523 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id523 -->
 <!-- npu="950" id524 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id524 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int64, bool
@@ -3971,13 +3971,13 @@
 **Support Status**:
 
 <!-- npu="910b" id525 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id525 -->
 <!-- npu="A3" id526 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id526 -->
 <!-- npu="950" id527 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id527 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -3993,13 +3993,13 @@
 **Support Status**:
 
 <!-- npu="910b" id528 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id528 -->
 <!-- npu="A3" id529 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id529 -->
 <!-- npu="950" id530 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id530 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex128
@@ -4015,13 +4015,13 @@
 **Support Status**:
 
 <!-- npu="910b" id531 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id531 -->
 <!-- npu="A3" id532 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id532 -->
 <!-- npu="950" id533 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id533 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -4037,13 +4037,13 @@
 **Support Status**:
 
 <!-- npu="910b" id534 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id534 -->
 <!-- npu="A3" id535 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id535 -->
 <!-- npu="950" id536 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id536 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -4059,13 +4059,13 @@
 **Support Status**:
 
 <!-- npu="910b" id537 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id537 -->
 <!-- npu="A3" id538 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id538 -->
 <!-- npu="950" id539 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id539 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int32, int64
@@ -4081,13 +4081,13 @@
 **Support Status**:
 
 <!-- npu="910b" id540 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id540 -->
 <!-- npu="A3" id541 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id541 -->
 <!-- npu="950" id542 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id542 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int16, int32, int64
@@ -4103,13 +4103,13 @@
 **Support Status**:
 
 <!-- npu="910b" id543 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id543 -->
 <!-- npu="A3" id544 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id544 -->
 <!-- npu="950" id545 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id545 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp64, complex64
@@ -4125,13 +4125,13 @@
 **Support Status**:
 
 <!-- npu="910b" id546 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id546 -->
 <!-- npu="A3" id547 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id547 -->
 <!-- npu="950" id548 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id548 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -4147,13 +4147,13 @@
 **Support Status**:
 
 <!-- npu="910b" id549 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id549 -->
 <!-- npu="A3" id550 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id550 -->
 <!-- npu="950" id551 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id551 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4169,13 +4169,13 @@
 **Support Status**:
 
 <!-- npu="910b" id552 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id552 -->
 <!-- npu="A3" id553 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id553 -->
 <!-- npu="950" id554 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id554 -->
 
 **Constraints & Notes**:
@@ -4195,13 +4195,13 @@
 **Support Status**:
 
 <!-- npu="910b" id555 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id555 -->
 <!-- npu="A3" id556 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id556 -->
 <!-- npu="950" id557 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id557 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4217,13 +4217,13 @@
 **Support Status**:
 
 <!-- npu="910b" id558 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id558 -->
 <!-- npu="A3" id559 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id559 -->
 <!-- npu="950" id560 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id560 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4239,13 +4239,13 @@
 **Support Status**:
 
 <!-- npu="910b" id561 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id561 -->
 <!-- npu="A3" id562 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id562 -->
 <!-- npu="950" id563 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id563 -->
 
 **Constraints & Notes**: Does not support the double data type.
@@ -4261,13 +4261,13 @@
 **Support Status**:
 
 <!-- npu="910b" id564 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id564 -->
 <!-- npu="A3" id565 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id565 -->
 <!-- npu="950" id566 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id566 -->
 
 **Constraints & Notes**: Does not support the double data type.
@@ -4283,13 +4283,13 @@
 **Support Status**:
 
 <!-- npu="910b" id567 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id567 -->
 <!-- npu="A3" id568 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id568 -->
 <!-- npu="950" id569 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id569 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4305,13 +4305,13 @@
 **Support Status**:
 
 <!-- npu="910b" id570 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id570 -->
 <!-- npu="A3" id571 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id571 -->
 <!-- npu="950" id572 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id572 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4327,13 +4327,13 @@
 **Support Status**:
 
 <!-- npu="910b" id573 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id573 -->
 <!-- npu="A3" id574 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id574 -->
 <!-- npu="950" id575 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id575 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4349,13 +4349,13 @@
 **Support Status**:
 
 <!-- npu="910b" id576 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id576 -->
 <!-- npu="A3" id577 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id577 -->
 <!-- npu="950" id578 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id578 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4371,13 +4371,13 @@
 **Support Status**:
 
 <!-- npu="910b" id579 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id579 -->
 <!-- npu="A3" id580 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id580 -->
 <!-- npu="950" id581 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id581 -->
 
 **Constraints & Notes**:
@@ -4396,13 +4396,13 @@
 **Support Status**:
 
 <!-- npu="910b" id582 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id582 -->
 <!-- npu="A3" id583 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id583 -->
 <!-- npu="950" id584 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id584 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4418,13 +4418,13 @@
 **Support Status**:
 
 <!-- npu="910b" id585 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id585 -->
 <!-- npu="A3" id586 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id586 -->
 <!-- npu="950" id587 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id587 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4440,13 +4440,13 @@
 **Support Status**:
 
 <!-- npu="910b" id588 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id588 -->
 <!-- npu="A3" id589 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id589 -->
 <!-- npu="950" id590 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id590 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4462,13 +4462,13 @@
 **Support Status**:
 
 <!-- npu="910b" id591 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id591 -->
 <!-- npu="A3" id592 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id592 -->
 <!-- npu="950" id593 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id593 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int32, int64, complex64, complex128
@@ -4484,13 +4484,13 @@
 **Support Status**:
 
 <!-- npu="910b" id594 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id594 -->
 <!-- npu="A3" id595 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id595 -->
 <!-- npu="950" id596 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id596 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int32, int64, complex64, complex128
@@ -4506,13 +4506,13 @@
 **Support Status**:
 
 <!-- npu="910b" id597 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id597 -->
 <!-- npu="A3" id598 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id598 -->
 <!-- npu="950" id599 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id599 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, complex64, complex128
@@ -4528,13 +4528,13 @@
 **Support Status**:
 
 <!-- npu="910b" id600 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id600 -->
 <!-- npu="A3" id601 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id601 -->
 <!-- npu="950" id602 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id602 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int16, int64
@@ -4550,13 +4550,13 @@
 **Support Status**:
 
 <!-- npu="910b" id603 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id603 -->
 <!-- npu="A3" id604 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id604 -->
 <!-- npu="950" id605 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id605 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -4572,13 +4572,13 @@
 **Support Status**:
 
 <!-- npu="910b" id606 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id606 -->
 <!-- npu="A3" id607 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id607 -->
 <!-- npu="950" id608 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id608 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4594,13 +4594,13 @@
 **Support Status**:
 
 <!-- npu="910b" id609 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id609 -->
 <!-- npu="A3" id610 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id610 -->
 <!-- npu="950" id611 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id611 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int16, int32, int64
@@ -4616,13 +4616,13 @@
 **Support Status**:
 
 <!-- npu="910b" id612 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id612 -->
 <!-- npu="A3" id613 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id613 -->
 <!-- npu="950" id614 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id614 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int32, int64
@@ -4638,13 +4638,13 @@
 **Support Status**:
 
 <!-- npu="910b" id615 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id615 -->
 <!-- npu="A3" id616 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id616 -->
 <!-- npu="950" id617 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id617 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4660,13 +4660,13 @@
 **Support Status**:
 
 <!-- npu="910b" id618 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id618 -->
 <!-- npu="A3" id619 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id619 -->
 <!-- npu="950" id620 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id620 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4682,13 +4682,13 @@
 **Support Status**:
 
 <!-- npu="910b" id621 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id621 -->
 <!-- npu="A3" id622 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id622 -->
 <!-- npu="950" id623 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id623 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int32, int64, bool
@@ -4704,13 +4704,13 @@
 **Support Status**:
 
 <!-- npu="910b" id624 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id624 -->
 <!-- npu="A3" id625 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id625 -->
 <!-- npu="950" id626 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id626 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int32, int64, bool, complex64, complex128
@@ -4726,13 +4726,13 @@
 **Support Status**:
 
 <!-- npu="910b" id627 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id627 -->
 <!-- npu="A3" id628 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id628 -->
 <!-- npu="950" id629 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id629 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4748,13 +4748,13 @@
 **Support Status**:
 
 <!-- npu="910b" id630 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id630 -->
 <!-- npu="A3" id631 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id631 -->
 <!-- npu="950" id632 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id632 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64
@@ -4770,13 +4770,13 @@
 **Support Status**:
 
 <!-- npu="910b" id633 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id633 -->
 <!-- npu="A3" id634 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id634 -->
 <!-- npu="950" id635 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id635 -->
 
 **Constraints & Notes**:
@@ -4795,13 +4795,13 @@
 **Support Status**:
 
 <!-- npu="910b" id636 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id636 -->
 <!-- npu="A3" id637 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id637 -->
 <!-- npu="950" id638 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id638 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -4817,13 +4817,13 @@
 **Support Status**:
 
 <!-- npu="910b" id639 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id639 -->
 <!-- npu="A3" id640 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id640 -->
 <!-- npu="950" id641 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id641 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4839,13 +4839,13 @@
 **Support Status**:
 
 <!-- npu="910b" id642 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id642 -->
 <!-- npu="A3" id643 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id643 -->
 <!-- npu="950" id644 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id644 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -4861,13 +4861,13 @@
 **Support Status**:
 
 <!-- npu="910b" id645 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id645 -->
 <!-- npu="A3" id646 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id646 -->
 <!-- npu="950" id647 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id647 -->
 
 **Constraints & Notes**:
@@ -4886,13 +4886,13 @@
 **Support Status**:
 
 <!-- npu="910b" id648 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id648 -->
 <!-- npu="A3" id649 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id649 -->
 <!-- npu="950" id650 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id650 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4908,13 +4908,13 @@
 **Support Status**:
 
 <!-- npu="910b" id651 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id651 -->
 <!-- npu="A3" id652 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id652 -->
 <!-- npu="950" id653 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id653 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4930,13 +4930,13 @@
 **Support Status**:
 
 <!-- npu="910b" id654 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id654 -->
 <!-- npu="A3" id655 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id655 -->
 <!-- npu="950" id656 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id656 -->
 
 **Constraints & Notes**:
@@ -4955,13 +4955,13 @@
 **Support Status**:
 
 <!-- npu="910b" id657 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id657 -->
 <!-- npu="A3" id658 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id658 -->
 <!-- npu="950" id659 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id659 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4977,13 +4977,13 @@
 **Support Status**:
 
 <!-- npu="910b" id660 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id660 -->
 <!-- npu="A3" id661 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id661 -->
 <!-- npu="950" id662 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id662 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -4999,13 +4999,13 @@
 **Support Status**:
 
 <!-- npu="910b" id663 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id663 -->
 <!-- npu="A3" id664 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id664 -->
 <!-- npu="950" id665 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id665 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -5021,13 +5021,13 @@
 **Support Status**:
 
 <!-- npu="910b" id666 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id666 -->
 <!-- npu="A3" id667 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id667 -->
 <!-- npu="950" id668 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id668 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5043,13 +5043,13 @@
 **Support Status**:
 
 <!-- npu="910b" id669 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id669 -->
 <!-- npu="A3" id670 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id670 -->
 <!-- npu="950" id671 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id671 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5065,13 +5065,13 @@
 **Support Status**:
 
 <!-- npu="910b" id672 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id672 -->
 <!-- npu="A3" id673 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id673 -->
 <!-- npu="950" id674 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id674 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5087,13 +5087,13 @@
 **Support Status**:
 
 <!-- npu="910b" id675 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id675 -->
 <!-- npu="A3" id676 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id676 -->
 <!-- npu="950" id677 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id677 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5109,13 +5109,13 @@
 **Support Status**:
 
 <!-- npu="910b" id678 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id678 -->
 <!-- npu="A3" id679 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id679 -->
 <!-- npu="950" id680 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id680 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5131,13 +5131,13 @@
 **Support Status**:
 
 <!-- npu="910b" id681 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id681 -->
 <!-- npu="A3" id682 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id682 -->
 <!-- npu="950" id683 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id683 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int64, bool
@@ -5153,13 +5153,13 @@
 **Support Status**:
 
 <!-- npu="910b" id684 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id684 -->
 <!-- npu="A3" id685 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id685 -->
 <!-- npu="950" id686 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id686 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int64, bool
@@ -5175,13 +5175,13 @@
 **Support Status**:
 
 <!-- npu="910b" id687 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id687 -->
 <!-- npu="A3" id688 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id688 -->
 <!-- npu="950" id689 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id689 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -5197,13 +5197,13 @@
 **Support Status**:
 
 <!-- npu="910b" id690 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id690 -->
 <!-- npu="A3" id691 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id691 -->
 <!-- npu="950" id692 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id692 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5219,13 +5219,13 @@
 **Support Status**:
 
 <!-- npu="910b" id693 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id693 -->
 <!-- npu="A3" id694 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id694 -->
 <!-- npu="950" id695 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id695 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, complex64, complex128
@@ -5241,13 +5241,13 @@
 **Support Status**:
 
 <!-- npu="910b" id696 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id696 -->
 <!-- npu="A3" id697 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id697 -->
 <!-- npu="950" id698 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id698 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -5263,13 +5263,13 @@
 **Support Status**:
 
 <!-- npu="910b" id699 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id699 -->
 <!-- npu="A3" id700 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id700 -->
 <!-- npu="950" id701 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id701 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -5285,13 +5285,13 @@
 **Support Status**:
 
 <!-- npu="910b" id702 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id702 -->
 <!-- npu="A3" id703 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id703 -->
 <!-- npu="950" id704 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id704 -->
 
 **Constraints & Notes**:
@@ -5310,13 +5310,13 @@
 **Support Status**:
 
 <!-- npu="910b" id705 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id705 -->
 <!-- npu="A3" id706 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id706 -->
 <!-- npu="950" id707 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id707 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5332,13 +5332,13 @@
 **Support Status**:
 
 <!-- npu="910b" id708 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id708 -->
 <!-- npu="A3" id709 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id709 -->
 <!-- npu="950" id710 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id710 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5354,13 +5354,13 @@
 **Support Status**:
 
 <!-- npu="910b" id711 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id711 -->
 <!-- npu="A3" id712 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id712 -->
 <!-- npu="950" id713 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id713 -->
 
 </div>
@@ -5374,13 +5374,13 @@
 **Support Status**:
 
 <!-- npu="910b" id714 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id714 -->
 <!-- npu="A3" id715 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id715 -->
 <!-- npu="950" id716 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id716 -->
 
 **Constraints & Notes**:
@@ -5388,7 +5388,7 @@
 - May fall back to CPU execution
 
 <!-- npu="950" id1133 -->
-- On <term>Ascend 950DT products</term>, the `double` data type is not supported.
+- On <term>Atlas 950PR&950DT series products</term>, the `double` data type is not supported.
 <!-- end id1133 -->
 
 </div>
@@ -5402,13 +5402,13 @@
 **Support Status**:
 
 <!-- npu="910b" id717 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id717 -->
 <!-- npu="A3" id718 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id718 -->
 <!-- npu="950" id719 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id719 -->
 
 </div>
@@ -5422,13 +5422,13 @@
 **Support Status**:
 
 <!-- npu="910b" id720 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id720 -->
 <!-- npu="A3" id721 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id721 -->
 <!-- npu="950" id722 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id722 -->
 
 **Constraints & Notes**:
@@ -5447,13 +5447,13 @@
 **Support Status**:
 
 <!-- npu="910b" id723 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id723 -->
 <!-- npu="A3" id724 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id724 -->
 <!-- npu="950" id725 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id725 -->
 
 **Constraints & Notes**:
@@ -5473,13 +5473,13 @@
 **Support Status**:
 
 <!-- npu="910b" id726 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id726 -->
 <!-- npu="A3" id727 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id727 -->
 <!-- npu="950" id728 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id728 -->
 
 </div>
@@ -5493,13 +5493,13 @@
 **Support Status**:
 
 <!-- npu="910b" id729 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id729 -->
 <!-- npu="A3" id730 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id730 -->
 <!-- npu="950" id731 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id731 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -5515,13 +5515,13 @@
 **Support Status**:
 
 <!-- npu="910b" id732 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id732 -->
 <!-- npu="A3" id733 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id733 -->
 <!-- npu="950" id734 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id734 -->
 
 </div>
@@ -5535,13 +5535,13 @@
 **Support Status**:
 
 <!-- npu="910b" id735 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id735 -->
 <!-- npu="A3" id736 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id736 -->
 <!-- npu="950" id737 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id737 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5557,13 +5557,13 @@
 **Support Status**:
 
 <!-- npu="910b" id738 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id738 -->
 <!-- npu="A3" id739 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id739 -->
 <!-- npu="950" id740 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id740 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5579,13 +5579,13 @@
 **Support Status**:
 
 <!-- npu="910b" id741 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id741 -->
 <!-- npu="A3" id742 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id742 -->
 <!-- npu="950" id743 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id743 -->
 
 **Constraints & Notes**:
@@ -5593,7 +5593,7 @@
 - `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
 
 <!-- npu="950" id744 -->
-- For <term>Ascend 950DT products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it is automatically changed to True at execution time.
+- For <term>Atlas 950PR&950DT series products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it is automatically changed to True at execution time.
 <!-- end id744 -->
 
 </div>
@@ -5607,13 +5607,13 @@
 **Support Status**:
 
 <!-- npu="910b" id745 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id745 -->
 <!-- npu="A3" id746 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id746 -->
 <!-- npu="950" id747 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id747 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5629,13 +5629,13 @@
 **Support Status**:
 
 <!-- npu="910b" id748 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id748 -->
 <!-- npu="A3" id749 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id749 -->
 <!-- npu="950" id750 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id750 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5651,13 +5651,13 @@
 **Support Status**:
 
 <!-- npu="910b" id751 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id751 -->
 <!-- npu="A3" id752 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id752 -->
 <!-- npu="950" id753 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id753 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5673,13 +5673,13 @@
 **Support Status**:
 
 <!-- npu="910b" id754 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id754 -->
 <!-- npu="A3" id755 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id755 -->
 <!-- npu="950" id756 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id756 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5695,13 +5695,13 @@
 **Support Status**:
 
 <!-- npu="910b" id757 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id757 -->
 <!-- npu="A3" id758 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id758 -->
 <!-- npu="950" id759 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id759 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5717,13 +5717,13 @@
 **Support Status**:
 
 <!-- npu="910b" id760 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id760 -->
 <!-- npu="A3" id761 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id761 -->
 <!-- npu="950" id762 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id762 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5739,13 +5739,13 @@
 **Support Status**:
 
 <!-- npu="910b" id763 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id763 -->
 <!-- npu="A3" id764 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id764 -->
 <!-- npu="950" id765 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id765 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5761,13 +5761,13 @@
 **Support Status**:
 
 <!-- npu="910b" id766 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id766 -->
 <!-- npu="A3" id767 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id767 -->
 <!-- npu="950" id768 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id768 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5783,13 +5783,13 @@
 **Support Status**:
 
 <!-- npu="910b" id769 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id769 -->
 <!-- npu="A3" id770 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id770 -->
 <!-- npu="950" id771 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id771 -->
 
 **Constraints & Notes**:
@@ -5812,13 +5812,13 @@
 **Support Status**:
 
 <!-- npu="910b" id772 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id772 -->
 <!-- npu="A3" id773 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id773 -->
 <!-- npu="950" id774 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id774 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5834,13 +5834,13 @@
 **Support Status**:
 
 <!-- npu="910b" id775 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id775 -->
 <!-- npu="A3" id776 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id776 -->
 <!-- npu="950" id777 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id777 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5856,13 +5856,13 @@
 **Support Status**:
 
 <!-- npu="910b" id778 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id778 -->
 <!-- npu="A3" id779 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id779 -->
 <!-- npu="950" id780 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id780 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5878,13 +5878,13 @@
 **Support Status**:
 
 <!-- npu="910b" id781 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id781 -->
 <!-- npu="A3" id782 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id782 -->
 <!-- npu="950" id783 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id783 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5900,13 +5900,13 @@
 **Support Status**:
 
 <!-- npu="910b" id784 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id784 -->
 <!-- npu="A3" id785 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id785 -->
 <!-- npu="950" id786 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id786 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int32
@@ -5922,13 +5922,13 @@
 **Support Status**:
 
 <!-- npu="910b" id787 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id787 -->
 <!-- npu="A3" id788 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id788 -->
 <!-- npu="950" id789 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id789 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5944,13 +5944,13 @@
 **Support Status**:
 
 <!-- npu="910b" id790 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id790 -->
 <!-- npu="A3" id791 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id791 -->
 <!-- npu="950" id792 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id792 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, uint16, int8, int16, int32, int64, bool
@@ -5966,13 +5966,13 @@
 **Support Status**:
 
 <!-- npu="910b" id793 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id793 -->
 <!-- npu="A3" id794 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id794 -->
 <!-- npu="950" id795 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id795 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5988,13 +5988,13 @@
 **Support Status**:
 
 <!-- npu="910b" id796 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id796 -->
 <!-- npu="A3" id797 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id797 -->
 <!-- npu="950" id798 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id798 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6010,13 +6010,13 @@
 **Support Status**:
 
 <!-- npu="910b" id799 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id799 -->
 <!-- npu="A3" id800 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id800 -->
 <!-- npu="950" id801 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id801 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6032,13 +6032,13 @@
 **Support Status**:
 
 <!-- npu="910b" id802 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id802 -->
 <!-- npu="A3" id803 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id803 -->
 <!-- npu="950" id804 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id804 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6054,13 +6054,13 @@
 **Support Status**:
 
 <!-- npu="910b" id805 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id805 -->
 <!-- npu="A3" id806 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id806 -->
 <!-- npu="950" id807 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id807 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6076,13 +6076,13 @@
 **Support Status**:
 
 <!-- npu="910b" id808 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id808 -->
 <!-- npu="A3" id809 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id809 -->
 <!-- npu="950" id810 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id810 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6098,13 +6098,13 @@
 **Support Status**:
 
 <!-- npu="910b" id811 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id811 -->
 <!-- npu="A3" id812 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id812 -->
 <!-- npu="950" id813 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id813 -->
 
 **Constraints & Notes**:
@@ -6112,7 +6112,7 @@
 - `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
 
 <!-- npu="950" id814 -->
-- For <term>Ascend 950DT products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it is automatically changed to True at execution time.
+- For <term>Atlas 950PR&950DT series products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it is automatically changed to True at execution time.
 <!-- end id814 -->
 
 </div>
@@ -6126,13 +6126,13 @@
 **Support Status**:
 
 <!-- npu="910b" id815 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id815 -->
 <!-- npu="A3" id816 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id816 -->
 <!-- npu="950" id817 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id817 -->
 
 **Constraints & Notes**:
@@ -6151,13 +6151,13 @@
 **Support Status**:
 
 <!-- npu="910b" id818 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id818 -->
 <!-- npu="A3" id819 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id819 -->
 <!-- npu="950" id820 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id820 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -6173,13 +6173,13 @@
 **Support Status**:
 
 <!-- npu="910b" id821 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id821 -->
 <!-- npu="A3" id822 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id822 -->
 <!-- npu="950" id823 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id823 -->
 
 **Constraints & Notes**:
@@ -6198,13 +6198,13 @@
 **Support Status**:
 
 <!-- npu="910b" id824 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id824 -->
 <!-- npu="A3" id825 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id825 -->
 <!-- npu="950" id826 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id826 -->
 
 **Constraints & Notes**:
@@ -6223,13 +6223,13 @@
 **Support Status**:
 
 <!-- npu="910b" id827 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id827 -->
 <!-- npu="A3" id828 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id828 -->
 <!-- npu="950" id829 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id829 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6245,13 +6245,13 @@
 **Support Status**:
 
 <!-- npu="910b" id830 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id830 -->
 <!-- npu="A3" id831 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id831 -->
 <!-- npu="950" id832 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id832 -->
 
 **Constraints & Notes**: `tensors` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6267,13 +6267,13 @@
 **Support Status**:
 
 <!-- npu="910b" id833 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id833 -->
 <!-- npu="A3" id834 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id834 -->
 <!-- npu="950" id835 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id835 -->
 
 **Constraints & Notes**: `tensors` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6289,13 +6289,13 @@
 **Support Status**:
 
 <!-- npu="910b" id836 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id836 -->
 <!-- npu="A3" id837 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id837 -->
 <!-- npu="950" id838 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id838 -->
 
 **Constraints & Notes**:
@@ -6314,13 +6314,13 @@
 **Support Status**:
 
 <!-- npu="910b" id839 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id839 -->
 <!-- npu="A3" id840 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id840 -->
 <!-- npu="950" id841 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id841 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6336,13 +6336,13 @@
 **Support Status**:
 
 <!-- npu="910b" id842 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id842 -->
 <!-- npu="A3" id843 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id843 -->
 <!-- npu="950" id844 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id844 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6358,13 +6358,13 @@
 **Support Status**:
 
 <!-- npu="910b" id845 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id845 -->
 <!-- npu="A3" id846 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id846 -->
 <!-- npu="950" id847 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id847 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6380,13 +6380,13 @@
 **Support Status**:
 
 <!-- npu="910b" id848 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id848 -->
 <!-- npu="A3" id849 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id849 -->
 <!-- npu="950" id850 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id850 -->
 
 </div>
@@ -6400,13 +6400,13 @@
 **Support Status**:
 
 <!-- npu="910b" id851 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id851 -->
 <!-- npu="A3" id852 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id852 -->
 <!-- npu="950" id853 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id853 -->
 
 **Constraints & Notes**:
@@ -6415,7 +6415,7 @@
 - When `p=2.0`, `compute_mode` only supports the "donot_use_mm_for_euclid_dist" mode. If other values are passed, they are automatically changed to this mode.
 
 <!-- npu="950,A3,910b" id854 -->
-- For <term>Ascend 950DT products</term>, when the input is fp16, the precision may differ from that of <term>Atlas A2 series products</term> (training models)/<term>Atlas A3 series products</term> (training models).
+- For <term>Atlas 950PR&950DT series products</term>, when the input is fp16, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>.
 <!-- end id854 -->
 
 </div>
@@ -6429,13 +6429,13 @@
 **Support Status**:
 
 <!-- npu="910b" id855 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id855 -->
 <!-- npu="A3" id856 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id856 -->
 <!-- npu="950" id857 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id857 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6451,13 +6451,13 @@
 **Support Status**:
 
 <!-- npu="910b" id858 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id858 -->
 <!-- npu="A3" id859 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id859 -->
 <!-- npu="950" id860 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id860 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6473,13 +6473,13 @@
 **Support Status**:
 
 <!-- npu="910b" id861 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id861 -->
 <!-- npu="A3" id862 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id862 -->
 <!-- npu="950" id863 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id863 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -6495,13 +6495,13 @@
 **Support Status**:
 
 <!-- npu="910b" id864 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id864 -->
 <!-- npu="A3" id865 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id865 -->
 <!-- npu="950" id866 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id866 -->
 
 **Constraints & Notes**:
@@ -6520,13 +6520,13 @@
 **Support Status**:
 
 <!-- npu="910b" id867 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id867 -->
 <!-- npu="A3" id868 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id868 -->
 <!-- npu="950" id869 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id869 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6542,13 +6542,13 @@
 **Support Status**:
 
 <!-- npu="910b" id870 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id870 -->
 <!-- npu="A3" id871 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id871 -->
 <!-- npu="950" id872 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id872 -->
 
 **Constraints & Notes**:
@@ -6567,13 +6567,13 @@
 **Support Status**:
 
 <!-- npu="910b" id873 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id873 -->
 <!-- npu="A3" id874 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id874 -->
 <!-- npu="950" id875 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id875 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -6589,13 +6589,13 @@
 **Support Status**:
 
 <!-- npu="910b" id876 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id876 -->
 <!-- npu="A3" id877 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id877 -->
 <!-- npu="950" id878 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id878 -->
 
 **Constraints & Notes**:
@@ -6614,13 +6614,13 @@
 **Support Status**:
 
 <!-- npu="910b" id879 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id879 -->
 <!-- npu="A3" id880 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id880 -->
 <!-- npu="950" id881 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id881 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -6636,13 +6636,13 @@
 **Support Status**:
 
 <!-- npu="910b" id882 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id882 -->
 <!-- npu="A3" id883 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id883 -->
 <!-- npu="950" id884 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id884 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6658,13 +6658,13 @@
 **Support Status**:
 
 <!-- npu="910b" id885 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id885 -->
 <!-- npu="A3" id886 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id886 -->
 <!-- npu="950" id887 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id887 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6680,13 +6680,13 @@
 **Support Status**:
 
 <!-- npu="910b" id888 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id888 -->
 <!-- npu="A3" id889 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id889 -->
 <!-- npu="950" id890 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id890 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6702,13 +6702,13 @@
 **Support Status**:
 
 <!-- npu="910b" id891 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id891 -->
 <!-- npu="A3" id892 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id892 -->
 <!-- npu="950" id893 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id893 -->
 
 **Constraints & Notes**:
@@ -6716,7 +6716,7 @@
 - `operands` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
 
 <!-- npu="950" id1136 -->
-- On <term>Ascend 950DT products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term> (training models), and <term>Atlas A3 series products</term> (training models). You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1136 -->
 
 </div>
@@ -6730,13 +6730,13 @@
 **Support Status**:
 
 <!-- npu="910b" id894 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id894 -->
 <!-- npu="A3" id895 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id895 -->
 <!-- npu="950" id896 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id896 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6752,13 +6752,13 @@
 **Support Status**:
 
 <!-- npu="910b" id897 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id897 -->
 <!-- npu="A3" id898 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id898 -->
 <!-- npu="950" id899 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id899 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6774,13 +6774,13 @@
 **Support Status**:
 
 <!-- npu="910b" id900 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id900 -->
 <!-- npu="A3" id901 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id901 -->
 <!-- npu="950" id902 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id902 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6796,13 +6796,13 @@
 **Support Status**:
 
 <!-- npu="910b" id903 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id903 -->
 <!-- npu="A3" id904 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id904 -->
 <!-- npu="950" id905 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id905 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6818,13 +6818,13 @@
 **Support Status**:
 
 <!-- npu="910b" id906 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id906 -->
 <!-- npu="A3" id907 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id907 -->
 <!-- npu="950" id908 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id908 -->
 
 **Constraints & Notes**: Does not support inputs with 5 or more dimensions.
@@ -6840,13 +6840,13 @@
 **Support Status**:
 
 <!-- npu="910b" id909 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id909 -->
 <!-- npu="A3" id910 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id910 -->
 <!-- npu="950" id911 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id911 -->
 
 **Constraints & Notes**:
@@ -6865,13 +6865,13 @@
 **Support Status**:
 
 <!-- npu="910b" id912 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id912 -->
 <!-- npu="A3" id913 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id913 -->
 <!-- npu="950" id914 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id914 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6887,13 +6887,13 @@
 **Support Status**:
 
 <!-- npu="910b" id915 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id915 -->
 <!-- npu="A3" id916 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id916 -->
 <!-- npu="950" id917 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id917 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6909,13 +6909,13 @@
 **Support Status**:
 
 <!-- npu="910b" id918 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id918 -->
 <!-- npu="A3" id919 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id919 -->
 <!-- npu="950" id920 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id920 -->
 
 **Constraints & Notes**:
@@ -6934,13 +6934,13 @@
 **Support Status**:
 
 <!-- npu="910b" id921 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id921 -->
 <!-- npu="A3" id922 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id922 -->
 <!-- npu="950" id923 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id923 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int32, int64, bool
@@ -6956,13 +6956,13 @@
 **Support Status**:
 
 <!-- npu="910b" id924 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id924 -->
 <!-- npu="A3" id925 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id925 -->
 <!-- npu="950" id926 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id926 -->
 
 **Constraints & Notes**: `sorted_sequence` and `values` only support fp16, fp32, fp64, uint8, int8, int16, int32, and int64.
@@ -6978,13 +6978,13 @@
 **Support Status**:
 
 <!-- npu="910b" id927 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id927 -->
 <!-- npu="A3" id928 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id928 -->
 <!-- npu="950" id929 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id929 -->
 
 **Constraints & Notes**: `a` and `b` only support fp16 and fp32.
@@ -7000,13 +7000,13 @@
 **Support Status**:
 
 <!-- npu="910b" id930 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id930 -->
 <!-- npu="A3" id931 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id931 -->
 <!-- npu="950" id932 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id932 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7022,13 +7022,13 @@
 **Support Status**:
 
 <!-- npu="910b" id933 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id933 -->
 <!-- npu="A3" id934 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id934 -->
 <!-- npu="950" id935 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id935 -->
 
 </div>
@@ -7042,13 +7042,13 @@
 **Support Status**:
 
 <!-- npu="910b" id936 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id936 -->
 <!-- npu="A3" id937 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id937 -->
 <!-- npu="950" id938 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id938 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7064,13 +7064,13 @@
 **Support Status**:
 
 <!-- npu="910b" id939 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id939 -->
 <!-- npu="A3" id940 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id940 -->
 <!-- npu="950" id941 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id941 -->
 
 </div>
@@ -7084,13 +7084,13 @@
 **Support Status**:
 
 <!-- npu="910b" id942 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id942 -->
 <!-- npu="A3" id943 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id943 -->
 <!-- npu="950" id944 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id944 -->
 
 </div>
@@ -7104,13 +7104,13 @@
 **Support Status**:
 
 <!-- npu="910b" id945 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id945 -->
 <!-- npu="A3" id946 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id946 -->
 <!-- npu="950" id947 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id947 -->
 
 **Constraints & Notes**: `input` only supports complex64, complex128
@@ -7126,13 +7126,13 @@
 **Support Status**:
 
 <!-- npu="910b" id948 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id948 -->
 <!-- npu="A3" id949 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id949 -->
 <!-- npu="950" id950 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id950 -->
 
 **Constraints & Notes**: `input` only supports fp32, fp64
@@ -7148,13 +7148,13 @@
 **Support Status**:
 
 <!-- npu="910b" id951 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id951 -->
 <!-- npu="A3" id952 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id952 -->
 <!-- npu="950" id953 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id953 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -7170,13 +7170,13 @@
 **Support Status**:
 
 <!-- npu="910b" id954 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id954 -->
 <!-- npu="A3" id955 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id955 -->
 <!-- npu="950" id956 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id956 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -7192,13 +7192,13 @@
 **Support Status**:
 
 <!-- npu="910b" id957 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id957 -->
 <!-- npu="A3" id958 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id958 -->
 <!-- npu="950" id959 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id959 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -7214,13 +7214,13 @@
 **Support Status**:
 
 <!-- npu="910b" id960 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id960 -->
 <!-- npu="A3" id961 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id961 -->
 <!-- npu="950" id962 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id962 -->
 
 **Constraints & Notes**:
@@ -7228,7 +7228,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1137 -->
-- On <term>Ascend 950DT products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term> (training models), and <term>Atlas A3 series products</term> (training models). You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1137 -->
 
 </div>
@@ -7242,13 +7242,13 @@
 **Support Status**:
 
 <!-- npu="910b" id963 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id963 -->
 <!-- npu="A3" id964 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id964 -->
 <!-- npu="950" id965 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id965 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -7264,13 +7264,13 @@
 **Support Status**:
 
 <!-- npu="910b" id966 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id966 -->
 <!-- npu="A3" id967 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id967 -->
 <!-- npu="950" id968 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id968 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7286,13 +7286,13 @@
 **Support Status**:
 
 <!-- npu="910b" id969 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id969 -->
 <!-- npu="A3" id970 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id970 -->
 <!-- npu="950" id971 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id971 -->
 
 **Constraints & Notes**:
@@ -7300,7 +7300,7 @@
 - `input` only supports bf16, fp16, fp32
 
 <!-- npu="950" id1138 -->
-- On <term>Ascend 950DT products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term> (training models), and <term>Atlas A3 series products</term> (training models). You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1138 -->
 
 </div>
@@ -7314,13 +7314,13 @@
 **Support Status**:
 
 <!-- npu="910b" id972 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id972 -->
 <!-- npu="A3" id973 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id973 -->
 <!-- npu="950" id974 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id974 -->
 
 **Constraints & Notes**:
@@ -7328,7 +7328,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1139 -->
-- On <term>Ascend 950DT products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term> (training models), and <term>Atlas A3 series products</term> (training models). You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1139 -->
 
 </div>
@@ -7342,13 +7342,13 @@
 **Support Status**:
 
 <!-- npu="910b" id975 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id975 -->
 <!-- npu="A3" id976 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id976 -->
 <!-- npu="950" id977 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id977 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int32
@@ -7364,13 +7364,13 @@
 **Support Status**:
 
 <!-- npu="910b" id978 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id978 -->
 <!-- npu="A3" id979 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id979 -->
 <!-- npu="950" id980 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id980 -->
 
 **Constraints & Notes**:
@@ -7389,13 +7389,13 @@
 **Support Status**:
 
 <!-- npu="910b" id981 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id981 -->
 <!-- npu="A3" id982 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id982 -->
 <!-- npu="950" id983 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id983 -->
 
 **Constraints & Notes**:
@@ -7405,7 +7405,7 @@
 - The input supports a maximum of 6 dimensions.
 
 <!-- npu="950" id1140 -->
-- On <term>Ascend 950DT products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term> (training models), and <term>Atlas A3 series products</term> (training models). You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1140 -->
 
 </div>
@@ -7419,13 +7419,13 @@
 **Support Status**:
 
 <!-- npu="910b" id984 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id984 -->
 <!-- npu="A3" id985 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id985 -->
 <!-- npu="950" id986 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id986 -->
 
 **Constraints & Notes**:
@@ -7433,7 +7433,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1141 -->
-- On <term>Ascend 950DT products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term> (training models), and <term>Atlas A3 series products</term> (training models). You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1141 -->
 
 </div>
@@ -7447,13 +7447,13 @@
 **Support Status**:
 
 <!-- npu="910b" id987 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id987 -->
 <!-- npu="A3" id988 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id988 -->
 <!-- npu="950" id989 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id989 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -7469,13 +7469,13 @@
 **Support Status**:
 
 <!-- npu="910b" id990 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id990 -->
 <!-- npu="A3" id991 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id991 -->
 <!-- npu="950" id992 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id992 -->
 
 </div>
@@ -7489,13 +7489,13 @@
 **Support Status**:
 
 <!-- npu="910b" id993 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id993 -->
 <!-- npu="A3" id994 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id994 -->
 <!-- npu="950" id995 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id995 -->
 
 **Constraints & Notes**: `y` and `x` only support bf16, fp16, fp32, uint8, int8, int16, int32, and int64.
@@ -7511,13 +7511,13 @@
 **Support Status**:
 
 <!-- npu="910b" id996 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id996 -->
 <!-- npu="A3" id997 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id997 -->
 <!-- npu="950" id998 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id998 -->
 
 **Constraints & Notes**: `y` and `x` only support fp16, fp32, fp64, uint8, int8, int16, int32, and int64.
@@ -7533,13 +7533,13 @@
 **Support Status**:
 
 <!-- npu="910b" id999 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id999 -->
 <!-- npu="A3" id1000 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1000 -->
 <!-- npu="950" id1001 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1001 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -7555,13 +7555,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1002 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1002 -->
 <!-- npu="A3" id1003 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1003 -->
 <!-- npu="950" id1004 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1004 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -7577,13 +7577,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1005 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1005 -->
 <!-- npu="A3" id1006 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1006 -->
 <!-- npu="950" id1007 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1007 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -7599,13 +7599,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1008 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1008 -->
 <!-- npu="A3" id1009 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1009 -->
 <!-- npu="950" id1010 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1010 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -7621,13 +7621,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1011 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1011 -->
 <!-- npu="A3" id1012 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1012 -->
 <!-- npu="950" id1013 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1013 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -7643,13 +7643,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1014 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1014 -->
 <!-- npu="A3" id1015 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1015 -->
 <!-- npu="950" id1016 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1016 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7665,13 +7665,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1017 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1017 -->
 <!-- npu="A3" id1018 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1018 -->
 <!-- npu="950" id1019 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1019 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int32, int64
@@ -7687,13 +7687,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1020 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1020 -->
 <!-- npu="A3" id1021 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1021 -->
 <!-- npu="950" id1022 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1022 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -7711,13 +7711,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1023 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1023 -->
 <!-- npu="A3" id1024 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1024 -->
 <!-- npu="950" id1025 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1025 -->
 
 </div>
@@ -7731,13 +7731,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1026 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1026 -->
 <!-- npu="A3" id1027 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1027 -->
 <!-- npu="950" id1028 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1028 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -7753,13 +7753,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1029 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1029 -->
 <!-- npu="A3" id1030 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1030 -->
 <!-- npu="950" id1031 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1031 -->
 
 </div>
@@ -7773,13 +7773,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1032 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1032 -->
 <!-- npu="A3" id1033 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1033 -->
 <!-- npu="950" id1034 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1034 -->
 
 </div>
@@ -7793,13 +7793,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1035 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1035 -->
 <!-- npu="A3" id1036 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1036 -->
 <!-- npu="950" id1037 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1037 -->
 
 **Constraints & Notes**:
@@ -7818,13 +7818,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1038 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1038 -->
 <!-- npu="A3" id1039 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1039 -->
 <!-- npu="950" id1040 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1040 -->
 
 </div>
@@ -7838,13 +7838,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1041 -->
-- <term>Atlas A2 series products</term> (training models): Not Supported
+- <term>Atlas A2 series products</term>: Not Supported
 <!-- end id1041 -->
 <!-- npu="A3" id1042 -->
-- <term>Atlas A3 series products</term> (training models): Not Supported
+- <term>Atlas A3 series products</term>: Not Supported
 <!-- end id1042 -->
 <!-- npu="950" id1043 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id1043 -->
 
 </div>
@@ -7858,13 +7858,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1044 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1044 -->
 <!-- npu="A3" id1045 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1045 -->
 <!-- npu="950" id1046 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1046 -->
 
 </div>
@@ -7878,13 +7878,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1047 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1047 -->
 <!-- npu="A3" id1048 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1048 -->
 <!-- npu="950" id1049 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1049 -->
 
 </div>
@@ -7898,13 +7898,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1050 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1050 -->
 <!-- npu="A3" id1051 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1051 -->
 <!-- npu="950" id1052 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id1052 -->
 
 **Constraints & Notes**: This API can be called on the NPU, but it has no actual effect.
@@ -7920,13 +7920,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1053 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1053 -->
 <!-- npu="A3" id1054 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1054 -->
 <!-- npu="950" id1055 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id1055 -->
 
 </div>
@@ -7940,13 +7940,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1056 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1056 -->
 <!-- npu="A3" id1057 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1057 -->
 <!-- npu="950" id1058 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1058 -->
 
 </div>
@@ -7960,13 +7960,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1059 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1059 -->
 <!-- npu="A3" id1060 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1060 -->
 <!-- npu="950" id1061 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1061 -->
 
 </div>
@@ -7980,13 +7980,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1062 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1062 -->
 <!-- npu="A3" id1063 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1063 -->
 <!-- npu="950" id1064 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1064 -->
 
 </div>
@@ -8000,13 +8000,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1065 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1065 -->
 <!-- npu="A3" id1066 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1066 -->
 <!-- npu="950" id1067 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1067 -->
 
 </div>
@@ -8022,13 +8022,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1068 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1068 -->
 <!-- npu="A3" id1069 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1069 -->
 <!-- npu="950" id1070 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1070 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8044,13 +8044,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1071 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1071 -->
 <!-- npu="A3" id1072 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1072 -->
 <!-- npu="950" id1073 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1073 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8066,13 +8066,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1074 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1074 -->
 <!-- npu="A3" id1075 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1075 -->
 <!-- npu="950" id1076 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1076 -->
 
 > <font size="3">as_integer_ratio()</font>
@@ -8084,13 +8084,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1107 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1107 -->
 <!-- npu="A3" id1108 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1108 -->
 <!-- npu="950" id1109 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1109 -->
 
 </div>
@@ -8106,13 +8106,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1077 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1077 -->
 <!-- npu="A3" id1078 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1078 -->
 <!-- npu="950" id1079 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1079 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8128,13 +8128,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1080 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1080 -->
 <!-- npu="A3" id1081 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1081 -->
 <!-- npu="950" id1082 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1082 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8150,13 +8150,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1083 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1083 -->
 <!-- npu="A3" id1084 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1084 -->
 <!-- npu="950" id1085 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id1085 -->
 
 </div>
@@ -8170,13 +8170,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1086 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1086 -->
 <!-- npu="A3" id1087 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1087 -->
 <!-- npu="950" id1088 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1088 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8192,13 +8192,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1089 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1089 -->
 <!-- npu="A3" id1090 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1090 -->
 <!-- npu="950" id1091 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1091 -->
 
 </div>
@@ -8212,13 +8212,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1092 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1092 -->
 <!-- npu="A3" id1093 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1093 -->
 <!-- npu="950" id1094 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1094 -->
 
 </div>
@@ -8232,13 +8232,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1104 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1104 -->
 <!-- npu="A3" id1105 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1105 -->
 <!-- npu="950" id1106 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1106 -->
 
 </div>
@@ -8254,13 +8254,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1095 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1095 -->
 <!-- npu="A3" id1096 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1096 -->
 <!-- npu="950" id1097 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1097 -->
 
 **Constraints & Notes**: `backend` supports npugraphs, and the overall functionality is the same as `backend`="cudagraphs".
@@ -8278,13 +8278,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1098 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1098 -->
 <!-- npu="A3" id1099 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1099 -->
 <!-- npu="950" id1100 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1100 -->
 
 > <font size="3">name()</font>
@@ -8296,13 +8296,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1101 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1101 -->
 <!-- npu="A3" id1102 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id1102 -->
 <!-- npu="950" id1103 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id1103 -->
 
 </div>

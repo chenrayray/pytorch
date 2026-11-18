@@ -39,5 +39,5 @@ None
 - <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="950" id2 -->
-- <term>Ascend 950DT products</term>
+- <term>Atlas 950PR&950DT series products</term>
 <!-- end id2 -->

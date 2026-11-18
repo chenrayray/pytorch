@@ -128,7 +128,7 @@
     > - 若用户使用<term>Atlas训练系列产品</term>，则在迁移完成、训练开始之前，由于其架构特性，用户需要执行此步骤开启混合精度。
     > <!-- end id1 -->
     > <!-- npu="950,A3,910b" id2 -->
-    > - 若用户使用<term>Atlas A2系列产品</term>（训练型号）、<term>Atlas A3系列产品</term>（训练型号）或<term>Ascend 950DT系列产品</term>，则可以自行选择是否开启混合精度，如果选择不开启混合精度，则可以跳过此步骤。
+    > - 若用户使用<term>Atlas A2系列产品</term>、<term>Atlas A3系列产品</term>或<term>Atlas 950PR&950DT系列产品</term>，则可以自行选择是否开启混合精度，如果选择不开启混合精度，则可以跳过此步骤。
     > <!-- end id2 -->
     > - 混合精度的具体介绍，请参见[混合精度适配](https://www.hiascend.com/document/detail/zh/ModelZoo/traditional_model_train/PyTorch/docs/zh/mixed_precision_adaptation/adaptation_introduction.md)。
 

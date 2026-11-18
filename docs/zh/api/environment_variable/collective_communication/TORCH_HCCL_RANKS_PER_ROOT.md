@@ -46,8 +46,8 @@ export TORCH_HCCL_RANKS_PER_ROOT=-1
 ## 支持的型号
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2系列产品</term>（训练型号）
+- <term>Atlas A2系列产品</term>
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3系列产品</term>（训练型号）
+- <term>Atlas A3系列产品</term>
 <!-- end id2 -->

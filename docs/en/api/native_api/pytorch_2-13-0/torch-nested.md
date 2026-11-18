@@ -31,13 +31,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 **Constraints & Notes**: Currently, nested tensors only support creation and do not support other operations.
@@ -53,13 +53,13 @@
 **Support Status**:
 
 <!-- npu="910b" id4 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id6 -->
 
 **Constraints & Notes**: Currently, nested tensors only support creation and do not support other operations.
@@ -75,13 +75,13 @@
 **Support Status**:
 
 <!-- npu="910b" id7 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id7 -->
 <!-- npu="A3" id8 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id9 -->
 
 </div>
@@ -95,13 +95,13 @@
 **Support Status**:
 
 <!-- npu="910b" id10 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id10 -->
 <!-- npu="A3" id11 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id12 -->
 
 </div>
@@ -115,13 +115,13 @@
 **Support Status**:
 
 <!-- npu="910b" id13 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id13 -->
 <!-- npu="A3" id14 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id14 -->
 <!-- npu="950" id15 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id15 -->
 
 </div>
@@ -135,17 +135,17 @@
 **Support Status**:
 
 <!-- npu="910b" id16 -->
-- <term>Atlas A2 series products</term> (training models): Supported
+- <term>Atlas A2 series products</term>: Supported
 <!-- end id16 -->
 <!-- npu="A3" id17 -->
-- <term>Atlas A3 series products</term> (training models): Supported
+- <term>Atlas A3 series products</term>: Supported
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Ascend 950DT products</term>: Supported
+- <term>Atlas 950PR&950DT series products</term>: Supported
 <!-- end id18 -->
 
 <!-- npu="950" id19 -->
-**Constraints & Notes**: <term>Ascend 950DT products</term>: do not support complex64 or complex128
+**Constraints & Notes**: <term>Atlas 950PR&950DT series products</term>: do not support complex64 or complex128
 <!-- end id19 -->
 
 </div>

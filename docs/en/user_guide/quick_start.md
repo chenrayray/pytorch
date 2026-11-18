@@ -127,7 +127,7 @@ This section uses the CNN model for recognizing MNIST handwritten digits as an e
     > - If you use <term>Atlas training products</term>, due to their architectural characteristics, you must perform this step to enable mixed precision after the migration is complete and before training begins.
     > <!-- end id1 -->
     > <!-- npu="950,A3,910b" id2 -->
-    > - If you use <term>Atlas A2 series products</term> (training models), <term>Atlas A3 series products</term> (training models), or <term>Ascend 950DT products</term>, you can choose whether to enable mixed precision. If you choose not to enable it, you can skip this step.
+    > - If you use <term>Atlas A2 series products</term>, <term>Atlas A3 series products</term>, or <term>Atlas 950PR&950DT series products</term>, you can choose whether to enable mixed precision. If you choose not to enable it, you can skip this step.
     > <!-- end id2 -->
     > - For details about mixed precision, see [Mixed Precision Adaptation](https://gitcode.com/Ascend/ModelZoo-PyTorch/blob/master/PyTorch/docs/en/mixed_precision_adaptation/adaptation_introduction.md).
 

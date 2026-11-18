@@ -27,4 +27,4 @@ python flex_attention_example.py
 
 ## 支持的型号
 
-- <term>Ascend 950PR&950DT系列产品</term>
+- <term>Atlas 950PR&950DT系列产品</term>

@@ -45,5 +45,5 @@ The `alloc_fn_name` memory allocation function name must match the function name
 The `free_fn_name` memory deallocation function name must match the function name in the C/C++ file.
 
 <!-- npu="950" id1 -->
-<term>Ascend 950DT products</term> do not yet support the custom memory allocator feature.
+<term>Atlas 950PR&950DT series products</term> do not yet support the custom memory allocator feature.
 <!-- end id1 -->

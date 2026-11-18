@@ -33,5 +33,5 @@ export TORCHINDUCTOR_MAX_AUTOTUNE=1
 - <term>Atlas训练系列产品</term>
 <!-- end id1 -->
 <!-- npu="950" id2 -->
-- <term>Ascend 950DT系列产品</term>
+- <term>Atlas 950PR&950DT系列产品</term>
 <!-- end id2 -->

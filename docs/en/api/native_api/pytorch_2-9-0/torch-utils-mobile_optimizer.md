@@ -23,13 +23,13 @@
 **Support Status**:
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 series products</term> (training models): Not Supported
+- <term>Atlas A2 series products</term>: Not Supported
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3 series products</term> (training models): Not Supported
+- <term>Atlas A3 series products</term>: Not Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Ascend 950DT products</term>: Not Supported
+- <term>Atlas 950PR&950DT series products</term>: Not Supported
 <!-- end id3 -->
 
 </div>

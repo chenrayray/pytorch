@@ -30,5 +30,5 @@ It only takes effect when `TORCHINDUCTOR_MAX_AUTOTUNE=1`.
 ## Supported Products
 
 <!-- npu="950" id1 -->
-<term>Ascend 950DT products</term>
+<term>Atlas 950PR&950DT series products</term>
 <!-- end id1 -->

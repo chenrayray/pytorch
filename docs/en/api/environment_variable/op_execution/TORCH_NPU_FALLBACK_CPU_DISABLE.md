@@ -36,10 +36,10 @@ export TORCH_NPU_FALLBACK_CPU_DISABLE=0
 - <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="910b" id2 -->
-- <term>Atlas A2 series products</term> (training models)
+- <term>Atlas A2 series products</term>
 <!-- end id2 -->
 <!-- npu="A3" id3 -->
-- <term>Atlas A3 series products</term> (training models)
+- <term>Atlas A3 series products</term>
 <!-- end id3 -->
 <!-- npu="910b" id6 -->
 - <term>Atlas 800I A2</term>
@@ -48,5 +48,5 @@ export TORCH_NPU_FALLBACK_CPU_DISABLE=0
 - <term>Atlas inference products</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Ascend 950DT products</term>
+- <term>Atlas 950PR&950DT series products</term>
 <!-- end id5 -->

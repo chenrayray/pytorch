@@ -196,7 +196,7 @@
 ### 硬件配套
 
 <!-- npu="950" id1 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Atlas 950PR&950DT系列产品</term>：支持
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
 - <term>Atlas A3系列产品</term>（训练型号）：支持

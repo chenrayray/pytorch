@@ -77,8 +77,8 @@ The two methods can be mixed: when the context exits, the state before entering 
 ## Supported Products
 
 <!-- npu="910b" id1 -->
-- <term>Atlas A2 series products</term> (training models)
+- <term>Atlas A2 series products</term>
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
-- <term>Atlas A3 series products</term> (training models)
+- <term>Atlas A3 series products</term>
 <!-- end id2 -->

@@ -239,13 +239,13 @@ export PYTORCH_NPU_ALLOC_CONF=release_lock_on_npumalloc:True
 - The `page_size` feature requires Ascend HDK 25.0.RC1 or later and CANN Commercial Use 8.1.RC1 or later, and supports the following products:
 
     <!-- npu="910b" id1 -->
-    - <term>Atlas A2 series products</term> (training models)
+    - <term>Atlas A2 series products</term>
     <!-- end id1 -->
     <!-- npu="A3" id2 -->
-    - <term>Atlas A3 series products</term> (training models)
+    - <term>Atlas A3 series products</term>
     <!-- end id2 -->
     <!-- npu="950" id22 -->
-    - <term>Ascend 950DT products</term>
+    - <term>Atlas 950PR&950DT series products</term>
     <!-- end id22 -->
 - When the `page_size` feature is configured together with other features, only the `page_size` configuration takes effect. Notes on requesting memory are as follows:
     - When the requested memory is greater than 1 MB:
@@ -273,14 +273,14 @@ export PYTORCH_NPU_ALLOC_CONF=release_lock_on_npumalloc:True
 - <term>Atlas training products</term>
 <!-- end id3 -->
 <!-- npu="910b" id4 -->
-- <term>Atlas A2 series products</term> (training models)
+- <term>Atlas A2 series products</term>
 <!-- end id4 -->
 <!-- npu="A3" id5 -->
-- <term>Atlas A3 series products</term> (training models)
+- <term>Atlas A3 series products</term>
 <!-- end id5 -->
 <!-- npu="310p" id6 -->
 - <term>Atlas inference products</term>
 <!-- end id6 -->
 <!-- npu="950" id7 -->
-- <term>Ascend 950DT products</term>
+- <term>Atlas 950PR&950DT series products</term>
 <!-- end id7 -->
