@@ -398,7 +398,7 @@ There are two YAML configuration methods, and you can choose either based on the
 <!-- npu="950" id4 -->
 > [!NOTE]
 >
-> <term>Atlas 950PR&950DT series products</term> do not yet support aclop operator adaptation.
+> <term>Ascend 950PR&950DT series products</term> do not yet support aclop operator adaptation.
 <!-- end id4 -->
 
 <!-- npu="A3,910b,910" id3 -->

@@ -36,5 +36,5 @@ export ACL_STREAM_TIMEOUT=300000
 - <term>Atlas A3系列产品</term>
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id3 -->

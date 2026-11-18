@@ -5,7 +5,7 @@ Take PyTorch 2.7.1 as an example for compilation optimization.
 <!-- npu="950" id1 -->
 > [!NOTE]
 >
-> <term>Atlas 950PR&950DT series products</term> do not yet support PyTorch compilation optimization.
+> <term>Ascend 950PR&950DT series products</term> do not yet support PyTorch compilation optimization.
 <!-- end id1 -->
 
 1. Dependency installation.

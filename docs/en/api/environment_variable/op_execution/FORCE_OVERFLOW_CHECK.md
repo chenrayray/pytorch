@@ -25,7 +25,7 @@ print(torch_npu.npu.utils.get_npu_overflow_flag())  # True, detected via the ove
 <!-- npu="950" id6 -->
 > [!NOTE]
 >
-> <term>Atlas 950PR&950DT series products</term> do not support using APIs such as `get_npu_overflow_flag` to query the overflow status. When the environment variable switch is enabled on <term>Atlas 950PR&950DT series products</term>, you need to confirm that the overflow check switch has taken effect through the `aclrtSetStreamOverflowSwitch`-related logs in plog (with `ASCEND_GLOBAL_LOG_LEVEL=1` configured).
+> <term>Ascend 950PR&950DT series products</term> do not support using APIs such as `get_npu_overflow_flag` to query the overflow status. When the environment variable switch is enabled on <term>Ascend 950PR&950DT series products</term>, you need to confirm that the overflow check switch has taken effect through the `aclrtSetStreamOverflowSwitch`-related logs in plog (with `ASCEND_GLOBAL_LOG_LEVEL=1` configured).
 <!-- end id6 -->
 
 This environment variable is provided by TorchNPU. PyTorch does not have a directly corresponding environment variable.
@@ -52,5 +52,5 @@ export FORCE_OVERFLOW_CHECK=1
 - <term>Atlas A3 series products</term>
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id3 -->

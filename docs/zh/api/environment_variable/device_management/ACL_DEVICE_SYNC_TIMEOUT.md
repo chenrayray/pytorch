@@ -31,5 +31,5 @@ export ACL_DEVICE_SYNC_TIMEOUT=300
 - <term>Atlas推理系列产品</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id5 -->

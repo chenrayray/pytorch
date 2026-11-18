@@ -49,5 +49,5 @@ PyTorch版本为1.11.0时，此环境变量需要与[TORCH\_HCCL\_ASYNC\_ERROR\_
 - <term>Atlas推理系列产品</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id5 -->

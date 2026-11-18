@@ -38,7 +38,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 </div>
@@ -60,7 +60,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id6 -->
 
 </div>

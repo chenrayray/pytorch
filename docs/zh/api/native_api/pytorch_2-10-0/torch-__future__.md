@@ -28,7 +28,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id3 -->
 
 </div>
@@ -48,7 +48,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id6 -->
 
 </div>
@@ -68,7 +68,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id9 -->
 
 </div>
@@ -88,7 +88,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id12 -->
 
 </div>

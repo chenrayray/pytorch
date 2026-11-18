@@ -41,7 +41,7 @@
 
 **产品支持情况**：
 <!-- npu="950" id1106 -->
-- <term>Atlas 950PR&950DT系列产品</term>：不支持
+- <term>Ascend 950PR&950DT系列产品</term>：不支持
 <!-- end id1106 -->
 
 **限制与说明**：该接口依赖torchvision GPU decoder扩展，当前Ascend/aarch64环境未提供gpu_decoder.so，无法注册到torch.classes.torchvision
@@ -64,7 +64,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1185 -->
 <!-- npu="950" id1186 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1186 -->
 
 </div>
@@ -84,7 +84,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1188 -->
 <!-- npu="950" id1189 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1189 -->
 
 </div>
@@ -104,7 +104,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1287 -->
 <!-- npu="950" id1288 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1288 -->
 
 </div>
@@ -124,7 +124,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1290 -->
 <!-- npu="950" id1291 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1291 -->
 
 </div>
@@ -144,7 +144,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1293 -->
 <!-- npu="950" id1294 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1294 -->
 
 </div>
@@ -164,7 +164,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1296 -->
 <!-- npu="950" id1297 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1297 -->
 
 </div>
@@ -184,7 +184,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1299 -->
 <!-- npu="950" id1300 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1300 -->
 
 </div>
@@ -204,7 +204,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1302 -->
 <!-- npu="950" id1303 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1303 -->
 
 </div>
@@ -224,7 +224,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1305 -->
 <!-- npu="950" id1306 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1306 -->
 
 </div>
@@ -244,7 +244,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1308 -->
 <!-- npu="950" id1309 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1309 -->
 
 </div>
@@ -264,7 +264,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1311 -->
 <!-- npu="950" id1312 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1312 -->
 
 </div>
@@ -286,7 +286,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id3 -->
 
 </div>
@@ -306,7 +306,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id6 -->
 
 </div>
@@ -326,7 +326,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id9 -->
 
 **限制与说明**： `input`仅支持complex64，complex128
@@ -348,7 +348,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id12 -->
 
 </div>
@@ -368,7 +368,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id14 -->
 <!-- npu="950" id15 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id15 -->
 
 </div>
@@ -388,7 +388,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id18 -->
 
 </div>
@@ -408,7 +408,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id20 -->
 <!-- npu="950" id21 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id21 -->
 
 </div>
@@ -428,7 +428,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id23 -->
 <!-- npu="950" id24 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id24 -->
 
 </div>
@@ -448,7 +448,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id26 -->
 <!-- npu="950" id27 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id27 -->
 
 </div>
@@ -468,7 +468,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1233 -->
 <!-- npu="950" id1234 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1234 -->
 
 </div>
@@ -511,7 +511,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id32 -->
 <!-- npu="950" id33 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id33 -->
 
 </div>
@@ -531,7 +531,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id35 -->
 <!-- npu="950" id36 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id36 -->
 
 </div>
@@ -551,7 +551,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id38 -->
 <!-- npu="950" id39 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id39 -->
 
 </div>
@@ -592,7 +592,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id44 -->
 <!-- npu="950" id45 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id45 -->
 
 **限制与说明**：
@@ -618,7 +618,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id47 -->
 <!-- npu="950" id48 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id48 -->
 
 </div>
@@ -638,7 +638,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id50 -->
 <!-- npu="950" id51 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id51 -->
 
 </div>
@@ -658,7 +658,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id53 -->
 <!-- npu="950" id54 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id54 -->
 
 </div>
@@ -678,7 +678,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id56 -->
 <!-- npu="950" id57 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id57 -->
 
 </div>
@@ -698,7 +698,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id59 -->
 <!-- npu="950" id60 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id60 -->
 
 **限制与说明**：
@@ -723,7 +723,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id62 -->
 <!-- npu="950" id63 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id63 -->
 
 **限制与说明**： `data`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -745,7 +745,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id65 -->
 <!-- npu="950" id66 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id66 -->
 
 **限制与说明**：`input`仅支持fp32
@@ -767,7 +767,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id68 -->
 <!-- npu="950" id69 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id69 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -789,7 +789,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id74 -->
 <!-- npu="950" id75 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id75 -->
 
 **限制与说明**： `dtype`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -811,7 +811,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id77 -->
 <!-- npu="950" id78 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id78 -->
 
 </div>
@@ -831,7 +831,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id80 -->
 <!-- npu="950" id81 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id81 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -853,7 +853,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id83 -->
 <!-- npu="950" id84 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id84 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -875,7 +875,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id86 -->
 <!-- npu="950" id87 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id87 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -897,7 +897,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id89 -->
 <!-- npu="950" id90 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id90 -->
 
 **限制与说明**： `dtype`仅支持bf16，fp16，fp32，fp64，int32，int64
@@ -919,7 +919,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id92 -->
 <!-- npu="950" id93 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id93 -->
 
 </div>
@@ -939,7 +939,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id95 -->
 <!-- npu="950" id96 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id96 -->
 
 **限制与说明**：
@@ -964,7 +964,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1260 -->
 <!-- npu="950" id1261 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1261 -->
 
 </div>
@@ -984,7 +984,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id98 -->
 <!-- npu="950" id99 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id99 -->
 
 **限制与说明**： `dtype`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -1006,7 +1006,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id101 -->
 <!-- npu="950" id102 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id102 -->
 
 **限制与说明**： `dtype`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -1028,7 +1028,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id104 -->
 <!-- npu="950" id105 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id105 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1050,7 +1050,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id107 -->
 <!-- npu="950" id108 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id108 -->
 
 </div>
@@ -1070,7 +1070,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id110 -->
 <!-- npu="950" id111 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id111 -->
 
 **限制与说明**： `dtype`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1092,7 +1092,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id113 -->
 <!-- npu="950" id114 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id114 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1114,7 +1114,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id116 -->
 <!-- npu="950" id117 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id117 -->
 
 </div>
@@ -1134,7 +1134,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id119 -->
 <!-- npu="950" id120 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id120 -->
 
 </div>
@@ -1154,7 +1154,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id122 -->
 <!-- npu="950" id123 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id123 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1176,7 +1176,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id125 -->
 <!-- npu="950" id126 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id126 -->
 
 </div>
@@ -1196,7 +1196,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id128 -->
 <!-- npu="950" id129 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id129 -->
 
 **限制与说明**：
@@ -1221,7 +1221,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id131 -->
 <!-- npu="950" id132 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id132 -->
 
 </div>
@@ -1241,7 +1241,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1182 -->
 <!-- npu="950" id1183 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1183 -->
 
 </div>
@@ -1261,7 +1261,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id134 -->
 <!-- npu="950" id135 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id135 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -1283,7 +1283,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id137 -->
 <!-- npu="950" id138 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id138 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -1305,7 +1305,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id140 -->
 <!-- npu="950" id141 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id141 -->
 
 **限制与说明**：
@@ -1313,7 +1313,7 @@
 - `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64
 
 <!-- npu="950" id142 -->
-- <term>Atlas 950PR&950DT系列产品</term>：不支持complex64
+- <term>Ascend 950PR&950DT系列产品</term>：不支持complex64
 <!-- end id142 -->
 
 </div>
@@ -1333,7 +1333,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id144 -->
 <!-- npu="950" id145 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id145 -->
 
 **限制与说明**：
@@ -1341,7 +1341,7 @@
 - `tensors`仅支持bf16，fp16，fp32，int64，bool，complex64
 
 <!-- npu="950" id146 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，不支持`complex`数据类型。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，不支持`complex`数据类型。
 <!-- end id146 -->
 
 </div>
@@ -1361,7 +1361,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id148 -->
 <!-- npu="950" id149 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id149 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -1383,7 +1383,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id151 -->
 <!-- npu="950" id152 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id152 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1405,7 +1405,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id154 -->
 <!-- npu="950" id155 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id155 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1427,7 +1427,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1203 -->
 <!-- npu="950" id1204 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1204 -->
 
 </div>
@@ -1447,7 +1447,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id157 -->
 <!-- npu="950" id158 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id158 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64
@@ -1469,7 +1469,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id160 -->
 <!-- npu="950" id161 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id161 -->
 
 **限制与说明**：
@@ -1478,10 +1478,10 @@
 - `index`的维度数需与`input`的维度数一致
 
 <!-- npu="950,A3,910b" id162 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异，例如：
+- 在<term>Ascend 950PR&950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异，例如：
 
   ```python
-  # index存在重复索引的示例：索引0被多次使用，Atlas 950PR&950DT系列产品上结果可能与A2/A3存在精度差异
+  # index存在重复索引的示例：索引0被多次使用，Ascend 950PR&950DT系列产品上结果可能与A2/A3存在精度差异
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   index = torch.tensor([[0], [0]], device='npu')  # 索引0重复出现
   out = torch.gather(x, 0, index)
@@ -1505,7 +1505,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id164 -->
 <!-- npu="950" id165 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id165 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1527,7 +1527,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id167 -->
 <!-- npu="950" id168 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id168 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64
@@ -1549,7 +1549,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id170 -->
 <!-- npu="950" id171 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id171 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，int64，bool
@@ -1571,7 +1571,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id173 -->
 <!-- npu="950" id174 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id174 -->
 
 **限制与说明**：`input`仅支持fp32
@@ -1593,7 +1593,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id176 -->
 <!-- npu="950" id177 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id177 -->
 
 **限制与说明**： 可能回退至CPU执行
@@ -1615,7 +1615,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id179 -->
 <!-- npu="950" id180 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id180 -->
 
 **限制与说明**：
@@ -1623,10 +1623,10 @@
 - `input`仅支持bf16，fp16，fp32，int16，int32，int64，bool
 
 <!-- npu="950,A3,910b" id181 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异，例如：
+- 在<term>Ascend 950PR&950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异，例如：
 
   ```python
-  # index存在重复索引的示例：索引0被多次使用，Atlas 950PR&950DT系列产品上结果可能与A2/A3存在精度差异
+  # index存在重复索引的示例：索引0被多次使用，Ascend 950PR&950DT系列产品上结果可能与A2/A3存在精度差异
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   index = torch.tensor([0, 0], device='npu')  # 索引0重复出现
   out = torch.index_select(x, 0, index)
@@ -1650,7 +1650,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id183 -->
 <!-- npu="950" id184 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id184 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，int16，int32，int64，bool
@@ -1672,7 +1672,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id186 -->
 <!-- npu="950" id187 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id187 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1694,7 +1694,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id189 -->
 <!-- npu="950" id190 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id190 -->
 
 **限制与说明**：`input`仅支持fp32，int64，complex128
@@ -1716,7 +1716,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id192 -->
 <!-- npu="950" id193 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id193 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1738,7 +1738,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id195 -->
 <!-- npu="950" id196 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id196 -->
 
 **限制与说明**：
@@ -1763,7 +1763,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id198 -->
 <!-- npu="950" id199 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id199 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -1785,7 +1785,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id201 -->
 <!-- npu="950" id202 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id202 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1807,7 +1807,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id204 -->
 <!-- npu="950" id205 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id205 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -1829,7 +1829,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id207 -->
 <!-- npu="950" id208 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id208 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64
@@ -1851,7 +1851,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1284 -->
 <!-- npu="950" id1285 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1285 -->
 
 </div>
@@ -1871,7 +1871,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id210 -->
 <!-- npu="950" id211 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id211 -->
 
 **限制与说明**：
@@ -1880,10 +1880,10 @@
 - 可能回退至CPU执行
 
 <!-- npu="950,A3,910b" id212 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异，例如：
+- 在<term>Ascend 950PR&950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异，例如：
 
   ```python
-  # index存在重复索引的示例：索引0被多次使用，同一位置被多次写入，Atlas 950PR&950DT系列产品上结果可能与A2/A3存在精度差异
+  # index存在重复索引的示例：索引0被多次使用，同一位置被多次写入，Ascend 950PR&950DT系列产品上结果可能与A2/A3存在精度差异
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   src = torch.tensor([[10, 20], [30, 40]], device='npu')
   index = torch.tensor([[0], [0]], device='npu')  # 索引0重复出现
@@ -1908,7 +1908,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id214 -->
 <!-- npu="950" id215 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id215 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int16，int32，int64，bool
@@ -1930,7 +1930,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id217 -->
 <!-- npu="950" id218 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id218 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -1952,7 +1952,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id220 -->
 <!-- npu="950" id221 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id221 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -1974,11 +1974,11 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1151 -->
 <!-- npu="950" id1152 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1152 -->
 
 <!-- npu="950" id1140 -->
-**限制与说明**： 在<term>Atlas 950PR&950DT系列产品</term>上，`torch.scatter_add`的输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。
+**限制与说明**： 在<term>Ascend 950PR&950DT系列产品</term>上，`torch.scatter_add`的输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。
 <!-- end id1140 -->
 
 </div>
@@ -1998,7 +1998,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id223 -->
 <!-- npu="950" id224 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id224 -->
 
 </div>
@@ -2018,7 +2018,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id226 -->
 <!-- npu="950" id227 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id227 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -2040,7 +2040,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id229 -->
 <!-- npu="950" id230 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id230 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -2062,7 +2062,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id232 -->
 <!-- npu="950" id233 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id233 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -2084,7 +2084,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id235 -->
 <!-- npu="950" id236 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id236 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -2106,7 +2106,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id238 -->
 <!-- npu="950" id239 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id239 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -2128,7 +2128,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id241 -->
 <!-- npu="950" id242 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id242 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -2150,7 +2150,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id244 -->
 <!-- npu="950" id245 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id245 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，int16，int32，int64，bool
@@ -2172,7 +2172,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id247 -->
 <!-- npu="950" id248 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id248 -->
 
 **限制与说明**：`input`仅支持fp32
@@ -2194,7 +2194,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id250 -->
 <!-- npu="950" id251 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id251 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -2216,7 +2216,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id253 -->
 <!-- npu="950" id254 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id254 -->
 
 **限制与说明**：
@@ -2244,7 +2244,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id256 -->
 <!-- npu="950" id257 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id257 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -2266,7 +2266,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1320 -->
 <!-- npu="950" id1321 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1321 -->
 
 </div>
@@ -2286,7 +2286,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1332 -->
 <!-- npu="950" id1333 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1333 -->
 
 </div>
@@ -2306,7 +2306,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id259 -->
 <!-- npu="950" id260 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id260 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -2328,7 +2328,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id262 -->
 <!-- npu="950" id263 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id263 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -2350,7 +2350,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id265 -->
 <!-- npu="950" id266 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id266 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64
@@ -2372,7 +2372,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id268 -->
 <!-- npu="950" id269 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id269 -->
 
 **限制与说明**：
@@ -2397,7 +2397,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1245 -->
 <!-- npu="950" id1246 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1246 -->
 
 </div>
@@ -2419,7 +2419,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1314 -->
 <!-- npu="950" id1315 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1315 -->
 
 </div>
@@ -2439,7 +2439,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1326 -->
 <!-- npu="950" id1327 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1327 -->
 
 </div>
@@ -2461,7 +2461,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id271 -->
 <!-- npu="950" id272 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id272 -->
 
 <a class="method_anchor" id="torch_Generator_device"></a>
@@ -2481,7 +2481,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id274 -->
 <!-- npu="950" id275 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id275 -->
 
 </div>
@@ -2503,7 +2503,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id277 -->
 <!-- npu="950" id278 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id278 -->
 
 </div>
@@ -2525,7 +2525,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id280 -->
 <!-- npu="950" id281 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id281 -->
 
 </div>
@@ -2547,7 +2547,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id283 -->
 <!-- npu="950" id284 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id284 -->
 
 </div>
@@ -2569,7 +2569,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id286 -->
 <!-- npu="950" id287 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id287 -->
 
 </div>
@@ -2591,7 +2591,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id289 -->
 <!-- npu="950" id290 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id290 -->
 
 </div>
@@ -2613,7 +2613,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id292 -->
 <!-- npu="950" id293 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id293 -->
 
 </div>
@@ -2635,7 +2635,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id295 -->
 <!-- npu="950" id296 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id296 -->
 
 </div>
@@ -2659,7 +2659,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id322 -->
 <!-- npu="950" id323 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id323 -->
 
 </div>
@@ -2679,7 +2679,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id325 -->
 <!-- npu="950" id326 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id326 -->
 
 </div>
@@ -2699,7 +2699,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id328 -->
 <!-- npu="950" id329 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id329 -->
 
 </div>
@@ -2719,7 +2719,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id331 -->
 <!-- npu="950" id332 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id332 -->
 
 </div>
@@ -2739,7 +2739,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id334 -->
 <!-- npu="950" id335 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id335 -->
 
 </div>
@@ -2759,7 +2759,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id298 -->
 <!-- npu="950" id299 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id299 -->
 
 </div>
@@ -2779,7 +2779,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id337 -->
 <!-- npu="950" id338 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id338 -->
 
 **限制与说明**：
@@ -2787,7 +2787,7 @@
 - `input`仅支持fp16，fp32，fp64
 
 <!-- npu="950" id1122 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1122 -->
 
 </div>
@@ -2807,7 +2807,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id340 -->
 <!-- npu="950" id341 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id341 -->
 
 **限制与说明**：
@@ -2815,7 +2815,7 @@
 - `input`仅支持fp16，fp32
 
 <!-- npu="950" id1123 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1123 -->
 
 </div>
@@ -2835,7 +2835,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id343 -->
 <!-- npu="950" id344 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id344 -->
 
 **限制与说明**：
@@ -2843,7 +2843,7 @@
 - `mean`、`std`仅支持fp16，fp32
 
 <!-- npu="950" id1124 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1124 -->
 
 </div>
@@ -2863,7 +2863,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id346 -->
 <!-- npu="950" id347 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id347 -->
 
 </div>
@@ -2883,11 +2883,11 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id301 -->
 <!-- npu="950" id302 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id302 -->
 
 <!-- npu="950" id1115 -->
-**限制与说明**： 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1115 -->
 
 </div>
@@ -2907,7 +2907,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id304 -->
 <!-- npu="950" id305 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id305 -->
 
 **限制与说明**：
@@ -2916,7 +2916,7 @@
 - 遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：如果需要输出全True，可以采用`torch.bernoulli(input, 1)`。如果需要输出均匀分布的bool类型，则采用`torch.bernoulli(input, 0.5)`
 
 <!-- npu="950" id1116 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1116 -->
 
 </div>
@@ -2936,11 +2936,11 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id307 -->
 <!-- npu="950" id308 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id308 -->
 
 <!-- npu="950" id1117 -->
-**限制与说明**： 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1117 -->
 
 </div>
@@ -2960,7 +2960,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id310 -->
 <!-- npu="950" id311 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id311 -->
 
 **限制与说明**：
@@ -2968,7 +2968,7 @@
 - `input`仅支持fp16，fp32，int64
 
 <!-- npu="950" id1118 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1118 -->
 
 </div>
@@ -2988,11 +2988,11 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id313 -->
 <!-- npu="950" id314 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id314 -->
 
 <!-- npu="950" id1119 -->
-**限制与说明**： 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1119 -->
 
 </div>
@@ -3012,7 +3012,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id316 -->
 <!-- npu="950" id317 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id317 -->
 
 **限制与说明**：
@@ -3020,7 +3020,7 @@
 - `input`仅支持fp32
 
 <!-- npu="950" id1120 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1120 -->
 
 </div>
@@ -3040,11 +3040,11 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id319 -->
 <!-- npu="950" id320 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id320 -->
 
 <!-- npu="950" id1121 -->
-**限制与说明**： 在<term>Atlas 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
+**限制与说明**： 在<term>Ascend 950PR&950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>不同。
 <!-- end id1121 -->
 
 </div>
@@ -3064,7 +3064,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1329 -->
 <!-- npu="950" id1330 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1330 -->
 
 <a class="method_anchor" id="torch_quasirandom_SobolEngine_draw"></a>
@@ -3084,7 +3084,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id349 -->
 <!-- npu="950" id350 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id350 -->
 
 **限制与说明**：`self`仅支持fp32，fp64
@@ -3110,7 +3110,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id352 -->
 <!-- npu="950" id353 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id353 -->
 
 </div>
@@ -3130,7 +3130,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id355 -->
 <!-- npu="950" id356 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id356 -->
 
 </div>
@@ -3150,7 +3150,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id358 -->
 <!-- npu="950" id359 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id359 -->
 
 </div>
@@ -3170,7 +3170,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id361 -->
 <!-- npu="950" id362 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id362 -->
 
 </div>
@@ -3190,7 +3190,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1108 -->
 <!-- npu="950" id1109 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1109 -->
 
 </div>
@@ -3212,7 +3212,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id364 -->
 <!-- npu="950" id365 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id365 -->
 
 </div>
@@ -3253,7 +3253,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id370 -->
 <!-- npu="950" id371 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id371 -->
 
 </div>
@@ -3275,7 +3275,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id373 -->
 <!-- npu="950" id374 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id374 -->
 
 <!-- npu="910b,A3,950" id1160 -->
@@ -3299,7 +3299,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id376 -->
 <!-- npu="950" id377 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id377 -->
 
 </div>
@@ -3319,7 +3319,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id379 -->
 <!-- npu="950" id380 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id380 -->
 
 </div>
@@ -3385,7 +3385,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id388 -->
 <!-- npu="950" id389 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id389 -->
 
 </div>
@@ -3405,7 +3405,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id391 -->
 <!-- npu="950" id1515 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1515 -->
 
 <a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
@@ -3425,7 +3425,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id394 -->
 <!-- npu="950" id1514 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1514 -->
 
 </div>
@@ -3447,7 +3447,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id397 -->
 <!-- npu="950" id398 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id398 -->
 
 </div>
@@ -3469,7 +3469,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id400 -->
 <!-- npu="950" id401 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id401 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -3491,7 +3491,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id409 -->
 <!-- npu="950" id410 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id410 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
@@ -3513,7 +3513,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id412 -->
 <!-- npu="950" id413 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id413 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -3535,7 +3535,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id415 -->
 <!-- npu="950" id416 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id416 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -3557,7 +3557,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id418 -->
 <!-- npu="950" id419 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id419 -->
 
 **限制与说明**：
@@ -3582,7 +3582,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id421 -->
 <!-- npu="950" id422 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id422 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -3604,7 +3604,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id424 -->
 <!-- npu="950" id425 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id425 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -3626,7 +3626,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id427 -->
 <!-- npu="950" id428 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id428 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
@@ -3648,7 +3648,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id430 -->
 <!-- npu="950" id431 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id431 -->
 
 **限制与说明**：
@@ -3673,7 +3673,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id403 -->
 <!-- npu="950" id404 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id404 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64
@@ -3695,7 +3695,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id433 -->
 <!-- npu="950" id434 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id434 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -3717,7 +3717,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id436 -->
 <!-- npu="950" id437 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id437 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -3739,7 +3739,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id439 -->
 <!-- npu="950" id440 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id440 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -3761,7 +3761,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id442 -->
 <!-- npu="950" id443 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id443 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -3783,7 +3783,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id445 -->
 <!-- npu="950" id446 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id446 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -3805,7 +3805,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id448 -->
 <!-- npu="950" id449 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id449 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -3827,7 +3827,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id451 -->
 <!-- npu="950" id452 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id452 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -3849,7 +3849,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id454 -->
 <!-- npu="950" id455 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id455 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -3871,7 +3871,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id457 -->
 <!-- npu="950" id458 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id458 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -3893,7 +3893,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id460 -->
 <!-- npu="950" id461 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id461 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -3915,7 +3915,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id463 -->
 <!-- npu="950" id464 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id464 -->
 
 **限制与说明**： `input`仅支持uint8，int8，int16，int32，int64，bool
@@ -3937,7 +3937,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id466 -->
 <!-- npu="950" id467 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id467 -->
 
 **限制与说明**： `input`仅支持uint8，int8，int16，int32，int64，bool
@@ -3959,7 +3959,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id469 -->
 <!-- npu="950" id470 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id470 -->
 
 **限制与说明**： `input`仅支持uint8，int8，int16，int32，int64，bool
@@ -3981,7 +3981,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id472 -->
 <!-- npu="950" id473 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id473 -->
 
 **限制与说明**： `input`仅支持uint8，int8，int16，int32，int64，bool
@@ -4003,7 +4003,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id475 -->
 <!-- npu="950" id476 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id476 -->
 
 **限制与说明**：
@@ -4029,7 +4029,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id478 -->
 <!-- npu="950" id479 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id479 -->
 
 **限制与说明**：
@@ -4055,7 +4055,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id481 -->
 <!-- npu="950" id482 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id482 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
@@ -4077,7 +4077,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id484 -->
 <!-- npu="950" id485 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id485 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
@@ -4099,7 +4099,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id487 -->
 <!-- npu="950" id488 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id488 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -4121,7 +4121,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1209 -->
 <!-- npu="950" id1210 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1210 -->
 
 </div>
@@ -4141,7 +4141,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id490 -->
 <!-- npu="950" id491 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id491 -->
 
 **限制与说明**：
@@ -4166,7 +4166,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id493 -->
 <!-- npu="950" id494 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id494 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4188,7 +4188,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id496 -->
 <!-- npu="950" id497 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id497 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4210,7 +4210,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id499 -->
 <!-- npu="950" id500 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id500 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -4232,7 +4232,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id502 -->
 <!-- npu="950" id503 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id503 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -4254,7 +4254,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id505 -->
 <!-- npu="950" id506 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id506 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -4276,7 +4276,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id508 -->
 <!-- npu="950" id509 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id509 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，int64，bool
@@ -4298,7 +4298,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id511 -->
 <!-- npu="950" id512 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id512 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，int64，bool
@@ -4320,7 +4320,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id514 -->
 <!-- npu="950" id515 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id515 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -4342,7 +4342,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id517 -->
 <!-- npu="950" id518 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id518 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，int64，bool，complex64，complex128
@@ -4364,7 +4364,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id520 -->
 <!-- npu="950" id521 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id521 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -4386,7 +4386,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id523 -->
 <!-- npu="950" id524 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id524 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，int64，bool
@@ -4408,7 +4408,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1215 -->
 <!-- npu="950" id1216 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1216 -->
 
 </div>
@@ -4428,7 +4428,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1218 -->
 <!-- npu="950" id1219 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1219 -->
 
 </div>
@@ -4448,7 +4448,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id526 -->
 <!-- npu="950" id527 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id527 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32
@@ -4470,7 +4470,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id529 -->
 <!-- npu="950" id530 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id530 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex128
@@ -4492,7 +4492,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id532 -->
 <!-- npu="950" id533 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id533 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -4514,7 +4514,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id535 -->
 <!-- npu="950" id536 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id536 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
@@ -4536,7 +4536,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id538 -->
 <!-- npu="950" id539 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id539 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int32，int64
@@ -4558,7 +4558,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1335 -->
 <!-- npu="950" id1336 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1336 -->
 
 </div>
@@ -4578,7 +4578,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1227 -->
 <!-- npu="950" id1228 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1228 -->
 
 </div>
@@ -4598,7 +4598,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id541 -->
 <!-- npu="950" id542 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id542 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int8，int16，int32，int64
@@ -4620,7 +4620,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id544 -->
 <!-- npu="950" id545 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id545 -->
 
 **限制与说明**： `input`仅支持fp16，fp64，complex64
@@ -4642,7 +4642,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id547 -->
 <!-- npu="950" id548 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id548 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
@@ -4664,7 +4664,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1251 -->
 <!-- npu="950" id1252 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1252 -->
 
 </div>
@@ -4684,7 +4684,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id550 -->
 <!-- npu="950" id551 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id551 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4706,7 +4706,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id553 -->
 <!-- npu="950" id554 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id554 -->
 
 **限制与说明**：
@@ -4732,7 +4732,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id556 -->
 <!-- npu="950" id557 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id557 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -4754,7 +4754,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id559 -->
 <!-- npu="950" id560 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id560 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4776,7 +4776,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id562 -->
 <!-- npu="950" id563 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id563 -->
 
 **限制与说明**： 不支持double数据类型
@@ -4798,7 +4798,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id565 -->
 <!-- npu="950" id566 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id566 -->
 
 **限制与说明**： 不支持double数据类型
@@ -4820,7 +4820,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id568 -->
 <!-- npu="950" id569 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id569 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4842,7 +4842,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id571 -->
 <!-- npu="950" id572 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id572 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -4864,7 +4864,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id574 -->
 <!-- npu="950" id575 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id575 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4886,7 +4886,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id577 -->
 <!-- npu="950" id578 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id578 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4908,7 +4908,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id580 -->
 <!-- npu="950" id581 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id581 -->
 
 **限制与说明**：
@@ -4933,7 +4933,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1242 -->
 <!-- npu="950" id1243 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1243 -->
 
 </div>
@@ -4953,7 +4953,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id583 -->
 <!-- npu="950" id584 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id584 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4975,7 +4975,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id586 -->
 <!-- npu="950" id587 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id587 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -4997,7 +4997,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id589 -->
 <!-- npu="950" id590 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id590 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5019,7 +5019,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id592 -->
 <!-- npu="950" id593 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id593 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int8，int32，int64，complex64，complex128
@@ -5041,7 +5041,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id595 -->
 <!-- npu="950" id596 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id596 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int8，int32，int64，complex64，complex128
@@ -5063,7 +5063,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1269 -->
 <!-- npu="950" id1270 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1270 -->
 
 </div>
@@ -5083,7 +5083,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id598 -->
 <!-- npu="950" id599 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id599 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，complex64，complex128
@@ -5105,7 +5105,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id601 -->
 <!-- npu="950" id602 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id602 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，int16，int64
@@ -5127,7 +5127,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id604 -->
 <!-- npu="950" id605 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id605 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -5149,7 +5149,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id406 -->
 <!-- npu="950" id407 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id407 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，complex64，complex128
@@ -5171,7 +5171,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id607 -->
 <!-- npu="950" id608 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id608 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -5193,7 +5193,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id610 -->
 <!-- npu="950" id611 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id611 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，int16，int32，int64
@@ -5215,7 +5215,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id613 -->
 <!-- npu="950" id614 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id614 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，int32，int64
@@ -5237,7 +5237,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id616 -->
 <!-- npu="950" id617 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id617 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -5259,7 +5259,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id619 -->
 <!-- npu="950" id620 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id620 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -5281,7 +5281,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id622 -->
 <!-- npu="950" id623 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id623 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int32，int64，bool
@@ -5303,7 +5303,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id625 -->
 <!-- npu="950" id626 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id626 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int32，int64，bool，complex64，complex128
@@ -5325,7 +5325,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1179 -->
 <!-- npu="950" id1180 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1180 -->
 
 </div>
@@ -5345,7 +5345,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id628 -->
 <!-- npu="950" id629 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id629 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -5367,7 +5367,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id631 -->
 <!-- npu="950" id632 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id632 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，fp64
@@ -5389,7 +5389,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id634 -->
 <!-- npu="950" id635 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id635 -->
 
 **限制与说明**：
@@ -5414,7 +5414,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id637 -->
 <!-- npu="950" id638 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id638 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -5436,7 +5436,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id640 -->
 <!-- npu="950" id641 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id641 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -5458,7 +5458,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id643 -->
 <!-- npu="950" id644 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id644 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -5480,7 +5480,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id646 -->
 <!-- npu="950" id647 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id647 -->
 
 **限制与说明**：
@@ -5505,7 +5505,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id649 -->
 <!-- npu="950" id650 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id650 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5527,7 +5527,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id652 -->
 <!-- npu="950" id653 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id653 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5549,7 +5549,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id655 -->
 <!-- npu="950" id656 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id656 -->
 
 **限制与说明**：
@@ -5574,7 +5574,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id658 -->
 <!-- npu="950" id659 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id659 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5596,7 +5596,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id661 -->
 <!-- npu="950" id662 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id662 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -5618,7 +5618,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id664 -->
 <!-- npu="950" id665 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id665 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
@@ -5640,7 +5640,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id667 -->
 <!-- npu="950" id668 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id668 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -5662,7 +5662,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id670 -->
 <!-- npu="950" id671 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id671 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5684,7 +5684,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id673 -->
 <!-- npu="950" id674 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id674 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5706,7 +5706,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id676 -->
 <!-- npu="950" id677 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id677 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -5728,7 +5728,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id679 -->
 <!-- npu="950" id680 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id680 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -5750,7 +5750,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id682 -->
 <!-- npu="950" id683 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id683 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int64，bool
@@ -5772,7 +5772,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id685 -->
 <!-- npu="950" id686 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id686 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int64，bool
@@ -5794,7 +5794,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id688 -->
 <!-- npu="950" id689 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id689 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32
@@ -5816,7 +5816,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id691 -->
 <!-- npu="950" id692 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id692 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5838,7 +5838,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id694 -->
 <!-- npu="950" id695 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id695 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，complex64，complex128
@@ -5860,7 +5860,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id697 -->
 <!-- npu="950" id698 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id698 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32
@@ -5882,7 +5882,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id700 -->
 <!-- npu="950" id701 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id701 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
@@ -5904,7 +5904,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1338 -->
 <!-- npu="950" id1339 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1339 -->
 
 </div>
@@ -5924,7 +5924,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1266 -->
 <!-- npu="950" id1267 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1267 -->
 
 </div>
@@ -5944,7 +5944,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id703 -->
 <!-- npu="950" id704 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id704 -->
 
 **限制与说明**：
@@ -5969,7 +5969,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id706 -->
 <!-- npu="950" id707 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id707 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -5991,7 +5991,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id709 -->
 <!-- npu="950" id710 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id710 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -6013,7 +6013,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1278 -->
 <!-- npu="950" id1279 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1279 -->
 
 </div>
@@ -6033,7 +6033,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id712 -->
 <!-- npu="950" id713 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id713 -->
 
 </div>
@@ -6053,7 +6053,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id715 -->
 <!-- npu="950" id716 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id716 -->
 
 **限制与说明**：
@@ -6061,7 +6061,7 @@
 - 可能回退至CPU执行
 
 <!-- npu="950" id1130 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，不支持`double`数据类型。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，不支持`double`数据类型。
 <!-- end id1130 -->
 
 </div>
@@ -6081,7 +6081,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id718 -->
 <!-- npu="950" id719 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id719 -->
 
 </div>
@@ -6101,7 +6101,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id721 -->
 <!-- npu="950" id722 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id722 -->
 
 **限制与说明**：
@@ -6126,7 +6126,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id724 -->
 <!-- npu="950" id725 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id725 -->
 
 **限制与说明**：
@@ -6152,7 +6152,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id727 -->
 <!-- npu="950" id728 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id728 -->
 
 </div>
@@ -6172,7 +6172,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id730 -->
 <!-- npu="950" id731 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id731 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32
@@ -6194,7 +6194,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id733 -->
 <!-- npu="950" id734 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id734 -->
 
 </div>
@@ -6214,7 +6214,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id736 -->
 <!-- npu="950" id737 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id737 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -6236,7 +6236,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id739 -->
 <!-- npu="950" id740 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id740 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -6258,7 +6258,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id742 -->
 <!-- npu="950" id743 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id743 -->
 
 **限制与说明**：
@@ -6266,7 +6266,7 @@
 - `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
 
 <!-- npu="950" id744 -->
-- 针对<term>Atlas 950PR&950DT系列产品</term>，由于底层实现限制，`stable`仅支持True，若设置为False，执行时会被自动修改为True
+- 针对<term>Ascend 950PR&950DT系列产品</term>，由于底层实现限制，`stable`仅支持True，若设置为False，执行时会被自动修改为True
 <!-- end id744 -->
 
 </div>
@@ -6286,7 +6286,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id746 -->
 <!-- npu="950" id747 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id747 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -6308,7 +6308,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id749 -->
 <!-- npu="950" id750 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id750 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -6330,7 +6330,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id752 -->
 <!-- npu="950" id753 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id753 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -6352,7 +6352,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id755 -->
 <!-- npu="950" id756 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id756 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -6374,7 +6374,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id758 -->
 <!-- npu="950" id759 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id759 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6396,7 +6396,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id761 -->
 <!-- npu="950" id762 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id762 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6418,7 +6418,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id764 -->
 <!-- npu="950" id765 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id765 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6440,7 +6440,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id767 -->
 <!-- npu="950" id768 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id768 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -6462,7 +6462,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id770 -->
 <!-- npu="950" id771 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id771 -->
 
 **限制与说明**：
@@ -6491,7 +6491,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id773 -->
 <!-- npu="950" id774 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id774 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -6513,7 +6513,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id776 -->
 <!-- npu="950" id777 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id777 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6535,7 +6535,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id779 -->
 <!-- npu="950" id780 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id780 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6557,7 +6557,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id782 -->
 <!-- npu="950" id783 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id783 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -6579,7 +6579,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1341 -->
 <!-- npu="950" id1342 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1342 -->
 
 </div>
@@ -6599,7 +6599,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id785 -->
 <!-- npu="950" id786 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id786 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，int32
@@ -6621,7 +6621,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id788 -->
 <!-- npu="950" id789 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id789 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6643,7 +6643,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id791 -->
 <!-- npu="950" id792 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id792 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，uint16，int8，int16，int32，int64，bool
@@ -6665,7 +6665,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id794 -->
 <!-- npu="950" id795 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id795 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6687,7 +6687,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id797 -->
 <!-- npu="950" id798 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id798 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6709,7 +6709,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id800 -->
 <!-- npu="950" id801 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id801 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6731,7 +6731,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id803 -->
 <!-- npu="950" id804 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id804 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -6753,7 +6753,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1221 -->
 <!-- npu="950" id1222 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1222 -->
 
 </div>
@@ -6773,7 +6773,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1224 -->
 <!-- npu="950" id1225 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1225 -->
 
 </div>
@@ -6793,7 +6793,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id806 -->
 <!-- npu="950" id807 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id807 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -6815,7 +6815,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id809 -->
 <!-- npu="950" id810 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id810 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -6837,7 +6837,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id812 -->
 <!-- npu="950" id813 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id813 -->
 
 **限制与说明**：
@@ -6845,7 +6845,7 @@
 - `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
 
 <!-- npu="950" id814 -->
-- 针对<term>Atlas 950PR&950DT系列产品</term>，由于底层实现限制，`stable`仅支持True，若设置为False，执行时会被自动修改为True
+- 针对<term>Ascend 950PR&950DT系列产品</term>，由于底层实现限制，`stable`仅支持True，若设置为False，执行时会被自动修改为True
 <!-- end id814 -->
 
 </div>
@@ -6865,7 +6865,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id816 -->
 <!-- npu="950" id817 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id817 -->
 
 **限制与说明**：
@@ -6890,7 +6890,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id819 -->
 <!-- npu="950" id820 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id820 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
@@ -6912,7 +6912,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id822 -->
 <!-- npu="950" id823 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id823 -->
 
 **限制与说明**：
@@ -6937,7 +6937,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1191 -->
 <!-- npu="950" id1192 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1192 -->
 
 </div>
@@ -6957,7 +6957,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1194 -->
 <!-- npu="950" id1195 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1195 -->
 
 </div>
@@ -6977,7 +6977,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1239 -->
 <!-- npu="950" id1240 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1240 -->
 
 </div>
@@ -6997,7 +6997,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id825 -->
 <!-- npu="950" id826 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id826 -->
 
 **限制与说明**：
@@ -7022,7 +7022,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id828 -->
 <!-- npu="950" id829 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id829 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7044,7 +7044,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id831 -->
 <!-- npu="950" id832 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id832 -->
 
 **限制与说明**： `tensors`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -7066,7 +7066,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id834 -->
 <!-- npu="950" id835 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id835 -->
 
 **限制与说明**： `tensors`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -7088,7 +7088,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id837 -->
 <!-- npu="950" id838 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id838 -->
 
 **限制与说明**：
@@ -7113,7 +7113,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id840 -->
 <!-- npu="950" id841 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id841 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7135,7 +7135,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id843 -->
 <!-- npu="950" id844 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id844 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7157,7 +7157,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id846 -->
 <!-- npu="950" id847 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id847 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -7179,7 +7179,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id849 -->
 <!-- npu="950" id850 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id850 -->
 
 </div>
@@ -7199,7 +7199,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1003 -->
 <!-- npu="950" id1004 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1004 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
@@ -7221,7 +7221,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1006 -->
 <!-- npu="950" id1007 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1007 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7243,7 +7243,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id852 -->
 <!-- npu="950" id853 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id853 -->
 
 **限制与说明**：
@@ -7252,7 +7252,7 @@
 - 当`p=2.0`时，`compute_mode`仅支持"donot_use_mm_for_euclid_dist"模式，传入其他值时，会自动修改为此模式
 
 <!-- npu="950,A3,910b" id854 -->
-- 针对<term>Atlas 950PR&950DT系列产品</term>，输入为fp16时，精度可能和<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>存在差异
+- 针对<term>Ascend 950PR&950DT系列产品</term>，输入为fp16时，精度可能和<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>存在差异
 <!-- end id854 -->
 
 </div>
@@ -7272,7 +7272,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id856 -->
 <!-- npu="950" id857 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id857 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7294,7 +7294,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id859 -->
 <!-- npu="950" id860 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id860 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -7316,7 +7316,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1021 -->
 <!-- npu="950" id1022 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1022 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32
@@ -7338,7 +7338,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id862 -->
 <!-- npu="950" id863 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id863 -->
 
 **限制与说明**：`input`仅支持fp32
@@ -7360,7 +7360,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id865 -->
 <!-- npu="950" id866 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id866 -->
 
 **限制与说明**：
@@ -7385,7 +7385,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id868 -->
 <!-- npu="950" id869 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id869 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -7407,7 +7407,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id871 -->
 <!-- npu="950" id872 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id872 -->
 
 **限制与说明**：
@@ -7432,7 +7432,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id874 -->
 <!-- npu="950" id875 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id875 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -7454,7 +7454,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id877 -->
 <!-- npu="950" id878 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id878 -->
 
 **限制与说明**：
@@ -7479,7 +7479,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id880 -->
 <!-- npu="950" id881 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id881 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64
@@ -7501,7 +7501,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id883 -->
 <!-- npu="950" id884 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id884 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7523,7 +7523,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1212 -->
 <!-- npu="950" id1213 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1213 -->
 
 </div>
@@ -7543,7 +7543,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id886 -->
 <!-- npu="950" id887 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id887 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7565,7 +7565,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id889 -->
 <!-- npu="950" id890 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id890 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7587,7 +7587,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id892 -->
 <!-- npu="950" id893 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id893 -->
 
 **限制与说明**：
@@ -7595,7 +7595,7 @@
 - `operands`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 <!-- npu="950" id1133 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1133 -->
 
 </div>
@@ -7615,7 +7615,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id895 -->
 <!-- npu="950" id896 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id896 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7637,7 +7637,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id898 -->
 <!-- npu="950" id899 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id899 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7659,7 +7659,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id901 -->
 <!-- npu="950" id902 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id902 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7681,7 +7681,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id904 -->
 <!-- npu="950" id905 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id905 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7703,7 +7703,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id907 -->
 <!-- npu="950" id908 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id908 -->
 
 **限制与说明**： 不支持5维度及以上输入
@@ -7725,7 +7725,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1281 -->
 <!-- npu="950" id1282 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1282 -->
 
 </div>
@@ -7745,7 +7745,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1230 -->
 <!-- npu="950" id1231 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1231 -->
 
 </div>
@@ -7765,7 +7765,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id910 -->
 <!-- npu="950" id911 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id911 -->
 
 **限制与说明**：
@@ -7790,7 +7790,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1344 -->
 <!-- npu="950" id1345 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1345 -->
 
 </div>
@@ -7810,7 +7810,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id913 -->
 <!-- npu="950" id914 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id914 -->
 
 **限制与说明**： `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7832,7 +7832,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1248 -->
 <!-- npu="950" id1249 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1249 -->
 
 </div>
@@ -7852,7 +7852,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1257 -->
 <!-- npu="950" id1258 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1258 -->
 
 </div>
@@ -7872,7 +7872,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id916 -->
 <!-- npu="950" id917 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id917 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -7894,7 +7894,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1347 -->
 <!-- npu="950" id1348 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1348 -->
 
 </div>
@@ -7914,7 +7914,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id919 -->
 <!-- npu="950" id920 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id920 -->
 
 **限制与说明**：
@@ -7939,7 +7939,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id922 -->
 <!-- npu="950" id923 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id923 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，int32，int64，bool
@@ -7961,7 +7961,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id925 -->
 <!-- npu="950" id926 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id926 -->
 
 **限制与说明**： `sorted_sequence`、`values`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -7983,7 +7983,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id928 -->
 <!-- npu="950" id929 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id929 -->
 
 **限制与说明**： `a`、`b`仅支持fp16，fp32
@@ -8005,7 +8005,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1350 -->
 <!-- npu="950" id1351 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1351 -->
 
 </div>
@@ -8025,7 +8025,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id931 -->
 <!-- npu="950" id932 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id932 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -8047,7 +8047,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id934 -->
 <!-- npu="950" id935 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id935 -->
 
 </div>
@@ -8067,7 +8067,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id937 -->
 <!-- npu="950" id938 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id938 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -8089,7 +8089,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id940 -->
 <!-- npu="950" id941 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id941 -->
 
 </div>
@@ -8109,7 +8109,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id943 -->
 <!-- npu="950" id944 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id944 -->
 
 </div>
@@ -8129,7 +8129,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1323 -->
 <!-- npu="950" id1324 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1324 -->
 
 </div>
@@ -8149,7 +8149,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id946 -->
 <!-- npu="950" id947 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id947 -->
 
 **限制与说明**： `input`仅支持complex64，complex128
@@ -8171,7 +8171,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id949 -->
 <!-- npu="950" id950 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id950 -->
 
 **限制与说明**：`input`仅支持fp32，fp64
@@ -8193,7 +8193,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id952 -->
 <!-- npu="950" id953 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id953 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -8215,7 +8215,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id955 -->
 <!-- npu="950" id956 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id956 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
@@ -8237,7 +8237,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id958 -->
 <!-- npu="950" id959 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id959 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
@@ -8259,7 +8259,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id961 -->
 <!-- npu="950" id962 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id962 -->
 
 **限制与说明**：
@@ -8267,7 +8267,7 @@
 - `input`仅支持fp16，fp32
 
 <!-- npu="950" id1134 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1134 -->
 
 </div>
@@ -8287,7 +8287,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id964 -->
 <!-- npu="950" id965 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id965 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64
@@ -8309,7 +8309,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id967 -->
 <!-- npu="950" id968 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id968 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -8331,7 +8331,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id970 -->
 <!-- npu="950" id971 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id971 -->
 
 **限制与说明**：
@@ -8339,7 +8339,7 @@
 - `input`仅支持bf16，fp16，fp32
 
 <!-- npu="950" id1135 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1135 -->
 
 </div>
@@ -8359,7 +8359,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id973 -->
 <!-- npu="950" id974 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id974 -->
 
 **限制与说明**：
@@ -8367,7 +8367,7 @@
 - `input`仅支持fp16，fp32
 
 <!-- npu="950" id1136 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1136 -->
 
 </div>
@@ -8387,7 +8387,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1197 -->
 <!-- npu="950" id1198 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1198 -->
 
 </div>
@@ -8407,7 +8407,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1200 -->
 <!-- npu="950" id1201 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1201 -->
 
 </div>
@@ -8427,7 +8427,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id976 -->
 <!-- npu="950" id977 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id977 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int32
@@ -8449,7 +8449,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1353 -->
 <!-- npu="950" id1354 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1354 -->
 
 </div>
@@ -8469,7 +8469,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1356 -->
 <!-- npu="950" id1357 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1357 -->
 
 </div>
@@ -8489,7 +8489,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1359 -->
 <!-- npu="950" id1360 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1360 -->
 
 </div>
@@ -8509,7 +8509,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id979 -->
 <!-- npu="950" id980 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id980 -->
 
 **限制与说明**：
@@ -8534,7 +8534,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1263 -->
 <!-- npu="950" id1264 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1264 -->
 
 </div>
@@ -8554,7 +8554,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id982 -->
 <!-- npu="950" id983 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id983 -->
 
 **限制与说明**：
@@ -8564,7 +8564,7 @@
 - 输入最大支持6维
 
 <!-- npu="950" id1137 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。当输入数据类型为`fp32`且`shape`为2维时，可将`cube_math_type`设为`4`，此时会使用Vector Core进行计算以提升结果精度，部分场景下可能导致算子性能下降。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。当输入数据类型为`fp32`且`shape`为2维时，可将`cube_math_type`设为`4`，此时会使用Vector Core进行计算以提升结果精度，部分场景下可能导致算子性能下降。
 <!-- end id1137 -->
 
 </div>
@@ -8584,7 +8584,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id985 -->
 <!-- npu="950" id986 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id986 -->
 
 **限制与说明**：
@@ -8592,7 +8592,7 @@
 - `input`仅支持fp16，fp32
 
 <!-- npu="950" id1138 -->
-- 在<term>Atlas 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+- 在<term>Ascend 950PR&950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1138 -->
 
 </div>
@@ -8612,7 +8612,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1009 -->
 <!-- npu="950" id1010 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1010 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
@@ -8634,7 +8634,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1272 -->
 <!-- npu="950" id1273 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1273 -->
 
 </div>
@@ -8654,7 +8654,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id988 -->
 <!-- npu="950" id989 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id989 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -8676,7 +8676,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id991 -->
 <!-- npu="950" id992 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id992 -->
 
 </div>
@@ -8696,7 +8696,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1317 -->
 <!-- npu="950" id1318 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1318 -->
 
 </div>
@@ -8716,7 +8716,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1275 -->
 <!-- npu="950" id1276 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1276 -->
 
 </div>
@@ -8736,7 +8736,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1254 -->
 <!-- npu="950" id1255 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1255 -->
 
 </div>
@@ -8756,7 +8756,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id994 -->
 <!-- npu="950" id995 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id995 -->
 
 **限制与说明**： `y`、`x`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
@@ -8778,7 +8778,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id997 -->
 <!-- npu="950" id998 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id998 -->
 
 **限制与说明**： `y`、`x`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -8800,7 +8800,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1000 -->
 <!-- npu="950" id1001 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1001 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
@@ -8822,11 +8822,11 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1148 -->
 <!-- npu="950" id1149 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1149 -->
 
 <!-- npu="950" id1139 -->
-**限制与说明**： 在<term>Atlas 950PR&950DT系列产品</term>上，`torch._foreach_abs`不支持`complex`数据类型。
+**限制与说明**： 在<term>Ascend 950PR&950DT系列产品</term>上，`torch._foreach_abs`不支持`complex`数据类型。
 <!-- end id1139 -->
 
 </div>
@@ -8846,7 +8846,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1362 -->
 <!-- npu="950" id1363 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1363 -->
 
 </div>
@@ -8866,7 +8866,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1365 -->
 <!-- npu="950" id1366 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1366 -->
 
 </div>
@@ -8886,7 +8886,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1368 -->
 <!-- npu="950" id1369 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1369 -->
 
 </div>
@@ -8906,7 +8906,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1015 -->
 <!-- npu="950" id1016 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1016 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -8928,7 +8928,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1371 -->
 <!-- npu="950" id1372 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1372 -->
 
 </div>
@@ -8948,7 +8948,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1374 -->
 <!-- npu="950" id1375 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1375 -->
 
 </div>
@@ -8968,7 +8968,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1377 -->
 <!-- npu="950" id1378 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1378 -->
 
 </div>
@@ -8988,7 +8988,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1380 -->
 <!-- npu="950" id1381 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1381 -->
 
 </div>
@@ -9008,7 +9008,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1383 -->
 <!-- npu="950" id1384 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1384 -->
 
 </div>
@@ -9028,7 +9028,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1386 -->
 <!-- npu="950" id1387 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1387 -->
 
 </div>
@@ -9048,7 +9048,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1389 -->
 <!-- npu="950" id1390 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1390 -->
 
 </div>
@@ -9068,7 +9068,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1392 -->
 <!-- npu="950" id1393 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1393 -->
 
 </div>
@@ -9088,7 +9088,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1395 -->
 <!-- npu="950" id1396 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1396 -->
 
 </div>
@@ -9108,7 +9108,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1398 -->
 <!-- npu="950" id1399 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1399 -->
 
 </div>
@@ -9128,7 +9128,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1401 -->
 <!-- npu="950" id1402 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1402 -->
 
 </div>
@@ -9148,7 +9148,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1404 -->
 <!-- npu="950" id1405 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1405 -->
 
 </div>
@@ -9168,7 +9168,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1407 -->
 <!-- npu="950" id1408 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1408 -->
 
 </div>
@@ -9188,7 +9188,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1410 -->
 <!-- npu="950" id1411 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1411 -->
 
 </div>
@@ -9208,7 +9208,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1413 -->
 <!-- npu="950" id1414 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1414 -->
 
 </div>
@@ -9228,7 +9228,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1416 -->
 <!-- npu="950" id1417 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1417 -->
 
 </div>
@@ -9248,7 +9248,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1419 -->
 <!-- npu="950" id1420 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1420 -->
 
 </div>
@@ -9268,7 +9268,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1422 -->
 <!-- npu="950" id1423 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1423 -->
 
 </div>
@@ -9288,7 +9288,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1425 -->
 <!-- npu="950" id1426 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1426 -->
 
 </div>
@@ -9308,7 +9308,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1428 -->
 <!-- npu="950" id1429 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1429 -->
 
 </div>
@@ -9328,7 +9328,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1431 -->
 <!-- npu="950" id1432 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1432 -->
 
 </div>
@@ -9348,7 +9348,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1434 -->
 <!-- npu="950" id1435 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1435 -->
 
 </div>
@@ -9368,7 +9368,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1437 -->
 <!-- npu="950" id1438 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1438 -->
 
 </div>
@@ -9388,7 +9388,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1440 -->
 <!-- npu="950" id1441 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1441 -->
 
 </div>
@@ -9408,7 +9408,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1443 -->
 <!-- npu="950" id1444 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1444 -->
 
 </div>
@@ -9428,7 +9428,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1446 -->
 <!-- npu="950" id1447 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1447 -->
 
 </div>
@@ -9448,7 +9448,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1449 -->
 <!-- npu="950" id1450 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1450 -->
 
 </div>
@@ -9468,7 +9468,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1452 -->
 <!-- npu="950" id1453 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1453 -->
 
 </div>
@@ -9488,7 +9488,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1018 -->
 <!-- npu="950" id1019 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1019 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，int8，int32，int64
@@ -9510,7 +9510,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1455 -->
 <!-- npu="950" id1456 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1456 -->
 
 </div>
@@ -9530,7 +9530,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1458 -->
 <!-- npu="950" id1459 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1459 -->
 
 </div>
@@ -9550,7 +9550,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1461 -->
 <!-- npu="950" id1462 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1462 -->
 
 </div>
@@ -9570,7 +9570,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1464 -->
 <!-- npu="950" id1465 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1465 -->
 
 </div>
@@ -9590,7 +9590,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1467 -->
 <!-- npu="950" id1468 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1468 -->
 
 </div>
@@ -9610,7 +9610,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1470 -->
 <!-- npu="950" id1471 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1471 -->
 
 </div>
@@ -9630,7 +9630,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1473 -->
 <!-- npu="950" id1474 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1474 -->
 
 </div>
@@ -9650,7 +9650,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1476 -->
 <!-- npu="950" id1477 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1477 -->
 
 </div>
@@ -9670,7 +9670,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1012 -->
 <!-- npu="950" id1013 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1013 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -9692,7 +9692,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1479 -->
 <!-- npu="950" id1480 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1480 -->
 
 </div>
@@ -9712,7 +9712,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1482 -->
 <!-- npu="950" id1483 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1483 -->
 
 </div>
@@ -9732,7 +9732,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1485 -->
 <!-- npu="950" id1486 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1486 -->
 
 </div>
@@ -9752,7 +9752,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1488 -->
 <!-- npu="950" id1489 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1489 -->
 
 </div>
@@ -9772,7 +9772,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1491 -->
 <!-- npu="950" id1492 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1492 -->
 
 </div>
@@ -9792,7 +9792,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1494 -->
 <!-- npu="950" id1495 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1495 -->
 
 </div>
@@ -9812,7 +9812,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1497 -->
 <!-- npu="950" id1498 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1498 -->
 
 </div>
@@ -9832,7 +9832,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1500 -->
 <!-- npu="950" id1501 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1501 -->
 
 </div>
@@ -9852,7 +9852,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1503 -->
 <!-- npu="950" id1504 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1504 -->
 
 </div>
@@ -9872,7 +9872,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1506 -->
 <!-- npu="950" id1507 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1507 -->
 
 </div>
@@ -9892,7 +9892,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1509 -->
 <!-- npu="950" id1510 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1510 -->
 
 </div>
@@ -9912,7 +9912,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1512 -->
 <!-- npu="950" id1513 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1513 -->
 
 </div>
@@ -9934,7 +9934,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1024 -->
 <!-- npu="950" id1025 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1025 -->
 
 </div>
@@ -9954,7 +9954,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1027 -->
 <!-- npu="950" id1028 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1028 -->
 
 **限制与说明**：`input`仅支持fp32
@@ -9976,7 +9976,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1030 -->
 <!-- npu="950" id1031 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1031 -->
 
 </div>
@@ -9996,7 +9996,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1033 -->
 <!-- npu="950" id1034 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1034 -->
 
 </div>
@@ -10016,7 +10016,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1036 -->
 <!-- npu="950" id1037 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1037 -->
 
 **限制与说明**：
@@ -10041,7 +10041,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1039 -->
 <!-- npu="950" id1040 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1040 -->
 
 </div>
@@ -10061,7 +10061,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1045 -->
 <!-- npu="950" id1046 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1046 -->
 
 </div>
@@ -10081,7 +10081,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1048 -->
 <!-- npu="950" id1049 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1049 -->
 
 </div>
@@ -10101,7 +10101,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1051 -->
 <!-- npu="950" id1052 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1052 -->
 
 <!-- npu="910b,A3,950" id1514 -->
@@ -10146,7 +10146,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1057 -->
 <!-- npu="950" id1058 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1058 -->
 
 </div>
@@ -10166,7 +10166,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1236 -->
 <!-- npu="950" id1237 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1237 -->
 
 </div>
@@ -10186,7 +10186,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1060 -->
 <!-- npu="950" id1061 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1061 -->
 
 </div>
@@ -10206,7 +10206,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1063 -->
 <!-- npu="950" id1064 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1064 -->
 
 </div>
@@ -10226,7 +10226,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1066 -->
 <!-- npu="950" id1067 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1067 -->
 
 </div>
@@ -10248,7 +10248,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1072 -->
 <!-- npu="950" id1073 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1073 -->
 
 </div>
@@ -10268,7 +10268,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1075 -->
 <!-- npu="950" id1076 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1076 -->
 
 <a class="method_anchor" id="torch_SymFloat_as_integer_ratio"></a>
@@ -10288,7 +10288,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1142 -->
 <!-- npu="950" id1143 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1143 -->
 
 </div>
@@ -10310,7 +10310,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1069 -->
 <!-- npu="950" id1070 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1070 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -10332,7 +10332,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1078 -->
 <!-- npu="950" id1079 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1079 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -10354,7 +10354,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1154 -->
 <!-- npu="950" id1155 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1155 -->
 
 </div>
@@ -10374,7 +10374,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1081 -->
 <!-- npu="950" id1082 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1082 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -10396,7 +10396,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1087 -->
 <!-- npu="950" id1088 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1088 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -10418,7 +10418,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1090 -->
 <!-- npu="950" id1091 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1091 -->
 
 </div>
@@ -10438,7 +10438,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1093 -->
 <!-- npu="950" id1094 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1094 -->
 
 </div>
@@ -10479,7 +10479,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1145 -->
 <!-- npu="950" id1146 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1146 -->
 
 </div>
@@ -10501,7 +10501,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1206 -->
 <!-- npu="950" id1207 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1207 -->
 
 </div>
@@ -10523,7 +10523,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1142 -->
 <!-- npu="950" id1143 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1143 -->
 
 </div>
@@ -10545,7 +10545,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1096 -->
 <!-- npu="950" id1097 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1097 -->
 
 **限制与说明**： `backend`可支持npugraphs，整体功能与`backend`="cudagraphs"一致
@@ -10569,7 +10569,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1099 -->
 <!-- npu="950" id1100 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1100 -->
 
 <a class="method_anchor" id="torch_Tag_name"></a>
@@ -10589,7 +10589,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id1102 -->
 <!-- npu="950" id1103 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id1103 -->
 
 </div>

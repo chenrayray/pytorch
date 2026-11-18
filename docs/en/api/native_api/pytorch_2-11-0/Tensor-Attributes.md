@@ -40,7 +40,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 </div>
@@ -62,7 +62,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id6 -->
 
 </div>
@@ -84,7 +84,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id9 -->
 
 </div>
@@ -106,7 +106,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id12 -->
 
 **Constraints & Notes**: 

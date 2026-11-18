@@ -49,5 +49,5 @@ unset RANK_TABLE_FILE
 - <term>Atlas A3系列产品</term>
 <!-- end id3 -->
 <!-- npu="950" id4 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id4 -->

@@ -42,7 +42,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 **Constraints & Notes**:
@@ -67,7 +67,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id6 -->
 
 </div>
@@ -89,7 +89,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id9 -->
 
 </div>
@@ -109,7 +109,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id12 -->
 
 **Constraints & Notes**: `tensor` only supports fp32
@@ -131,7 +131,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id14 -->
 <!-- npu="950" id15 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id15 -->
 
 **Constraints & Notes**: `tensor` only supports fp32
@@ -153,7 +153,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id215 -->
 <!-- npu="950" id216 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id216 -->
 
 </div>
@@ -179,7 +179,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id18 -->
 
 </div>
@@ -199,7 +199,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id20 -->
 <!-- npu="950" id21 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id21 -->
 
 </div>
@@ -219,7 +219,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id23 -->
 <!-- npu="950" id24 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id24 -->
 
 </div>
@@ -239,7 +239,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id26 -->
 <!-- npu="950" id27 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id27 -->
 
 </div>
@@ -265,7 +265,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id197 -->
 <!-- npu="950" id198 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id198 -->
 </div>
 
@@ -290,7 +290,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id29 -->
 <!-- npu="950" id30 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id30 -->
 
 </div>
@@ -310,7 +310,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id32 -->
 <!-- npu="950" id33 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id33 -->
 
 </div>
@@ -330,7 +330,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id35 -->
 <!-- npu="950" id36 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id36 -->
 
 </div>
@@ -350,7 +350,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id38 -->
 <!-- npu="950" id39 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id39 -->
 
 </div>
@@ -370,7 +370,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id41 -->
 <!-- npu="950" id42 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id42 -->
 
 </div>
@@ -392,7 +392,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id44 -->
 <!-- npu="950" id45 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id45 -->
 
 </div>
@@ -412,7 +412,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id47 -->
 <!-- npu="950" id48 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id48 -->
 
 </div>
@@ -432,7 +432,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id50 -->
 <!-- npu="950" id51 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id51 -->
 
 </div>
@@ -452,7 +452,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id53 -->
 <!-- npu="950" id54 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id54 -->
 
 </div>
@@ -472,7 +472,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id56 -->
 <!-- npu="950" id57 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id57 -->
 
 **Constraints & Notes**: `inputs` only supports fp32
@@ -494,7 +494,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id59 -->
 <!-- npu="950" id60 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id60 -->
 
 **Constraints & Notes**: `inputs` only supports fp32
@@ -516,7 +516,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id62 -->
 <!-- npu="950" id63 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id63 -->
 
 **Constraints & Notes**: `inputs` only supports fp32
@@ -538,7 +538,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id65 -->
 <!-- npu="950" id66 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id66 -->
 
 **Constraints & Notes**: `inputs` only supports fp32
@@ -560,7 +560,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id68 -->
 <!-- npu="950" id69 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id69 -->
 
 **Constraints & Notes**: `inputs` only supports fp32
@@ -582,7 +582,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id71 -->
 <!-- npu="950" id72 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id72 -->
 
 **Constraints & Notes**: `inputs` only supports fp32
@@ -606,7 +606,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id74 -->
 <!-- npu="950" id75 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id75 -->
 
 > <font size="3">forward()</font>
@@ -624,7 +624,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id77 -->
 <!-- npu="950" id78 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id78 -->
 
 </div>
@@ -644,7 +644,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id80 -->
 <!-- npu="950" id81 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id81 -->
 
 </div>
@@ -664,7 +664,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id83 -->
 <!-- npu="950" id84 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id84 -->
 
 </div>
@@ -684,7 +684,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id86 -->
 <!-- npu="950" id87 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id87 -->
 
 </div>
@@ -712,7 +712,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id89 -->
 <!-- npu="950" id90 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id90 -->
 
 </div>
@@ -732,7 +732,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id92 -->
 <!-- npu="950" id93 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id93 -->
 
 </div>
@@ -752,7 +752,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id95 -->
 <!-- npu="950" id96 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id96 -->
 
 </div>
@@ -772,7 +772,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id98 -->
 <!-- npu="950" id99 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id99 -->
 
 </div>
@@ -794,7 +794,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id215 -->
 <!-- npu="950" id216 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id216 -->
 
 </div>
@@ -816,7 +816,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id101 -->
 <!-- npu="950" id102 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id102 -->
 
 </div>
@@ -836,7 +836,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id104 -->
 <!-- npu="950" id105 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id105 -->
 
 </div>
@@ -856,7 +856,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id107 -->
 <!-- npu="950" id108 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id108 -->
 
 > <font size="3">forward()</font>
@@ -874,7 +874,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id110 -->
 <!-- npu="950" id111 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id111 -->
 
 </div>
@@ -894,7 +894,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id113 -->
 <!-- npu="950" id114 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id114 -->
 
 </div>
@@ -914,7 +914,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id218 -->
 <!-- npu="950" id219 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id219 -->
 
 </div>
@@ -934,7 +934,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id116 -->
 <!-- npu="950" id117 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id117 -->
 
 </div>
@@ -958,7 +958,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id218 -->
 <!-- npu="950" id219 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id219 -->
 
 </div>
@@ -978,7 +978,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id221 -->
 <!-- npu="950" id222 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id222 -->
 
 </div>
@@ -998,7 +998,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id119 -->
 <!-- npu="950" id120 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id120 -->
 
 **Constraints & Notes**: When collecting profiling data on the NPU, set "`use_device`" to "npu". For example:
@@ -1025,7 +1025,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id122 -->
 <!-- npu="950" id123 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id123 -->
 
 </div>
@@ -1045,7 +1045,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id125 -->
 <!-- npu="950" id126 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id126 -->
 
 </div>
@@ -1065,7 +1065,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id128 -->
 <!-- npu="950" id129 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id129 -->
 
 </div>
@@ -1085,7 +1085,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id131 -->
 <!-- npu="950" id132 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id132 -->
 
 </div>
@@ -1105,7 +1105,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Not Supported
 <!-- end id134 -->
 <!-- npu="950" id135 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id135 -->
 
 </div>
@@ -1125,7 +1125,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Not Supported
 <!-- end id137 -->
 <!-- npu="950" id138 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id138 -->
 
 </div>
@@ -1145,7 +1145,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Not Supported
 <!-- end id140 -->
 <!-- npu="950" id141 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id141 -->
 
 </div>
@@ -1165,7 +1165,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id143 -->
 <!-- npu="950" id144 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id144 -->
 
 </div>
@@ -1185,7 +1185,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id146 -->
 <!-- npu="950" id147 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id147 -->
 
 > <font size="3">increment_step()</font>
@@ -1203,7 +1203,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id149 -->
 <!-- npu="950" id150 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id150 -->
 
 </div>
@@ -1223,7 +1223,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id152 -->
 <!-- npu="950" id153 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id153 -->
 
 </div>
@@ -1245,7 +1245,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id197 -->
 <!-- npu="950" id198 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id198 -->
 
 > <font size="3">name</font>
@@ -1263,7 +1263,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id200 -->
 <!-- npu="950" id201 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id201 -->
 
 </div>
@@ -1283,7 +1283,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id224 -->
 <!-- npu="950" id225 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id225 -->
 
 </div>
@@ -1305,7 +1305,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id224 -->
 <!-- npu="950" id225 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id225 -->
 
 > <font size="3">values()</font>
@@ -1323,7 +1323,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id155 -->
 <!-- npu="950" id156 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id156 -->
 
 </div>
@@ -1343,7 +1343,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id203 -->
 <!-- npu="950" id204 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id204 -->
 
 </div>
@@ -1363,7 +1363,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id206 -->
 <!-- npu="950" id207 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id207 -->
 
 </div>
@@ -1383,7 +1383,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id209 -->
 <!-- npu="950" id210 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id210 -->
 
 </div>
@@ -1403,7 +1403,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id212 -->
 <!-- npu="950" id213 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id213 -->
 
 </div>
@@ -1425,7 +1425,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id200 -->
 <!-- npu="950" id201 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id201 -->
 
 > <font size="3">elapsed_us()</font>
@@ -1443,7 +1443,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id203 -->
 <!-- npu="950" id204 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id204 -->
 
 </div>
@@ -1467,7 +1467,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id158 -->
 <!-- npu="950" id159 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id159 -->
 
 </div>
@@ -1487,7 +1487,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id161 -->
 <!-- npu="950" id162 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id162 -->
 
 </div>
@@ -1507,7 +1507,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id164 -->
 <!-- npu="950" id165 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id165 -->
 
 </div>
@@ -1533,7 +1533,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id167 -->
 <!-- npu="950" id168 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id168 -->
 
 </div>
@@ -1553,7 +1553,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id170 -->
 <!-- npu="950" id171 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id171 -->
 
 </div>
@@ -1573,7 +1573,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id173 -->
 <!-- npu="950" id174 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id174 -->
 
 </div>
@@ -1593,7 +1593,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id176 -->
 <!-- npu="950" id177 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id177 -->
 
 </div>
@@ -1613,7 +1613,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id179 -->
 <!-- npu="950" id180 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id180 -->
 
 </div>
@@ -1635,7 +1635,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id182 -->
 <!-- npu="950" id183 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id183 -->
 
 </div>
@@ -1655,7 +1655,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id185 -->
 <!-- npu="950" id186 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id186 -->
 
 </div>
@@ -1675,7 +1675,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id188 -->
 <!-- npu="950" id189 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id189 -->
 
 </div>
@@ -1695,7 +1695,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id191 -->
 <!-- npu="950" id192 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id192 -->
 
 </div>
@@ -1715,7 +1715,7 @@ with torch.autograd.profiler.profile(use_device="npu") as prof:
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id194 -->
 <!-- npu="950" id195 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id195 -->
 
 </div>

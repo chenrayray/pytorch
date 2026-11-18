@@ -60,7 +60,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id541 -->
 <!-- npu="950" id542 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id542 -->
 
 </div>
@@ -80,7 +80,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id544 -->
 <!-- npu="950" id545 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id545 -->
 
 </div>
@@ -100,7 +100,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id3 -->
 
 </div>
@@ -141,7 +141,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id547 -->
 <!-- npu="950" id548 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id548 -->
 
 </div>
@@ -161,7 +161,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id12 -->
 
 </div>
@@ -181,7 +181,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id14 -->
 <!-- npu="950" id15 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id15 -->
 
 </div>
@@ -201,7 +201,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id9 -->
 
 </div>
@@ -221,7 +221,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id550 -->
 <!-- npu="950" id551 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id551 -->
 
 </div>
@@ -241,7 +241,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id553 -->
 <!-- npu="950" id554 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id554 -->
 
 </div>
@@ -261,7 +261,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id556 -->
 <!-- npu="950" id557 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id557 -->
 
 </div>
@@ -281,7 +281,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id559 -->
 <!-- npu="950" id560 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id560 -->
 
 </div>
@@ -303,7 +303,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id562 -->
 <!-- npu="950" id563 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id563 -->
 
 </div>
@@ -323,7 +323,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id565 -->
 <!-- npu="950" id566 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id566 -->
 
 </div>
@@ -343,7 +343,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id568 -->
 <!-- npu="950" id569 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id569 -->
 
 </div>
@@ -385,7 +385,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id18 -->
 
 <a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_from_dict"></a>
@@ -405,7 +405,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id20 -->
 <!-- npu="950" id21 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id21 -->
 
 </div>
@@ -427,7 +427,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id23 -->
 <!-- npu="950" id24 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id24 -->
 
 </div>
@@ -470,7 +470,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id29 -->
 <!-- npu="950" id30 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id30 -->
 
 </div>
@@ -492,7 +492,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id32 -->
 <!-- npu="950" id33 -->
-- <term>Atlas 950PR&950DT系列产品</term>：不支持
+- <term>Ascend 950PR&950DT系列产品</term>：不支持
 <!-- end id33 -->
 
 </div>
@@ -514,7 +514,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id35 -->
 <!-- npu="950" id36 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id36 -->
 
 </div>
@@ -536,7 +536,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id38 -->
 <!-- npu="950" id39 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id39 -->
 
 </div>
@@ -558,7 +558,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id41 -->
 <!-- npu="950" id42 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id42 -->
 
 </div>
@@ -578,7 +578,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id44 -->
 <!-- npu="950" id45 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id45 -->
 
 </div>
@@ -600,7 +600,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id47 -->
 <!-- npu="950" id48 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id48 -->
 
 <a class="method_anchor" id="torch_ao_quantization_backend_config_BackendConfig_configs"></a>
@@ -620,7 +620,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id50 -->
 <!-- npu="950" id51 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id51 -->
 
 </div>
@@ -642,7 +642,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id53 -->
 <!-- npu="950" id54 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id54 -->
 
 </div>
@@ -664,7 +664,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id56 -->
 <!-- npu="950" id57 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id57 -->
 
 </div>
@@ -686,7 +686,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id59 -->
 <!-- npu="950" id60 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id60 -->
 
 </div>
@@ -708,7 +708,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id62 -->
 <!-- npu="950" id63 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id63 -->
 
 </div>
@@ -730,7 +730,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id65 -->
 <!-- npu="950" id66 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id66 -->
 
 </div>
@@ -752,7 +752,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id68 -->
 <!-- npu="950" id69 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id69 -->
 
 <a class="method_anchor" id="torch_ao_quantization_backend_config_BackendPatternConfig_add_dtype_config"></a>
@@ -772,7 +772,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id71 -->
 <!-- npu="950" id72 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id72 -->
 
 </div>
@@ -794,7 +794,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id74 -->
 <!-- npu="950" id75 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id75 -->
 
 </div>
@@ -816,7 +816,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id77 -->
 <!-- npu="950" id78 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id78 -->
 
 </div>
@@ -838,7 +838,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id80 -->
 <!-- npu="950" id81 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id81 -->
 
 </div>
@@ -860,7 +860,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id83 -->
 <!-- npu="950" id84 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id84 -->
 
 </div>
@@ -882,7 +882,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id86 -->
 <!-- npu="950" id87 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id87 -->
 
 </div>
@@ -904,7 +904,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id89 -->
 <!-- npu="950" id90 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id90 -->
 
 </div>
@@ -926,7 +926,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id92 -->
 <!-- npu="950" id93 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id93 -->
 
 </div>
@@ -948,7 +948,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id95 -->
 <!-- npu="950" id96 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id96 -->
 
 </div>
@@ -970,7 +970,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id98 -->
 <!-- npu="950" id99 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id99 -->
 
 </div>
@@ -992,7 +992,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id101 -->
 <!-- npu="950" id102 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id102 -->
 
 </div>
@@ -1014,7 +1014,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id104 -->
 <!-- npu="950" id105 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id105 -->
 
 <a class="method_anchor" id="torch_ao_quantization_backend_config_DTypeConfig_from_dict"></a>
@@ -1034,7 +1034,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id107 -->
 <!-- npu="950" id108 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id108 -->
 
 </div>
@@ -1056,7 +1056,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id110 -->
 <!-- npu="950" id111 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id111 -->
 
 </div>
@@ -1078,7 +1078,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id113 -->
 <!-- npu="950" id114 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id114 -->
 
 </div>
@@ -1098,7 +1098,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id116 -->
 <!-- npu="950" id117 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id117 -->
 
 <a class="method_anchor" id="torch_ao_quantization_backend_config_ObservationType_INPUT_OUTPUT_NOT_OBSERVED"></a>
@@ -1118,7 +1118,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id119 -->
 <!-- npu="950" id120 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id120 -->
 
 </div>
@@ -1140,7 +1140,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id122 -->
 <!-- npu="950" id123 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id123 -->
 
 </div>
@@ -1162,7 +1162,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id125 -->
 <!-- npu="950" id126 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id126 -->
 
 </div>
@@ -1186,7 +1186,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id128 -->
 <!-- npu="950" id129 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id129 -->
 
 <a class="method_anchor" id="torch_ao_quantization_fx_custom_config_FuseCustomConfig_from_dict"></a>
@@ -1206,7 +1206,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id131 -->
 <!-- npu="950" id132 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id132 -->
 
 </div>
@@ -1228,7 +1228,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id134 -->
 <!-- npu="950" id135 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id135 -->
 
 </div>
@@ -1250,7 +1250,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id137 -->
 <!-- npu="950" id138 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id138 -->
 
 </div>
@@ -1272,7 +1272,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id140 -->
 <!-- npu="950" id141 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id141 -->
 
 <a class="method_anchor" id="torch_ao_quantization_fx_custom_config_PrepareCustomConfig_from_dict"></a>
@@ -1292,7 +1292,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id143 -->
 <!-- npu="950" id144 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id144 -->
 
 </div>
@@ -1314,7 +1314,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id146 -->
 <!-- npu="950" id147 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id147 -->
 
 </div>
@@ -1336,7 +1336,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id149 -->
 <!-- npu="950" id150 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id150 -->
 
 </div>
@@ -1358,7 +1358,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id152 -->
 <!-- npu="950" id153 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id153 -->
 
 </div>
@@ -1380,7 +1380,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id155 -->
 <!-- npu="950" id156 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id156 -->
 
 </div>
@@ -1402,7 +1402,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id158 -->
 <!-- npu="950" id159 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id159 -->
 
 </div>
@@ -1424,7 +1424,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id161 -->
 <!-- npu="950" id162 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id162 -->
 
 </div>
@@ -1446,7 +1446,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id164 -->
 <!-- npu="950" id165 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id165 -->
 
 </div>
@@ -1468,7 +1468,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id167 -->
 <!-- npu="950" id168 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id168 -->
 
 </div>
@@ -1490,7 +1490,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id170 -->
 <!-- npu="950" id171 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id171 -->
 
 </div>
@@ -1512,7 +1512,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id173 -->
 <!-- npu="950" id174 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id174 -->
 
 <a class="method_anchor" id="torch_ao_quantization_fx_custom_config_ConvertCustomConfig_from_dict"></a>
@@ -1532,7 +1532,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id176 -->
 <!-- npu="950" id177 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id177 -->
 
 </div>
@@ -1554,7 +1554,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id179 -->
 <!-- npu="950" id180 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id180 -->
 
 </div>
@@ -1576,7 +1576,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id182 -->
 <!-- npu="950" id183 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id183 -->
 
 </div>
@@ -1598,7 +1598,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id185 -->
 <!-- npu="950" id186 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id186 -->
 
 </div>
@@ -1620,7 +1620,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id188 -->
 <!-- npu="950" id189 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id189 -->
 
 </div>
@@ -1642,7 +1642,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id575 -->
 <!-- npu="950" id576 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id576 -->
 
 </div>
@@ -1682,7 +1682,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id582 -->
 <!-- npu="950" id583 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id583 -->
 
 </div>
@@ -1704,7 +1704,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id535 -->
 <!-- npu="950" id536 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id536 -->
 
 </div>
@@ -1724,7 +1724,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id523 -->
 <!-- npu="950" id524 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id524 -->
 
 </div>
@@ -1744,7 +1744,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id191 -->
 <!-- npu="950" id192 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id192 -->
 
 <a class="method_anchor" id="torch_ao_quantization_observer_ObserverBase_with_args"></a>
@@ -1764,7 +1764,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id194 -->
 <!-- npu="950" id195 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id195 -->
 
 </div>
@@ -1786,7 +1786,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id197 -->
 <!-- npu="950" id198 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id198 -->
 
 </div>
@@ -1808,7 +1808,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id200 -->
 <!-- npu="950" id201 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id201 -->
 
 <a class="method_anchor" id="torch_ao_quantization_observer_MinMaxObserver_calculate_qparams"></a>
@@ -1828,7 +1828,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id203 -->
 <!-- npu="950" id204 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id204 -->
 
 </div>
@@ -1850,7 +1850,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id206 -->
 <!-- npu="950" id207 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id207 -->
 
 </div>
@@ -1872,7 +1872,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id209 -->
 <!-- npu="950" id210 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id210 -->
 
 </div>
@@ -1894,7 +1894,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id212 -->
 <!-- npu="950" id213 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id213 -->
 
 </div>
@@ -1914,7 +1914,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id215 -->
 <!-- npu="950" id216 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id216 -->
 
 <a class="method_anchor" id="torch_ao_quantization_observer_PerChannelMinMaxObserver_reset_min_max_vals"></a>
@@ -1934,7 +1934,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id218 -->
 <!-- npu="950" id219 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id219 -->
 
 </div>
@@ -1956,7 +1956,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id221 -->
 <!-- npu="950" id222 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id222 -->
 
 </div>
@@ -1976,7 +1976,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id224 -->
 <!-- npu="950" id225 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id225 -->
 
 </div>
@@ -1996,7 +1996,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id227 -->
 <!-- npu="950" id228 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id228 -->
 
 </div>
@@ -2016,7 +2016,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id230 -->
 <!-- npu="950" id231 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id231 -->
 
 **限制与说明**：可能回退至CPU执行
@@ -2038,7 +2038,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id233 -->
 <!-- npu="950" id234 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id234 -->
 
 </div>
@@ -2058,7 +2058,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id236 -->
 <!-- npu="950" id237 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id237 -->
 
 </div>
@@ -2078,7 +2078,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id239 -->
 <!-- npu="950" id240 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id240 -->
 
 </div>
@@ -2098,7 +2098,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id242 -->
 <!-- npu="950" id243 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id243 -->
 
 </div>
@@ -2118,7 +2118,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id245 -->
 <!-- npu="950" id246 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id246 -->
 
 </div>
@@ -2138,7 +2138,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id248 -->
 <!-- npu="950" id249 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id249 -->
 
 </div>
@@ -2158,7 +2158,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id251 -->
 <!-- npu="950" id252 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id252 -->
 
 </div>
@@ -2178,7 +2178,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id254 -->
 <!-- npu="950" id255 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id255 -->
 
 </div>
@@ -2198,7 +2198,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id257 -->
 <!-- npu="950" id258 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id258 -->
 
 </div>
@@ -2218,7 +2218,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id260 -->
 <!-- npu="950" id261 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id261 -->
 
 </div>
@@ -2238,7 +2238,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id263 -->
 <!-- npu="950" id264 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id264 -->
 
 </div>
@@ -2258,7 +2258,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id730 -->
 <!-- npu="950" id731 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id731 -->
 
 </div>
@@ -2278,7 +2278,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id733 -->
 <!-- npu="950" id734 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id734 -->
 
 </div>
@@ -2298,7 +2298,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id736 -->
 <!-- npu="950" id737 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id737 -->
 
 </div>
@@ -2318,7 +2318,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id739 -->
 <!-- npu="950" id740 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id740 -->
 
 </div>
@@ -2338,7 +2338,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id742 -->
 <!-- npu="950" id743 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id743 -->
 
 </div>
@@ -2358,7 +2358,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id745 -->
 <!-- npu="950" id746 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id746 -->
 
 </div>
@@ -2378,7 +2378,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id748 -->
 <!-- npu="950" id749 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id749 -->
 
 </div>
@@ -2398,7 +2398,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id751 -->
 <!-- npu="950" id752 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id752 -->
 
 </div>
@@ -2420,7 +2420,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id538 -->
 <!-- npu="950" id539 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id539 -->
 
 <a class="method_anchor" id="torch_ao_quantization_observer_AffineQuantizedObserverBase_calculate_qparams"></a>
@@ -2440,7 +2440,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id526 -->
 <!-- npu="950" id527 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id527 -->
 
 </div>
@@ -2462,7 +2462,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id529 -->
 <!-- npu="950" id530 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id530 -->
 
 </div>
@@ -2484,7 +2484,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id788 -->
 <!-- npu="950" id789 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id789 -->
 
 </div>
@@ -2506,7 +2506,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id532 -->
 <!-- npu="950" id533 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id533 -->
 
 </div>
@@ -2526,7 +2526,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id727 -->
 <!-- npu="950" id728 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id728 -->
 
 </div>
@@ -2546,7 +2546,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id266 -->
 <!-- npu="950" id267 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id267 -->
 
 **限制与说明**：可能回退至CPU执行
@@ -2568,7 +2568,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id269 -->
 <!-- npu="950" id270 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id270 -->
 
 </div>
@@ -2588,7 +2588,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id272 -->
 <!-- npu="950" id273 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id273 -->
 
 **限制与说明**：可能回退至CPU执行
@@ -2610,7 +2610,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id275 -->
 <!-- npu="950" id276 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id276 -->
 
 </div>
@@ -2630,7 +2630,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id278 -->
 <!-- npu="950" id279 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id279 -->
 
 </div>
@@ -2650,7 +2650,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id281 -->
 <!-- npu="950" id282 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id282 -->
 
 </div>
@@ -2670,7 +2670,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id284 -->
 <!-- npu="950" id285 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id285 -->
 
 </div>
@@ -2690,7 +2690,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id767 -->
 <!-- npu="950" id768 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id768 -->
 
 </div>
@@ -2710,7 +2710,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id785 -->
 <!-- npu="950" id786 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id786 -->
 
 </div>
@@ -2730,7 +2730,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id782 -->
 <!-- npu="950" id783 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id783 -->
 
 </div>
@@ -2750,7 +2750,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id779 -->
 <!-- npu="950" id780 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id780 -->
 
 </div>
@@ -2770,7 +2770,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id770 -->
 <!-- npu="950" id771 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id771 -->
 
 </div>
@@ -2790,7 +2790,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id776 -->
 <!-- npu="950" id777 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id777 -->
 
 </div>
@@ -2810,7 +2810,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id773 -->
 <!-- npu="950" id774 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id774 -->
 
 </div>
@@ -2832,7 +2832,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id287 -->
 <!-- npu="950" id288 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id288 -->
 
 </div>
@@ -2852,7 +2852,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id290 -->
 <!-- npu="950" id291 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id291 -->
 
 </div>
@@ -2872,7 +2872,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id293 -->
 <!-- npu="950" id294 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id294 -->
 
 </div>
@@ -2892,7 +2892,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id296 -->
 <!-- npu="950" id297 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id297 -->
 
 </div>
@@ -2912,7 +2912,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id299 -->
 <!-- npu="950" id300 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id300 -->
 
 </div>
@@ -2932,7 +2932,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id302 -->
 <!-- npu="950" id303 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id303 -->
 
 </div>
@@ -2952,7 +2952,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id305 -->
 <!-- npu="950" id306 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id306 -->
 
 </div>
@@ -2972,7 +2972,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id308 -->
 <!-- npu="950" id309 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id309 -->
 
 </div>
@@ -2992,7 +2992,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id311 -->
 <!-- npu="950" id312 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id312 -->
 
 </div>
@@ -3012,7 +3012,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id314 -->
 <!-- npu="950" id315 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id315 -->
 
 </div>
@@ -3032,7 +3032,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id317 -->
 <!-- npu="950" id318 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id318 -->
 
 </div>
@@ -3052,7 +3052,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id320 -->
 <!-- npu="950" id321 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id321 -->
 
 </div>
@@ -3072,7 +3072,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id323 -->
 <!-- npu="950" id324 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id324 -->
 
 </div>
@@ -3094,7 +3094,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id508 -->
 <!-- npu="950" id509 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id509 -->
 
 </div>
@@ -3114,7 +3114,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id585 -->
 <!-- npu="950" id586 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id586 -->
 
 </div>
@@ -3134,7 +3134,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id588 -->
 <!-- npu="950" id589 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id589 -->
 
 </div>
@@ -3154,7 +3154,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id326 -->
 <!-- npu="950" id327 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id327 -->
 
 </div>
@@ -3174,11 +3174,11 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id591 -->
 <!-- npu="950" id592 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id592 -->
 
 <!-- npu="950" id794 -->
-**限制与说明**： 在<term>Atlas 950PR&950DT系列产品</term>上，底层卷积计算的W维度不能超过1000000。
+**限制与说明**： 在<term>Ascend 950PR&950DT系列产品</term>上，底层卷积计算的W维度不能超过1000000。
 <!-- end id794 -->
 
 </div>
@@ -3198,7 +3198,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id594 -->
 <!-- npu="950" id595 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id595 -->
 
 </div>
@@ -3218,7 +3218,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id597 -->
 <!-- npu="950" id598 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id598 -->
 
 </div>
@@ -3238,7 +3238,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id600 -->
 <!-- npu="950" id601 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id601 -->
 
 </div>
@@ -3258,7 +3258,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id603 -->
 <!-- npu="950" id604 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id604 -->
 
 </div>
@@ -3280,7 +3280,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id505 -->
 <!-- npu="950" id506 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id506 -->
 
 </div>
@@ -3300,7 +3300,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id499 -->
 <!-- npu="950" id500 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id500 -->
 
 </div>
@@ -3320,7 +3320,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id502 -->
 <!-- npu="950" id503 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id503 -->
 
 </div>
@@ -3340,7 +3340,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id329 -->
 <!-- npu="950" id330 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id330 -->
 
 </div>
@@ -3360,7 +3360,7 @@
 - <term>Atlas A3系列产品</term>：不支持
 <!-- end id332 -->
 <!-- npu="950" id333 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id333 -->
 
 </div>
@@ -3380,7 +3380,7 @@
 - <term>Atlas A3系列产品</term>：不支持
 <!-- end id335 -->
 <!-- npu="950" id336 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id336 -->
 
 </div>
@@ -3400,7 +3400,7 @@
 - <term>Atlas A3系列产品</term>：不支持
 <!-- end id606 -->
 <!-- npu="950" id607 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id607 -->
 
 </div>
@@ -3420,7 +3420,7 @@
 - <term>Atlas A3系列产品</term>：不支持
 <!-- end id338 -->
 <!-- npu="950" id339 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id339 -->
 
 </div>
@@ -3440,7 +3440,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id609 -->
 <!-- npu="950" id610 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id610 -->
 
 </div>
@@ -3460,7 +3460,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id612 -->
 <!-- npu="950" id613 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id613 -->
 
 </div>
@@ -3480,7 +3480,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id615 -->
 <!-- npu="950" id616 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id616 -->
 
 </div>
@@ -3500,7 +3500,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id341 -->
 <!-- npu="950" id342 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id342 -->
 
 </div>
@@ -3520,7 +3520,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id344 -->
 <!-- npu="950" id345 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id345 -->
 
 **限制与说明**：可能回退至CPU执行
@@ -3544,7 +3544,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id618 -->
 <!-- npu="950" id619 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id619 -->
 
 </div>
@@ -3564,7 +3564,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id622 -->
 <!-- npu="950" id623 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id623 -->
 
 </div>
@@ -3584,7 +3584,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id626 -->
 <!-- npu="950" id627 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id627 -->
 
 </div>
@@ -3604,7 +3604,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id630 -->
 <!-- npu="950" id631 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id631 -->
 
 </div>
@@ -3626,7 +3626,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id634 -->
 <!-- npu="950" id635 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id635 -->
 
 </div>
@@ -3646,7 +3646,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id638 -->
 <!-- npu="950" id639 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id639 -->
 
 </div>
@@ -3667,7 +3667,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id347 -->
 <!-- npu="950" id348 -->
-- <term>Atlas 950PR&950DT系列产品</term>：不支持
+- <term>Ascend 950PR&950DT系列产品</term>：不支持
 <!-- end id348 -->
 
 <!-- end id793 -->
@@ -3689,7 +3689,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id754 -->
 <!-- npu="950" id755 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id755 -->
 
 </div>
@@ -3716,7 +3716,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id642 -->
 <!-- npu="950" id643 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id643 -->
 
 </div>
@@ -3736,7 +3736,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id645 -->
 <!-- npu="950" id646 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id646 -->
 
 </div>
@@ -3756,7 +3756,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id648 -->
 <!-- npu="950" id649 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id649 -->
 
 </div>
@@ -3776,7 +3776,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id651 -->
 <!-- npu="950" id652 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id652 -->
 
 </div>
@@ -3796,7 +3796,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id654 -->
 <!-- npu="950" id655 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id655 -->
 
 </div>
@@ -3816,7 +3816,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id657 -->
 <!-- npu="950" id658 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id658 -->
 
 </div>
@@ -3836,7 +3836,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id660 -->
 <!-- npu="950" id661 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id661 -->
 
 </div>
@@ -3862,7 +3862,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id761 -->
 <!-- npu="950" id762 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id762 -->
 
 </div>
@@ -3884,7 +3884,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id663 -->
 <!-- npu="950" id664 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id664 -->
 
 </div>
@@ -3904,7 +3904,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id666 -->
 <!-- npu="950" id667 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id667 -->
 
 </div>
@@ -3924,7 +3924,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id669 -->
 <!-- npu="950" id670 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id670 -->
 
 </div>
@@ -3944,7 +3944,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id672 -->
 <!-- npu="950" id673 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id673 -->
 
 <a class="method_anchor" id="torch_ao_nn_quantized_Embedding_from_float"></a>
@@ -3964,7 +3964,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id764 -->
 <!-- npu="950" id765 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id765 -->
 
 </div>
@@ -3986,7 +3986,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id675 -->
 <!-- npu="950" id676 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id676 -->
 
 </div>
@@ -4006,7 +4006,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id678 -->
 <!-- npu="950" id679 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id679 -->
 
 </div>
@@ -4026,7 +4026,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id681 -->
 <!-- npu="950" id682 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id682 -->
 
 </div>
@@ -4046,7 +4046,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id684 -->
 <!-- npu="950" id685 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id685 -->
 
 </div>
@@ -4066,7 +4066,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id687 -->
 <!-- npu="950" id688 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id688 -->
 
 </div>
@@ -4088,7 +4088,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id690 -->
 <!-- npu="950" id691 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id691 -->
 
 </div>
@@ -4102,7 +4102,7 @@
 **产品支持情况**：
 
 <!-- npu="950" id692 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id692 -->
 
 </div>
@@ -4122,7 +4122,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id694 -->
 <!-- npu="950" id695 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id695 -->
 
 </div>
@@ -4142,7 +4142,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id697 -->
 <!-- npu="950" id698 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id698 -->
 
 </div>
@@ -4162,7 +4162,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id700 -->
 <!-- npu="950" id701 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id701 -->
 
 </div>
@@ -4182,7 +4182,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id703 -->
 <!-- npu="950" id704 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id704 -->
 
 </div>
@@ -4202,7 +4202,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id706 -->
 <!-- npu="950" id707 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id707 -->
 
 </div>
@@ -4222,7 +4222,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id709 -->
 <!-- npu="950" id710 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id710 -->
 
 </div>
@@ -4242,7 +4242,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id712 -->
 <!-- npu="950" id713 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id713 -->
 
 </div>
@@ -4262,7 +4262,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id715 -->
 <!-- npu="950" id716 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id716 -->
 
 </div>
@@ -4282,7 +4282,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id718 -->
 <!-- npu="950" id719 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id719 -->
 
 </div>
@@ -4302,7 +4302,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id721 -->
 <!-- npu="950" id722 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id722 -->
 
 </div>
@@ -4322,7 +4322,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id724 -->
 <!-- npu="950" id725 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id725 -->
 
 </div>
@@ -4344,7 +4344,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id514 -->
 <!-- npu="950" id515 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id515 -->
 
 </div>
@@ -4364,7 +4364,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id520 -->
 <!-- npu="950" id521 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id521 -->
 
 </div>
@@ -4384,7 +4384,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id517 -->
 <!-- npu="950" id518 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id518 -->
 
 </div>
@@ -4404,7 +4404,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id350 -->
 <!-- npu="950" id351 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id351 -->
 
 </div>
@@ -4426,7 +4426,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id511 -->
 <!-- npu="950" id512 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id512 -->
 
 <a class="method_anchor" id="torch_ao_nn_quantizable_MultiheadAttention_forward"></a>
@@ -4446,7 +4446,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id758 -->
 <!-- npu="950" id759 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id759 -->
 
 </div>
@@ -4468,7 +4468,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id356 -->
 <!-- npu="950" id357 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id357 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -4490,7 +4490,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id359 -->
 <!-- npu="950" id360 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id360 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -4512,7 +4512,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id362 -->
 <!-- npu="950" id363 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id363 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -4534,7 +4534,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id365 -->
 <!-- npu="950" id366 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id366 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -4556,7 +4556,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id368 -->
 <!-- npu="950" id369 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id369 -->
 
 **限制与说明**： `input`仅支持fp32
@@ -4580,7 +4580,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id371 -->
 <!-- npu="950" id372 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id372 -->
 
 </div>
@@ -4600,7 +4600,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id374 -->
 <!-- npu="950" id375 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id375 -->
 
 </div>
@@ -4620,7 +4620,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id377 -->
 <!-- npu="950" id378 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id378 -->
 
 <a class="method_anchor" id="torch_ao_ns__numeric_suite_Logger_forward"></a>
@@ -4640,7 +4640,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id380 -->
 <!-- npu="950" id381 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id381 -->
 
 </div>
@@ -4662,7 +4662,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id383 -->
 <!-- npu="950" id384 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id384 -->
 
 <a class="method_anchor" id="torch_ao_ns__numeric_suite_ShadowLogger_forward"></a>
@@ -4682,7 +4682,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id386 -->
 <!-- npu="950" id387 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id387 -->
 
 </div>
@@ -4704,7 +4704,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id389 -->
 <!-- npu="950" id390 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id390 -->
 
 <a class="method_anchor" id="torch_ao_ns__numeric_suite_OutputLogger_forward"></a>
@@ -4724,7 +4724,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id392 -->
 <!-- npu="950" id393 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id393 -->
 
 </div>
@@ -4746,7 +4746,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id395 -->
 <!-- npu="950" id396 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id396 -->
 
 <a class="method_anchor" id="torch_ao_ns__numeric_suite_Shadow_forward"></a>
@@ -4766,7 +4766,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id398 -->
 <!-- npu="950" id399 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id399 -->
 
 </div>
@@ -4788,7 +4788,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id401 -->
 <!-- npu="950" id402 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id402 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -4812,7 +4812,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id404 -->
 <!-- npu="950" id405 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id405 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -4886,7 +4886,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id413 -->
 <!-- npu="950" id414 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id414 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -4910,7 +4910,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id416 -->
 <!-- npu="950" id417 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id417 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int32，int64
@@ -4934,7 +4934,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id419 -->
 <!-- npu="950" id420 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id420 -->
 
 </div>
@@ -4954,7 +4954,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id422 -->
 <!-- npu="950" id423 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id423 -->
 
 </div>
@@ -4974,7 +4974,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id425 -->
 <!-- npu="950" id426 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id426 -->
 
 </div>
@@ -4994,7 +4994,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id428 -->
 <!-- npu="950" id429 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id429 -->
 
 </div>
@@ -5014,7 +5014,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id431 -->
 <!-- npu="950" id432 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id432 -->
 
 </div>
@@ -5034,7 +5034,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id434 -->
 <!-- npu="950" id435 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id435 -->
 
 <a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputLogger_forward"></a>
@@ -5054,7 +5054,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id437 -->
 <!-- npu="950" id438 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id438 -->
 
 </div>
@@ -5076,7 +5076,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id440 -->
 <!-- npu="950" id441 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id441 -->
 
 <a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_OutputComparisonLogger_forward"></a>
@@ -5096,7 +5096,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id443 -->
 <!-- npu="950" id444 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id444 -->
 
 </div>
@@ -5118,7 +5118,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id446 -->
 <!-- npu="950" id447 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id447 -->
 
 <a class="method_anchor" id="torch_ao_ns__numeric_suite_fx_NSTracer_is_leaf_module"></a>
@@ -5138,7 +5138,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id449 -->
 <!-- npu="950" id450 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id450 -->
 
 </div>
@@ -5160,7 +5160,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id452 -->
 <!-- npu="950" id453 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id453 -->
 
 </div>
@@ -5180,7 +5180,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id455 -->
 <!-- npu="950" id456 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id456 -->
 
 </div>
@@ -5200,7 +5200,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id458 -->
 <!-- npu="950" id459 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id459 -->
 
 </div>
@@ -5220,7 +5220,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id461 -->
 <!-- npu="950" id462 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id462 -->
 
 </div>
@@ -5240,7 +5240,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id464 -->
 <!-- npu="950" id465 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id465 -->
 
 </div>
@@ -5260,7 +5260,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id467 -->
 <!-- npu="950" id468 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id468 -->
 
 </div>
@@ -5280,7 +5280,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id470 -->
 <!-- npu="950" id471 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id471 -->
 
 </div>
@@ -5300,7 +5300,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id473 -->
 <!-- npu="950" id474 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id474 -->
 
 </div>
@@ -5320,7 +5320,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id476 -->
 <!-- npu="950" id477 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id477 -->
 
 </div>
@@ -5340,7 +5340,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id479 -->
 <!-- npu="950" id480 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id480 -->
 
 </div>
@@ -5360,7 +5360,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id482 -->
 <!-- npu="950" id483 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id483 -->
 
 </div>
@@ -5380,7 +5380,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id485 -->
 <!-- npu="950" id486 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id486 -->
 
 </div>
@@ -5400,7 +5400,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id488 -->
 <!-- npu="950" id489 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id489 -->
 
 </div>

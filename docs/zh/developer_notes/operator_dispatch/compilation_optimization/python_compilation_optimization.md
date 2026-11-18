@@ -3,7 +3,7 @@
 <!-- npu="950" id2 -->
 > [!NOTE]
 >
-> <term>Atlas 950PR&950DT系列产品</term>暂不支持Python编译优化。
+> <term>Ascend 950PR&950DT系列产品</term>暂不支持Python编译优化。
 <!-- end id2 -->
 
 Python从3.6及以上版本开始支持LTO（链接时优化）与PGO（剖面导向优化），可以在编译时开启。

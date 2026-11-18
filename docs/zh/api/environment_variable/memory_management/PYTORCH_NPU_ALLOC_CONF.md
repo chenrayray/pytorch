@@ -282,7 +282,7 @@ export PYTORCH_NPU_ALLOC_CONF="expandable_segments:False,mem_malloc_policy:huge_
     - <term>Atlas A3系列产品</term>
     <!-- end id2 -->
     <!-- npu="950" id22 -->
-    - <term>Atlas 950PR&950DT系列产品</term>
+    - <term>Ascend 950PR&950DT系列产品</term>
     <!-- end id22 -->
 - page\_size与控制内存申请粒度的其他配置同时设置时，生效的1GB页配置优先。`page_size`与`mem_malloc_policy`并存：仅在非虚拟内存场景下由显式配置的`mem_malloc_policy`优先；虚拟内存的页大小仍由`page_size`独立控制。以下粒度说明适用于`page_size:1g`生效时：
     - 当申请内存大于1MB时：
@@ -320,5 +320,5 @@ export PYTORCH_NPU_ALLOC_CONF="expandable_segments:False,mem_malloc_policy:huge_
 - <term>Atlas推理系列产品</term>
 <!-- end id6 -->
 <!-- npu="950" id7 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id7 -->

@@ -73,5 +73,5 @@ shmem模块仅在PyTorch 2.7.1及以上版本生效。
 - <term>Atlas推理系列产品</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id5 -->

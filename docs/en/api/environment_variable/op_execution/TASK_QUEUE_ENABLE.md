@@ -59,5 +59,5 @@ export TASK_QUEUE_ENABLE=2
 - <term>Atlas inference products</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id5 -->

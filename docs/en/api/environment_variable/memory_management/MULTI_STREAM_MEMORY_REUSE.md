@@ -39,5 +39,5 @@ MULTI_STREAM_MEMORY_REUSE=2:
 - <term>Atlas 800I A2</term>
 <!-- end id5 -->
 <!-- npu="950" id4 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id4 -->

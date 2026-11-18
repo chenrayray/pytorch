@@ -14,7 +14,7 @@
 <!-- end id2 -->
 
 <!-- npu="950,910,310p,310b" id6 -->
-针对<term>Atlas训练系列产品</term>/<term>Atlas推理系列产品</term>/<term>Atlas 200I/500 A2推理产品</term>/<term>Atlas 950PR&950DT系列产品</term>，该环境变量不生效。
+针对<term>Atlas训练系列产品</term>/<term>Atlas推理系列产品</term>/<term>Atlas 200I/500 A2推理产品</term>/<term>Ascend 950PR&950DT系列产品</term>，该环境变量不生效。
 <!-- end id6 -->
 
 该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。

@@ -45,7 +45,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1108 -->
 <!-- npu="950" id1109 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1109 -->
 
 **Constraints & Notes**: This API depends on the torchvision GPU decoder extension. Currently, the Ascend/aarch64 environment does not provide gpu_decoder.so, so it cannot be registered to torch.classes.torchvision
@@ -69,7 +69,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 </div>
@@ -89,7 +89,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id6 -->
 
 </div>
@@ -109,7 +109,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id9 -->
 
 **Constraints & Notes**: `input` only supports complex64, complex128
@@ -131,7 +131,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id12 -->
 
 </div>
@@ -151,7 +151,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id14 -->
 <!-- npu="950" id15 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id15 -->
 
 </div>
@@ -171,7 +171,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id18 -->
 
 </div>
@@ -191,7 +191,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id20 -->
 <!-- npu="950" id21 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id21 -->
 
 </div>
@@ -211,7 +211,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id23 -->
 <!-- npu="950" id24 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id24 -->
 
 </div>
@@ -231,7 +231,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id26 -->
 <!-- npu="950" id27 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id27 -->
 
 </div>
@@ -251,7 +251,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id29 -->
 <!-- npu="950" id30 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id30 -->
 
 **Constraints & Notes**: Does not support passing in the `torch.npu.DtypeTensor` type.
@@ -273,7 +273,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id32 -->
 <!-- npu="950" id33 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id33 -->
 
 </div>
@@ -293,7 +293,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id35 -->
 <!-- npu="950" id36 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id36 -->
 
 </div>
@@ -313,7 +313,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id38 -->
 <!-- npu="950" id39 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id39 -->
 
 </div>
@@ -333,7 +333,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id41 -->
 <!-- npu="950" id42 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id42 -->
 
 </div>
@@ -353,7 +353,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id44 -->
 <!-- npu="950" id45 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id45 -->
 
 **Constraints & Notes**:
@@ -379,7 +379,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id47 -->
 <!-- npu="950" id48 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id48 -->
 
 </div>
@@ -399,7 +399,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id50 -->
 <!-- npu="950" id51 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id51 -->
 
 </div>
@@ -419,7 +419,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id53 -->
 <!-- npu="950" id54 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id54 -->
 
 </div>
@@ -439,7 +439,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id56 -->
 <!-- npu="950" id57 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id57 -->
 
 </div>
@@ -459,7 +459,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id59 -->
 <!-- npu="950" id60 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id60 -->
 
 **Constraints & Notes**: `obj` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -481,7 +481,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id62 -->
 <!-- npu="950" id63 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id63 -->
 
 **Constraints & Notes**: `data` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -503,7 +503,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id65 -->
 <!-- npu="950" id66 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id66 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -525,7 +525,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id68 -->
 <!-- npu="950" id69 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id69 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -547,7 +547,7 @@
 - <term>Atlas A3 series products</term>: Not Supported
 <!-- end id71 -->
 <!-- npu="950" id72 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id72 -->
 
 </div>
@@ -567,7 +567,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id74 -->
 <!-- npu="950" id75 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id75 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -589,7 +589,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id77 -->
 <!-- npu="950" id78 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id78 -->
 
 </div>
@@ -609,7 +609,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id80 -->
 <!-- npu="950" id81 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id81 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -631,7 +631,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id83 -->
 <!-- npu="950" id84 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id84 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -653,7 +653,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id86 -->
 <!-- npu="950" id87 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id87 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -675,7 +675,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id89 -->
 <!-- npu="950" id90 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id90 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, int32, int64
@@ -697,7 +697,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id92 -->
 <!-- npu="950" id93 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id93 -->
 
 </div>
@@ -717,7 +717,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id95 -->
 <!-- npu="950" id96 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id96 -->
 
 **Constraints & Notes**:
@@ -742,7 +742,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id98 -->
 <!-- npu="950" id99 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id99 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -764,7 +764,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id101 -->
 <!-- npu="950" id102 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id102 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -786,7 +786,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id104 -->
 <!-- npu="950" id105 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id105 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -808,7 +808,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id107 -->
 <!-- npu="950" id108 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id108 -->
 
 </div>
@@ -828,7 +828,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id110 -->
 <!-- npu="950" id111 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id111 -->
 
 **Constraints & Notes**: `dtype` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -850,7 +850,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id113 -->
 <!-- npu="950" id114 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id114 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -872,7 +872,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id116 -->
 <!-- npu="950" id117 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id117 -->
 
 </div>
@@ -892,7 +892,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id119 -->
 <!-- npu="950" id120 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id120 -->
 
 </div>
@@ -912,7 +912,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id122 -->
 <!-- npu="950" id123 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id123 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -934,7 +934,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id125 -->
 <!-- npu="950" id126 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id126 -->
 
 </div>
@@ -954,7 +954,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id128 -->
 <!-- npu="950" id129 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id129 -->
 
 **Constraints & Notes**:
@@ -979,7 +979,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id131 -->
 <!-- npu="950" id132 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id132 -->
 
 </div>
@@ -999,7 +999,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id134 -->
 <!-- npu="950" id135 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id135 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1021,7 +1021,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id137 -->
 <!-- npu="950" id138 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id138 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1043,7 +1043,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id140 -->
 <!-- npu="950" id141 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id141 -->
 
 **Constraints & Notes**:
@@ -1051,7 +1051,7 @@
 - `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64
 
 <!-- npu="950" id142 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported for complex64
+- <term>Ascend 950PR&950DT series products</term>: Not Supported for complex64
 <!-- end id142 -->
 
 </div>
@@ -1071,7 +1071,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id144 -->
 <!-- npu="950" id145 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id145 -->
 
 **Constraints & Notes**:
@@ -1079,11 +1079,11 @@
 - `tensors` only supports bf16, fp16, fp32, int64, bool, complex64
 
 <!-- npu="950" id146 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported for complex64
+- <term>Ascend 950PR&950DT series products</term>: Not Supported for complex64
 <!-- end id146 -->
 
 <!-- npu="950" id1117 -->
-- On <term>Atlas 950PR&950DT series products</term>, the `complex` data type is not supported.
+- On <term>Ascend 950PR&950DT series products</term>, the `complex` data type is not supported.
 <!-- end id1117 -->
 
 </div>
@@ -1103,7 +1103,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id148 -->
 <!-- npu="950" id149 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id149 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -1125,7 +1125,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id151 -->
 <!-- npu="950" id152 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id152 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1147,7 +1147,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id154 -->
 <!-- npu="950" id155 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id155 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1169,7 +1169,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id157 -->
 <!-- npu="950" id158 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id158 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -1191,7 +1191,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id160 -->
 <!-- npu="950" id161 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id161 -->
 
 **Constraints & Notes**:
@@ -1200,10 +1200,10 @@
 - The number of dimensions of `index` must be the same as that of `input`
 
 <!-- npu="950,A3,910b" id162 -->
-- For <term>Atlas 950PR&950DT series products</term>, due to hardware differences, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> when duplicate indices exist, for example:
+- For <term>Ascend 950PR&950DT series products</term>, due to hardware differences, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> when duplicate indices exist, for example:
 
   ```python
-  # Example of duplicate indexes in index: index 0 is used multiple times. On Atlas 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
+  # Example of duplicate indexes in index: index 0 is used multiple times. On Ascend 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   index = torch.tensor([[0], [0]], device='npu')  # Index 0 appears repeatedly.
   out = torch.gather(x, 0, index)
@@ -1227,7 +1227,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id164 -->
 <!-- npu="950" id165 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id165 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1249,7 +1249,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id167 -->
 <!-- npu="950" id168 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id168 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64
@@ -1271,7 +1271,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id170 -->
 <!-- npu="950" id171 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id171 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int64, bool
@@ -1293,7 +1293,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id173 -->
 <!-- npu="950" id174 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id174 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -1315,7 +1315,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id176 -->
 <!-- npu="950" id177 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id177 -->
 
 **Constraints & Notes**: May fall back to CPU execution
@@ -1337,7 +1337,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id179 -->
 <!-- npu="950" id180 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id180 -->
 
 **Constraints & Notes**:
@@ -1345,10 +1345,10 @@
 - `input` only supports bf16, fp16, fp32, int16, int32, int64, bool
 
 <!-- npu="950,A3,910b" id181 -->
-- For <term>Atlas 950PR&950DT series products</term>, due to hardware differences, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> when duplicate indices exist, for example:
+- For <term>Ascend 950PR&950DT series products</term>, due to hardware differences, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> when duplicate indices exist, for example:
 
   ```python
-  # Example of duplicate indexes in index: index 0 is used multiple times. On Atlas 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
+  # Example of duplicate indexes in index: index 0 is used multiple times. On Ascend 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   index = torch.tensor([0, 0], device='npu')  # Index 0 appears repeatedly.
   out = torch.index_select(x, 0, index)
@@ -1372,7 +1372,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id183 -->
 <!-- npu="950" id184 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id184 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int16, int32, int64, bool
@@ -1394,7 +1394,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id186 -->
 <!-- npu="950" id187 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id187 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1416,7 +1416,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id189 -->
 <!-- npu="950" id190 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id190 -->
 
 **Constraints & Notes**: `input` only supports fp32, int64, complex128
@@ -1438,7 +1438,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id192 -->
 <!-- npu="950" id193 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id193 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1460,7 +1460,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id195 -->
 <!-- npu="950" id196 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id196 -->
 
 **Constraints & Notes**:
@@ -1485,7 +1485,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id198 -->
 <!-- npu="950" id199 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id199 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -1507,7 +1507,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id201 -->
 <!-- npu="950" id202 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id202 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1529,7 +1529,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id204 -->
 <!-- npu="950" id205 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id205 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1551,7 +1551,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id207 -->
 <!-- npu="950" id208 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id208 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -1573,7 +1573,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id210 -->
 <!-- npu="950" id211 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id211 -->
 
 **Constraints & Notes**:
@@ -1582,10 +1582,10 @@
 - May fall back to CPU execution
 
 <!-- npu="950,A3,910b" id212 -->
-- For <term>Atlas 950PR&950DT series products</term>, due to hardware differences, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> when duplicate indices exist, for example:
+- For <term>Ascend 950PR&950DT series products</term>, due to hardware differences, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term> when duplicate indices exist, for example:
 
   ```python
-  # Example of duplicate indexes in index: index 0 is used multiple times and the same position is written multiple times. On Atlas 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
+  # Example of duplicate indexes in index: index 0 is used multiple times and the same position is written multiple times. On Ascend 950PR&950DT series products, the results may differ in accuracy from those on A2/A3.
   x = torch.tensor([[1, 2], [3, 4]], device='npu')
   src = torch.tensor([[10, 20], [30, 40]], device='npu')
   index = torch.tensor([[0], [0]], device='npu')  # Index 0 appears repeatedly.
@@ -1610,7 +1610,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id214 -->
 <!-- npu="950" id215 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id215 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int16, int32, int64, bool
@@ -1632,7 +1632,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id217 -->
 <!-- npu="950" id218 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id218 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -1654,7 +1654,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id220 -->
 <!-- npu="950" id221 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id221 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1676,7 +1676,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id223 -->
 <!-- npu="950" id224 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id224 -->
 
 </div>
@@ -1696,7 +1696,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id226 -->
 <!-- npu="950" id227 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id227 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1718,7 +1718,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id229 -->
 <!-- npu="950" id230 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id230 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1740,7 +1740,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id232 -->
 <!-- npu="950" id233 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id233 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1762,7 +1762,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id235 -->
 <!-- npu="950" id236 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id236 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1784,7 +1784,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id238 -->
 <!-- npu="950" id239 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id239 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1806,7 +1806,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id241 -->
 <!-- npu="950" id242 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id242 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -1828,7 +1828,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id244 -->
 <!-- npu="950" id245 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id245 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int16, int32, int64, bool
@@ -1850,7 +1850,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id247 -->
 <!-- npu="950" id248 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id248 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -1872,7 +1872,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id250 -->
 <!-- npu="950" id251 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id251 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1894,7 +1894,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id253 -->
 <!-- npu="950" id254 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id254 -->
 
 **Constraints & Notes**:
@@ -1922,7 +1922,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id256 -->
 <!-- npu="950" id257 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id257 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1944,7 +1944,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id259 -->
 <!-- npu="950" id260 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id260 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1966,7 +1966,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id262 -->
 <!-- npu="950" id263 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id263 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -1988,7 +1988,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id265 -->
 <!-- npu="950" id266 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id266 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64
@@ -2010,7 +2010,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id268 -->
 <!-- npu="950" id269 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id269 -->
 
 **Constraints & Notes**:
@@ -2037,7 +2037,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id271 -->
 <!-- npu="950" id272 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id272 -->
 
 > <font size="3">device()</font>
@@ -2055,7 +2055,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id274 -->
 <!-- npu="950" id275 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id275 -->
 
 </div>
@@ -2075,7 +2075,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id277 -->
 <!-- npu="950" id278 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id278 -->
 
 </div>
@@ -2095,7 +2095,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id280 -->
 <!-- npu="950" id281 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id281 -->
 
 </div>
@@ -2115,7 +2115,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id283 -->
 <!-- npu="950" id284 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id284 -->
 
 </div>
@@ -2135,7 +2135,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id286 -->
 <!-- npu="950" id287 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id287 -->
 
 </div>
@@ -2155,7 +2155,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id289 -->
 <!-- npu="950" id290 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id290 -->
 
 </div>
@@ -2175,7 +2175,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id292 -->
 <!-- npu="950" id293 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id293 -->
 
 </div>
@@ -2195,7 +2195,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id295 -->
 <!-- npu="950" id296 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id296 -->
 
 </div>
@@ -2219,7 +2219,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id298 -->
 <!-- npu="950" id299 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id299 -->
 
 </div>
@@ -2239,13 +2239,13 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id301 -->
 <!-- npu="950" id302 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id302 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1121 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1121 -->
 
 </div>
@@ -2265,7 +2265,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id304 -->
 <!-- npu="950" id305 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id305 -->
 
 **Constraints & Notes**:
@@ -2274,7 +2274,7 @@
 - Following the PyTorch community convention, processing bool-type data is no longer supported. For existing bool-type data, use the following replacement methods: if all True values are required, use `torch.bernoulli(input, 1)`. If uniformly distributed bool values are required, use `torch.bernoulli(input, 0.5)`.
 
 <!-- npu="950" id1122 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1122 -->
 
 </div>
@@ -2294,13 +2294,13 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id307 -->
 <!-- npu="950" id308 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id308 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1123 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1123 -->
 
 </div>
@@ -2320,7 +2320,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id310 -->
 <!-- npu="950" id311 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id311 -->
 
 **Constraints & Notes**:
@@ -2328,7 +2328,7 @@
 - `input` only supports fp16, fp32, int64
 
 <!-- npu="950" id1124 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1124 -->
 
 </div>
@@ -2348,13 +2348,13 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id313 -->
 <!-- npu="950" id314 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id314 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1125 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1125 -->
 
 </div>
@@ -2374,7 +2374,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id316 -->
 <!-- npu="950" id317 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id317 -->
 
 **Constraints & Notes**:
@@ -2382,7 +2382,7 @@
 - `input` only supports fp32
 
 <!-- npu="950" id1126 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1126 -->
 
 </div>
@@ -2402,13 +2402,13 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id319 -->
 <!-- npu="950" id320 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id320 -->
 
 **Constraints & Notes**:
 
 <!-- npu="950" id1127 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1127 -->
 
 </div>
@@ -2428,7 +2428,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id322 -->
 <!-- npu="950" id323 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id323 -->
 
 </div>
@@ -2448,7 +2448,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id325 -->
 <!-- npu="950" id326 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id326 -->
 
 </div>
@@ -2468,7 +2468,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id328 -->
 <!-- npu="950" id329 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id329 -->
 
 </div>
@@ -2488,7 +2488,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id331 -->
 <!-- npu="950" id332 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id332 -->
 
 </div>
@@ -2508,7 +2508,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id334 -->
 <!-- npu="950" id335 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id335 -->
 
 </div>
@@ -2528,7 +2528,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id337 -->
 <!-- npu="950" id338 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id338 -->
 
 **Constraints & Notes**:
@@ -2536,7 +2536,7 @@
 - `input` only supports fp16, fp32, fp64
 
 <!-- npu="950" id1128 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1128 -->
 
 </div>
@@ -2556,7 +2556,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id340 -->
 <!-- npu="950" id341 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id341 -->
 
 **Constraints & Notes**:
@@ -2564,7 +2564,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1129 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1129 -->
 
 </div>
@@ -2584,7 +2584,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id343 -->
 <!-- npu="950" id344 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id344 -->
 
 **Constraints & Notes**:
@@ -2592,7 +2592,7 @@
 - `mean` and `std` only support fp16, fp32
 
 <!-- npu="950" id1130 -->
-- On <term>Atlas 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, the random number generation behavior is consistent with the GPU implementation, and the generated results differ from those of <term>Atlas A2 series products</term> and <term>Atlas A3 series products</term>.
 <!-- end id1130 -->
 
 </div>
@@ -2612,7 +2612,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id346 -->
 <!-- npu="950" id347 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id347 -->
 
 </div>
@@ -2636,7 +2636,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id349 -->
 <!-- npu="950" id350 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id350 -->
 
 **Constraints & Notes**: `self` only supports fp32, fp64
@@ -2662,7 +2662,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id352 -->
 <!-- npu="950" id353 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id353 -->
 
 </div>
@@ -2682,7 +2682,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id355 -->
 <!-- npu="950" id356 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id356 -->
 
 </div>
@@ -2702,7 +2702,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id358 -->
 <!-- npu="950" id359 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id359 -->
 
 </div>
@@ -2722,7 +2722,7 @@
 <term>Atlas A3 series products</term>: supported
 <!-- end id1111 -->
 <!-- npu="950" id1112 -->
-<term>Atlas 950PR&950DT series products</term>: supported
+<term>Ascend 950PR&950DT series products</term>: supported
 <!-- end id1112 -->
 
 </div>
@@ -2742,7 +2742,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id361 -->
 <!-- npu="950" id362 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id362 -->
 
 </div>
@@ -2762,7 +2762,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1114 -->
 <!-- npu="950" id1115 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1115 -->
 
 </div>
@@ -2784,7 +2784,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id364 -->
 <!-- npu="950" id365 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id365 -->
 
 </div>
@@ -2804,7 +2804,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id367 -->
 <!-- npu="950" id368 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id368 -->
 
 </div>
@@ -2824,7 +2824,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id370 -->
 <!-- npu="950" id371 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id371 -->
 
 </div>
@@ -2844,7 +2844,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id373 -->
 <!-- npu="950" id374 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id374 -->
 
 </div>
@@ -2866,7 +2866,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id376 -->
 <!-- npu="950" id377 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id377 -->
 
 </div>
@@ -2886,7 +2886,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id379 -->
 <!-- npu="950" id380 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id380 -->
 
 </div>
@@ -2906,7 +2906,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id382 -->
 <!-- npu="950" id383 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id383 -->
 
 > <font size="3">clone()</font>
@@ -2924,7 +2924,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id385 -->
 <!-- npu="950" id386 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id386 -->
 
 </div>
@@ -2946,7 +2946,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id388 -->
 <!-- npu="950" id389 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id389 -->
 
 </div>
@@ -2966,7 +2966,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id391 -->
 <!-- npu="950" id392 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id392 -->
 
 </div>
@@ -2986,7 +2986,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id394 -->
 <!-- npu="950" id395 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id395 -->
 
 > <font size="3">clone()</font>
@@ -3004,7 +3004,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id397 -->
 <!-- npu="950" id398 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id398 -->
 
 </div>
@@ -3026,7 +3026,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id400 -->
 <!-- npu="950" id401 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id401 -->
 
 </div>
@@ -3034,11 +3034,11 @@
 ## Math operations
 
 <!-- npu="950" id1145 -->
-- On <term>Atlas 950PR&950DT series products</term>, `torch._foreach_abs` does not support the `complex` data type.
+- On <term>Ascend 950PR&950DT series products</term>, `torch._foreach_abs` does not support the `complex` data type.
 <!-- end id1145 -->
 
 <!-- npu="950" id1146 -->
-- On <term>Atlas 950PR&950DT series products</term>, when the input of `torch.scatter_add` contains duplicate indices, the computation results may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>.
+- On <term>Ascend 950PR&950DT series products</term>, when the input of `torch.scatter_add` contains duplicate indices, the computation results may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>.
 <!-- end id1146 -->
 
 ### torch.abs
@@ -3056,7 +3056,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id403 -->
 <!-- npu="950" id404 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id404 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3078,7 +3078,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id406 -->
 <!-- npu="950" id407 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id407 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -3100,7 +3100,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id409 -->
 <!-- npu="950" id410 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id410 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, complex64, complex128
@@ -3122,7 +3122,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id412 -->
 <!-- npu="950" id413 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id413 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -3144,7 +3144,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id415 -->
 <!-- npu="950" id416 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id416 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3166,7 +3166,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id418 -->
 <!-- npu="950" id419 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id419 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3188,7 +3188,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id421 -->
 <!-- npu="950" id422 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id422 -->
 
 **Constraints & Notes**:
@@ -3213,7 +3213,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id424 -->
 <!-- npu="950" id425 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id425 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3235,7 +3235,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id427 -->
 <!-- npu="950" id428 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id428 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3257,7 +3257,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id430 -->
 <!-- npu="950" id431 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id431 -->
 
 **Constraints & Notes**:
@@ -3281,7 +3281,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id433 -->
 <!-- npu="950" id434 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id434 -->
 
 **Constraints & Notes**:
@@ -3306,7 +3306,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id436 -->
 <!-- npu="950" id437 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id437 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3328,7 +3328,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id439 -->
 <!-- npu="950" id440 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id440 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3350,7 +3350,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id442 -->
 <!-- npu="950" id443 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id443 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3372,7 +3372,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id445 -->
 <!-- npu="950" id446 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id446 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3394,7 +3394,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id448 -->
 <!-- npu="950" id449 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id449 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3416,7 +3416,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id451 -->
 <!-- npu="950" id452 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id452 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3438,7 +3438,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id454 -->
 <!-- npu="950" id455 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id455 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3460,7 +3460,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id457 -->
 <!-- npu="950" id458 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id458 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3482,7 +3482,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id460 -->
 <!-- npu="950" id461 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id461 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3504,7 +3504,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id463 -->
 <!-- npu="950" id464 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id464 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3526,7 +3526,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id466 -->
 <!-- npu="950" id467 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id467 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3548,7 +3548,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id469 -->
 <!-- npu="950" id470 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id470 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3570,7 +3570,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id472 -->
 <!-- npu="950" id473 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id473 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3592,7 +3592,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id475 -->
 <!-- npu="950" id476 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id476 -->
 
 **Constraints & Notes**: `input` only supports uint8, int8, int16, int32, int64, bool
@@ -3614,7 +3614,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id478 -->
 <!-- npu="950" id479 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id479 -->
 
 **Constraints & Notes**:
@@ -3640,7 +3640,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id481 -->
 <!-- npu="950" id482 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id482 -->
 
 **Constraints & Notes**:
@@ -3666,7 +3666,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id484 -->
 <!-- npu="950" id485 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id485 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -3688,7 +3688,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id487 -->
 <!-- npu="950" id488 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id488 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -3710,7 +3710,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id490 -->
 <!-- npu="950" id491 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id491 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -3732,7 +3732,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id493 -->
 <!-- npu="950" id494 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id494 -->
 
 **Constraints & Notes**:
@@ -3757,7 +3757,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id496 -->
 <!-- npu="950" id497 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id497 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3779,7 +3779,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id499 -->
 <!-- npu="950" id500 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id500 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -3801,7 +3801,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id502 -->
 <!-- npu="950" id503 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id503 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -3823,7 +3823,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id505 -->
 <!-- npu="950" id506 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id506 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3845,7 +3845,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id508 -->
 <!-- npu="950" id509 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id509 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3867,7 +3867,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id511 -->
 <!-- npu="950" id512 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id512 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int64, bool
@@ -3889,7 +3889,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id514 -->
 <!-- npu="950" id515 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id515 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int64, bool
@@ -3911,7 +3911,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id517 -->
 <!-- npu="950" id518 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id518 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3933,7 +3933,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id520 -->
 <!-- npu="950" id521 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id521 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int64, bool, complex64, complex128
@@ -3955,7 +3955,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id523 -->
 <!-- npu="950" id524 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id524 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -3977,7 +3977,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id526 -->
 <!-- npu="950" id527 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id527 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int64, bool
@@ -3999,7 +3999,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id529 -->
 <!-- npu="950" id530 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id530 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -4021,7 +4021,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id532 -->
 <!-- npu="950" id533 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id533 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex128
@@ -4043,7 +4043,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id535 -->
 <!-- npu="950" id536 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id536 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -4065,7 +4065,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id538 -->
 <!-- npu="950" id539 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id539 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -4087,7 +4087,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id541 -->
 <!-- npu="950" id542 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id542 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int32, int64
@@ -4109,7 +4109,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id544 -->
 <!-- npu="950" id545 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id545 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int16, int32, int64
@@ -4131,7 +4131,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id547 -->
 <!-- npu="950" id548 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id548 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp64, complex64
@@ -4153,7 +4153,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id550 -->
 <!-- npu="950" id551 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id551 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -4175,7 +4175,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id553 -->
 <!-- npu="950" id554 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id554 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4197,7 +4197,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id556 -->
 <!-- npu="950" id557 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id557 -->
 
 **Constraints & Notes**:
@@ -4223,7 +4223,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id559 -->
 <!-- npu="950" id560 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id560 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4245,7 +4245,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id562 -->
 <!-- npu="950" id563 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id563 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4267,7 +4267,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id565 -->
 <!-- npu="950" id566 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id566 -->
 
 **Constraints & Notes**: Does not support the double data type.
@@ -4289,7 +4289,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id568 -->
 <!-- npu="950" id569 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id569 -->
 
 **Constraints & Notes**: Does not support the double data type.
@@ -4311,7 +4311,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id571 -->
 <!-- npu="950" id572 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id572 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4333,7 +4333,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id574 -->
 <!-- npu="950" id575 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id575 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4355,7 +4355,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id577 -->
 <!-- npu="950" id578 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id578 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4377,7 +4377,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id580 -->
 <!-- npu="950" id581 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id581 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4399,7 +4399,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id583 -->
 <!-- npu="950" id584 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id584 -->
 
 **Constraints & Notes**:
@@ -4424,7 +4424,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id586 -->
 <!-- npu="950" id587 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id587 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4446,7 +4446,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id589 -->
 <!-- npu="950" id590 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id590 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4468,7 +4468,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id592 -->
 <!-- npu="950" id593 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id593 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4490,7 +4490,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id595 -->
 <!-- npu="950" id596 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id596 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int32, int64, complex64, complex128
@@ -4512,7 +4512,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id598 -->
 <!-- npu="950" id599 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id599 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int32, int64, complex64, complex128
@@ -4534,7 +4534,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id601 -->
 <!-- npu="950" id602 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id602 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, complex64, complex128
@@ -4556,7 +4556,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id604 -->
 <!-- npu="950" id605 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id605 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int16, int64
@@ -4578,7 +4578,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id607 -->
 <!-- npu="950" id608 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id608 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -4600,7 +4600,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id610 -->
 <!-- npu="950" id611 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id611 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4622,7 +4622,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id613 -->
 <!-- npu="950" id614 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id614 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int16, int32, int64
@@ -4644,7 +4644,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id616 -->
 <!-- npu="950" id617 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id617 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, int32, int64
@@ -4666,7 +4666,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id619 -->
 <!-- npu="950" id620 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id620 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4688,7 +4688,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id622 -->
 <!-- npu="950" id623 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id623 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4710,7 +4710,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id625 -->
 <!-- npu="950" id626 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id626 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int32, int64, bool
@@ -4732,7 +4732,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id628 -->
 <!-- npu="950" id629 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id629 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int32, int64, bool, complex64, complex128
@@ -4754,7 +4754,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id631 -->
 <!-- npu="950" id632 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id632 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4776,7 +4776,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id634 -->
 <!-- npu="950" id635 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id635 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64
@@ -4798,7 +4798,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id637 -->
 <!-- npu="950" id638 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id638 -->
 
 **Constraints & Notes**:
@@ -4823,7 +4823,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id640 -->
 <!-- npu="950" id641 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id641 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -4845,7 +4845,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id643 -->
 <!-- npu="950" id644 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id644 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -4867,7 +4867,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id646 -->
 <!-- npu="950" id647 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id647 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -4889,7 +4889,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id649 -->
 <!-- npu="950" id650 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id650 -->
 
 **Constraints & Notes**:
@@ -4914,7 +4914,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id652 -->
 <!-- npu="950" id653 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id653 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4936,7 +4936,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id655 -->
 <!-- npu="950" id656 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id656 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -4958,7 +4958,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id658 -->
 <!-- npu="950" id659 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id659 -->
 
 **Constraints & Notes**:
@@ -4983,7 +4983,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id661 -->
 <!-- npu="950" id662 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id662 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5005,7 +5005,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id664 -->
 <!-- npu="950" id665 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id665 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -5027,7 +5027,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id667 -->
 <!-- npu="950" id668 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id668 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -5049,7 +5049,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id670 -->
 <!-- npu="950" id671 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id671 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5071,7 +5071,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id673 -->
 <!-- npu="950" id674 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id674 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5093,7 +5093,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id676 -->
 <!-- npu="950" id677 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id677 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5115,7 +5115,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id679 -->
 <!-- npu="950" id680 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id680 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5137,7 +5137,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id682 -->
 <!-- npu="950" id683 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id683 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5159,7 +5159,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id685 -->
 <!-- npu="950" id686 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id686 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int64, bool
@@ -5181,7 +5181,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id688 -->
 <!-- npu="950" id689 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id689 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int64, bool
@@ -5203,7 +5203,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id691 -->
 <!-- npu="950" id692 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id692 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -5225,7 +5225,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id694 -->
 <!-- npu="950" id695 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id695 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5247,7 +5247,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id697 -->
 <!-- npu="950" id698 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id698 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, complex64, complex128
@@ -5269,7 +5269,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id700 -->
 <!-- npu="950" id701 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id701 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -5291,7 +5291,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id703 -->
 <!-- npu="950" id704 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id704 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -5313,7 +5313,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id706 -->
 <!-- npu="950" id707 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id707 -->
 
 **Constraints & Notes**:
@@ -5338,7 +5338,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id709 -->
 <!-- npu="950" id710 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id710 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5360,7 +5360,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id712 -->
 <!-- npu="950" id713 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id713 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5382,7 +5382,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id715 -->
 <!-- npu="950" id716 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id716 -->
 
 </div>
@@ -5402,7 +5402,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id718 -->
 <!-- npu="950" id719 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id719 -->
 
 **Constraints & Notes**:
@@ -5410,7 +5410,7 @@
 - May fall back to CPU execution
 
 <!-- npu="950" id1136 -->
-- On <term>Atlas 950PR&950DT series products</term>, the `double` data type is not supported.
+- On <term>Ascend 950PR&950DT series products</term>, the `double` data type is not supported.
 <!-- end id1136 -->
 
 </div>
@@ -5430,7 +5430,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id721 -->
 <!-- npu="950" id722 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id722 -->
 
 </div>
@@ -5450,7 +5450,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id724 -->
 <!-- npu="950" id725 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id725 -->
 
 **Constraints & Notes**:
@@ -5475,7 +5475,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id727 -->
 <!-- npu="950" id728 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id728 -->
 
 **Constraints & Notes**:
@@ -5501,7 +5501,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id730 -->
 <!-- npu="950" id731 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id731 -->
 
 </div>
@@ -5521,7 +5521,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id733 -->
 <!-- npu="950" id734 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id734 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -5543,7 +5543,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id736 -->
 <!-- npu="950" id737 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id737 -->
 
 </div>
@@ -5563,7 +5563,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id739 -->
 <!-- npu="950" id740 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id740 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5585,7 +5585,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id742 -->
 <!-- npu="950" id743 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id743 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5607,7 +5607,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id745 -->
 <!-- npu="950" id746 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id746 -->
 
 **Constraints & Notes**:
@@ -5615,7 +5615,7 @@
 - `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
 
 <!-- npu="950" id747 -->
-- For <term>Atlas 950PR&950DT series products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it will be automatically changed to True during execution
+- For <term>Ascend 950PR&950DT series products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it will be automatically changed to True during execution
 <!-- end id747 -->
 
 </div>
@@ -5635,7 +5635,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id749 -->
 <!-- npu="950" id750 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id750 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5657,7 +5657,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id752 -->
 <!-- npu="950" id753 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id753 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5679,7 +5679,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id755 -->
 <!-- npu="950" id756 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id756 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5701,7 +5701,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id758 -->
 <!-- npu="950" id759 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id759 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5723,7 +5723,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id761 -->
 <!-- npu="950" id762 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id762 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5745,7 +5745,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id764 -->
 <!-- npu="950" id765 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id765 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5767,7 +5767,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id767 -->
 <!-- npu="950" id768 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id768 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5789,7 +5789,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id770 -->
 <!-- npu="950" id771 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id771 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -5811,7 +5811,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id773 -->
 <!-- npu="950" id774 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id774 -->
 
 **Constraints & Notes**:
@@ -5840,7 +5840,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id776 -->
 <!-- npu="950" id777 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id777 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5862,7 +5862,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id779 -->
 <!-- npu="950" id780 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id780 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5884,7 +5884,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id782 -->
 <!-- npu="950" id783 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id783 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5906,7 +5906,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id785 -->
 <!-- npu="950" id786 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id786 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -5928,7 +5928,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id788 -->
 <!-- npu="950" id789 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id789 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int32
@@ -5950,7 +5950,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id791 -->
 <!-- npu="950" id792 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id792 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -5972,7 +5972,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id794 -->
 <!-- npu="950" id795 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id795 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, uint16, int8, int16, int32, int64, bool
@@ -5994,7 +5994,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id797 -->
 <!-- npu="950" id798 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id798 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6016,7 +6016,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id800 -->
 <!-- npu="950" id801 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id801 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6038,7 +6038,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id803 -->
 <!-- npu="950" id804 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id804 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6060,7 +6060,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id806 -->
 <!-- npu="950" id807 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id807 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6082,7 +6082,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id809 -->
 <!-- npu="950" id810 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id810 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6104,7 +6104,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id812 -->
 <!-- npu="950" id813 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id813 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6126,7 +6126,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id815 -->
 <!-- npu="950" id816 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id816 -->
 
 **Constraints & Notes**:
@@ -6134,7 +6134,7 @@
 - `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
 
 <!-- npu="950" id817 -->
-- For <term>Atlas 950PR&950DT series products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it will be automatically changed to True during execution
+- For <term>Ascend 950PR&950DT series products</term>, due to underlying implementation limitations, `stable` only supports True. If set to False, it will be automatically changed to True during execution
 <!-- end id817 -->
 
 </div>
@@ -6154,7 +6154,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id819 -->
 <!-- npu="950" id820 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id820 -->
 
 **Constraints & Notes**:
@@ -6179,7 +6179,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id822 -->
 <!-- npu="950" id823 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id823 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64
@@ -6201,7 +6201,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id825 -->
 <!-- npu="950" id826 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id826 -->
 
 **Constraints & Notes**:
@@ -6226,7 +6226,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id828 -->
 <!-- npu="950" id829 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id829 -->
 
 **Constraints & Notes**:
@@ -6251,7 +6251,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id831 -->
 <!-- npu="950" id832 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id832 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6273,7 +6273,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id834 -->
 <!-- npu="950" id835 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id835 -->
 
 **Constraints & Notes**: `tensors` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6295,7 +6295,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id837 -->
 <!-- npu="950" id838 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id838 -->
 
 **Constraints & Notes**: `tensors` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6317,7 +6317,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id840 -->
 <!-- npu="950" id841 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id841 -->
 
 **Constraints & Notes**:
@@ -6342,7 +6342,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id843 -->
 <!-- npu="950" id844 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id844 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6364,7 +6364,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id846 -->
 <!-- npu="950" id847 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id847 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6386,7 +6386,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id849 -->
 <!-- npu="950" id850 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id850 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6408,7 +6408,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id852 -->
 <!-- npu="950" id853 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id853 -->
 
 </div>
@@ -6428,7 +6428,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id855 -->
 <!-- npu="950" id856 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id856 -->
 
 **Constraints & Notes**:
@@ -6437,7 +6437,7 @@
 - When `p=2.0`, `compute_mode` only supports the "donot_use_mm_for_euclid_dist" mode. If any other value is passed, it will be automatically changed to this mode
 
 <!-- npu="950,A3,910b" id857 -->
-- For <term>Atlas 950PR&950DT series products</term>, when the input is fp16, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>
+- For <term>Ascend 950PR&950DT series products</term>, when the input is fp16, the precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>
 <!-- end id857 -->
 
 </div>
@@ -6457,7 +6457,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id859 -->
 <!-- npu="950" id860 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id860 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6479,7 +6479,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id862 -->
 <!-- npu="950" id863 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id863 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -6501,7 +6501,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id865 -->
 <!-- npu="950" id866 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id866 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -6523,7 +6523,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id868 -->
 <!-- npu="950" id869 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id869 -->
 
 **Constraints & Notes**:
@@ -6548,7 +6548,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id871 -->
 <!-- npu="950" id872 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id872 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -6570,7 +6570,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id874 -->
 <!-- npu="950" id875 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id875 -->
 
 **Constraints & Notes**:
@@ -6595,7 +6595,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id877 -->
 <!-- npu="950" id878 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id878 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64
@@ -6617,7 +6617,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id880 -->
 <!-- npu="950" id881 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id881 -->
 
 **Constraints & Notes**:
@@ -6642,7 +6642,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id883 -->
 <!-- npu="950" id884 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id884 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64
@@ -6664,7 +6664,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id886 -->
 <!-- npu="950" id887 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id887 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6686,7 +6686,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id889 -->
 <!-- npu="950" id890 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id890 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6708,7 +6708,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id892 -->
 <!-- npu="950" id893 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id893 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6730,7 +6730,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id895 -->
 <!-- npu="950" id896 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id896 -->
 
 **Constraints & Notes**:
@@ -6738,7 +6738,7 @@
 - `operands` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
 
 <!-- npu="950" id1139 -->
-- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Ascend 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1139 -->
 
 </div>
@@ -6758,7 +6758,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id898 -->
 <!-- npu="950" id899 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id899 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6780,7 +6780,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id901 -->
 <!-- npu="950" id902 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id902 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6802,7 +6802,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id904 -->
 <!-- npu="950" id905 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id905 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6824,7 +6824,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id907 -->
 <!-- npu="950" id908 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id908 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6846,7 +6846,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id910 -->
 <!-- npu="950" id911 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id911 -->
 
 **Constraints & Notes**: Does not support inputs with 5 or more dimensions.
@@ -6868,7 +6868,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id913 -->
 <!-- npu="950" id914 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id914 -->
 
 **Constraints & Notes**:
@@ -6893,7 +6893,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id916 -->
 <!-- npu="950" id917 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id917 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6915,7 +6915,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id919 -->
 <!-- npu="950" id920 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id920 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -6937,7 +6937,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id922 -->
 <!-- npu="950" id923 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id923 -->
 
 **Constraints & Notes**:
@@ -6962,7 +6962,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id925 -->
 <!-- npu="950" id926 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id926 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, int32, int64, bool
@@ -6984,7 +6984,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id928 -->
 <!-- npu="950" id929 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id929 -->
 
 **Constraints & Notes**: `sorted_sequence` and `values` only support fp16, fp32, fp64, uint8, int8, int16, int32, and int64
@@ -7006,7 +7006,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id931 -->
 <!-- npu="950" id932 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id932 -->
 
 **Constraints & Notes**: `a` and `b` only support fp16 and fp32
@@ -7028,7 +7028,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id934 -->
 <!-- npu="950" id935 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id935 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7050,7 +7050,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id937 -->
 <!-- npu="950" id938 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id938 -->
 
 </div>
@@ -7070,7 +7070,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id940 -->
 <!-- npu="950" id941 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id941 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7092,7 +7092,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id943 -->
 <!-- npu="950" id944 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id944 -->
 
 </div>
@@ -7112,7 +7112,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id946 -->
 <!-- npu="950" id947 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id947 -->
 
 </div>
@@ -7132,7 +7132,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id949 -->
 <!-- npu="950" id950 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id950 -->
 
 **Constraints & Notes**: `input` only supports complex64, complex128
@@ -7154,7 +7154,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id952 -->
 <!-- npu="950" id953 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id953 -->
 
 **Constraints & Notes**: `input` only supports fp32, fp64
@@ -7176,7 +7176,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id955 -->
 <!-- npu="950" id956 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id956 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -7198,7 +7198,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id958 -->
 <!-- npu="950" id959 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id959 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -7220,7 +7220,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id961 -->
 <!-- npu="950" id962 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id962 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -7242,7 +7242,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id964 -->
 <!-- npu="950" id965 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id965 -->
 
 **Constraints & Notes**:
@@ -7250,7 +7250,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1140 -->
-- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Ascend 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1140 -->
 
 </div>
@@ -7270,7 +7270,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id967 -->
 <!-- npu="950" id968 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id968 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -7292,7 +7292,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id970 -->
 <!-- npu="950" id971 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id971 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7314,7 +7314,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id973 -->
 <!-- npu="950" id974 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id974 -->
 
 **Constraints & Notes**:
@@ -7322,7 +7322,7 @@
 - `input` only supports bf16, fp16, fp32
 
 <!-- npu="950" id1141 -->
-- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Ascend 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1141 -->
 
 </div>
@@ -7342,7 +7342,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id976 -->
 <!-- npu="950" id977 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id977 -->
 
 **Constraints & Notes**:
@@ -7350,7 +7350,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1142 -->
-- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Ascend 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1142 -->
 
 </div>
@@ -7370,7 +7370,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id979 -->
 <!-- npu="950" id980 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id980 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int32
@@ -7392,7 +7392,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id982 -->
 <!-- npu="950" id983 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id983 -->
 
 **Constraints & Notes**:
@@ -7417,7 +7417,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id985 -->
 <!-- npu="950" id986 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id986 -->
 
 **Constraints & Notes**:
@@ -7427,7 +7427,7 @@
 - The input supports a maximum of 6 dimensions.
 
 <!-- npu="950" id1143 -->
-- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Ascend 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1143 -->
 
 </div>
@@ -7447,7 +7447,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id988 -->
 <!-- npu="950" id989 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id989 -->
 
 **Constraints & Notes**:
@@ -7455,7 +7455,7 @@
 - `input` only supports fp16, fp32
 
 <!-- npu="950" id1144 -->
-- On <term>Atlas 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
+- On <term>Ascend 950PR&950DT series products</term>, when the default high-performance implementation is used, the computation results of `fp32` or `complex64` inputs may differ in precision from the GPU implementation, <term>Atlas A2 series products</term>, and <term>Atlas A3 series products</term>. You can set `cube_math_type` to `4` to switch to high-precision mode to align the precision, but performance will degrade.
 <!-- end id1144 -->
 
 </div>
@@ -7475,7 +7475,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id991 -->
 <!-- npu="950" id992 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id992 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -7497,7 +7497,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id994 -->
 <!-- npu="950" id995 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id995 -->
 
 </div>
@@ -7517,7 +7517,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id997 -->
 <!-- npu="950" id998 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id998 -->
 
 **Constraints & Notes**: `y` and `x` only support bf16, fp16, fp32, uint8, int8, int16, int32, and int64
@@ -7539,7 +7539,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1000 -->
 <!-- npu="950" id1001 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1001 -->
 
 **Constraints & Notes**: `y` and `x` only support fp16, fp32, fp64, uint8, int8, int16, int32, and int64
@@ -7561,7 +7561,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1003 -->
 <!-- npu="950" id1004 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1004 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -7583,7 +7583,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1006 -->
 <!-- npu="950" id1007 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1007 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32, uint8, int8, int16, int32, int64
@@ -7605,7 +7605,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1009 -->
 <!-- npu="950" id1010 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1010 -->
 
 **Constraints & Notes**: `tensors` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool, complex64, complex128
@@ -7627,7 +7627,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1012 -->
 <!-- npu="950" id1013 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1013 -->
 
 **Constraints & Notes**: `input` only supports fp16, fp32
@@ -7649,7 +7649,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1015 -->
 <!-- npu="950" id1016 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1016 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, fp64, uint8, int8, int16, int32, int64, bool
@@ -7671,7 +7671,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1018 -->
 <!-- npu="950" id1019 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1019 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, uint8, int8, int16, int32, int64, bool
@@ -7693,7 +7693,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1021 -->
 <!-- npu="950" id1022 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1022 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32, int8, int32, int64
@@ -7715,7 +7715,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1024 -->
 <!-- npu="950" id1025 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1025 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -7739,7 +7739,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1027 -->
 <!-- npu="950" id1028 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1028 -->
 
 </div>
@@ -7759,7 +7759,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1030 -->
 <!-- npu="950" id1031 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1031 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -7781,7 +7781,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1033 -->
 <!-- npu="950" id1034 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1034 -->
 
 </div>
@@ -7801,7 +7801,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1036 -->
 <!-- npu="950" id1037 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1037 -->
 
 </div>
@@ -7821,7 +7821,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1039 -->
 <!-- npu="950" id1040 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1040 -->
 
 **Constraints & Notes**:
@@ -7846,7 +7846,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1042 -->
 <!-- npu="950" id1043 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1043 -->
 
 </div>
@@ -7866,7 +7866,7 @@
 - <term>Atlas A3 series products</term>: Not Supported
 <!-- end id1045 -->
 <!-- npu="950" id1046 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id1046 -->
 
 </div>
@@ -7886,7 +7886,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1048 -->
 <!-- npu="950" id1049 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1049 -->
 
 </div>
@@ -7906,7 +7906,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1051 -->
 <!-- npu="950" id1052 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1052 -->
 
 </div>
@@ -7926,7 +7926,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1054 -->
 <!-- npu="950" id1055 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id1055 -->
 
 **Constraints & Notes**: This API can be called on the NPU, but it has no actual effect.
@@ -7948,7 +7948,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1057 -->
 <!-- npu="950" id1058 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id1058 -->
 
 </div>
@@ -7968,7 +7968,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1060 -->
 <!-- npu="950" id1061 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1061 -->
 
 </div>
@@ -7988,7 +7988,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1063 -->
 <!-- npu="950" id1064 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1064 -->
 
 </div>
@@ -8008,7 +8008,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1066 -->
 <!-- npu="950" id1067 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1067 -->
 
 </div>
@@ -8028,7 +8028,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1069 -->
 <!-- npu="950" id1070 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1070 -->
 
 </div>
@@ -8050,7 +8050,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1072 -->
 <!-- npu="950" id1073 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1073 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8072,7 +8072,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1075 -->
 <!-- npu="950" id1076 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1076 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8094,7 +8094,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1078 -->
 <!-- npu="950" id1079 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1079 -->
 
 > <font size="3">as_integer_ratio()</font>
@@ -8112,7 +8112,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1111 -->
 <!-- npu="950" id1112 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1112 -->
 
 </div>
@@ -8134,7 +8134,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1081 -->
 <!-- npu="950" id1082 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1082 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8156,7 +8156,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1084 -->
 <!-- npu="950" id1085 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1085 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8178,7 +8178,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1087 -->
 <!-- npu="950" id1088 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id1088 -->
 
 </div>
@@ -8198,7 +8198,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1090 -->
 <!-- npu="950" id1091 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1091 -->
 
 **Constraints & Notes**: `input` only supports fp32
@@ -8220,7 +8220,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1093 -->
 <!-- npu="950" id1094 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1094 -->
 
 </div>
@@ -8240,7 +8240,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1096 -->
 <!-- npu="950" id1097 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1097 -->
 
 </div>
@@ -8260,7 +8260,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1108 -->
 <!-- npu="950" id1109 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1109 -->
 
 </div>
@@ -8282,7 +8282,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1099 -->
 <!-- npu="950" id1100 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1100 -->
 
 **Constraints & Notes**: `backend` supports npugraphs, and the overall functionality is the same as `backend`="cudagraphs".
@@ -8306,7 +8306,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1102 -->
 <!-- npu="950" id1103 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1103 -->
 
 > <font size="3">name()</font>
@@ -8324,7 +8324,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id1105 -->
 <!-- npu="950" id1106 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1106 -->
 
 </div>

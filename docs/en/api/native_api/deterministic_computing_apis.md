@@ -98,7 +98,7 @@ When using <term>Atlas A2 products</term> or <term>Atlas A3 products</term>, the
 <!-- end id1 -->
 
 <!-- npu="950" id2 -->
-When using <term>Atlas 950PR&950DT series products</term>, the computation of the APIs listed in [Table 2](#api-list-for-deterministic-computation-2) involves randomness. Enabling the deterministic computation switch can keep the computation results deterministic.
+When using <term>Ascend 950PR&950DT series products</term>, the computation of the APIs listed in [Table 2](#api-list-for-deterministic-computation-2) involves randomness. Enabling the deterministic computation switch can keep the computation results deterministic.
 
 **Table 2** API list<a id="api-list-for-deterministic-computation-2"></a>
 

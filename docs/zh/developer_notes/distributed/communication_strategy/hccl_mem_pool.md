@@ -86,5 +86,5 @@ if __name__ == "__main__":
 - 各rank应保持对应内存分配的大小和顺序一致，并按一致顺序注册和注销。AllGather、ReduceScatter等操作的输入、输出缓冲区均应在池中分配。
 - 注册和注销应使用同一设备、同一HCCL后端和内存池。注销前需等待通信及设备操作完成；随后释放Tensor和内存池，最后销毁进程组。
 <!-- npu="A3,950" id1 -->
-- 仅<term>Atlas A3系列产品</term>和<term>Atlas 950PR&950DT系列产品</term>支持HCCL对称内存池。
+- 仅<term>Atlas A3系列产品</term>和<term>Ascend 950PR&950DT系列产品</term>支持HCCL对称内存池。
 <!-- end id1 -->

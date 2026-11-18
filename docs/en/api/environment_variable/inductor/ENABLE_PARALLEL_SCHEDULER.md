@@ -31,5 +31,5 @@ It only takes effect for NPU wrapper code generation (NPUPythonWrapperCodeGen).
 - <term>Atlas training products</term>
 <!-- end id1 -->
 <!-- npu="950" id2 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id2 -->

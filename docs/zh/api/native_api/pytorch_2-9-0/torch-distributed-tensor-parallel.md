@@ -28,7 +28,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id3 -->
 
 </div>
@@ -48,7 +48,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id6 -->
 
 **限制与说明**：`input`仅支持bf16，fp16，fp32
@@ -70,7 +70,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id9 -->
 
 </div>
@@ -90,7 +90,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id23 -->
 <!-- npu="950" id24 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id24 -->
 
 </div>
@@ -131,7 +131,7 @@
 - <term>Atlas A3系列产品</term>：支持
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Atlas 950PR&950DT系列产品</term>：支持
+- <term>Ascend 950PR&950DT系列产品</term>：支持
 <!-- end id18 -->
 
 **限制与说明**：
@@ -139,7 +139,7 @@
 - `input`仅支持bf16，fp16，fp32，int64
 
 <!-- npu="950,A3,910b" id19 -->
-- 针对<term>Atlas 950PR&950DT系列产品</term>，当logits数值特别大时，精度可能和<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>存在差异
+- 针对<term>Ascend 950PR&950DT系列产品</term>，当logits数值特别大时，精度可能和<term>Atlas A2系列产品</term>/<term>Atlas A3系列产品</term>存在差异
 <!-- end id19 -->
 
 </div>

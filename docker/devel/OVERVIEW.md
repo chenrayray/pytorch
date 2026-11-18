@@ -80,7 +80,7 @@ See dockerfile: [dockerfile](https://gitcode.com/Ascend/pytorch/blob/master/dock
 | `910`        | Atlas training series     |
 | `310p`       | Atlas inference series    |
 | `A3`         | Atlas A3 series           |
-| `950`        | Atlas 950PR&950DT series products |
+| `950`        | Ascend 950PR&950DT series products |
 
 ### Parameter Sources
 

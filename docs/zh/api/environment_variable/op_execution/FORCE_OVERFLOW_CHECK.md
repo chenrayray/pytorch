@@ -25,7 +25,7 @@ print(torch_npu.npu.utils.get_npu_overflow_flag())  # True，通过溢出状态�
 <!-- npu="950" id6 -->
 > [!NOTE]  
 >
-> <term>Atlas 950PR&950DT系列产品</term>不支持使用`get_npu_overflow_flag`等接口查询溢出状态；当<term>Atlas 950PR&950DT系列产品</term>开启该环境变量开关后，需通过plog中的`aclrtSetStreamOverflowSwitch`相关日志（需配置`ASCEND_GLOBAL_LOG_LEVEL=1`）的方式确认溢出检测开关已生效。
+> <term>Ascend 950PR&950DT系列产品</term>不支持使用`get_npu_overflow_flag`等接口查询溢出状态；当<term>Ascend 950PR&950DT系列产品</term>开启该环境变量开关后，需通过plog中的`aclrtSetStreamOverflowSwitch`相关日志（需配置`ASCEND_GLOBAL_LOG_LEVEL=1`）的方式确认溢出检测开关已生效。
 <!-- end id6 -->
 
 该环境变量由TorchNPU提供，PyTorch没有直接对应的环境变量。
@@ -52,5 +52,5 @@ export FORCE_OVERFLOW_CHECK=1
 - <term>Atlas A3系列产品</term>
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id3 -->

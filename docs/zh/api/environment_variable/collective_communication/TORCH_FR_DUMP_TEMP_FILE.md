@@ -54,5 +54,5 @@ rank 0、rank 1的文件分别为`./trace_dir/comm_lib_trace_rank_0`、`./trace_
 - <term>Atlas A3系列产品</term>
 <!-- end id3 -->
 <!-- npu="950" id4 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id4 -->

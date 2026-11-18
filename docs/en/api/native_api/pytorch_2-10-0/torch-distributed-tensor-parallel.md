@@ -28,7 +28,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 </div>
@@ -48,7 +48,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id6 -->
 
 **Constraints & Notes**: `input` only supports bf16, fp16, fp32
@@ -70,7 +70,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id9 -->
 
 </div>
@@ -90,7 +90,7 @@
 - <term>Atlas A3 series products</term>: Not Supported
 <!-- end id11 -->
 <!-- npu="950" id12 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id12 -->
 
 </div>
@@ -110,7 +110,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id14 -->
 <!-- npu="950" id15 -->
-- <term>Atlas 950PR&950DT series products</term>: Not Supported
+- <term>Ascend 950PR&950DT series products</term>: Not Supported
 <!-- end id15 -->
 
 </div>
@@ -130,7 +130,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id17 -->
 <!-- npu="950" id18 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id18 -->
 
 **Constraints & Notes**:
@@ -138,7 +138,7 @@
 - `input` only supports bf16, fp16, fp32, int64
 
 <!-- npu="950,A3,910b" id19 -->
-- For <term>Atlas 950PR&950DT series products</term>, when logits values are extremely large, precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>.
+- For <term>Ascend 950PR&950DT series products</term>, when logits values are extremely large, precision may differ from that of <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>.
 <!-- end id19 -->
 
 </div>

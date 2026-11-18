@@ -7,7 +7,7 @@ Source-code installation applies to secondary development scenarios. For example
 ### Hardware Compatibility
 
 <!-- npu="950" id1 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id1 -->
 <!-- npu="A3" id2 -->
 - <term>Atlas A3 series products</term> (training models): Supported

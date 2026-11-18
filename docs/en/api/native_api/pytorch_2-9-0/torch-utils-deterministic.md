@@ -28,7 +28,7 @@
 - <term>Atlas A3 series products</term>: Supported
 <!-- end id2 -->
 <!-- npu="950" id3 -->
-- <term>Atlas 950PR&950DT series products</term>: Supported
+- <term>Ascend 950PR&950DT series products</term>: Supported
 <!-- end id3 -->
 
 **Constraints & Notes**: The default value of `torch.utils.deterministic.fill_uninitialized_memory` is True. After determinism is enabled with `torch.use_deterministic_algorithms`, PyTorch fills uninitialized memory, while TorchNPU does not fill it by default. To enable filling, manually set `torch.utils.deterministic.fill_uninitialized_memory` to True

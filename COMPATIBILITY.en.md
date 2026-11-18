@@ -136,7 +136,7 @@ Torch NPU supports the following Ascend product families:
 
 |        Product range         |
 |----------------------------|
-| Atlas 950PR&950DT series products |
+| Ascend 950PR&950DT series products |
 | Ascend A3 Series Products   |
 | Ascend A2 Series Products   |
 | Ascend 910 Series Products  |

@@ -43,5 +43,5 @@ The configuration value must be a positive number. An invalid format raises an `
 - <term>Atlas A3 series products</term>
 <!-- end id3 -->
 <!-- npu="950" id4 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id4 -->

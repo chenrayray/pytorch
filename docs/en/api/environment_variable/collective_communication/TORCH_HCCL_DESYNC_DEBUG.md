@@ -49,5 +49,5 @@ When the PyTorch version is 1.11.0, this environment variable must be used toget
 - <term>Atlas inference products</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id5 -->

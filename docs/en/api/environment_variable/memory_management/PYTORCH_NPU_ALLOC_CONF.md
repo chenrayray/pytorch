@@ -245,7 +245,7 @@ export PYTORCH_NPU_ALLOC_CONF=release_lock_on_npumalloc:True
     - <term>Atlas A3 series products</term>
     <!-- end id2 -->
     <!-- npu="950" id22 -->
-    - <term>Atlas 950PR&950DT series products</term>
+    - <term>Ascend 950PR&950DT series products</term>
     <!-- end id22 -->
 - When the `page_size` feature is configured together with other features, only the `page_size` configuration takes effect. Notes on requesting memory are as follows:
     - When the requested memory is greater than 1 MB:
@@ -282,5 +282,5 @@ export PYTORCH_NPU_ALLOC_CONF=release_lock_on_npumalloc:True
 - <term>Atlas inference products</term>
 <!-- end id6 -->
 <!-- npu="950" id7 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id7 -->

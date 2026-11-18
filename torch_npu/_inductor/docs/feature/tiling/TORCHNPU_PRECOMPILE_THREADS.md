@@ -18,4 +18,4 @@ export TORCHNPU_PRECOMPILE_THREADS=32
 
 - <term>Atlas A2系列产品</term>
 - <term>Atlas A3系列产品</term>
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>

@@ -73,5 +73,5 @@ The shmem module takes effect only on PyTorch 2.7.1 and later versions.
 - <term>Atlas inference products</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id5 -->

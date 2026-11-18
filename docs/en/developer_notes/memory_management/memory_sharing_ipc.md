@@ -104,5 +104,5 @@ Choose one of the following methods based on your actual situation:
 This feature is only supported on Ascend HDK 25.3.RC1 or later and CANN 8.3.RC1 or later.
 
 <!-- npu="950" id1 -->
-<term>Atlas 950PR&950DT series products</term> do not yet support memory sharing (IPC).
+<term>Ascend 950PR&950DT series products</term> do not yet support memory sharing (IPC).
 <!-- end id1 -->

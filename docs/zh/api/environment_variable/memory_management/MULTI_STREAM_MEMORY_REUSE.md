@@ -39,5 +39,5 @@ export MULTI_STREAM_MEMORY_REUSE=0
 - <term>Atlas 800I A2推理服务器</term>
 <!-- end id5 -->
 <!-- npu="950" id4 -->
-- <term>Atlas 950PR&950DT系列产品</term>
+- <term>Ascend 950PR&950DT系列产品</term>
 <!-- end id4 -->

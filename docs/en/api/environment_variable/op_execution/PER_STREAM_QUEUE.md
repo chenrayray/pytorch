@@ -40,5 +40,5 @@ This environment variable takes effect only when [TASK_QUEUE_ENABLE](TASK_QUEUE_
 - <term>Atlas inference products</term>
 <!-- end id4 -->
 <!-- npu="950" id5 -->
-- <term>Atlas 950PR&950DT series products</term>
+- <term>Ascend 950PR&950DT series products</term>
 <!-- end id5 -->

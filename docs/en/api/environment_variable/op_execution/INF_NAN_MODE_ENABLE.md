@@ -15,7 +15,7 @@ For <term>Atlas A2 series products</term>/<term>Atlas A3 series products</term>,
 <!-- end id4 -->
 
 <!-- npu="950" id5 -->
-For <term>Atlas 950PR&950DT series products</term>, only INF_NAN mode is supported, and this environment variable does not take effect.
+For <term>Ascend 950PR&950DT series products</term>, only INF_NAN mode is supported, and this environment variable does not take effect.
 <!-- end id5 -->
 
 Saturation mode: Inf is set to max, NaN is set to 0.

@@ -116,4 +116,4 @@ compiled_model(x)
 
 ## 设备支持说明
 
-<term>Atlas 950PR&950DT系列产品</term>
+<term>Ascend 950PR&950DT系列产品</term>

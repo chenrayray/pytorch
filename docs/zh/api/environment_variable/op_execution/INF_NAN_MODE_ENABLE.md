@@ -15,7 +15,7 @@
 <!-- end id4 -->
 
 <!-- npu="950" id5 -->
-针对<term>Atlas 950PR&950DT系列产品</term>，仅支持INF\_NAN模式，该环境变量不生效。
+针对<term>Ascend 950PR&950DT系列产品</term>，仅支持INF\_NAN模式，该环境变量不生效。
 <!-- end id5 -->
 
 饱和模式：Inf置为max，NaN置为0。
