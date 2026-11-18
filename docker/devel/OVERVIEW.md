@@ -32,15 +32,17 @@ For more details on the Dockerfile and build scripts, see [README](https://gitco
 Tags follow the format:
 
 ```text
-<PyTorch_version>-<CANN_version>-<chip>-<os>
+<PyTorch_version>-<CANN_version>-<soc_series>-<os>
 ```
 
 | Field            | value                              | Description                                       |
 |------------------|------------------------------------|---------------------------------------------------|
 | PyTorch Version | 2.14.0                             | Pre-installed PyTorch version |
 | CANN_version     | 9.2.0                              | Pre-installed CANN version |
-| Chip             | 310p / 910 / 910b / a3 / 950       | The Atlas chip models supported by the image     |
+| `soc_series`     | 310p / 910 / 910b / a3 / 950       | Short names for the SoC series supported by the image |
 | OS               | manylinux_2_28                     | Base image OS distribution used                   |
+
+The tag uses short names for series such as `Ascend910b`, `Ascend910_93`, and `Ascend950`. A `soc_version` identifies a specific chip bin, such as `Ascend910B1`, `Ascend910_9372`, or `Ascend950PR_9589`.
 
 > The Python version (default `3.10`) is specified via the `PY_VERSION` build arg and is not part of the tag.
 
@@ -78,7 +80,7 @@ See dockerfile: [dockerfile](https://gitcode.com/Ascend/pytorch/blob/master/dock
 | `910`        | Atlas training series     |
 | `310p`       | Atlas inference series    |
 | `A3`         | Atlas A3 series           |
-| `950`        | Atlas 350 accelerator card |
+| `950`        | Atlas 950PR&950DT series products |
 
 ### Parameter Sources
 

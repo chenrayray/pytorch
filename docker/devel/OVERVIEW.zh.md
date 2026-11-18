@@ -32,15 +32,17 @@
 Tag 遵循以下格式：
 
 ```text
-<PyTorch版本号>-<CANN版本>-<硬件信息（芯片）>-<操作系统>
+<PyTorch版本号>-<CANN版本>-<soc_series>-<操作系统>
 ```
 
 | 字段            | 值                          | 说明                      |
 |-----------------|----------------------------|---------------------------|
 | PyTorch 版本号 | 2.14.0                     | 镜像内预装的PyTorch版本 |
 | CANN 版本       | 9.2.0                      | 镜像内预装的CANN版本 |
-| 硬件信息（芯片） | 310p / 910 / 910b / a3 / 950 | 镜像适用的昇腾芯片型号        |
+| `soc_series`   | 310p / 910 / 910b / a3 / 950 | 镜像适用的 SoC 系列简称      |
 | 操作系统        | manylinux_2_28              | 基础镜像所使用的操作系统发行版 |
+
+镜像标签使用 `Ascend910b`、`Ascend910_93`、`Ascend950` 等系列的简称。`soc_version` 表示具体的芯片分 bin 型号，例如 `Ascend910B1`、`Ascend910_9372`、`Ascend950PR_9589`。
 
 > Python 版本（默认 `3.10`）通过 `PY_VERSION` 构建参数指定，不体现在 tag 中。
 
@@ -78,7 +80,7 @@ dockerfile 详见：[dockerfile](https://gitcode.com/Ascend/pytorch/blob/master/
 | `910`      | Atlas 训练系列        |
 | `310p`     | Atlas 推理系列        |
 | `A3`       | Atlas A3 系列         |
-| `950`      | Atlas 350 加速卡      |
+| `950`      | Atlas 950PR&950DT系列产品 |
 
 ### 参数来源
 
