@@ -71,11 +71,11 @@ docker build -t manylinux-builder:v1 \
 
 | 产品代码 | 对应产品 |
 |----------|----------|
-| `910b` | Atlas A2系列 |
-| `910` | Atlas训练系列 |
-| `310p` | Atlas推理系列 |
+| `910b` | Atlas A2系列产品 |
+| `910` | Atlas训练系列产品 |
+| `310p` | Atlas推理系列产品 |
 | `310b` | Atlas 200I/500 A2推理 |
-| `A3` | Atlas A3系列 |
+| `A3` | Atlas A3系列产品 |
 | `950` | Atlas 350加速卡 |
 
 ### 2.2 脚本构建

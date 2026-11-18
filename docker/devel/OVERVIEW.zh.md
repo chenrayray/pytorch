@@ -76,10 +76,10 @@ dockerfile 详见：[dockerfile](https://gitcode.com/Ascend/pytorch/blob/master/
 
 | 产品代码   | 对应产品              |
 |------------|-----------------------|
-| `910b`     | Atlas A2 系列         |
-| `910`      | Atlas 训练系列        |
-| `310p`     | Atlas 推理系列        |
-| `A3`       | Atlas A3 系列         |
+| `910b`     | Atlas A2系列产品         |
+| `910`      | Atlas训练系列产品        |
+| `310p`     | Atlas推理系列产品        |
+| `A3`       | Atlas A3系列产品         |
 | `950`      | Ascend 950PR&950DT系列产品 |
 
 ### 参数来源
