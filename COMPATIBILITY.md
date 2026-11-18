@@ -136,6 +136,6 @@ TorchNPU支持如下昇腾产品系列：
 
 |     产品系列      |
 |:-------------:|
-| Ascend 950PR&950DT系列产品 |
-| Atlas A3系列产品 |
-| Atlas A2系列产品 |
+| Ascend 950DT系列产品 |
+| Atlas A3训练系列产品 |
+| Atlas A2训练系列产品 |
