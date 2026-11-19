@@ -31,6 +31,7 @@
 |[PYTORCH_HAL_BASED_NPU_CHECK](device_management/PYTORCH_HAL_BASED_NPU_CHECK.md)|选择NPU可用性检测路径，配置为1时优先通过Ascend HAL查询设备数量，失败时回退到Runtime。|
 |[STREAMS_PER_DEVICE](device_management/STREAMS_PER_DEVICE.md)|通过此环境变量可配置stream pool的最大流数。|
 |[ACL_DEVICE_SYNC_TIMEOUT](device_management/ACL_DEVICE_SYNC_TIMEOUT.md)|通过此环境变量可配置设备同步的超时时间。|
+|[（beta）ACL_STREAM_TIMEOUT](device_management/（beta）ACL_STREAM_TIMEOUT.md)|通过此环境变量可配置NPU流同步的超时等待时间。|
 |[TORCH_NPU_DEVICE_CAPABILITY](device_management/TORCH_NPU_DEVICE_CAPABILITY.md)|通过此环境变量可配置`torch_npu.npu.get_device_capability()`的返回值。|
 |[TORCH_TRANSFER_TO_NPU](device_management/TORCH_TRANSFER_TO_NPU.md)|通过此环境变量可配置是否自动启用transfer_to_npu功能，将PyTorch的CUDA相关API自动替换为NPU对应API。|
 
@@ -101,7 +102,7 @@
 |[TORCH_HCCL_ENABLE_TIMING](collective_communication/TORCH_HCCL_ENABLE_TIMING.md)|当使用HCCL作为通信后端时，通过此环境变量可控制是否为通信操作启用计算设备执行时长的NPU计时事件。|
 |[TORCH_FR_DUMP_TEMP_FILE](collective_communication/TORCH_FR_DUMP_TEMP_FILE.md)|当使用HCCL作为通信后端时，通过此环境变量可配置Flight Recorder诊断数据的输出路径及文件名。|
 |[TORCH_FR_DUMP_DYNAMIC_FILE_NAME](collective_communication/TORCH_FR_DUMP_DYNAMIC_FILE_NAME.md)|当使用HCCL作为通信后端时，通过此环境变量可控制Flight Recorder是否使用动态文件名写入诊断数据。|
-|[TORCH_HCCL_EXTRA_DUMP_ON_EXEC](collective_communication/TORCH_HCCL_EXTRA_DUMP_ON_EXEC.md)|当使用HCCL作为通信后端时，通过此环境变量可控制WatchDog在标准异常出口额外尝试采集一次诊断快照。该路径可覆盖communicator预检查发现异步错误、异步错误查询接口本身失败等可能未经过常规Work转储请求的情况。|
+|[TORCH_HCCL_EXTRA_DUMP_ON_EXEC](collective_communication/TORCH_HCCL_EXTRA_DUMP_ON_EXEC.md)|当使用HCCL作为通信后端时，通过此环境变量可控制WatchDog在标准异常出口额外尝试采集一次诊断快照。该路径可覆盖communicator预检查发现异步错误、异步错误查询接口本身失败等可能未经过常规转储请求的情况。|
 |[TORCH_HCCL_DEBUG_INFO_PIPE_FILE](collective_communication/TORCH_HCCL_DEBUG_INFO_PIPE_FILE.md)|当使用HCCL作为通信后端时，通过此环境变量可指定手动触发FR转储的命名管道前缀。监控线程为默认进程组创建`<prefix><rank>.pipe`，向管道写入任意非空内容可请求当前rank异步采集诊断信息。|
 |[TORCH_INCLUDE_STACK_TRACE](collective_communication/TORCH_INCLUDE_STACK_TRACE.md)|当使用HCCL作为通信后端时，通过此环境变量可控制监控线程执行常规故障转储或管道转储时，是否输出FR条目的调用栈。|
 |[TORCH_INCLUDE_ONLY_ACTIVE](collective_communication/TORCH_INCLUDE_ONLY_ACTIVE.md)|当使用HCCL作为通信后端时，通过此环境变量可控制监控、管道和WatchDog异常出口额外转储是否仅包含尚未观测到完成的FR通信条目。|

@@ -366,7 +366,12 @@ class CPPLibBuild(build_clib, object):
             '-DTORCHNPU_INSTALL_LIBDIR=' + os.path.realpath(output_lib_path),
             '-DPYTHON_INCLUDE_DIR=' + get_paths().get('include'),
             '-DTORCH_VERSION=' + VERSION,
-            '-DPYTORCH_INSTALL_DIR=' + get_pytorch_dir()]
+            '-DPYTORCH_INSTALL_DIR=' + get_pytorch_dir(),
+            '-DNPU_SYMM_MEM_ARCH=' + os.getenv('NPU_SYMM_MEM_ARCH', '')]
+
+        for variable in ('BISHENG', 'ASCEND_HOME_PATH'):
+            if os.getenv(variable) is not None:
+                cmake_args.append('-D' + variable + '=' + os.getenv(variable))
 
         if DISABLE_TORCHAIR == 'FALSE':
             if check_torchair_valid(BASE_DIR):
@@ -524,6 +529,21 @@ def get_src_py_and_dst():
     )
     for src in acl_header_files:
         relative_header = os.path.relpath(src, acl_include_root)
+        dst = os.path.join(
+            BASE_DIR,
+            "build/packages/torch_npu/include",
+            relative_header,
+        )
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        ret.append((src, dst))
+
+    hccl_include_root = os.path.join(BASE_DIR, "third_party", "hccl", "inc")
+    hccl_header_files = glob.glob(
+        os.path.join(hccl_include_root, "**", "*.h"),
+        recursive=True,
+    )
+    for src in hccl_header_files:
+        relative_header = os.path.relpath(src, hccl_include_root)
         dst = os.path.join(
             BASE_DIR,
             "build/packages/torch_npu/include",

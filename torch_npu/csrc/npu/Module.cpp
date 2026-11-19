@@ -1317,14 +1317,30 @@ PyObject* THNPModule_memorySnapshot(PyObject* _unused, PyObject* arg) {
   HANDLE_TH_ERRORS
 
   c10_npu::MempoolId_t mempool_id = {0, 0};
+  bool include_traces = true;
+
   if (arg && !Py_IsNone(arg)) {
     TORCH_CHECK(PyTuple_Check(arg), "Expected tuple or None");
     Py_ssize_t size = PyTuple_Size(arg);
-    TORCH_CHECK(size == 2, "Expected tuple of size 2 (mempool_id_first, mempool_id_second)");
-    auto id1 = THPObjectPtr(PyTuple_GetItem(arg, 0));
-    auto id2 = THPObjectPtr(PyTuple_GetItem(arg, 1));
-    TORCH_CHECK(THPUtils_checkLong(id1) && THPUtils_checkLong(id2), "mempool_id elements must be integers");
-    mempool_id = c10_npu::MempoolId_t(THPUtils_unpackLong(id1), THPUtils_unpackLong(id2));
+
+    if (size == 2) {
+      // (int, int) - mempool_id only
+      PyObject* id1 = PyTuple_GET_ITEM(arg, 0);
+      PyObject* id2 = PyTuple_GET_ITEM(arg, 1);
+      TORCH_CHECK(THPUtils_checkLong(id1) && THPUtils_checkLong(id2), "mempool_id elements must be integers");
+      mempool_id = c10_npu::MempoolId_t(THPUtils_unpackLong(id1), THPUtils_unpackLong(id2));
+    } else if (size == 3) {
+      // (int, int, bool) - mempool_id + include_traces
+      PyObject* id1 = PyTuple_GET_ITEM(arg, 0);
+      PyObject* id2 = PyTuple_GET_ITEM(arg, 1);
+      PyObject* traces = PyTuple_GET_ITEM(arg, 2);
+      TORCH_CHECK(THPUtils_checkLong(id1) && THPUtils_checkLong(id2), "mempool_id elements must be integers");
+      TORCH_CHECK(PyBool_Check(traces), "include_traces must be a boolean");
+      mempool_id = c10_npu::MempoolId_t(THPUtils_unpackLong(id1), THPUtils_unpackLong(id2));
+      include_traces = Py_IsTrue(traces);
+    } else {
+      TORCH_CHECK(false, "Expected tuple of size 2 or 3");
+    }
   }
 
   using c10_npu::NPUCachingAllocator::BlockInfo;
@@ -1402,7 +1418,7 @@ PyObject* THNPModule_memorySnapshot(PyObject* _unused, PyObject* arg) {
     return segmentDict;
   };
 
-  auto snapshot = c10_npu::NPUCachingAllocator::snapshot(mempool_id);
+  auto snapshot = c10_npu::NPUCachingAllocator::snapshot(mempool_id, include_traces);
   py::list segments;
 
   for (const auto& segmentInfo : snapshot.segments) {
@@ -1410,7 +1426,7 @@ PyObject* THNPModule_memorySnapshot(PyObject* _unused, PyObject* arg) {
   }
 
   if (mempool_id.first == 0 && mempool_id.second == 0) {
-    auto workspace_snapshot = c10_npu::NPUWorkspaceAllocator::snapshot();
+    auto workspace_snapshot = c10_npu::NPUWorkspaceAllocator::snapshot(include_traces);
 
     for (size_t i = 0; i < workspace_snapshot.segments.size(); i++) {
       segments.append(segmentInfoToDict(workspace_snapshot.segments[i]));
@@ -1551,17 +1567,49 @@ PyObject* THNPModule_memorySnapshot(PyObject* _unused, PyObject* arg) {
       segment[blocks_s] = blocks;
       host_segments.append(segment);
     }
-    for (const auto& te : host_allocator->get_traces()) {
-      host_traces.append(traceEntryToDict(te));
+    if (include_traces) {
+      for (const auto& te : host_allocator->get_traces()) {
+        host_traces.append(traceEntryToDict(te));
+      }
     }
   }
 #endif
+  // CUDA-only keys pinned_num_register_threads, pinned_use_cuda_host_register,
+  // graph_capture_record_stream_reuse are omitted; release_lock_on_cudamalloc maps to release_lock_on_npumalloc.
+  py::dict allocator_settings;
+  allocator_settings["PYTORCH_NPU_ALLOC_CONF"] = snapshot.config_metadata.last_allocator_settings;
+  allocator_settings["max_split_size"] = int64_t(snapshot.config_metadata.max_split_size);
+  allocator_settings["garbage_collection_threshold"] = snapshot.config_metadata.garbage_collection_threshold;
+  allocator_settings["expandable_segments"] = snapshot.config_metadata.expandable_segments;
+  allocator_settings["release_lock_on_npumalloc"] = snapshot.config_metadata.release_lock_on_npumalloc;
+  allocator_settings["max_round_threshold"] = int64_t(snapshot.config_metadata.max_round_threshold);
+  allocator_settings["max_cached_size"] = int64_t(snapshot.config_metadata.max_cached_size);
+  allocator_settings["large_segment_size"] = int64_t(snapshot.config_metadata.large_segment_size);
+  allocator_settings["max_non_split_rounding_size"] = int64_t(snapshot.config_metadata.max_non_split_rounding_size);
+  allocator_settings["pinned_use_background_threads"] = snapshot.config_metadata.pinned_use_background_threads;
+  allocator_settings["pin_memory_expandable_segments"] = snapshot.config_metadata.pin_memory_expandable_segments;
+  allocator_settings["pinned_mem_register"] = snapshot.config_metadata.pinned_mem_register;
+  allocator_settings["base_addr_aligned_size"] = int64_t(snapshot.config_metadata.base_addr_aligned_size);
+  allocator_settings["page_size_1g"] = snapshot.config_metadata.page_size_1g;
+  allocator_settings["segment_size"] = int64_t(snapshot.config_metadata.segment_size);
+  allocator_settings["multi_stream_lazy_reclaim"] = snapshot.config_metadata.multi_stream_lazy_reclaim;
+  allocator_settings["per_process_memory_fraction"] = snapshot.config_metadata.per_process_memory_fraction;
+  allocator_settings["pinned_reserve_segment_size"] = int64_t(snapshot.config_metadata.pinned_reserve_segment_size);
+  allocator_settings["throw_on_npumalloc_oom"] = snapshot.config_metadata.throw_on_npumalloc_oom;
+  unsigned int roundup_key = 1;
+  py::dict roundup_settings;
+  for (const auto& v : snapshot.config_metadata.roundup_power2_divisions) {
+    roundup_settings[py::str(std::to_string(roundup_key))] = int64_t(v);
+    roundup_key *= 2;
+  }
+  allocator_settings["roundup_power2_divisions"] = roundup_settings;
 
   py::dict result;
   result["segments"] = segments;
   result["device_traces"] = traces;
   result["host_segments"] = host_segments;
   result["host_traces"] = host_traces;
+  result["allocator_settings"] = allocator_settings;
 
   py::list external_annotations;
   for (const auto& ae : snapshot.external_annotations) {

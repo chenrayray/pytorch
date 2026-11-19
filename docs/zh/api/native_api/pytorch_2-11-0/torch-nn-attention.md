@@ -23,6 +23,26 @@
 
 ## Utils
 
+### torch.nn.attention.sdpa_kernel
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.attention.sdpa_kernel](https://docs.pytorch.org/docs/2.11/generated/torch.nn.attention.sdpa_kernel.html#torch.nn.attention.sdpa_kernel)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1035 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1035 -->
+<!-- npu="A3" id1036 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1036 -->
+<!-- npu="950" id1037 -->
+- <term>Ascend 950PR系列产品</term>：支持
+<!-- end id1037 -->
+
+</div>
+
 ### <code><i>class</i></code> torch.nn.attention.SDPBackend
 
 <div style="margin-left: 2em">
@@ -236,6 +256,28 @@
 <!-- npu="950" id1025 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1025 -->
+
+</div>
+
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_sparsity"></a>
+
+> <font size="3">sparsity()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.attention.flex_attention.BlockMask.sparsity](https://docs.pytorch.org/docs/2.11/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask.sparsity)
+
+**产品支持情况**：
+
+<!-- npu="910b" id2000 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id2000 -->
+<!-- npu="A3" id2001 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2001 -->
+<!-- npu="950" id2002 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id2002 -->
 
 </div>
 

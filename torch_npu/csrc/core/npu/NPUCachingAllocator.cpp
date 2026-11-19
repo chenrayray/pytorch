@@ -4063,25 +4063,56 @@ class NpuCachingAllocator : public NPUAllocator {
 
   c10::ApproximateClockToUnixTimeConverter clock_converter;
 
-  SnapshotInfo snapshot(MempoolId_t mempool_id) override {
+  SnapshotInfo snapshot(MempoolId_t mempool_id, bool include_traces) override {
     SnapshotInfo result;
-    int count = static_cast<int>(device_allocator.size());
 
-    // Set-up converter to convert timestamps from approximate clock ticks
-    // to microseconds.
-    auto tsc_to_ns = clock_converter.makeConverter();
-    auto tsc_to_us = [=](c10::approx_time_t t_approx) { return tsc_to_ns(t_approx) / 1000; };
+    if (include_traces) {
+      // Set-up converter to convert timestamps from tsc to microseconds.
+      auto tsc_to_ns = clock_converter.makeConverter();
+      auto tsc_to_us = [=](c10::approx_time_t t_approx) { return tsc_to_ns(t_approx) / 1000; };
 
-    annotation_buffer.getEntries(result.external_annotations);
-    for (auto& ae : result.external_annotations) {
-      ae.time_.t_ = tsc_to_us(ae.time_.approx_t_);
+      // Get AnnotationEntry list and convert the timestamps.
+      annotation_buffer.getEntries(result.external_annotations);
+      for (auto& ae : result.external_annotations) {
+        ae.time_.t_ = tsc_to_us(ae.time_.approx_t_);
+      }
+
+      // Get the device_traces' TraceEntry lists.
+      for (auto& da : device_allocator) {
+        result.device_traces.emplace_back(da->trace(tsc_to_us));
+        auto snap = da->snapshot(mempool_id);
+        result.segments.insert(result.segments.end(), snap.begin(), snap.end());
+      }
+    } else {
+      // Fast path: skip traces and annotations entirely
+      for (auto& da : device_allocator) {
+        auto snap = da->snapshot(mempool_id);
+        result.segments.insert(result.segments.end(), snap.begin(), snap.end());
+      }
     }
 
-    for (int i = 0; i < count; i++) {
-      result.device_traces.emplace_back(device_allocator[i]->trace(tsc_to_us));
-      auto snap = device_allocator[i]->snapshot(mempool_id);
-      result.segments.insert(result.segments.end(), snap.begin(), snap.end());
-    }
+    auto& md = result.config_metadata;
+    md.max_split_size = NPUAllocatorConfig::max_split_size();
+    md.garbage_collection_threshold = NPUAllocatorConfig::garbage_collection_threshold();
+    md.expandable_segments = NPUAllocatorConfig::expandable_segments();
+    md.roundup_power2_divisions = NPUAllocatorConfig::roundup_power2_divisions();
+    md.max_round_threshold = NPUAllocatorConfig::pinned_max_round_threshold();
+    md.max_cached_size = NPUAllocatorConfig::pinned_max_cached_size();
+    md.release_lock_on_npumalloc = NPUAllocatorConfig::release_lock_on_npumalloc();
+    md.large_segment_size = NPUAllocatorConfig::large_segment_size();
+    md.max_non_split_rounding_size = NPUAllocatorConfig::max_non_split_rounding_size();
+    md.pinned_use_background_threads = NPUAllocatorConfig::pinned_use_background_threads();
+    md.pin_memory_expandable_segments = NPUAllocatorConfig::pin_memory_expandable_segments();
+    md.pinned_mem_register = NPUAllocatorConfig::pinned_mem_register();
+    md.base_addr_aligned_size = NPUAllocatorConfig::base_addr_aligned_size();
+    md.page_size_1g = NPUAllocatorConfig::page_size_1g_enable();
+    md.segment_size = NPUAllocatorConfig::segment_size_mb();
+    md.multi_stream_lazy_reclaim = NPUAllocatorConfig::multi_stream_lazy_reclaim();
+    md.per_process_memory_fraction = NPUAllocatorConfig::per_process_memory_fraction();
+    md.pinned_reserve_segment_size = NPUAllocatorConfig::pinned_reserve_segment_size_mb() * 1024 * 1024;
+    md.throw_on_npumalloc_oom = NPUAllocatorConfig::throw_on_npumalloc_oom();
+    // Read the raw settings string after the getters above initialize the allocator config.
+    md.last_allocator_settings = c10::CachingAllocator::getAllocatorSettings();
     return result;
   }
 

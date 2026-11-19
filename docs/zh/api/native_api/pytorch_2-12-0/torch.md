@@ -3276,7 +3276,7 @@
 
 </div>
 
-<!-- npu="910b,A3" id1162 -->
+<!-- npu="910b,A3,950" id1162 -->
 ### torch.set_num_interop_threads
 
 <div style="margin-left: 2em">
@@ -3292,8 +3292,11 @@
 <!-- npu="A3" id373 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id373 -->
+<!-- npu="950" id374 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id374 -->
 
-<!-- npu="910b,A3" id1163 -->
+<!-- npu="910b,A3,950" id1163 -->
 </div>
 <!-- end id1163 -->
 
@@ -3405,18 +3408,13 @@
 
 </div>
 
-<!-- npu="910b,A3" id1180 -->
-<!-- npu="910b,A3" id1168 -->
 ### <code><i>class</i></code> torch.autograd.grad_mode.inference_mode
-<!-- end id1168 -->
 
 <div style="margin-left: 2em">
 
-<!-- npu="910b,A3" id1169 -->
 **原生文档**：[torch.autograd.grad_mode.inference_mode](https://pytorch.org/docs/2.12/generated/torch.autograd.grad_mode.inference_mode.html)
 
 **产品支持情况**：
-<!-- end id1169 -->
 
 <!-- npu="910b" id390 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3424,8 +3422,10 @@
 <!-- npu="A3" id391 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id391 -->
+<!-- npu="950" id1518 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1518 -->
 
-<!-- npu="910b,A3" id1170 -->
 <a class="method_anchor" id="torch_autograd_grad_mode_inference_mode_clone"></a>
 
 > <font size="3">clone()</font>
@@ -3435,7 +3435,6 @@
 **原生文档**：[torch.autograd.grad_mode.inference_mode.clone](https://pytorch.org/docs/2.12/generated/torch.autograd.grad_mode.inference_mode.html#torch.autograd.grad_mode.inference_mode.clone)
 
 **产品支持情况**：
-<!-- end id1170 -->
 
 <!-- npu="910b" id393 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3443,13 +3442,13 @@
 <!-- npu="A3" id394 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id394 -->
+<!-- npu="950" id1517 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1517 -->
 
-<!-- npu="910b,A3" id1171 -->
 </div>
-<!-- end id1171 -->
 
 </div>
-<!-- end id1180 -->
 
 ### torch.is_inference_mode_enabled
 
@@ -8583,7 +8582,7 @@
 - 输入最大支持6维
 
 <!-- npu="950" id1140 -->
-- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。当输入数据类型为`fp32`且`shape`为2维时，可将`cube_math_type`设为`4`，此时会使用Vector Core进行计算以提升结果精度，部分场景下可能导致算子性能下降。
 <!-- end id1140 -->
 
 </div>
@@ -10358,6 +10357,26 @@
 
 </div>
 
+### torch.sym_fresh_size
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.sym_fresh_size](https://pytorch.org/docs/2.12/generated/torch.sym_fresh_size.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1156 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1156 -->
+<!-- npu="A3" id1157 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1157 -->
+<!-- npu="950" id1158 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1158 -->
+
+</div>
+
 ### torch.sym_int
 
 <div style="margin-left: 2em">
@@ -10502,6 +10521,28 @@
 <!-- npu="950" id1210 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1210 -->
+
+</div>
+
+## Control Flow
+
+### torch.cond
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.cond](https://pytorch.org/docs/2.12/generated/torch.cond.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1144 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1144 -->
+<!-- npu="A3" id1145 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1145 -->
+<!-- npu="950" id1146 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1146 -->
 
 </div>
 
