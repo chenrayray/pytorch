@@ -22,7 +22,6 @@
 
 ## Additional resources
 
-
 <!-- npu="950" id365 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.state\_dict\_saver.AsyncCheckpointerType
 
@@ -1395,7 +1394,6 @@
 <!-- npu="950" id21 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id21 -->
-
 
 <!-- npu="950" id367 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_FileSystemReader_checkpoint_id"></a>

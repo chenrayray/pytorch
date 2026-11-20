@@ -735,7 +735,6 @@
 
 </div>
 
-
 <!-- npu="950" id1515 -->
 ### torch.from\_file
 

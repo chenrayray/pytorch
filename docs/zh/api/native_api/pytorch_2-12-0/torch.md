@@ -752,7 +752,6 @@
 
 </div>
 
-
 <!-- npu="950" id1528 -->
 ### torch.from\_file
 
@@ -10270,7 +10269,6 @@
 <!-- end id1067 -->
 
 </div>
-
 
 <!-- npu="950" id1530 -->
 ### torch.typename

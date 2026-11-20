@@ -226,7 +226,6 @@
 
 </div>
 
-
 <!-- npu="950" id54 -->
 ### <code><i>class</i></code> torch.distributed.tensor.placement\_types.Partial
 
