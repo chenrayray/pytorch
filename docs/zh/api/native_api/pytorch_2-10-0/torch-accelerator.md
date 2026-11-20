@@ -73,7 +73,7 @@
 
 </div>
 
-<!-- npu="910b,A3" id31 -->
+<!-- npu="910b,A3,950" id31 -->
 ### torch.accelerator.set_device_index
 
 <div style="margin-left: 2em">
@@ -81,6 +81,10 @@
 **原生文档**：[torch.accelerator.set_device_index](https://pytorch.org/docs/2.10/generated/torch.accelerator.set_device_index.html)
 
 **产品支持情况**：
+
+<!-- npu="950" id37 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id37 -->
 <!-- end id31 -->
 
 <!-- npu="910b" id10 -->
@@ -90,7 +94,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
-<!-- npu="910b,A3" id32 -->
+<!-- npu="910b,A3,950" id32 -->
 </div>
 <!-- end id32 -->
 

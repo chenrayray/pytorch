@@ -329,7 +329,7 @@
 
 </div>
 
-<!-- npu="910b,A3" id27 -->
+<!-- npu="910b,A3,950" id27 -->
 <a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name"></a>
 
 > <font size="3">set_module_name()</font>
@@ -340,15 +340,23 @@
 
 **产品支持情况**：
 
+<!-- npu="950" id660 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id660 -->
+
+<!-- end id27 -->
+<!-- npu="910b,A3" id658 -->
 <!-- npu="910b" id25 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id25 -->
 <!-- npu="A3" id26 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id26 -->
+<!-- end id658 -->
+<!-- npu="910b,A3,950" id659 -->
 
 </div>
-<!-- end id27 -->
+<!-- end id659 -->
 
 <a class="method_anchor" id="torch_ao_quantization_qconfig_mapping_QConfigMapping_set_module_name_object_type_order"></a>
 
