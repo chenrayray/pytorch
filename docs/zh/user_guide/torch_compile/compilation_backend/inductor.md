@@ -239,7 +239,7 @@ def call(self, args):
 `mode="reduce-overhead"` 是降低开销的优化策略，核心对应**NPUGraph Tree**的逻辑：
 
 - **动态形状路由**：管理多个有关联的NPUGraphs，让NPUGraph的优化收益能覆盖动态形状场景，而非仅局限于固定形状。
-- **子图内存优化**：优化图中断后多个子图的内存使用。
+- **子图内存优化**：优化段图场景（图中断后分段执行）中各子图的内存使用。
 - **工作原理**：在多次不同形状的输入下，Tree会缓存多个捕获的图版本，根据输入形状自动路由到最匹配的子图进行重放。
 
 更多详情可参见[CUDAGraph Trees](https://docs.pytorch.org/docs/stable/user_guide/torch_compiler/torch.compiler_cudagraph_trees.html)。
