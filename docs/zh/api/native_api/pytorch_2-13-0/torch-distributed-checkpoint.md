@@ -128,19 +128,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id360 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id360 -->
-<!-- npu="910b,A3" id342 -->
-
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id13 -->
 <!-- npu="A3" id14 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
-
-<!-- end id342 -->
+<!-- npu="950" id360 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id360 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_stateful_Stateful_load_state_dict"></a>
 
 > <font size="3">load_state_dict()</font>
@@ -151,19 +147,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id361 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id361 -->
-<!-- npu="910b,A3" id344 -->
-
 <!-- npu="910b" id16 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id16 -->
 <!-- npu="A3" id17 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id17 -->
-
-<!-- end id344 -->
+<!-- npu="950" id361 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id361 -->
 </div>
 <!-- npu="910b,A3" id346 -->
 
@@ -178,19 +170,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id362 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id362 -->
-<!-- npu="910b,A3" id348 -->
-
 <!-- npu="910b" id19 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id19 -->
 <!-- npu="A3" id20 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
-
-<!-- end id348 -->
+<!-- npu="950" id362 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id362 -->
 </div>
 
 </div>
@@ -331,17 +319,16 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id363 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id363 -->
-<!-- npu="910b,A3" id350 -->
-
 <!-- npu="910b" id28 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id28 -->
 <!-- npu="A3" id29 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id29 -->
+<!-- npu="950" id363 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id363 -->
+<!-- npu="910b,A3" id350 -->
 
 <!-- npu="910b,A3" id257 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_staging_BlockingAsyncStager_stage"></a>
@@ -1016,16 +1003,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id364 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id364 -->
-
 <!-- npu="910b" id178 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id178 -->
 <!-- npu="A3" id179 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id179 -->
+<!-- npu="950" id364 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id364 -->
 
 </div>
 
@@ -1037,16 +1023,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id365 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id365 -->
-
 <!-- npu="910b" id181 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id181 -->
 <!-- npu="A3" id182 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id182 -->
+<!-- npu="950" id365 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id365 -->
 
 </div>
 
@@ -1058,16 +1043,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id366 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id366 -->
-
 <!-- npu="910b" id73 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id73 -->
 <!-- npu="A3" id74 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id74 -->
+<!-- npu="950" id366 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id366 -->
 
 <!-- npu="910b,A3" id275 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_read_metadata"></a>
@@ -1102,16 +1086,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id367 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id367 -->
-
 <!-- npu="910b" id79 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id79 -->
 <!-- npu="A3" id80 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id80 -->
+<!-- npu="950" id367 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id367 -->
 
 </div>
 
@@ -1125,16 +1108,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id368 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id368 -->
-
 <!-- npu="910b" id82 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id82 -->
 <!-- npu="A3" id83 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id83 -->
+<!-- npu="950" id368 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id368 -->
 
 </div>
 
@@ -1170,16 +1152,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id369 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id369 -->
-
 <!-- npu="910b" id88 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id88 -->
 <!-- npu="A3" id89 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
+<!-- npu="950" id369 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id369 -->
 
 </div>
 
@@ -1193,16 +1174,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id370 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id370 -->
-
 <!-- npu="910b" id91 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id91 -->
 <!-- npu="A3" id92 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id92 -->
+<!-- npu="950" id370 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id370 -->
 
 </div>
 
@@ -1216,16 +1196,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id371 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id371 -->
-
 <!-- npu="910b" id94 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id94 -->
 <!-- npu="A3" id95 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id95 -->
+<!-- npu="950" id371 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id371 -->
 
 </div>
 
@@ -1369,16 +1348,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id372 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id372 -->
-
 <!-- npu="910b" id205 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id205 -->
 <!-- npu="A3" id206 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id206 -->
+<!-- npu="950" id372 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id372 -->
 
 </div>
 
@@ -1680,17 +1658,16 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id373 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id373 -->
-<!-- npu="910b,A3" id352 -->
-
 <!-- npu="910b" id208 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id208 -->
 <!-- npu="A3" id209 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id209 -->
+<!-- npu="950" id373 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id373 -->
+<!-- npu="910b,A3" id352 -->
 
 <!-- npu="910b,A3" id301 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_planner_WriteItem_tensor_storage_size"></a>
@@ -1807,19 +1784,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id374 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id374 -->
-<!-- npu="910b,A3" id354 -->
-
 <!-- npu="910b" id214 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id214 -->
 <!-- npu="A3" id215 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id215 -->
-
-<!-- end id354 -->
+<!-- npu="950" id374 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id374 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_staging_AsyncStager_should_synchronize_after_execute"></a>
 
 > <font size="3">should_synchronize_after_execute()</font>
@@ -1830,19 +1803,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id375 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id375 -->
-<!-- npu="910b,A3" id356 -->
-
 <!-- npu="910b" id217 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id217 -->
 <!-- npu="A3" id218 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id218 -->
-
-<!-- end id356 -->
+<!-- npu="950" id375 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id375 -->
 </div>
 <!-- npu="910b,A3" id358 -->
 
@@ -1945,16 +1914,15 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id376 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id376 -->
-
 <!-- npu="910b" id226 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id226 -->
 <!-- npu="A3" id227 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id227 -->
+<!-- npu="950" id376 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id376 -->
 
 </div>
 
@@ -2006,15 +1974,14 @@
 
 **产品支持情况**：
 
-<!-- npu="950" id377 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id377 -->
-
 <!-- npu="910b" id97 -->
 - <term>Atlas A2训练系列产品</term>：支持
 <!-- end id97 -->
 <!-- npu="A3" id98 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id98 -->
+<!-- npu="950" id377 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id377 -->
 
 </div>

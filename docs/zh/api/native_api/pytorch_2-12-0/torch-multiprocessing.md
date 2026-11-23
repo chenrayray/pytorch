@@ -10,11 +10,11 @@
 ## Spawning subprocesses
 
 <!-- npu="950" id2 -->
-### torch.multiprocessing.spawn.spawn
+### torch.multiprocessing.spawn
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.multiprocessing.spawn.spawn](https://docs.pytorch.org/docs/2.12/multiprocessing.html#torch.multiprocessing.spawn.spawn)
+**原生文档**：[torch.multiprocessing.spawn](https://docs.pytorch.org/docs/2.12/multiprocessing.html#torch.multiprocessing.spawn.spawn)
 
 **产品支持情况**：
 
