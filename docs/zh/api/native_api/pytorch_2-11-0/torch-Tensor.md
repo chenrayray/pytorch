@@ -9422,7 +9422,7 @@
 
 <a class="method_anchor" id="torch_Tensor_requires_grad"></a>
 
-> <font size="3">requires_grad()</font>
+> <font size="3">requires_grad</font>
 
 <div style="margin-left: 2em">
 
@@ -9592,7 +9592,7 @@
 
 <a class="method_anchor" id="torch_Tensor_retains_grad"></a>
 
-> <font size="3">retains_grad()</font>
+> <font size="3">retains_grad</font>
 
 <div style="margin-left: 2em">
 
@@ -9926,7 +9926,7 @@
 <!-- npu="A3,910b" id1082 -->
 - 仅在<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>上，且同时满足以下条件时，启用NPU加速：
   - `including_self`为True。
-  - `reduce`为"sum"或"add"。
+  - `reduce`为"sum"。
   - 输入数据类型为fp32。
 <!-- end id1082 -->
 <!-- npu="950,A3,910b" id1083 -->
@@ -10458,7 +10458,7 @@
 
 <a class="method_anchor" id="torch_Tensor_shape"></a>
 
-> <font size="3">shape()</font>
+> <font size="3">shape</font>
 
 <div style="margin-left: 2em">
 
