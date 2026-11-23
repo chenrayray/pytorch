@@ -17,7 +17,7 @@
 compiled_model = torch.compile(model, backend="npugraphs")
 ```
 
-NPUGraphs 后端没有专用的 `options` 配置项。Dynamo 层的 `guard_filter_fn` 等通用选项仍由前端处理。
+NPUGraphs 后端没有专用的 `options` 配置项，传入的后端选项会被忽略。`guard_filter_fn` 等前端选项由 Dynamo 处理。
 
 ## 调用样例
 
