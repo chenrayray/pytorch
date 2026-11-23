@@ -4447,8 +4447,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id448 -->
 
-**限制与说明**： `self`仅支持fp32
-
 </div>
 
 <a class="method_anchor" id="torch_Tensor_eq"></a>
@@ -8370,8 +8368,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id905 -->
 
-**限制与说明**： `self`仅支持fp32
-
 </div>
 
 <a class="method_anchor" id="torch_Tensor_nan_to_num"></a>
@@ -9422,7 +9418,7 @@
 
 <a class="method_anchor" id="torch_Tensor_requires_grad"></a>
 
-> <font size="3">requires_grad()</font>
+> <font size="3">requires_grad</font>
 
 <div style="margin-left: 2em">
 
@@ -9592,7 +9588,7 @@
 
 <a class="method_anchor" id="torch_Tensor_retains_grad"></a>
 
-> <font size="3">retains_grad()</font>
+> <font size="3">retains_grad</font>
 
 <div style="margin-left: 2em">
 
@@ -10460,7 +10456,7 @@
 
 <a class="method_anchor" id="torch_Tensor_shape"></a>
 
-> <font size="3">shape()</font>
+> <font size="3">shape</font>
 
 <div style="margin-left: 2em">
 

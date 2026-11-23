@@ -714,7 +714,7 @@
 
 <a class="method_anchor" id="torch_Tensor_is_cuda"></a>
 
-> <font size="3">is_cuda()</font>
+> <font size="3">is_cuda</font>
 
 <div style="margin-left: 2em">
 
@@ -737,7 +737,7 @@
 <!-- npu="910b,A3" id1417 -->
 <a class="method_anchor" id="torch_Tensor_is_quantized"></a>
 
-> <font size="3">is_quantized()</font>
+> <font size="3">is_quantized</font>
 
 <div style="margin-left: 2em">
 
@@ -759,7 +759,7 @@
 
 <a class="method_anchor" id="torch_Tensor_is_meta"></a>
 
-> <font size="3">is_meta()</font>
+> <font size="3">is_meta</font>
 
 <div style="margin-left: 2em">
 
@@ -781,7 +781,7 @@
 
 <a class="method_anchor" id="torch_Tensor_device"></a>
 
-> <font size="3">device()</font>
+> <font size="3">device</font>
 
 <div style="margin-left: 2em">
 
@@ -803,7 +803,7 @@
 
 <a class="method_anchor" id="torch_Tensor_grad"></a>
 
-> <font size="3">grad()</font>
+> <font size="3">grad</font>
 
 <div style="margin-left: 2em">
 
@@ -827,7 +827,7 @@
 
 <a class="method_anchor" id="torch_Tensor_ndim"></a>
 
-> <font size="3">ndim()</font>
+> <font size="3">ndim</font>
 
 <div style="margin-left: 2em">
 
@@ -1027,7 +1027,7 @@
 
 <a class="method_anchor" id="torch_Tensor_real"></a>
 
-> <font size="3">real()</font>
+> <font size="3">real</font>
 
 <div style="margin-left: 2em">
 
@@ -1049,7 +1049,7 @@
 
 <a class="method_anchor" id="torch_Tensor_imag"></a>
 
-> <font size="3">imag()</font>
+> <font size="3">imag</font>
 
 <div style="margin-left: 2em">
 
@@ -1071,7 +1071,7 @@
 
 <a class="method_anchor" id="torch_Tensor_nbytes"></a>
 
-> <font size="3">nbytes()</font>
+> <font size="3">nbytes</font>
 
 <div style="margin-left: 2em">
 
@@ -1093,7 +1093,7 @@
 
 <a class="method_anchor" id="torch_Tensor_itemsize"></a>
 
-> <font size="3">itemsize()</font>
+> <font size="3">itemsize</font>
 
 <div style="margin-left: 2em">
 
@@ -9925,7 +9925,7 @@
 
 <!-- npu="A3,910b" id1082 -->
 - 仅在<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>上，且同时满足以下条件时，启用NPU加速：
-  - `including_self`为True。
+  - `include_self`为True。
   - `reduce`为"sum"或"add"。
   - 输入数据类型为fp32。
 <!-- end id1082 -->
@@ -10497,8 +10497,6 @@
 <!-- npu="950" id1143 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1143 -->
-
-**限制与说明**： `self`仅支持fp32
 
 </div>
 
@@ -11380,7 +11378,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1250 -->
 
-**限制与说明**： `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128取值范围[-65504,65504]
+**限制与说明**： `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128，取值范围[-65504,65504]
 
 </div>
 

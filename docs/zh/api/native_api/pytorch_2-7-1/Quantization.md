@@ -2383,7 +2383,7 @@
 
 </div>
 
-### <code><i>class</i></code> torch.ao.quantization.observer.get\_block\_size
+### torch.ao.quantization.observer.get\_block\_size
 
 <div style="margin-left: 2em">
 

@@ -7966,7 +7966,7 @@
 
 <a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_batch_sizes"></a>
 
-> <font size="3">batch_sizes()</font>
+> <font size="3">batch_sizes</font>
 
 <div style="margin-left: 2em">
 
@@ -8012,7 +8012,7 @@
 
 <a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_data"></a>
 
-> <font size="3">data()</font>
+> <font size="3">data</font>
 
 <div style="margin-left: 2em">
 
@@ -8058,7 +8058,7 @@
 
 <a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_is_cuda"></a>
 
-> <font size="3">is_cuda()</font>
+> <font size="3">is_cuda</font>
 
 <div style="margin-left: 2em">
 
@@ -8102,7 +8102,7 @@
 
 <a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_sorted_indices"></a>
 
-> <font size="3">sorted_indices()</font>
+> <font size="3">sorted_indices</font>
 
 <div style="margin-left: 2em">
 
@@ -8148,7 +8148,7 @@
 
 <a class="method_anchor" id="torch_nn_utils_rnn_PackedSequence_unsorted_indices"></a>
 
-> <font size="3">unsorted_indices()</font>
+> <font size="3">unsorted_indices</font>
 
 <div style="margin-left: 2em">
 

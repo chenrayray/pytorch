@@ -318,8 +318,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id39 -->
 
-**限制与说明**： `self`仅支持fp32
-
 </div>
 
 <a class="method_anchor" id="torch_nn_Module_cuda"></a>
@@ -387,8 +385,6 @@
 <!-- npu="950" id48 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id48 -->
-
-**限制与说明**：`self`仅支持fp32，int64
 
 </div>
 
@@ -1299,8 +1295,6 @@
 <!-- npu="950" id168 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id168 -->
-
-**限制与说明**：`self`仅支持fp32
 
 </div>
 

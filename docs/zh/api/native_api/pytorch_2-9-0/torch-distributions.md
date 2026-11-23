@@ -71,7 +71,7 @@
 
 <a class="method_anchor" id="torch_distributions_distribution_Distribution_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -269,7 +269,7 @@
 
 <a class="method_anchor" id="torch_distributions_distribution_Distribution_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -401,7 +401,7 @@
 
 <a class="method_anchor" id="torch_distributions_distribution_Distribution_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -423,7 +423,7 @@
 
 <a class="method_anchor" id="torch_distributions_distribution_Distribution_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -511,7 +511,7 @@
 
 <a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -665,7 +665,7 @@
 
 <a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -777,7 +777,7 @@
 <!-- npu="910b,A3" id1438 -->
 <a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -799,7 +799,7 @@
 
 <a class="method_anchor" id="torch_distributions_bernoulli_Bernoulli_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -843,7 +843,7 @@
 
 <a class="method_anchor" id="torch_distributions_beta_Beta_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -954,7 +954,7 @@
 
 <a class="method_anchor" id="torch_distributions_beta_Beta_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -998,7 +998,7 @@
 
 <a class="method_anchor" id="torch_distributions_beta_Beta_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -1064,7 +1064,7 @@
 
 <a class="method_anchor" id="torch_distributions_beta_Beta_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -1086,7 +1086,7 @@
 
 <a class="method_anchor" id="torch_distributions_beta_Beta_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -1132,7 +1132,7 @@
 
 <a class="method_anchor" id="torch_distributions_binomial_Binomial_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -1288,7 +1288,7 @@
 
 <a class="method_anchor" id="torch_distributions_binomial_Binomial_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -1398,7 +1398,7 @@
 
 <a class="method_anchor" id="torch_distributions_binomial_Binomial_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -1420,7 +1420,7 @@
 
 <a class="method_anchor" id="torch_distributions_binomial_Binomial_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -1464,7 +1464,7 @@
 
 <a class="method_anchor" id="torch_distributions_categorical_Categorical_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -1618,7 +1618,7 @@
 
 <a class="method_anchor" id="torch_distributions_categorical_Categorical_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -1729,7 +1729,7 @@
 
 <a class="method_anchor" id="torch_distributions_categorical_Categorical_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -1751,7 +1751,7 @@
 
 <a class="method_anchor" id="torch_distributions_categorical_Categorical_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -1795,7 +1795,7 @@
 
 <a class="method_anchor" id="torch_distributions_cauchy_Cauchy_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -1883,7 +1883,7 @@
 
 <a class="method_anchor" id="torch_distributions_cauchy_Cauchy_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -1951,7 +1951,7 @@
 
 <a class="method_anchor" id="torch_distributions_cauchy_Cauchy_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -2020,7 +2020,7 @@
 <!-- npu="910b,A3" id1444 -->
 <a class="method_anchor" id="torch_distributions_cauchy_Cauchy_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -2043,7 +2043,7 @@
 <!-- npu="910b,A3" id1446 -->
 <a class="method_anchor" id="torch_distributions_cauchy_Cauchy_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -2089,7 +2089,7 @@
 
 <a class="method_anchor" id="torch_distributions_chi2_Chi2_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -2177,7 +2177,7 @@
 
 <a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -2265,7 +2265,7 @@
 
 <a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -2353,7 +2353,7 @@
 
 <a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -2485,7 +2485,7 @@
 
 <a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -2507,7 +2507,7 @@
 
 <a class="method_anchor" id="torch_distributions_continuous_bernoulli_ContinuousBernoulli_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -2553,7 +2553,7 @@
 
 <a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -2619,7 +2619,7 @@
 
 <a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -2665,7 +2665,7 @@
 
 <a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -2733,7 +2733,7 @@
 
 <a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -2755,7 +2755,7 @@
 
 <a class="method_anchor" id="torch_distributions_dirichlet_Dirichlet_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -2803,7 +2803,7 @@
 
 <a class="method_anchor" id="torch_distributions_exponential_Exponential_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -2891,7 +2891,7 @@
 
 <a class="method_anchor" id="torch_distributions_exponential_Exponential_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -2957,7 +2957,7 @@
 
 <a class="method_anchor" id="torch_distributions_exponential_Exponential_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -3045,7 +3045,7 @@
 
 <a class="method_anchor" id="torch_distributions_exponential_Exponential_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -3067,7 +3067,7 @@
 
 <a class="method_anchor" id="torch_distributions_exponential_Exponential_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -3113,7 +3113,7 @@
 
 <a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -3157,7 +3157,7 @@
 
 <a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -3202,7 +3202,7 @@
 <!-- npu="910b,A3" id1448 -->
 <a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -3269,7 +3269,7 @@
 
 <a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -3291,7 +3291,7 @@
 
 <a class="method_anchor" id="torch_distributions_fishersnedecor_FisherSnedecor_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -3338,7 +3338,7 @@
 <!-- npu="910b,A3" id1452 -->
 <a class="method_anchor" id="torch_distributions_gamma_Gamma_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -3429,7 +3429,7 @@
 
 <a class="method_anchor" id="torch_distributions_gamma_Gamma_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -3475,7 +3475,7 @@
 
 <a class="method_anchor" id="torch_distributions_gamma_Gamma_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -3542,7 +3542,7 @@
 
 <a class="method_anchor" id="torch_distributions_gamma_Gamma_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -3564,7 +3564,7 @@
 
 <a class="method_anchor" id="torch_distributions_gamma_Gamma_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -3609,7 +3609,7 @@
 <!-- npu="910b,A3" id1458 -->
 <a class="method_anchor" id="torch_distributions_geometric_Geometric_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -3720,7 +3720,7 @@
 
 <a class="method_anchor" id="torch_distributions_geometric_Geometric_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -3808,7 +3808,7 @@
 
 <a class="method_anchor" id="torch_distributions_geometric_Geometric_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -3830,7 +3830,7 @@
 
 <a class="method_anchor" id="torch_distributions_geometric_Geometric_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -3874,7 +3874,7 @@
 
 <a class="method_anchor" id="torch_distributions_gumbel_Gumbel_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -3963,7 +3963,7 @@
 
 <a class="method_anchor" id="torch_distributions_gumbel_Gumbel_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -4029,7 +4029,7 @@
 
 <a class="method_anchor" id="torch_distributions_gumbel_Gumbel_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -4051,7 +4051,7 @@
 
 <a class="method_anchor" id="torch_distributions_gumbel_Gumbel_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -4097,7 +4097,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -4186,7 +4186,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -4252,7 +4252,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -4318,7 +4318,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -4340,7 +4340,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_cauchy_HalfCauchy_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -4386,7 +4386,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -4474,7 +4474,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -4540,7 +4540,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -4606,7 +4606,7 @@
 
 <a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -4629,7 +4629,7 @@
 <!-- npu="910b,A3" id1466 -->
 <a class="method_anchor" id="torch_distributions_half_normal_HalfNormal_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -4673,7 +4673,7 @@
 
 <a class="method_anchor" id="torch_distributions_independent_Independent_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -4786,7 +4786,7 @@
 <!-- npu="910b,A3" id1472 -->
 <a class="method_anchor" id="torch_distributions_independent_Independent_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -4830,7 +4830,7 @@
 
 <a class="method_anchor" id="torch_distributions_independent_Independent_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -4919,7 +4919,7 @@
 
 <a class="method_anchor" id="torch_distributions_independent_Independent_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -4941,7 +4941,7 @@
 
 <a class="method_anchor" id="torch_distributions_independent_Independent_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -5225,7 +5225,7 @@
 
 <a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -5293,7 +5293,7 @@
 
 <a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -5315,7 +5315,7 @@
 
 <a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -5359,7 +5359,7 @@
 
 <a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -5381,7 +5381,7 @@
 
 <a class="method_anchor" id="torch_distributions_kumaraswamy_Kumaraswamy_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -5428,7 +5428,7 @@
 <!-- npu="910b,A3" id1476 -->
 <a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -5520,7 +5520,7 @@
 <!-- npu="910b,A3" id1484 -->
 <a class="method_anchor" id="torch_distributions_lkj_cholesky_LKJCholesky_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -5564,7 +5564,7 @@
 
 <a class="method_anchor" id="torch_distributions_laplace_Laplace_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -5653,7 +5653,7 @@
 
 <a class="method_anchor" id="torch_distributions_laplace_Laplace_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -5721,7 +5721,7 @@
 
 <a class="method_anchor" id="torch_distributions_laplace_Laplace_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -5810,7 +5810,7 @@
 
 <a class="method_anchor" id="torch_distributions_laplace_Laplace_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -5833,7 +5833,7 @@
 <!-- npu="910b,A3" id1490 -->
 <a class="method_anchor" id="torch_distributions_laplace_Laplace_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -5877,7 +5877,7 @@
 
 <a class="method_anchor" id="torch_distributions_log_normal_LogNormal_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -5947,7 +5947,7 @@
 <!-- npu="910b,A3" id1494 -->
 <a class="method_anchor" id="torch_distributions_log_normal_LogNormal_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -5991,7 +5991,7 @@
 
 <a class="method_anchor" id="torch_distributions_log_normal_LogNormal_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -6058,7 +6058,7 @@
 
 <a class="method_anchor" id="torch_distributions_log_normal_LogNormal_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -6080,7 +6080,7 @@
 
 <a class="method_anchor" id="torch_distributions_log_normal_LogNormal_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -6124,7 +6124,7 @@
 
 <a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -6215,7 +6215,7 @@
 <!-- npu="910b,A3" id1502 -->
 <a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -6260,7 +6260,7 @@
 
 <a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -6371,7 +6371,7 @@
 
 <a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -6394,7 +6394,7 @@
 <!-- npu="910b,A3" id1508 -->
 <a class="method_anchor" id="torch_distributions_lowrank_multivariate_normal_LowRankMultivariateNormal_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -6438,7 +6438,7 @@
 
 <a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -6528,7 +6528,7 @@
 <!-- npu="910b,A3" id1512 -->
 <a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -6573,7 +6573,7 @@
 <!-- npu="910b,A3" id1514 -->
 <a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -6640,7 +6640,7 @@
 
 <a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -6662,7 +6662,7 @@
 
 <a class="method_anchor" id="torch_distributions_mixture_same_family_MixtureSameFamily_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -6706,7 +6706,7 @@
 
 <a class="method_anchor" id="torch_distributions_multinomial_Multinomial_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -6818,7 +6818,7 @@
 
 <a class="method_anchor" id="torch_distributions_multinomial_Multinomial_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -6907,7 +6907,7 @@
 
 <a class="method_anchor" id="torch_distributions_multinomial_Multinomial_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -6951,7 +6951,7 @@
 
 <a class="method_anchor" id="torch_distributions_multinomial_Multinomial_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -6995,7 +6995,7 @@
 
 <a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -7086,7 +7086,7 @@
 
 <a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -7132,7 +7132,7 @@
 
 <a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -7245,7 +7245,7 @@
 <!-- npu="910b,A3" id1526 -->
 <a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -7267,7 +7267,7 @@
 
 <a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -7313,7 +7313,7 @@
 
 <a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -7401,7 +7401,7 @@
 
 <a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -7514,7 +7514,7 @@
 <!-- npu="910b,A3" id1528 -->
 <a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -7536,7 +7536,7 @@
 
 <a class="method_anchor" id="torch_distributions_negative_binomial_NegativeBinomial_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -7584,7 +7584,7 @@
 
 <a class="method_anchor" id="torch_distributions_normal_Normal_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -7672,7 +7672,7 @@
 
 <a class="method_anchor" id="torch_distributions_normal_Normal_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -7738,7 +7738,7 @@
 
 <a class="method_anchor" id="torch_distributions_normal_Normal_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -7849,7 +7849,7 @@
 
 <a class="method_anchor" id="torch_distributions_normal_Normal_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -7871,7 +7871,7 @@
 
 <a class="method_anchor" id="torch_distributions_normal_Normal_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -7915,7 +7915,7 @@
 
 <a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -8070,7 +8070,7 @@
 
 <a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -8180,7 +8180,7 @@
 
 <a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -8202,7 +8202,7 @@
 
 <a class="method_anchor" id="torch_distributions_one_hot_categorical_OneHotCategorical_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -8246,7 +8246,7 @@
 
 <a class="method_anchor" id="torch_distributions_pareto_Pareto_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -8313,7 +8313,7 @@
 
 <a class="method_anchor" id="torch_distributions_pareto_Pareto_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -8357,7 +8357,7 @@
 
 <a class="method_anchor" id="torch_distributions_pareto_Pareto_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -8379,7 +8379,7 @@
 
 <a class="method_anchor" id="torch_distributions_pareto_Pareto_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -8425,7 +8425,7 @@
 
 <a class="method_anchor" id="torch_distributions_poisson_Poisson_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -8491,7 +8491,7 @@
 
 <a class="method_anchor" id="torch_distributions_poisson_Poisson_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -8557,7 +8557,7 @@
 
 <a class="method_anchor" id="torch_distributions_poisson_Poisson_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -8579,7 +8579,7 @@
 
 <a class="method_anchor" id="torch_distributions_poisson_Poisson_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -8623,7 +8623,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -8668,7 +8668,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -8734,7 +8734,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_bernoulli_RelaxedBernoulli_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -8800,7 +8800,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -8954,7 +8954,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_bernoulli_LogitRelaxedBernoulli_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -9000,7 +9000,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -9044,7 +9044,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -9110,7 +9110,7 @@
 
 <a class="method_anchor" id="torch_distributions_relaxed_categorical_RelaxedOneHotCategorical_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -9179,7 +9179,7 @@
 
 <a class="method_anchor" id="torch_distributions_studentT_StudentT_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -9246,7 +9246,7 @@
 <!-- npu="910b,A3" id1540 -->
 <a class="method_anchor" id="torch_distributions_studentT_StudentT_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -9291,7 +9291,7 @@
 <!-- npu="910b,A3" id1542 -->
 <a class="method_anchor" id="torch_distributions_studentT_StudentT_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -9357,7 +9357,7 @@
 
 <a class="method_anchor" id="torch_distributions_studentT_StudentT_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -9380,7 +9380,7 @@
 <!-- npu="910b,A3" id1544 -->
 <a class="method_anchor" id="torch_distributions_studentT_StudentT_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -9425,7 +9425,7 @@
 <!-- npu="910b,A3" id1546 -->
 <a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -9492,7 +9492,7 @@
 
 <a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -9603,7 +9603,7 @@
 
 <a class="method_anchor" id="torch_distributions_transformed_distribution_TransformedDistribution_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -9651,7 +9651,7 @@
 
 <a class="method_anchor" id="torch_distributions_uniform_Uniform_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -9739,7 +9739,7 @@
 
 <a class="method_anchor" id="torch_distributions_uniform_Uniform_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -9805,7 +9805,7 @@
 
 <a class="method_anchor" id="torch_distributions_uniform_Uniform_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -9893,7 +9893,7 @@
 
 <a class="method_anchor" id="torch_distributions_uniform_Uniform_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -9915,7 +9915,7 @@
 
 <a class="method_anchor" id="torch_distributions_uniform_Uniform_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -9959,7 +9959,7 @@
 
 <a class="method_anchor" id="torch_distributions_von_mises_VonMises_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -10004,7 +10004,7 @@
 
 <a class="method_anchor" id="torch_distributions_von_mises_VonMises_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -10048,7 +10048,7 @@
 
 <a class="method_anchor" id="torch_distributions_von_mises_VonMises_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -10114,7 +10114,7 @@
 
 <a class="method_anchor" id="torch_distributions_von_mises_VonMises_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -10136,7 +10136,7 @@
 
 <a class="method_anchor" id="torch_distributions_von_mises_VonMises_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -10180,7 +10180,7 @@
 
 <a class="method_anchor" id="torch_distributions_weibull_Weibull_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -10247,7 +10247,7 @@
 
 <a class="method_anchor" id="torch_distributions_weibull_Weibull_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -10291,7 +10291,7 @@
 
 <a class="method_anchor" id="torch_distributions_weibull_Weibull_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -10313,7 +10313,7 @@
 
 <a class="method_anchor" id="torch_distributions_weibull_Weibull_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 
@@ -10358,7 +10358,7 @@
 
 <a class="method_anchor" id="torch_distributions_wishart_Wishart_arg_constraints"></a>
 
-> <font size="3">arg_constraints()</font>
+> <font size="3">arg_constraints</font>
 
 <div style="margin-left: 2em">
 
@@ -10446,7 +10446,7 @@
 
 <a class="method_anchor" id="torch_distributions_wishart_Wishart_has_rsample"></a>
 
-> <font size="3">has_rsample()</font>
+> <font size="3">has_rsample</font>
 
 <div style="margin-left: 2em">
 
@@ -10491,7 +10491,7 @@
 
 <a class="method_anchor" id="torch_distributions_wishart_Wishart_mean"></a>
 
-> <font size="3">mean()</font>
+> <font size="3">mean</font>
 
 <div style="margin-left: 2em">
 
@@ -10606,7 +10606,7 @@
 <!-- npu="910b,A3" id1568 -->
 <a class="method_anchor" id="torch_distributions_wishart_Wishart_support"></a>
 
-> <font size="3">support()</font>
+> <font size="3">support</font>
 
 <div style="margin-left: 2em">
 
@@ -10628,7 +10628,7 @@
 
 <a class="method_anchor" id="torch_distributions_wishart_Wishart_variance"></a>
 
-> <font size="3">variance()</font>
+> <font size="3">variance</font>
 
 <div style="margin-left: 2em">
 

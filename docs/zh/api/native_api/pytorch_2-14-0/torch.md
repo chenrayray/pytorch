@@ -573,7 +573,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id69 -->
 
-**限制与说明**： `input`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
+**限制与说明**： `ndarray`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
 
@@ -659,7 +659,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id84 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
+**限制与说明**： `dtype`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 
 </div>
 
@@ -3231,7 +3231,7 @@
 </div>
 <!-- end id1171 -->
 
-### <code><i>class</i></code> torch.is_grad_enabled
+### torch.is_grad_enabled
 
 <div style="margin-left: 2em">
 
@@ -10019,7 +10019,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1025 -->
 
-**限制与说明**： `input`仅支持fp32
+**限制与说明**： `tensor1`和`tensor2`为张量时，数据类型仅支持fp32
 
 </div>
 
