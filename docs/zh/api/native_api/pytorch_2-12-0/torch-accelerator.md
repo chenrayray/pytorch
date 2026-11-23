@@ -73,7 +73,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id37 -->
 ### torch.accelerator.set_device_index
 
 <div style="margin-left: 2em">
@@ -85,7 +84,6 @@
 <!-- npu="950" id43 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id43 -->
-<!-- end id37 -->
 
 <!-- npu="910b" id10 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -94,9 +92,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id11 -->
 
-<!-- npu="910b,A3,950" id38 -->
 </div>
-<!-- end id38 -->
 
 <!-- npu="910b,A3" id39 -->
 ### torch.accelerator.set_device_idx

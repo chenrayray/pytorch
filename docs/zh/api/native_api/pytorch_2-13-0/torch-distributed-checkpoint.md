@@ -120,14 +120,10 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id316 -->
-<!-- npu="910b,A3,950" id249 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.stateful.Stateful
-<!-- end id249 -->
 
 <div style="margin-left: 2em">
 
-<!-- npu="910b,A3,950" id250 -->
 **原生文档**：[torch.distributed.checkpoint.stateful.Stateful](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.stateful.Stateful)
 
 **产品支持情况**：
@@ -135,8 +131,6 @@
 <!-- npu="950" id360 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id360 -->
-<!-- end id250 -->
-<!-- end id316 -->
 <!-- npu="910b,A3" id342 -->
 
 <!-- npu="910b" id13 -->
@@ -147,8 +141,6 @@
 <!-- end id14 -->
 
 <!-- end id342 -->
-<!-- npu="910b,A3,950" id343 -->
-<!-- npu="910b,A3,950" id251 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_stateful_Stateful_load_state_dict"></a>
 
 > <font size="3">load_state_dict()</font>
@@ -162,8 +154,6 @@
 <!-- npu="950" id361 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id361 -->
-<!-- end id251 -->
-<!-- end id343 -->
 <!-- npu="910b,A3" id344 -->
 
 <!-- npu="910b" id16 -->
@@ -174,16 +164,10 @@
 <!-- end id17 -->
 
 <!-- end id344 -->
-<!-- npu="910b,A3,950" id345 -->
-<!-- npu="910b,A3,950" id252 -->
 </div>
-<!-- end id252 -->
-<!-- end id345 -->
 <!-- npu="910b,A3" id346 -->
 
 <!-- end id346 -->
-<!-- npu="910b,A3,950" id347 -->
-<!-- npu="910b,A3,950" id253 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_stateful_Stateful_state_dict"></a>
 
 > <font size="3">state_dict()</font>
@@ -197,8 +181,6 @@
 <!-- npu="950" id362 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id362 -->
-<!-- end id253 -->
-<!-- end id347 -->
 <!-- npu="910b,A3" id348 -->
 
 <!-- npu="910b" id19 -->
@@ -209,13 +191,9 @@
 <!-- end id20 -->
 
 <!-- end id348 -->
-<!-- npu="910b,A3,950" id349 -->
-<!-- npu="910b,A3,950" id254 -->
 </div>
-<!-- end id254 -->
 
 </div>
-<!-- end id349 -->
 
 ### torch.distributed.checkpoint.state_dict_loader.load
 
@@ -345,14 +323,10 @@
 </div>
 <!-- end id320 -->
 
-<!-- npu="910b,A3,950" id317 -->
-<!-- npu="910b,A3,950" id255 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.BlockingAsyncStager
-<!-- end id255 -->
 
 <div style="margin-left: 2em">
 
-<!-- npu="910b,A3,950" id256 -->
 **原生文档**：[torch.distributed.checkpoint.staging.BlockingAsyncStager](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.BlockingAsyncStager)
 
 **产品支持情况**：
@@ -360,8 +334,6 @@
 <!-- npu="950" id363 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id363 -->
-<!-- end id256 -->
-<!-- end id317 -->
 <!-- npu="910b,A3" id350 -->
 
 <!-- npu="910b" id28 -->
@@ -417,10 +389,8 @@
 </div>
 <!-- end id260 -->
 <!-- end id350 -->
-<!-- npu="910b,A3,950" id351 -->
 
 </div>
-<!-- end id351 -->
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.StagingOptions
 
@@ -1038,7 +1008,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id293 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.LoadPlan
 
 <div style="margin-left: 2em">
@@ -1050,7 +1019,6 @@
 <!-- npu="950" id364 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id364 -->
-<!-- end id293 -->
 
 <!-- npu="910b" id178 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1059,11 +1027,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id179 -->
 
-<!-- npu="910b,A3,950" id294 -->
 </div>
-<!-- end id294 -->
 
-<!-- npu="910b,A3,950" id295 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.ReadItem
 
 <div style="margin-left: 2em">
@@ -1075,7 +1040,6 @@
 <!-- npu="950" id365 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id365 -->
-<!-- end id295 -->
 
 <!-- npu="910b" id181 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1084,17 +1048,12 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id182 -->
 
-<!-- npu="910b,A3,950" id296 -->
 </div>
-<!-- end id296 -->
 
-<!-- npu="910b,A3,950" id273 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader
-<!-- end id273 -->
 
 <div style="margin-left: 2em">
 
-<!-- npu="910b,A3,950" id274 -->
 **原生文档**：[torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.format_utils.BroadcastingTorchSaveReader)
 
 **产品支持情况**：
@@ -1102,7 +1061,6 @@
 <!-- npu="950" id366 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id366 -->
-<!-- end id274 -->
 
 <!-- npu="910b" id73 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1134,7 +1092,6 @@
 </div>
 <!-- end id276 -->
 
-<!-- npu="910b,A3,950" id277 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_prepare_local_plan"></a>
 
 > <font size="3">prepare_local_plan()</font>
@@ -1148,7 +1105,6 @@
 <!-- npu="950" id367 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id367 -->
-<!-- end id277 -->
 
 <!-- npu="910b" id79 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1157,11 +1113,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id80 -->
 
-<!-- npu="910b,A3,950" id278 -->
 </div>
-<!-- end id278 -->
 
-<!-- npu="910b,A3,950" id279 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_prepare_global_plan"></a>
 
 > <font size="3">prepare_global_plan()</font>
@@ -1175,7 +1128,6 @@
 <!-- npu="950" id368 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id368 -->
-<!-- end id279 -->
 
 <!-- npu="910b" id82 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1184,9 +1136,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id83 -->
 
-<!-- npu="910b,A3,950" id280 -->
 </div>
-<!-- end id280 -->
 
 <a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_read_data"></a>
 
@@ -1210,7 +1160,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id281 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_reset"></a>
 
 > <font size="3">reset()</font>
@@ -1224,7 +1173,6 @@
 <!-- npu="950" id369 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id369 -->
-<!-- end id281 -->
 
 <!-- npu="910b" id88 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1233,11 +1181,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
 
-<!-- npu="910b,A3,950" id282 -->
 </div>
-<!-- end id282 -->
 
-<!-- npu="910b,A3,950" id283 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_set_up_storage_reader"></a>
 
 > <font size="3">set_up_storage_reader()</font>
@@ -1251,7 +1196,6 @@
 <!-- npu="950" id370 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id370 -->
-<!-- end id283 -->
 
 <!-- npu="910b" id91 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1260,11 +1204,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id92 -->
 
-<!-- npu="910b,A3,950" id284 -->
 </div>
-<!-- end id284 -->
 
-<!-- npu="910b,A3,950" id285 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_format_utils_BroadcastingTorchSaveReader_validate_checkpoint_id"></a>
 
 > <font size="3">validate_checkpoint_id()</font>
@@ -1278,7 +1219,6 @@
 <!-- npu="950" id371 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id371 -->
-<!-- end id285 -->
 
 <!-- npu="910b" id94 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1287,9 +1227,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id95 -->
 
-<!-- npu="910b,A3,950" id286 -->
 </div>
-<!-- end id286 -->
 
 </div>
 
@@ -1423,7 +1361,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id297 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.SavePlan
 
 <div style="margin-left: 2em">
@@ -1435,7 +1372,6 @@
 <!-- npu="950" id372 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id372 -->
-<!-- end id297 -->
 
 <!-- npu="910b" id205 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1444,9 +1380,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id206 -->
 
-<!-- npu="910b,A3,950" id298 -->
 </div>
-<!-- end id298 -->
 
 ### <code><i>class</i></code> torch.distributed.checkpoint.planner.TensorWriteData
 
@@ -1738,14 +1672,10 @@
 </div>
 <!-- end id266 -->
 
-<!-- npu="910b,A3,950" id318 -->
-<!-- npu="910b,A3,950" id299 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.planner.WriteItem
-<!-- end id299 -->
 
 <div style="margin-left: 2em">
 
-<!-- npu="910b,A3,950" id300 -->
 **原生文档**：[torch.distributed.checkpoint.planner.WriteItem](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.planner.WriteItem)
 
 **产品支持情况**：
@@ -1753,8 +1683,6 @@
 <!-- npu="950" id373 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id373 -->
-<!-- end id300 -->
-<!-- end id318 -->
 <!-- npu="910b,A3" id352 -->
 
 <!-- npu="910b" id208 -->
@@ -1787,10 +1715,8 @@
 </div>
 <!-- end id302 -->
 <!-- end id352 -->
-<!-- npu="910b,A3,950" id353 -->
 
 </div>
-<!-- end id353 -->
 
 <!-- npu="910b,A3" id267 -->
 ### torch.distributed.checkpoint.state_dict.set_state_dict
@@ -1873,14 +1799,10 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id319 -->
-<!-- npu="910b,A3,950" id303 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.staging.AsyncStager
-<!-- end id303 -->
 
 <div style="margin-left: 2em">
 
-<!-- npu="910b,A3,950" id304 -->
 **原生文档**：[torch.distributed.checkpoint.staging.AsyncStager](https://pytorch.org/docs/2.13/distributed.checkpoint.html#torch.distributed.checkpoint.staging.AsyncStager)
 
 **产品支持情况**：
@@ -1888,8 +1810,6 @@
 <!-- npu="950" id374 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id374 -->
-<!-- end id304 -->
-<!-- end id319 -->
 <!-- npu="910b,A3" id354 -->
 
 <!-- npu="910b" id214 -->
@@ -1900,8 +1820,6 @@
 <!-- end id215 -->
 
 <!-- end id354 -->
-<!-- npu="910b,A3,950" id355 -->
-<!-- npu="910b,A3,950" id305 -->
 <a class="method_anchor" id="torch_distributed_checkpoint_staging_AsyncStager_should_synchronize_after_execute"></a>
 
 > <font size="3">should_synchronize_after_execute()</font>
@@ -1915,8 +1833,6 @@
 <!-- npu="950" id375 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id375 -->
-<!-- end id305 -->
-<!-- end id355 -->
 <!-- npu="910b,A3" id356 -->
 
 <!-- npu="910b" id217 -->
@@ -1927,11 +1843,7 @@
 <!-- end id218 -->
 
 <!-- end id356 -->
-<!-- npu="910b,A3,950" id357 -->
-<!-- npu="910b,A3,950" id306 -->
 </div>
-<!-- end id306 -->
-<!-- end id357 -->
 <!-- npu="910b,A3" id358 -->
 
 <!-- npu="910b,A3" id307 -->
@@ -1980,10 +1892,8 @@
 </div>
 <!-- end id310 -->
 <!-- end id358 -->
-<!-- npu="910b,A3,950" id359 -->
 
 </div>
-<!-- end id359 -->
 
 <!-- npu="910b,A3" id269 -->
 ### torch.distributed.checkpoint.state_dict.set_model_state_dict
@@ -2027,7 +1937,6 @@
 </div>
 <!-- end id272 -->
 
-<!-- npu="910b,A3,950" id311 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.state_dict.StateDictOptions
 
 <div style="margin-left: 2em">
@@ -2039,7 +1948,6 @@
 <!-- npu="950" id376 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id376 -->
-<!-- end id311 -->
 
 <!-- npu="910b" id226 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2048,9 +1956,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id227 -->
 
-<!-- npu="910b,A3,950" id312 -->
 </div>
-<!-- end id312 -->
 
 ### torch.distributed.checkpoint.format_utils.dcp_to_torch_save
 
@@ -2092,7 +1998,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id287 -->
 ### <code><i>class</i></code> torch.distributed.checkpoint.format_utils.DynamicMetaLoadPlanner
 
 <div style="margin-left: 2em">
@@ -2104,7 +2009,6 @@
 <!-- npu="950" id377 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id377 -->
-<!-- end id287 -->
 
 <!-- npu="910b" id97 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2113,6 +2017,4 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id98 -->
 
-<!-- npu="910b,A3,950" id288 -->
 </div>
-<!-- end id288 -->

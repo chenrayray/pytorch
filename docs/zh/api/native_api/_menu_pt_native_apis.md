@@ -51,9 +51,7 @@
   - [torch.special](./pytorch_2-14-0/torch-special.md)
   - [torch.overrides](./pytorch_2-14-0/torch-overrides.md)
   - [torch.package](./pytorch_2-14-0/torch-package.md)
-  <!-- npu="910b,A3,950" id1 -->
   - [torch.profiler](./pytorch_2-14-0/torch-profiler.md)
-  <!-- end id1 -->
   - [torch.nn.init](./pytorch_2-14-0/torch-nn-init.md)
   - [torch.nn.attention](./pytorch_2-14-0/torch-nn-attention.md)
   - [torch.onnx](./pytorch_2-14-0/torch-onnx.md)
@@ -137,9 +135,7 @@
   - [torch.special](./pytorch_2-13-0/torch-special.md)
   - [torch.overrides](./pytorch_2-13-0/torch-overrides.md)
   - [torch.package](./pytorch_2-13-0/torch-package.md)
-  <!-- npu="910b,A3,950" id3 -->
   - [torch.profiler](./pytorch_2-13-0/torch-profiler.md)
-  <!-- end id3 -->
   - [torch.nn.init](./pytorch_2-13-0/torch-nn-init.md)
   - [torch.nn.attention](./pytorch_2-13-0/torch-nn-attention.md)
   - [torch.onnx](./pytorch_2-13-0/torch-onnx.md)

@@ -58,7 +58,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id108 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_check_is_root"></a>
 
 > <font size="3">check_is_root()</font>
@@ -72,7 +71,6 @@
 <!-- npu="950" id139 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id139 -->
-<!-- end id108 -->
 
 <!-- npu="910b" id7 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -81,9 +79,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 
-<!-- npu="910b,A3,950" id109 -->
 </div>
-<!-- end id109 -->
 
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_clip_grad_norm_"></a>
 
@@ -148,7 +144,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id110 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_fsdp_modules"></a>
 
 > <font size="3">fsdp_modules()</font>
@@ -162,7 +157,6 @@
 <!-- npu="950" id140 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id140 -->
-<!-- end id110 -->
 
 <!-- npu="910b" id19 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -171,11 +165,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id20 -->
 
-<!-- npu="910b,A3,950" id111 -->
 </div>
-<!-- end id111 -->
 
-<!-- npu="910b,A3,950" id112 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_full_optim_state_dict"></a>
 
 > <font size="3">full_optim_state_dict()</font>
@@ -189,7 +180,6 @@
 <!-- npu="950" id141 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id141 -->
-<!-- end id112 -->
 
 <!-- npu="910b" id22 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -198,9 +188,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
-<!-- npu="910b,A3,950" id113 -->
 </div>
-<!-- end id113 -->
 
 <!-- npu="950" id155 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_get_state_dict_type"></a>
@@ -306,8 +294,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id114 -->
-
 <!-- npu="950" id157 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_optim_state_dict"></a>
 
@@ -340,7 +326,6 @@
 <!-- npu="950" id142 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id142 -->
-<!-- end id114 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -349,9 +334,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
-<!-- npu="910b,A3,950" id115 -->
 </div>
-<!-- end id115 -->
 
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_register_comm_hook"></a>
 
@@ -374,8 +357,6 @@
 <!-- end id48 -->
 
 </div>
-
-<!-- npu="910b,A3,950" id116 -->
 
 <!-- npu="950" id159 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_rekey_optim_state_dict"></a>
@@ -485,7 +466,6 @@
 <!-- npu="950" id143 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id143 -->
-<!-- end id116 -->
 
 <!-- npu="910b" id64 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -494,9 +474,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id65 -->
 
-<!-- npu="910b,A3,950" id117 -->
 </div>
-<!-- end id117 -->
 
 <!-- npu="950" id167 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_summon_full_params"></a>
@@ -620,7 +598,6 @@
 </div>
 <!-- end id119 -->
 
-<!-- npu="910b,A3,950" id120 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.FullStateDictConfig
 
 <div style="margin-left: 2em">
@@ -632,7 +609,6 @@
 <!-- npu="950" id144 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id144 -->
-<!-- end id120 -->
 
 <!-- npu="910b" id85 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -641,11 +617,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id86 -->
 
-<!-- npu="910b,A3,950" id121 -->
 </div>
-<!-- end id121 -->
 
-<!-- npu="910b,A3,950" id122 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.ShardedStateDictConfig
 
 <div style="margin-left: 2em">
@@ -657,7 +630,6 @@
 <!-- npu="950" id145 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id145 -->
-<!-- end id122 -->
 
 <!-- npu="910b" id88 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -666,9 +638,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id89 -->
 
-<!-- npu="910b,A3,950" id123 -->
 </div>
-<!-- end id123 -->
 
 <!-- npu="910b,A3" id124 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.LocalStateDictConfig
@@ -712,7 +682,6 @@
 </div>
 <!-- end id127 -->
 
-<!-- npu="910b,A3,950" id128 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.FullOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -724,7 +693,6 @@
 <!-- npu="950" id146 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id146 -->
-<!-- end id128 -->
 
 <!-- npu="910b" id97 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -733,11 +701,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id98 -->
 
-<!-- npu="910b,A3,950" id129 -->
 </div>
-<!-- end id129 -->
 
-<!-- npu="910b,A3,950" id130 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.ShardedOptimStateDictConfig
 
 <div style="margin-left: 2em">
@@ -749,7 +714,6 @@
 <!-- npu="950" id147 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id147 -->
-<!-- end id130 -->
 
 <!-- npu="910b" id100 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -758,9 +722,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id101 -->
 
-<!-- npu="910b,A3,950" id131 -->
 </div>
-<!-- end id131 -->
 
 <!-- npu="910b,A3" id132 -->
 ### <code><i>class</i></code> torch.distributed.fsdp.LocalOptimStateDictConfig

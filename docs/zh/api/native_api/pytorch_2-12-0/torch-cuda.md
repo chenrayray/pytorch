@@ -434,25 +434,21 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id245 -->
 ### torch.cuda.is_initialized
 
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.cuda.is_initialized](https://pytorch.org/docs/2.12/generated/torch.cuda.is_initialized.html)
 
-<!-- end id245 -->
 <!-- npu="910b,A3" id390 -->
 **NPU 形式名称**：torch_npu.npu.is_initialized
 <!-- end id390 -->
-<!-- npu="910b,A3,950" id391 -->
 
 **产品支持情况**：
 
 <!-- npu="950" id392 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id392 -->
-<!-- end id391 -->
 
 <!-- npu="910b" id43 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -461,9 +457,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 
-<!-- npu="910b,A3,950" id246 -->
 </div>
-<!-- end id246 -->
 
 ### torch.cuda.is\_tf32\_supported
 

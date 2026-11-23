@@ -3095,7 +3095,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id1151 -->
 ### torch.set_num_threads
 
 <div style="margin-left: 2em">
@@ -3107,7 +3106,6 @@
 <!-- npu="950" id1529 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1529 -->
-<!-- end id1151 -->
 
 <!-- npu="910b" id363 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -3116,9 +3114,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id364 -->
 
-<!-- npu="910b,A3,950" id1152 -->
 </div>
-<!-- end id1152 -->
 
 ### torch.get_num_interop_threads
 
@@ -10204,11 +10200,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1049 -->
 
-<!-- npu="910b,A3,950" id1522 -->
 **限制与说明**： 此接口可调用，但不控制 NPU 矩阵乘精度；NPU 使用 torch_npu.npu.matmul.allow_hf32 配置。
 
 </div>
-<!-- end id1522 -->
 
 <!-- npu="910b,A3" id1167 -->
 ### torch.get_float32_matmul_precision

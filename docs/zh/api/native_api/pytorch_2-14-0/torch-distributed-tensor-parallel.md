@@ -95,8 +95,6 @@
 
 </div>
 
-<!-- npu="910b,A3,950" id20 -->
-
 <!-- npu="950" id27 -->
 ### <code><i>class</i></code> torch.distributed.tensor.parallel.PrepareModuleInput
 
@@ -125,7 +123,6 @@
 <!-- npu="950" id25 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id25 -->
-<!-- end id20 -->
 
 <!-- npu="910b" id13 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -134,9 +131,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id14 -->
 
-<!-- npu="910b,A3,950" id21 -->
 </div>
-<!-- end id21 -->
 
 ### torch.distributed.tensor.parallel.loss_parallel
 

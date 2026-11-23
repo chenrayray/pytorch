@@ -29,7 +29,6 @@
 
 ## Initialization
 
-<!-- npu="910b,A3,950" id248 -->
 ### torch.distributed.is_available
 
 <div style="margin-left: 2em">
@@ -41,7 +40,6 @@
 <!-- npu="950" id330 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id330 -->
-<!-- end id248 -->
 
 <!-- npu="910b" id1 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -50,9 +48,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
-<!-- npu="910b,A3,950" id249 -->
 </div>
-<!-- end id249 -->
 
 ### torch.distributed.init_process_group
 
@@ -75,8 +71,6 @@
 **限制与说明**： 当`pg_options`参数传入类型为`torch_npu._C._distributed_c10d.ProcessGroupHCCL.Options()`时，可通过配置该变量的`hccl_config`属性控制HCCL通信域缓冲区大小。具体示例可参考[通过pg_options配置HCCL通信域参数](../../../developer_notes/distributed/parameter_configuration/setting_HCCL_communicator_parameter.md)中的`hccl_buffer_size`配置说明。可通过配置变量`hccl_config`的`group_name`字段设置HCCL通信域的通信组自定义名称，取值为长度不超过32的字符串。
 
 </div>
-
-<!-- npu="910b,A3,950" id250 -->
 
 <!-- npu="950" id342 -->
 ### torch.distributed.device\_mesh.init\_device\_mesh
@@ -106,7 +100,6 @@
 <!-- npu="950" id331 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id331 -->
-<!-- end id250 -->
 
 <!-- npu="910b" id22 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -115,9 +108,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id23 -->
 
-<!-- npu="910b,A3,950" id251 -->
 </div>
-<!-- end id251 -->
 
 ### <code><i>class</i></code> torch.distributed.ProcessGroupNCCL
 
@@ -1484,14 +1475,10 @@
 
 ## Distributed Key-Value Store
 
-<!-- npu="910b,A3,950" id293 -->
-<!-- npu="910b,A3,950" id256 -->
 ### <code><i>class</i></code> torch.distributed.PrefixStore
-<!-- end id256 -->
 
 <div style="margin-left: 2em">
 
-<!-- npu="910b,A3,950" id257 -->
 **原生文档**：[torch.distributed.PrefixStore](https://pytorch.org/docs/2.12/distributed.html#torch.distributed.PrefixStore)
 
 **产品支持情况**：
@@ -1499,8 +1486,6 @@
 <!-- npu="950" id332 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id332 -->
-<!-- end id257 -->
-<!-- end id293 -->
 <!-- npu="910b,A3" id322 -->
 
 <!-- npu="910b" id149 -->
@@ -1511,8 +1496,6 @@
 <!-- end id150 -->
 
 <!-- end id322 -->
-<!-- npu="910b,A3,950" id323 -->
-<!-- npu="910b,A3,950" id258 -->
 <a class="method_anchor" id="torch_distributed_PrefixStore___init__"></a>
 
 > <font size="3">\_\_init\_\_()</font>
@@ -1526,8 +1509,6 @@
 <!-- npu="950" id333 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id333 -->
-<!-- end id258 -->
-<!-- end id323 -->
 <!-- npu="910b,A3" id324 -->
 
 <!-- npu="910b" id152 -->
@@ -1538,16 +1519,10 @@
 <!-- end id153 -->
 
 <!-- end id324 -->
-<!-- npu="910b,A3,950" id325 -->
-<!-- npu="910b,A3,950" id259 -->
 </div>
-<!-- end id259 -->
-<!-- end id325 -->
 <!-- npu="910b,A3" id326 -->
 
 <!-- end id326 -->
-<!-- npu="910b,A3,950" id327 -->
-<!-- npu="910b,A3,950" id260 -->
 <a class="method_anchor" id="torch_distributed_PrefixStore_underlying_store"></a>
 
 > <font size="3">underlying_store()</font>
@@ -1561,8 +1536,6 @@
 <!-- npu="950" id334 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id334 -->
-<!-- end id260 -->
-<!-- end id327 -->
 <!-- npu="910b,A3" id328 -->
 
 <!-- npu="910b" id155 -->
@@ -1573,13 +1546,9 @@
 <!-- end id156 -->
 
 <!-- end id328 -->
-<!-- npu="910b,A3,950" id329 -->
-<!-- npu="910b,A3,950" id261 -->
 </div>
-<!-- end id261 -->
 
 </div>
-<!-- end id329 -->
 
 ### <code><i>class</i></code> torch.distributed.Store
 
@@ -1956,7 +1925,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id208 -->
 
-<!-- npu="910b,A3,950" id276 -->
 <a class="method_anchor" id="torch_distributed_TCPStore___init__"></a>
 
 > <font size="3">\_\_init\_\_()</font>
@@ -1970,7 +1938,6 @@
 <!-- npu="950" id335 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id335 -->
-<!-- end id276 -->
 
 <!-- npu="910b" id209 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -1979,11 +1946,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id210 -->
 
-<!-- npu="910b,A3,950" id277 -->
 </div>
-<!-- end id277 -->
 
-<!-- npu="910b,A3,950" id278 -->
 <a class="method_anchor" id="torch_distributed_TCPStore_host"></a>
 
 > <font size="3">host()</font>
@@ -1997,7 +1961,6 @@
 <!-- npu="950" id336 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id336 -->
-<!-- end id278 -->
 
 <!-- npu="910b" id212 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2006,11 +1969,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id213 -->
 
-<!-- npu="910b,A3,950" id279 -->
 </div>
-<!-- end id279 -->
 
-<!-- npu="910b,A3,950" id280 -->
 <a class="method_anchor" id="torch_distributed_TCPStore_libuvBackend"></a>
 
 > <font size="3">libuvBackend()</font>
@@ -2024,7 +1984,6 @@
 <!-- npu="950" id337 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id337 -->
-<!-- end id280 -->
 
 <!-- npu="910b" id215 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2033,11 +1992,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id216 -->
 
-<!-- npu="910b,A3,950" id281 -->
 </div>
-<!-- end id281 -->
 
-<!-- npu="910b,A3,950" id282 -->
 <a class="method_anchor" id="torch_distributed_TCPStore_port"></a>
 
 > <font size="3">port()</font>
@@ -2051,7 +2007,6 @@
 <!-- npu="950" id338 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id338 -->
-<!-- end id282 -->
 
 <!-- npu="910b" id218 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2060,9 +2015,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id219 -->
 
-<!-- npu="910b,A3,950" id283 -->
 </div>
-<!-- end id283 -->
 
 </div>
 
@@ -2130,7 +2083,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id229 -->
 
-<!-- npu="910b,A3,950" id288 -->
 <a class="method_anchor" id="torch_distributed_FileStore___init__"></a>
 
 > <font size="3">\_\_init\_\_()</font>
@@ -2144,7 +2096,6 @@
 <!-- npu="950" id339 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id339 -->
-<!-- end id288 -->
 
 <!-- npu="910b" id230 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2153,11 +2104,8 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id231 -->
 
-<!-- npu="910b,A3,950" id289 -->
 </div>
-<!-- end id289 -->
 
-<!-- npu="910b,A3,950" id290 -->
 <a class="method_anchor" id="torch_distributed_FileStore_path"></a>
 
 > <font size="3">path()</font>
@@ -2171,7 +2119,6 @@
 <!-- npu="950" id340 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id340 -->
-<!-- end id290 -->
 
 <!-- npu="910b" id233 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -2180,9 +2127,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id234 -->
 
-<!-- npu="910b,A3,950" id291 -->
 </div>
-<!-- end id291 -->
 
 </div>
 
