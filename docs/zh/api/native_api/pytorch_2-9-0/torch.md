@@ -3441,7 +3441,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id411 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
+**限制与说明**： 该接口是 `torch.abs` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -3667,7 +3667,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id438 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
+**限制与说明**： 该接口是 `torch.asin` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -3755,7 +3755,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id450 -->
 
-**限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
+**限制与说明**： 该接口是 `torch.atan` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -4925,7 +4925,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id588 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
+**限制与说明**： 该接口是 `torch.mul` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -10369,8 +10369,6 @@
 <!-- npu="950" id1092 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1092 -->
-
-**限制与说明**： `input`仅支持fp32
 
 </div>
 

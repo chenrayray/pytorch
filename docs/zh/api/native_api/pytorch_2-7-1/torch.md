@@ -6654,7 +6654,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id796 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，uint16，int8，int16，int32，int64，bool
+**限制与说明**： 该接口是 `torch.le` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -10524,15 +10524,15 @@
 
 **产品支持情况**：
 
-<!-- npu="910b" id1148 -->
+<!-- npu="910b" id1518 -->
 - <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1148 -->
-<!-- npu="A3" id1149 -->
+<!-- end id1518 -->
+<!-- npu="A3" id1519 -->
 - <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1149 -->
-<!-- npu="950" id1150 -->
+<!-- end id1519 -->
+<!-- npu="950" id1520 -->
 - <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1150 -->
+<!-- end id1520 -->
 
 </div>
 

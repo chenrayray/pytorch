@@ -510,6 +510,28 @@
 
 </div>
 
+<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
+
+> <font size="3">apply_weights()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.onnx.ONNXProgram.apply_weights](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.apply_weights)
+
+**产品支持情况**：
+
+<!-- npu="910b" id100 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id100 -->
+<!-- npu="A3" id101 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id101 -->
+<!-- npu="950" id102 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id102 -->
+
+</div>
+
 </div>
 
 ### <code><i>class</i></code> torch.onnx.DiagnosticOptions
@@ -693,7 +715,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id84 -->
 
-**限制与说明**：`input`仅支持bool
+**限制与说明**：`dtype` 参数传入要映射为 ONNX 标量类型的 PyTorch dtype。
 
 </div>
 
@@ -826,34 +848,6 @@
 <!-- npu="950" id99 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id99 -->
-
-</div>
-
-</div>
-
-### <code><i>class</i></code> torch.onnx.ONNXProgram
-
-<div style="margin-left: 2em">
-
-<a class="method_anchor" id="torch_onnx_ONNXProgram_apply_weights"></a>
-
-> <font size="3">apply_weights()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.onnx.ONNXProgram.apply_weights](https://pytorch.org/docs/2.7/onnx_dynamo.html#torch.onnx.ONNXProgram.apply_weights)
-
-**产品支持情况**：
-
-<!-- npu="910b" id100 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id100 -->
-<!-- npu="A3" id101 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id101 -->
-<!-- npu="950" id102 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id102 -->
 
 </div>
 

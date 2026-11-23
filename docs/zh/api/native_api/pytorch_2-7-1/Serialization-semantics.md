@@ -1,5 +1,7 @@
 # Serialization semantics
 
+本页列出 PyTorch 序列化相关接口，以及在 TorchNPU 上的产品支持情况和使用差异。
+
 > [!NOTE]
 >
 > - API的**产品支持情况**中，✔表示API支持在对应硬件环境上运行，✘表示暂不支持。<br>

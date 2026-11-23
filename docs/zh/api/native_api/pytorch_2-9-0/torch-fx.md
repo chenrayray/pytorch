@@ -599,8 +599,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id75 -->
 
-**限制与说明**： `input`仅支持fp32
-
 </div>
 
 <a class="method_anchor" id="torch_fx_Graph_node_copy"></a>
@@ -646,8 +644,6 @@
 <!-- npu="950" id81 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id81 -->
-
-**限制与说明**： `input`仅支持fp32
 
 </div>
 
@@ -919,8 +915,6 @@
 <!-- npu="950" id162 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id162 -->
-
-**限制与说明**： `input`仅支持fp32
 
 </div>
 
@@ -1467,8 +1461,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id138 -->
 
-**限制与说明**： `input`仅支持fp32
-
 </div>
 
 <a class="method_anchor" id="torch_fx_Tracer_path_of_module"></a>
@@ -1740,8 +1732,6 @@
 <!-- npu="950" id225 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id225 -->
-
-**限制与说明**： `input`仅支持fp32
 
 </div>
 

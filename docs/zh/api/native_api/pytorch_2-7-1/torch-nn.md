@@ -1273,7 +1273,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id165 -->
 
-**限制与说明**： `input`仅支持fp32
+**限制与说明**：支持的输入数据类型取决于各子模块的要求。
 
 <a class="method_anchor" id="torch_nn_Sequential_append"></a>
 
@@ -2290,7 +2290,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id299 -->
 
-**限制与说明**： `input`仅支持fp16，fp32
+**限制与说明**：完成参数初始化后，输入的数据类型限制与 `torch.nn.Conv2d` 一致。
 
 <a class="method_anchor" id="torch_nn_LazyConv2d_cls_to_become"></a>
 
@@ -2376,7 +2376,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id308 -->
 
-**限制与说明**： `input`仅支持fp16
+**限制与说明**：完成参数初始化后，输入的数据类型限制与 `torch.nn.ConvTranspose1d` 一致。
 
 <a class="method_anchor" id="torch_nn_LazyConvTranspose1d_cls_to_become"></a>
 

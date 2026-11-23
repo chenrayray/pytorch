@@ -1136,7 +1136,7 @@
 - `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64
 
 <!-- npu="950" id142 -->
-- <term>Ascend 950DT系列产品</term>：不支持complex64
+- 在<term>Ascend 950DT系列产品</term>上，不支持complex64
 <!-- end id142 -->
 
 </div>
@@ -1161,7 +1161,7 @@
 
 **限制与说明**：
 
-- `tensors`仅支持bf16，fp16，fp32，int64，bool，complex64
+- 该接口是 `torch.cat` 的别名，参数及限制与其一致。
 
 <!-- npu="950" id146 -->
 - 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
@@ -1580,7 +1580,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id190 -->
 
-**限制与说明**： `input`仅支持fp32，int64，complex128
+**限制与说明**： 该接口是 `torch.movedim` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -4681,7 +4681,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id563 -->
 
-**限制与说明**： 不支持double数据类型
+**限制与说明**： 不支持fp64数据类型
 
 </div>
 
@@ -4703,7 +4703,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id566 -->
 
-**限制与说明**： 不支持double数据类型
+**限制与说明**： 不支持fp64数据类型
 
 </div>
 
@@ -6568,7 +6568,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id792 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，uint16，int8，int16，int32，int64，bool
+**限制与说明**： 该接口是 `torch.le` 的别名，参数及限制与其一致。
 
 </div>
 

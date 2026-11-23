@@ -6664,7 +6664,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id792 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，uint16，int8，int16，int32，int64，bool
+**限制与说明**： 该接口是 `torch.le` 的别名，参数及限制与其一致。
 
 </div>
 

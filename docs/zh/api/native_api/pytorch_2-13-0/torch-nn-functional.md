@@ -741,6 +741,7 @@
   - 通过设置`torch_npu.npu.use_compatible_impl(True)`，支持按SDPA后端选择上下文指定MATH后端，例如：
 
     ```python
+    import torch
     import torch_npu
     torch_npu.npu.use_compatible_impl(True)
     with torch.nn.attention.sdpa_kernel(backends=[torch.nn.attention.SDPBackend.MATH]):

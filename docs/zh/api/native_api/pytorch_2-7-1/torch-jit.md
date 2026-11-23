@@ -1,5 +1,7 @@
 # torch.jit
 
+TorchScript 是 PyTorch 用于表示、序列化和执行模型的中间表示。本页列出 `torch.jit` 相关接口在 TorchNPU 上的支持情况。
+
 > [!NOTE]
 >
 > - 若API标注有“限制与说明”，表示该API在昇腾NPU上的支持度和原生版本存在差异，请务必查阅具体说明，以确保适配昇腾NPU平台。

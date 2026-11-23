@@ -1150,7 +1150,7 @@
 
 **限制与说明**：
 
-- `tensors`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64
+- 该接口是 `torch.cat` 的别名，参数及限制与其一致。
 
 <!-- npu="950" id142 -->
 - <term>Ascend 950DT系列产品</term>：不支持complex64
@@ -1178,7 +1178,7 @@
 
 **限制与说明**：
 
-- `tensors`仅支持bf16，fp16，fp32，int64，bool，complex64
+- 该接口是 `torch.cat` 的别名，参数及限制与其一致。
 
 <!-- npu="950" id146 -->
 - 在<term>Ascend 950DT系列产品</term>上，不支持`complex`数据类型。
@@ -1597,7 +1597,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id190 -->
 
-**限制与说明**： `input`仅支持fp32，int64，complex128
+**限制与说明**： 该接口是 `torch.movedim` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -1732,7 +1732,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id208 -->
 
-**限制与说明**： `tensors`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64
+**限制与说明**： 该接口是 `torch.vstack` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -3435,7 +3435,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id413 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64
+**限制与说明**： 该接口是 `torch.abs` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -3661,7 +3661,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id440 -->
 
-**限制与说明**： `input`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool
+**限制与说明**： 该接口是 `torch.asin` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -3749,7 +3749,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id452 -->
 
-**限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
+**限制与说明**： 该接口是 `torch.atan` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -10624,28 +10624,6 @@
 <!-- npu="950" id1214 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1214 -->
-
-</div>
-
-## Control Flow
-
-### torch.cond
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cond](https://pytorch.org/docs/2.13/generated/torch.cond.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1147 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1147 -->
-<!-- npu="A3" id1148 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1148 -->
-<!-- npu="950" id1149 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1149 -->
 
 </div>
 

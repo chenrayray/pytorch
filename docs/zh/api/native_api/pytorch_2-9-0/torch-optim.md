@@ -1314,7 +1314,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id159 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -1338,7 +1338,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id162 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -1812,8 +1812,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id222 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
-
 </div>
 
 <a class="method_anchor" id="torch_optim_Adamax_step"></a>
@@ -1836,7 +1834,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id225 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -1860,7 +1858,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id228 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -2086,8 +2084,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id258 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
-
 </div>
 
 <a class="method_anchor" id="torch_optim_ASGD_step"></a>
@@ -2110,7 +2106,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id261 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -2134,7 +2130,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id264 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -2450,7 +2446,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id306 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：参数组支持的数据类型与 NAdam 类说明一致。
 
 </div>
 
@@ -2630,8 +2626,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id330 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
-
 </div>
 
 <a class="method_anchor" id="torch_optim_NAdam_step"></a>
@@ -2654,7 +2648,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id333 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -2678,7 +2672,7 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id336 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -2912,8 +2906,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id366 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
-
 </div>
 
 <a class="method_anchor" id="torch_optim_RAdam_step"></a>
@@ -2936,7 +2928,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id369 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -2960,7 +2952,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id372 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -3456,8 +3448,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id438 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
-
 </div>
 
 <a class="method_anchor" id="torch_optim_Rprop_step"></a>
@@ -3480,7 +3470,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id441 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -3504,7 +3494,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id444 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -3740,8 +3730,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id474 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
-
 </div>
 
 <a class="method_anchor" id="torch_optim_SGD_step"></a>
@@ -3764,7 +3752,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id477 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 
@@ -3788,7 +3776,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id480 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：此方法处理的优化器参数仅支持fp16、fp32。
 
 </div>
 

@@ -3263,6 +3263,26 @@
 
 </div>
 
+### <code><i>class</i></code> torch.ao.nn.intrinsic.BNReLU2d
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.ao.nn.intrinsic.BNReLU2d](https://docs.pytorch.org/docs/2.7/generated/torch.ao.nn.intrinsic.BNReLU2d.html#torch.ao.nn.intrinsic.BNReLU2d)
+
+**产品支持情况**：
+
+<!-- npu="910b" id498 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id498 -->
+<!-- npu="A3" id499 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id499 -->
+<!-- npu="950" id500 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id500 -->
+
+</div>
+
 ## torch.ao.nn.intrinsic.qat
 
 ### <code><i>class</i></code> torch.ao.nn.intrinsic.ConvBnReLU3d
@@ -3282,26 +3302,6 @@
 <!-- npu="950" id506 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id506 -->
-
-</div>
-
-### <code><i>class</i></code> torch.ao.nn.intrinsic.BNReLU2d
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.ao.nn.intrinsic.BNReLU2d](https://docs.pytorch.org/docs/2.7/generated/torch.ao.nn.intrinsic.BNReLU2d.html#torch.ao.nn.intrinsic.BNReLU2d)
-
-**产品支持情况**：
-
-<!-- npu="910b" id498 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id498 -->
-<!-- npu="A3" id499 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id499 -->
-<!-- npu="950" id500 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id500 -->
 
 </div>
 

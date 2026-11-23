@@ -7621,13 +7621,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id815 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id815 -->
 <!-- npu="A3" id816 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id816 -->
 <!-- npu="950" id817 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id817 -->
 
 **限制与说明**： 仅CPU支持
@@ -8174,7 +8174,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id886 -->
 
-**限制与说明**： `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
+**限制与说明**： 该方法是 `mul()` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -8512,7 +8512,7 @@
 
 **限制与说明**：
 
-- `self`仅支持bf16，fp16，fp32，uint8，int8，int16，int32，int64，bool，complex64，complex128
+- 该方法是 `ne()` 的别名，参数及限制与其一致。
 - 可能回退至CPU执行
 
 </div>
@@ -8561,7 +8561,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id929 -->
 
-**限制与说明**： `self`仅支持bf16，fp16，fp32，int8，int32，int64
+**限制与说明**： `self`仅支持bf16，fp16，fp32，int8，int32，int64，complex64，complex128
 
 </div>
 
@@ -8612,7 +8612,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id935 -->
 
-**限制与说明**： `self`仅支持fp16，fp32，int8，int32，int64，complex64，complex128
+**限制与说明**： 该方法是 `neg()` 的别名，参数及限制与其一致。
 
 </div>
 
@@ -10971,10 +10971,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id1202 -->
-- <term>Atlas A2训练系列产品</term>：不支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id1202 -->
 <!-- npu="A3" id1203 -->
-- <term>Atlas A3训练系列产品</term>：不支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1203 -->
 <!-- npu="950" id1204 -->
 - <term>Ascend 950DT系列产品</term>：不支持
@@ -10982,7 +10982,7 @@
 
 **限制与说明**：
 
-- Atlas A2训练系列产品、Atlas A3训练系列产品：该接口可读取张量实际的存储步长；相关算子处理部分非连续输入时，输出步长传播与原生PyTorch的一致性暂不支持。
+- Atlas A2训练系列产品、Atlas A3训练系列产品：该接口可读取张量视图的逻辑步长；相关算子处理部分非连续输入时，输出步长传播与原生PyTorch的一致性暂不支持。
 
 </div>
 
@@ -11222,8 +11222,6 @@
 <!-- npu="950" id1234 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1234 -->
-
-**限制与说明**： 仅CPU支持
 
 </div>
 
