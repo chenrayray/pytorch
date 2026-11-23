@@ -232,7 +232,7 @@ Here, `autofused_mul_da488cd9dfe43526f023de214ab2ff6a` is the core execution int
 `mode="reduce-overhead"` is an optimization strategy for reducing overhead, corresponding in essence to the logic of **NPUGraph Tree**:
 
 - **Dynamic shape routing**: Manages multiple associated NPUGraphs so that the optimization benefits of NPUGraphs can cover dynamic shape scenarios rather than being limited to fixed shapes.
-- **Subgraph memory optimization**: Optimizes the memory usage of multiple subgraphs in segment graph scenarios.
+- **Subgraph memory optimization**: Optimizes the memory usage of multiple subgraphs in segment graph scenarios (when graph breaks split model execution).
 - **Working principle**: With multiple inputs of different shapes, the Tree caches multiple captured graph versions and automatically routes to the best-matching subgraph for replay based on the input shape.
 
 For more details, see [CUDAGraph Trees](https://docs.pytorch.org/docs/stable/user_guide/torch_compiler/torch.compiler_cudagraph_trees.html).
