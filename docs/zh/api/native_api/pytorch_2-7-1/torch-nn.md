@@ -3678,10 +3678,10 @@
 **限制与说明**：
 
 - `input`仅支持bf16，fp16，fp32
-- `approximate`参数仅支持设置为`tanh`
+- <term>Atlas A2训练系列产品</term>、<term>Atlas A3训练系列产品</term>使用`tanh`近似算法。
 
 <!-- npu="950" id1020 -->
-- 在<term>Ascend 950DT系列产品</term>上，默认近似算法与上游PyTorch一致，与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同，返回结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，默认`approximate="none"`的行为与上游PyTorch一致，与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同，返回结果可能不完全一致。
 <!-- end id1020 -->
 
 </div>
@@ -5078,7 +5078,7 @@
 - `input`仅支持fp16，fp32
 
 <!-- npu="950" id1023 -->
-- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
+- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
 <!-- end id1023 -->
 
 </div>

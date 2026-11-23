@@ -1466,7 +1466,7 @@
 **限制与说明**：
 
 <!-- npu="A3,910b" id105 -->
-- <term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>：`self`仅支持bf16，fp16，fp32，fp64
+- <term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>：`self`支持bf16、fp16、fp32、fp64和int64
 <!-- end id105 -->
 - int64类型不支持三个`tensor`同时广播
 

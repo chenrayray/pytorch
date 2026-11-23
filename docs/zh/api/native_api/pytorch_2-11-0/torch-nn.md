@@ -6626,7 +6626,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id776 -->
 
-**限制与说明**：`self`仅支持fp32
+**限制与说明**：输入张量`t`支持`torch.float32`。
 
 </div>
 
@@ -6784,7 +6784,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id797 -->
 
-**限制与说明**：`self`仅支持fp32
+**限制与说明**：输入张量`t`支持`torch.float32`。
 
 </div>
 
@@ -6890,7 +6890,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id812 -->
 
-**限制与说明**：`self`仅支持fp32
+**限制与说明**：输入张量`t`支持`torch.float32`。
 
 </div>
 
@@ -7008,7 +7008,7 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id827 -->
 
-**限制与说明**：`self`仅支持fp32
+**限制与说明**：输入张量`t`支持`torch.float32`。
 
 </div>
 
@@ -7124,7 +7124,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id842 -->
 
-**限制与说明**：`self`仅支持fp32
+**限制与说明**：输入张量`t`支持`torch.float32`。
 
 </div>
 
@@ -7404,7 +7404,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id878 -->
 
-**限制与说明**：`self`仅支持fp32
+**限制与说明**：输入张量`t`支持`torch.float32`。
 
 </div>
 
