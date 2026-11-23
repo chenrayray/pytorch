@@ -9925,7 +9925,7 @@
 
 <!-- npu="A3,910b" id1082 -->
 - 仅在<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>上，且同时满足以下条件时，启用NPU加速：
-  - `including_self`为True。
+  - `include_self`为True。
   - `reduce`为"sum"。
   - 输入数据类型为fp32。
 <!-- end id1082 -->
