@@ -404,7 +404,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id30 -->
 
-**限制与说明**：`data_source` 为实现 `__len__()` 的数据集或序列对象。
+**限制与说明**： `data_source` 为实现 `__len__()` 的数据集或序列对象。
 
 </div>
 
@@ -426,7 +426,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id33 -->
 
-**限制与说明**：`data_source` 为实现 `__len__()` 的数据集或序列对象。
+**限制与说明**： `data_source` 为实现 `__len__()` 的数据集或序列对象。
 
 </div>
 
