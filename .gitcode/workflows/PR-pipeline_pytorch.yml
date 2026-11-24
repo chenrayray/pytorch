@@ -244,7 +244,6 @@ stages:
               echo "img_x86_build=${!img_x86_var}"
               echo "img_arm_test=${!img_arm_var2}"
 
-
       check_inductor:
         name: check_inductor
         if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' }}
@@ -270,6 +269,13 @@ stages:
         if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' }}
         uses: .gitcode/workflows/get_count.yml
 
+      precise_select:
+        name: precise_select
+        select: selected_by_default
+        if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' && env.target_branch == 'master' }}
+        continue-on-error: true
+        uses: .gitcode/workflows/precise_select.yml
+
   stage_3:
     name: Build
     select: selected_by_default
@@ -287,6 +293,24 @@ stages:
         name: Build_arm
         if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' }}
         uses: .gitcode/workflows/build_job.yml
+        with:
+          torch_branch: ${{ jobs.img_select.outputs.target_branch }}
+          CP_DOCKER_IMG: ${{ jobs.img_select.outputs.img_arm_build }}
+          runs_on_arch: "arm"
+
+      Build_x86_libtorch:
+        name: Build_x86_libtorch
+        if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' }}
+        uses: .gitcode/workflows/build_libtorch_job.yml
+        with:
+          torch_branch: ${{ atomgit.event.pull_request.base.ref }}
+          CP_DOCKER_IMG: ${{ jobs.img_select.outputs.img_x86_build }}
+          runs_on_arch: "x86"
+
+      Build_arm_libtorch:
+        name: Build_arm_libtorch
+        if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' }}
+        uses: .gitcode/workflows/build_libtorch_job.yml
         with:
           torch_branch: ${{ jobs.img_select.outputs.target_branch }}
           CP_DOCKER_IMG: ${{ jobs.img_select.outputs.img_arm_build }}
@@ -337,6 +361,13 @@ stages:
           CP_DOCKER_IMG: ${{ jobs.img_select.outputs.img_x86_build }}
           runs_on_arch: "x86"
 
+      selection_compare:
+        name: selection_compare
+        select: selected_by_default
+        if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' && env.target_branch == 'master' }}
+        continue-on-error: true
+        uses: .gitcode/workflows/selection_compare.yml
+
   stage_4:
     name: UT
     select: selected_by_default
@@ -362,6 +393,14 @@ stages:
           TEST_RANK: "2"
           TEST_WORLD_SIZE: "2"
           runs_on_device: "910C=1"
+
+      UT_libtorch:
+        name: UT_libtorch
+        if : ${{ jobs.Detect_file_changes.outputs.need_build_ut == 'yes' }}
+        uses: .gitcode/workflows/ut_job_libtorch.yml
+        with:
+          torch_branch: ${{ atomgit.event.pull_request.base.ref }}
+          CP_DOCKER_IMG: ${{ jobs.img_select.outputs.img_arm_test }}
 
       UT_core_part_1:
         name: UT_core_part_1
