@@ -4885,9 +4885,6 @@ c10::intrusive_ptr<c10d::Work> ProcessGroupHCCL::collective(
   op_id_++;
 
   const auto devices = getDeviceList(inputs);
-  for (const auto& device : devices) {
-    c10_npu::detail::checkCurrentStreamNotExternal(device.index(), "ProcessGroupHCCL::collective");
-  }
   auto key = getKeyFromDevices(devices);
   HcclCommConfig config = createHcclCommConfigWithOptions();
   std::vector<std::shared_ptr<HCCLComm>> hcclComms = getHCCLComm(key, devices, HcclCommType::DEFAULT, &config);
@@ -7550,6 +7547,12 @@ c10::intrusive_ptr<c10d::Work> ProcessGroupHCCL::barrier(const c10d::BarrierOpti
   hcclWork->barrierTensors_ = std::move(barrierTensors);
 
   return work;
+}
+
+void ProcessGroupHCCL::eagerConnectSingleDevice(at::Device device) {
+  const auto key = getKeyFromDevices({device});
+  TORCH_NPU_HCCL_LOGI("Eagerly connecting HCCL backend with device %s, key %s.", device.str().c_str(), key.c_str());
+  getHCCLComm(key, {device});
 }
 
 void ProcessGroupHCCL::startCoalescing() {
