@@ -102,10 +102,11 @@
 
 **限制与说明**：
 
-- `input`仅支持bf16，fp16，fp32
+- `input`支持`bf16`、`fp16`和`fp32`。
 
 <!-- npu="950" id312 -->
-- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在差异。将`cube_math_type`设置为`4`可切换至高精度模式以对齐精度，但会影响性能。
+- 在<term>Ascend 950DT系列产品</term>上，`input`还支持`complex64`。
+- 在<term>Ascend 950DT系列产品</term>上，默认高性能实现在`fp32`或`complex64`输入场景下，计算精度与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在差异。将`torch_npu.npu.conv.allow_hf32`设置为`False`可关闭卷积的HF32计算。
 - 在<term>Ascend 950DT系列产品</term>上，底层卷积计算的W维度不支持大于1000000的场景；<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>支持该场景。
 <!-- end id312 -->
 
