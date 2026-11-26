@@ -216,7 +216,7 @@
 
                     > [!NOTE]
                     >
-                    > 请按表1中对应的PyTorch版本和系统架构选择GCC、CMake版本，不要直接安装系统软件源的默认版本或官网下载页的最新版本。GCC安装方法可参见[GCC官方安装指南](https://gcc.gnu.org/install/)，并使用所选版本源码包附带的安装说明；CMake可从[官方历史版本目录](https://cmake.org/files/)获取指定版本。
+                    > 请按表1中对应的PyTorch版本和系统架构选择GCC、CMake版本。GCC安装方法可参见[GCC官方安装指南](https://gcc.gnu.org/install/)，并使用所选版本源码包附带的安装说明；CMake可从[官方历史版本目录](https://cmake.org/files/)获取指定版本。
                     >
                     > 安装完成后，执行`gcc --version`、`g++ --version`和`cmake --version`核对当前环境实际使用的版本，再进行编译。
 
