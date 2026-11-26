@@ -1352,7 +1352,7 @@
 
 <div style="margin-left: 2em">
 
-**接口说明**：TorchNPU 为 PyTorch 2.12 提供此兼容接口。
+**接口说明**：TorchNPU为PyTorch 2.12提供此兼容接口。
 
 **产品支持情况**：
 

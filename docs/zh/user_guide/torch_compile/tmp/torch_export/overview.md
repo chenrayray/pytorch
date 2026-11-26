@@ -303,7 +303,7 @@ V7_MINIFIER_NPU=1 PYTHONPATH=child-site python repro.py
 ASCEND_LAUNCH_BLOCKING=1 python train.py
 ```
 
-下面的最小示例在 kernel 中产生 NaN，并通过 `TORCHINDUCTOR_NAN_ASSERTS` 触发断言。在 NPU 上运行该示例前，按 [Inductor 后端](../../compilation_backend/inductor.md) 安装所选编译器模式的依赖。环境变量须在导入 `torch` 前设置：
+下面的最小示例在kernel中产生NaN，并通过`TORCHINDUCTOR_NAN_ASSERTS`触发断言。在NPU上运行该示例前，按 [Inductor 后端](../../compilation_backend/inductor.md) 安装所选编译器模式的依赖。环境变量须在导入`torch`前设置：
 
 ```python
 import os

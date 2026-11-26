@@ -145,7 +145,7 @@ stream0 = get_raw_stream(0)
 dvm_fused_add_mul_sum_0.run(arg4_1, s1, s0, s2, buf1, arg5_1, buf2, stream=stream0)
 ```
 
-当前源码提供 `DvmGraphFusionPatch` 上下文供图融合调试使用。对上例的 `op_calc` 和输入 `x`、`y`，可在上下文内执行编译和首次调用：
+当前源码提供`DvmGraphFusionPatch`上下文供图融合调试使用。对上例的`op_calc`和输入`x`、`y`，可在上下文内执行编译和首次调用：
 
 ```python
 from torch_npu._inductor.dvm.graph_fusion import DvmGraphFusionPatch

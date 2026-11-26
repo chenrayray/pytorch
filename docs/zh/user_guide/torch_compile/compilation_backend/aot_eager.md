@@ -2,7 +2,7 @@
 
 ## 简介
 
-`aot_eager`是PyTorch原生的`torch.compile()`后端之一。AOT_Eager将`torch.compile`捕获的 FX Graph（由 `torch.fx` 表示的算子及其依赖关系）通过Ahead-of-Time（AOT）自动微分机制进行编译，但最终回退到Eager模式执行，不做额外的算子融合或代码生成优化。
+`aot_eager`是PyTorch原生的`torch.compile()`后端之一。AOT_Eager将`torch.compile`捕获的FX Graph（由`torch.fx`表示的算子及其依赖关系）通过Ahead-of-Time（AOT）自动微分机制进行编译，但最终回退到Eager模式执行，不做额外的算子融合或代码生成优化。
 
 AOT_Eager特点如下：
 

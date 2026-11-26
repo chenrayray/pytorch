@@ -82,7 +82,7 @@ symint:
 - internal_format_opapi：表示支持昇腾亲和格式NZ数据分发到op_api算子调用的白名单机制。当前对于入参为昇腾亲和格式的数据默认被分发到acl_op调用；只有当算子显式添加internal_format_opapi字段并加入白名单后，才会将NZ格式数据分发到op_api调用路径。
 
 > [!NOTE]
-> 同一算子在不同版本的签名不同时，分别配置各签名及其版本范围。版本值须出现在本文所用仓库分支的 `all_version` 中。当前 `std.correction` 的配置为：
+> 同一算子在不同版本的签名不同时，分别配置各签名及其版本范围。版本值须出现在本文所用仓库分支的`all_version`中。当前`std.correction`的配置为：
 >
 >```yaml
 >  - func: std.correction(Tensor self, int[1]? dim=None, *, Scalar? correction=None, bool keepdim=False) -> Tensor
@@ -187,7 +187,7 @@ symint为PyTorch在v2.0及以上版本新增的数据类型，op\_plugin/config/
 
 #### 通用适配
 
-通用 aclnn 适配文件放在 `op_plugin/ops/opapi/`。仓库中的 `AddmmKernelNpuOpApi.cpp` 是手写适配示例。下面的 Abs 片段演示如何编写适配代码，文件名为示意。具体步骤如下：
+通用aclnn适配文件放在`op_plugin/ops/opapi/`。仓库中的`AddmmKernelNpuOpApi.cpp`是手写适配示例。下面的Abs片段演示如何编写适配代码，文件名为示意。具体步骤如下：
 
 1. 创建算子适配文件，引入依赖头文件，包括aclnn对外接口、算子声明、基础函数等。
 2. 算子接口适配实现，aclnn算子需定义在op_api命名空间中，实现函数出入参与torch api保持一致。

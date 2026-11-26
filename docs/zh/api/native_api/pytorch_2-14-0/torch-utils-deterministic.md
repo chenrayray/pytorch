@@ -31,6 +31,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-**限制与说明**：读取 `torch.utils.deterministic.fill_uninitialized_memory` 时，PyTorch 的默认值为 True。TorchNPU 的设备填充开关默认关闭。要在 NPU 上启用填充，调用 `torch.use_deterministic_algorithms(True)` 并显式赋值 `torch.utils.deterministic.fill_uninitialized_memory = True`。
+**限制与说明**：读取`torch.utils.deterministic.fill_uninitialized_memory`时，PyTorch的默认值为True。TorchNPU的设备填充开关默认关闭。要在NPU上启用填充，调用`torch.use_deterministic_algorithms(True)`并显式赋值`torch.utils.deterministic.fill_uninitialized_memory = True`。
 
 </div>

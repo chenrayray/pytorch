@@ -1890,7 +1890,7 @@
 
 **限制与说明**：
 
-- `input` 为索引张量，支持 int32、int64。`weight` 为嵌入权重，支持 bf16、fp16、fp32。
+- `input`为索引张量，支持int32、int64。`weight`为嵌入权重，支持bf16、fp16、fp32。
 - 属性`max_norm`仅支持非负值
 
 </div>

@@ -17,11 +17,11 @@
 compiled_model = torch.compile(model, backend="npugraphs")
 ```
 
-NPUGraphs 后端没有专用的 `options` 配置项，传入的后端选项会被忽略。`guard_filter_fn` 等前端选项由 Dynamo 处理。
+NPUGraphs后端没有专用的`options`配置项，传入的后端选项会被忽略。`guard_filter_fn`等前端选项由Dynamo处理。
 
 ## 调用样例
 
-以两层 MLP 的推理为例。输入为 32 条 128 维样本，输出形状为 `(32, 10)`。
+以两层MLP的推理为例。输入为32条128维样本，输出形状为`(32, 10)`。
 
 ```python
 import torch
@@ -46,5 +46,5 @@ with torch.no_grad():
 ## 约束说明
 
 - 已捕获的图按捕获时的输入形状回放。输入形状变化时，后端可能为新形状编译或捕获新图，也可能回退执行。尽量减少重复出现的形状种类。
-- 只有支持图捕获的 NPU 算子才能入图。可用 `TORCH_LOGS=cudagraphs` 查看预热、捕获和回放情况。
-- 使用 Inductor 的 `mode="reduce-overhead"` 前，按 [Inductor 后端](inductor.md) 中的对应编译器模式准备依赖。该模式同样需要为不同输入形状管理捕获的图。
+- 只有支持图捕获的NPU算子才能入图。可用`TORCH_LOGS=cudagraphs`查看预热、捕获和回放情况。
+- 使用Inductor的`mode="reduce-overhead"`前，按 [Inductor 后端](inductor.md) 中的对应编译器模式准备依赖。该模式同样需要为不同输入形状管理捕获的图。

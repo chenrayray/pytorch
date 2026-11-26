@@ -153,9 +153,9 @@ model = MyModel().npu()  # 注意：此处MyModel仅为示例占位类，实际�
 compiled = torch.compile(model, options={"guard_filter_fn": npu_guard_filter})
 ```
 
-示例4：保留参与控制流判断的 guard
+示例4：保留参与控制流判断的guard
 
-当 `y` 在 `None` 和张量之间变化时，模型会执行不同分支。保留这个变量的 guard，使编译器能为不同分支生成适用的图。
+当`y`在`None`和张量之间变化时，模型会执行不同分支。保留这个变量的guard，使编译器能为不同分支生成适用的图。
 
 ```python
 import torch

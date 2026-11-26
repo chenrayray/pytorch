@@ -34,7 +34,7 @@
 **限制与说明**：
 
 - `input`仅支持bf16，fp16，fp32
-- 在昇腾 NPU 上使用 FSDP 时，将 `device_id` 指向当前进程绑定的 NPU。使用 `torchrun` 启动时，可先读取本地进程编号 `LOCAL_RANK`，调用 `torch.npu.set_device(local_rank)` 并向 FSDP 传入 `torch.device("npu", local_rank)`。
+- 在昇腾NPU上使用FSDP时，将`device_id`指向当前进程绑定的NPU。使用`torchrun`启动时，可先读取本地进程编号`LOCAL_RANK`，调用`torch.npu.set_device(local_rank)`并向FSDP传入`torch.device("npu", local_rank)`。
 
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_apply"></a>
 

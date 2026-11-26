@@ -3,7 +3,7 @@
 本文档介绍自定义算子适配完成后的编译验证流程，包括TorchNPU包的编译安装与新增算子接口的UT测试验证，适用于进行自定义算子适配的开发者。
 
 1. 算子适配完成后，需编译TorchNPU包，推荐使用容器场景进行编译安装，具体操作可参考[源码安装](../../../installation_guide/building_from_source.md)章节的“方式一（推荐）：容器场景”。
-2. TorchNPU 安装完成后，在运行 UT 的同一 Python 环境中安装测试依赖。以下命令从任意目录执行，请替换源码路径并选择与 PyTorch 版本匹配的测试依赖文件：
+2. TorchNPU安装完成后，在运行UT的同一Python环境中安装测试依赖。以下命令从任意目录执行，请替换源码路径并选择与PyTorch版本匹配的测试依赖文件：
 
     ```bash
     python -m pip install -r /path/to/pytorch/test/requirements.txt
@@ -75,10 +75,10 @@
         run_tests()
     ```
 
-4. 将示例保存到 OpPlugin 源码目录的 `test/test_custom_ops/test_npu_reshape.py`，从该仓根目录执行：
+4. 将示例保存到OpPlugin源码目录的`test/test_custom_ops/test_npu_reshape.py`，从该仓根目录执行：
 
     ```bash
     python test/test_custom_ops/test_npu_reshape.py -v
     ```
 
-    两个用例均通过时，输出包含 `OK`。
+    两个用例均通过时，输出包含`OK`。
