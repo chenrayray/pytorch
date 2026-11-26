@@ -39,7 +39,7 @@
 
 **原生文档**：[torch.nn.parallel.data_parallel](https://docs.pytorch.org/docs/2.12/generated/torch.nn.functional.torch.nn.parallel.data_parallel.html)
 
-该接口属于 `torch.nn.parallel`，与原生文档中的函数列表一起提供。
+该接口属于`torch.nn.parallel`，与原生文档中的函数列表一起提供。
 
 **产品支持情况**：
 

@@ -6680,7 +6680,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id792 -->
 
-**限制与说明**： 该接口是 `torch.le` 的别名，参数及限制与其一致。
+**限制与说明**：该接口是`torch.le`的别名，参数及限制与其一致。
 
 </div>
 
@@ -10138,7 +10138,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1052 -->
 
-**限制与说明**： 此接口可调用，但不控制 NPU 矩阵乘精度；NPU 使用 torch_npu.npu.matmul.allow_hf32 配置。
+**限制与说明**： 此接口可调用，但不控制NPU矩阵乘精度；NPU使用torch_npu.npu.matmul.allow_hf32配置。
 
 </div>
 
