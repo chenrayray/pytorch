@@ -172,6 +172,7 @@ def _generate_npu_node_schedule(self, nodes, numel, rnumel):
 
 class NPUNoLinearTritonScheduling(TritonScheduling):
     kernel_type = NPUTritonKernel
+    supports_sub_parent_epilogue = False
 
     def generate_node_schedule(self, nodes, numel, rnumel):
         if not npu_config.enable_welford:
@@ -189,6 +190,8 @@ class NPUNoLinearTritonScheduling(TritonScheduling):
 
 class NPUTritonScheduling(TritonScheduling):
     kernel_type = NPUIndexTritonKernel
+    # Sub-parent epilogue capability switch (not implemented on NPU yet).
+    supports_sub_parent_epilogue = False
     backend_features = OrderedSet(
         [
             BackendFeature.BUCKETIZE,
@@ -282,6 +285,16 @@ class NPUTritonScheduling(TritonScheduling):
             os.remove(mod.__file__)
         except FileNotFoundError:
             pass
+
+    @classmethod
+    def tiling_is_compatible(cls, node_schedule, numel, reduction_numel, tiling):
+        # Upstream symbolic checks need a scalar, but tiling selection must
+        # retain NumelList's per-axis sizes.
+        if isinstance(reduction_numel, NumelList):
+            reduction_numel = reduction_numel.numels()
+        return super().tiling_is_compatible(
+            node_schedule, numel, reduction_numel, tiling
+        )
 
     # transform indexing before call codegen_node_schedule_with_kernel
     def codegen_node_schedule(self, kernel_features: SIMDKernelFeatures, nodes, origin_node=None):

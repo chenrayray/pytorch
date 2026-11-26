@@ -2135,6 +2135,7 @@
   import torch_npu
   torch_npu.npu.config.allow_internal_format = False
   ```
+
 <!-- end id277 -->
 
 </div>
@@ -2588,7 +2589,7 @@
   ```
 
 <!-- npu="950" id1151 -->
-- 在<term>Ascend 950DT系列产品</term>上，返回的`indices`与上游PyTorch对齐，与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，返回的`indices`与上游PyTorch对齐，与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>的结果可能不完全一致
 <!-- end id1151 -->
 
 </div>
@@ -2636,7 +2637,7 @@
 - `input`仅支持fp16，fp32
 
 <!-- npu="950" id1152 -->
-- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。
+- 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异
 <!-- end id1152 -->
 
 </div>
@@ -3686,7 +3687,7 @@
 - `approximate`参数仅支持设置为`tanh`
 
 <!-- npu="950" id1020 -->
-- 在<term>Ascend 950DT系列产品</term>上，默认近似算法与上游PyTorch一致，与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同，返回结果可能不完全一致。
+- 在<term>Ascend 950DT系列产品</term>上，默认近似算法与上游PyTorch一致，与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同，返回结果可能不完全一致
 <!-- end id1020 -->
 
 </div>
@@ -4769,7 +4770,6 @@
 
 </div>
 
-<!-- npu="910b,A3" id1026 -->
 ### <code><i>class</i></code> torch.nn.LSTMCell
 
 <div style="margin-left: 2em">
@@ -4777,7 +4777,6 @@
 **原生文档**：[torch.nn.LSTMCell](https://pytorch.org/docs/2.13/generated/torch.nn.LSTMCell.html)
 
 **产品支持情况**：
-<!-- end id1026 -->
 
 <!-- npu="910b" id570 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -4785,12 +4784,15 @@
 <!-- npu="A3" id571 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id571 -->
+<!-- npu="950" id572 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id572 -->
 
 <!-- npu="910b,A3" id1027 -->
 **限制与说明**： 接口暂不支持`jit_compile=False`，如需在该模式下使用，请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../appendixes/example_of_adding_a_binary_blocklist.md)
+<!-- end id1027 -->
 
 </div>
-<!-- end id1027 -->
 
 ### <code><i>class</i></code> torch.nn.GRUCell
 
@@ -5535,7 +5537,7 @@
 **限制与说明**：
 
 - `log_probs`仅支持fp32，fp64
-- 不支持`log_probs` 2D输入
+- 不支持`log_probs`2D输入
 
 </div>
 
@@ -5996,7 +5998,7 @@
 - `input`仅支持bf16，fp16，fp32，fp64
 
 <!-- npu="950" id1025 -->
-- 在<term>Ascend 950DT系列产品</term>上，不支持`double`数据类型。
+- 在<term>Ascend 950DT系列产品</term>上，不支持`double`数据类型
 <!-- end id1025 -->
 
 </div>

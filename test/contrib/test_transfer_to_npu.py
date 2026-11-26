@@ -617,5 +617,171 @@ class TestTransferToNpu(TestCase):
         finally:
             torch.npu.set_rng_state(original, 0)
 
+    def test_cuda_memory_submodule_redirect(self):
+        # _patch_cuda 新增 cuda.memory 路径，同名接口应指向 torch_npu.npu.memory.*
+        self.assertIs(torch.cuda.memory.memory_allocated, torch_npu.npu.memory.memory_allocated)
+        self.assertIs(torch.cuda.memory.memory_cached, torch_npu.npu.memory.memory_cached)
+        self.assertIs(torch.cuda.memory.memory_reserved, torch_npu.npu.memory.memory_reserved)
+        self.assertIs(torch.cuda.memory.max_memory_allocated, torch_npu.npu.memory.max_memory_allocated)
+        self.assertIs(torch.cuda.memory.max_memory_cached, torch_npu.npu.memory.max_memory_cached)
+        self.assertIs(torch.cuda.memory.max_memory_reserved, torch_npu.npu.memory.max_memory_reserved)
+        self.assertIs(torch.cuda.memory.empty_cache, torch_npu.npu.memory.empty_cache)
+        self.assertIs(torch.cuda.memory.memory_stats, torch_npu.npu.memory.memory_stats)
+        self.assertIs(torch.cuda.memory.memory_stats_as_nested_dict, torch_npu.npu.memory.memory_stats_as_nested_dict)
+        self.assertIs(torch.cuda.memory.memory_snapshot, torch_npu.npu.memory.memory_snapshot)
+        self.assertIs(torch.cuda.memory.memory_summary, torch_npu.npu.memory.memory_summary)
+        self.assertIs(torch.cuda.memory.get_allocator_backend, torch_npu.npu.memory.get_allocator_backend)
+        self.assertIs(torch.cuda.memory.change_current_allocator, torch_npu.npu.memory.change_current_allocator)
+        self.assertIs(torch.cuda.memory.MemPool, torch_npu.npu.memory.MemPool)
+        self.assertIs(torch.cuda.memory.use_mem_pool, torch_npu.npu.memory.use_mem_pool)
+
+    def test_cuda_memory_explicit_redirect(self):
+        # 命名不同或不在 __all__ 的接口，须显式赋值
+        self.assertIs(torch.cuda.memory.CUDAPluggableAllocator, torch_npu.npu.memory.NPUPluggableAllocator)
+        self.assertIs(torch.cuda.memory.is_initialized, torch_npu.npu.memory.is_initialized)
+
+    def test_cuda_memory_runtime(self):
+        device = torch.device('cuda:0')
+        a = torch.randn((100, 100), device=device)
+        self.assertGreater(torch.cuda.memory.memory_allocated(), 0)
+        self.assertGreaterEqual(torch.cuda.memory.memory_cached(), 0)
+        self.assertGreaterEqual(torch.cuda.memory.memory_reserved(), 0)
+        self.assertTrue(torch.cuda.memory.is_initialized())
+        self.assertEqual(torch.cuda.memory.get_allocator_backend(), 'native')
+        self.assertIsInstance(torch.cuda.memory.memory_stats(), dict)
+        self.assertIsInstance(torch.cuda.memory.memory_stats_as_nested_dict(), dict)
+        self.assertIsInstance(torch.cuda.memory.host_memory_stats(), dict)
+        self.assertIsInstance(torch.cuda.memory.host_memory_stats_as_nested_dict(), dict)
+        torch.cuda.memory.empty_cache()
+        torch.cuda.memory.reset_accumulated_memory_stats()
+        torch.cuda.memory.reset_accumulated_host_memory_stats()
+        torch.cuda.memory.reset_peak_memory_stats()
+        torch.cuda.memory.reset_peak_host_memory_stats()
+        torch.cuda.memory.reset_max_memory_allocated()
+        torch.cuda.memory.reset_max_memory_cached()
+        torch.cuda.memory.set_per_process_memory_fraction(0.5)
+        self.assertEqual(torch.cuda.memory.get_per_process_memory_fraction(), 0.5)
+
+    def test_cuda_memory_caching_allocator(self):
+        size = 1024 * 1024
+        ptr = torch.cuda.memory.caching_allocator_alloc(size, 0)
+        torch.cuda.memory.caching_allocator_delete(ptr)
+
+    def test_cuda_memory_caching_allocator_enable(self):
+        # 回归：is_initialized 被重定向为 NPU 实现后，torch 的 CUDA-only
+        # caching_allocator_enable 会调用 torch._C 中不存在的
+        # _cuda_cudaCachingAllocator_enable，须提供 NPU 侧兼容实现。
+        torch.randn(4, device='npu')
+        self.assertTrue(torch.cuda.memory.is_initialized())
+        # torch.cuda.caching_allocator_enable 是 torch.cuda.memory 中函数的独立
+        # 别名，两处绑定都须替换。
+        self.assertIs(torch.cuda.caching_allocator_enable,
+                      torch.cuda.memory.caching_allocator_enable)
+        torch.cuda.caching_allocator_enable(False)
+        torch.cuda.caching_allocator_enable(True)
+
+    def test_cuda_streams_submodule_redirect(self):
+        self.assertIs(torch.cuda.streams.Stream, torch_npu.npu.streams.Stream)
+        self.assertIs(torch.cuda.streams.Event, torch_npu.npu.streams.Event)
+        self.assertIs(torch.cuda.streams.ExternalStream, torch_npu.npu.streams.ExternalStream)
+        self.assertIs(torch.cuda.streams.ExternalEvent, torch_npu.npu.streams.ExternalEvent)
+        stream = torch.cuda.streams.Stream()
+        event = torch.cuda.streams.Event()
+        self.assertIsInstance(stream, torch_npu.npu.streams.Stream)
+        self.assertIsInstance(event, torch_npu.npu.streams.Event)
+
+    def test_cuda_graphs_submodule_redirect(self):
+        self.assertIs(torch.cuda.graphs.CUDAGraph, torch_npu.npu.graphs.NPUGraph)
+        self.assertIs(torch.cuda.graphs.graph, torch_npu.npu.graphs.graph)
+        self.assertIs(torch.cuda.graphs.graph_pool_handle, torch_npu.npu.graphs.graph_pool_handle)
+        self.assertIs(torch.cuda.graphs.make_graphed_callables, torch_npu.npu.graphs.make_graphed_callables)
+        self.assertFalse(torch.cuda.graphs.is_current_stream_capturing())
+
+    def test_cuda_random_submodule_redirect(self):
+        self.assertIs(torch.cuda.random.current_device, torch_npu.npu.current_device)
+        self.assertIs(torch.cuda.random.device_count, torch_npu.npu.device_count)
+        self.assertEqual(torch.cuda.random.current_device(), 0)
+        self.assertEqual(torch.cuda.random.device_count(), torch_npu.npu.device_count())
+
+    def test_grad_scaler_proxy(self):
+        # torch.amp.GradScaler / torch.GradScaler 默认 device='cuda'，须透传为 npu GradScaler
+        self.assertIs(torch.GradScaler, torch.amp.GradScaler)
+        scaler = torch.amp.GradScaler(device='cuda')
+        self.assertTrue(scaler.is_enabled())
+        scaler = torch.GradScaler(device='cuda', init_scale=2.0)
+        self.assertEqual(scaler.get_scale(), 2.0)
+
+    def test_cuda_random_rng_state(self):
+        # torch.cuda.random.get/set_rng_state 走 npu rng
+        state = torch.cuda.random.get_rng_state()
+        self.assertIsInstance(state, torch.Tensor)
+        torch.cuda.random.set_rng_state(state)
+
+    def test_fork_rng(self):
+        # torch.random.fork_rng(device_type='cuda') 走 npu rng
+        with torch.random.fork_rng(device_type='cuda'):
+            torch.randn(1, device='npu')
+
+    def test_save_on_cpu(self):
+        # torch.autograd.graph.save_on_cpu(device_type='cuda') 走 npu
+        torch.autograd.graph.save_on_cpu(pin_memory=True, device_type='cuda')
+
+    def test_checkpoint_set_device_states(self):
+        # torch.utils.checkpoint.set_device_states(device_type='cuda') 走 npu
+        torch.utils.checkpoint.set_device_states([], [], device_type='cuda')
+
+    def test_typed_storage(self):
+        # Storage 构造器 TypedStorage.__new__ 的 device='cuda' 须重写为 npu
+        s = torch.storage.TypedStorage(1, device='cuda')
+        self.assertEqual(s.device.type, 'npu')
+        self.assertTrue(s.is_cuda)
+
+    def test_torch_stream(self):
+        # torch.Stream 代理：device='cuda' 须重写为 npu
+        s = torch.Stream(device='cuda')
+        self.assertEqual(s.device.type, 'npu')
+        self.assertIsInstance(s, torch.Stream)
+        # 代理类须保持与原生类的子类关系：Dynamo 通过 issubclass(value, torch.Stream)
+        # 判定是否按 StreamVariable 构造，缺失会导致 graph break 及后续编译错误。
+        self.assertTrue(issubclass(torch_npu.npu.streams.Stream, torch.Stream))
+        self.assertTrue(issubclass(torch_npu.npu.streams.Event, torch.Event))
+
+    def test_torch_compile_cuda_stream_context(self):
+        # 回归：torch.Stream 被重绑为 _StreamProxy 后，torch.cuda.Stream 生成的
+        # npu Stream 仍须命中 issubclass 分支，torch.cuda.stream(...) 建图时不得
+        # graph break，也不能把半初始化的 StreamContext 交给 Dynamo 编译。
+        def fn(x):
+            s1 = torch.cuda.Stream()
+            s2 = torch.cuda.Stream()
+
+            with torch.cuda.stream(s1):
+                a = x + 1
+            e = s1.record_event()
+            s2.wait_event(e)
+            with torch.cuda.stream(s2):
+                b = a * 2
+
+            s1.synchronize()
+            s2.synchronize()
+            return b
+
+        x = torch.randn(1024, device='cuda')
+        expected = fn(x)
+        # Dynamo 的 VariableBuilder 会调用 torch.cuda.get_device_capability() 判断
+        # Triton TMA 能力；torch_npu 在未配置该环境变量时返回 None，会在本用例要
+        # 验证的逻辑之前抛出 TypeError。这里按 NPU 兼容约定临时配置并在结束后还原。
+        capability_env = 'TORCH_NPU_DEVICE_CAPABILITY'
+        saved_capability = os.environ.get(capability_env)
+        if saved_capability is None:
+            os.environ[capability_env] = '8.0'
+        try:
+            result = torch.compile(fn, backend='eager', fullgraph=True)(x)
+        finally:
+            if saved_capability is None:
+                os.environ.pop(capability_env, None)
+            else:
+                os.environ[capability_env] = saved_capability
+        self.assertEqual(result, expected)
+
 if __name__ == "__main__":
     run_tests()

@@ -568,6 +568,18 @@ void TORCH_NPU_API THNPGraph_init(PyObject* module) {
             (void)payload.release();
           })
       .def(
+          "_npu_current_conditional_save_stream",
+          []() -> py::object {
+            auto stream = c10_npu::currentConditionalSaveStream();
+            if (!stream.has_value()) {
+              return py::none();
+            }
+            return py::make_tuple(
+                static_cast<int64_t>(stream->id()),
+                static_cast<int64_t>(stream->device_index()),
+                static_cast<int64_t>(stream->device_type()));
+          })
+      .def(
           "_subscribe_report",
           [](py::object py_stream) {
             auto stream = (*py_stream).ptr();
@@ -725,7 +737,7 @@ void TORCH_NPU_API THNPGraph_init(PyObject* module) {
 
             c10_npu::graph_task_update_begin(stream, handle);
 
-            auto fia_result = op_api::npu_fused_infer_attention_score_out_symint(
+            auto fia_result = c10_npu::npu_fused_infer_attention_score_out_for_graph(
                 query,
                 key,
                 value,
