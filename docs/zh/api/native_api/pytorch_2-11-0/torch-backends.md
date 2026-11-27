@@ -393,8 +393,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id51 -->
 
-**限制与说明**：`input`仅支持fp32
-
 </div>
 
 ### torch.backends.cudnn.allow_tf32
@@ -414,8 +412,6 @@
 <!-- npu="950" id54 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id54 -->
-
-**限制与说明**：`input`仅支持fp32
 
 </div>
 
@@ -456,8 +452,6 @@
 <!-- npu="950" id60 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id60 -->
-
-**限制与说明**：`input`仅支持fp32
 
 </div>
 
@@ -628,8 +622,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id85 -->
 
-**限制与说明**：`input`仅支持fp32
-
 </div>
 
 ## torch.backends.opt_einsum
@@ -652,8 +644,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id88 -->
 
-**限制与说明**：`input`仅支持fp32
-
 </div>
 
 ### torch.backends.opt_einsum.get_opt_einsum
@@ -673,8 +663,6 @@
 <!-- npu="950" id91 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id91 -->
-
-**限制与说明**：`input`仅支持fp32
 
 </div>
 
