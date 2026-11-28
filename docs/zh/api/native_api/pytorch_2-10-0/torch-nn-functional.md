@@ -1890,7 +1890,7 @@
 
 **限制与说明**：
 
-- `input`仅支持bf16，fp16，fp32，int32，int64
+- `input`为索引张量，支持int32、int64。`weight`为嵌入权重，支持bf16、fp16、fp32。
 - 属性`max_norm`仅支持非负值
 
 </div>
@@ -1954,8 +1954,10 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id340 -->
 <!-- npu="950" id341 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id341 -->
+
+**限制与说明**：`x1` 和 `x2` 相减并加上 `eps` 后，结果的数据类型须为bf16、fp16或fp32。
 
 </div>
 
@@ -1977,7 +1979,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id223 -->
 
-**限制与说明**：`x1`、`x2`仅支持fp16，fp32
+**限制与说明**：`x1` 和 `x2` 支持bf16、fp16、fp32，若其中一个输入为整数类型，另一个须为上述浮点类型。
 
 </div>
 
@@ -2294,7 +2296,7 @@
 **限制与说明**：
 
 - `input`仅支持fp16，fp32
-- 输入`tensor`的元素个数不能超过10万
+- 输入`input`的元素个数不能超过10万
 
 </div>
 
@@ -2537,7 +2539,7 @@
 
 - 属性`mode`为constant时，`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 - 属性`mode`非constant时，`input`仅支持fp16，fp32，fp64
-- 在输入`x`为六维以上时可能会出现性能下降
+- 在输入`input`为六维以上时可能会出现性能下降
 
 </div>
 

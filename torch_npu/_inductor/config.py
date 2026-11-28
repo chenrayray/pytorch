@@ -138,6 +138,9 @@ def __getattr__(name):
 
 combo_kernel_max_waves = 8
 
+# Change the NPU default without overriding an explicit Inductor setting.
+inductor_config._config["combo_kernel_per_subkernel_blocks"].default = True
+
 
 def _obtain_precompile_thread_num() -> int:
     """
@@ -183,6 +186,15 @@ if not enable_inplace_buffers:
 inductor_config.triton.coalesce_tiling_analysis = False
 inductor_config.triton.mix_order_reduction = False
 inductor_config.loop_reindexing_after_fusion = False
+
+# cat lowering decision chain (see lowering.py). Torch core has no fallback
+# knob and defaults max_pointwise_cat_inputs to 8, so both NPU-side values live
+# here instead of torch/_inductor/config.py.
+# Segments above this skip the decision chain and go straight to ATen.
+max_cat_fallback_inputs = 20
+# pointwise_cat inlines every segment into a single kernel; past 4 segments the
+# per-element segment dispatch costs more than the saved intermediate write.
+max_pointwise_cat_inputs = 4
 
 
 def _read_env_bool(name: str, default: str = "False") -> bool:
