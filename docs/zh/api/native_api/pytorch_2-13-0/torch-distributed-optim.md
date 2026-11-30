@@ -119,7 +119,6 @@
 
 **限制与说明**：
 
-- `optimizer_class`用于指定优化器类，例如`torch.optim.Adam`。优化器的基类为`torch.optim.Optimizer`。
 - 不支持NPU融合优化器对象
 
 <a class="method_anchor" id="torch_distributed_optim_ZeroRedundancyOptimizer_add_param_group"></a>
