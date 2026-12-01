@@ -263,7 +263,6 @@
 
 ## torch.ao.quantization.quantize_fx
 
-<!-- npu="910b,A3" id446 -->
 ### <code><i>class</i></code> torch.ao.quantization.quantize\_fx.fuse\_fx
 
 <div style="margin-left: 2em">
@@ -278,10 +277,11 @@
 <!-- npu="A3" id444 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id444 -->
+<!-- npu="950" id661 -->
+- <term>Ascend 950DT系列产品</term>：不支持
+<!-- end id661 -->
 
 </div>
-
-<!-- end id446 -->
 
 ## torch.ao.quantization.qconfig_mapping
 
@@ -3954,6 +3954,12 @@
 
 **产品支持情况**：
 
+<!-- npu="910b" id662 -->
+- <term>Atlas A2训练系列产品</term>：不支持
+<!-- end id662 -->
+<!-- npu="A3" id663 -->
+- <term>Atlas A3训练系列产品</term>：不支持
+<!-- end id663 -->
 <!-- npu="950" id555 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id555 -->
@@ -4175,7 +4181,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id584 -->
 <!-- npu="950" id585 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id585 -->
 
 </div>

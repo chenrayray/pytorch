@@ -1101,7 +1101,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id134 -->
 <!-- npu="950" id135 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id135 -->
 
 **限制与说明**： `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
@@ -1663,7 +1663,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id198 -->
 <!-- npu="950" id199 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id199 -->
 
 **限制与说明**： `input`仅支持fp16，fp32，uint8，int8，int16，int32，int64，bool
@@ -1892,10 +1892,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id222 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id222 -->
 <!-- npu="A3" id223 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id223 -->
 <!-- npu="950" id224 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -5836,10 +5836,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id1343 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id1343 -->
 <!-- npu="A3" id1344 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id1344 -->
 <!-- npu="950" id1345 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -5945,10 +5945,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id1289 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id1289 -->
 <!-- npu="A3" id1290 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id1290 -->
 <!-- npu="950" id1291 -->
 - <term>Ascend 950DT系列产品</term>：支持
@@ -8023,7 +8023,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1356 -->
 <!-- npu="950" id1357 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1357 -->
 
 </div>
@@ -8481,10 +8481,10 @@
 **产品支持情况**：
 
 <!-- npu="910b" id1361 -->
-- <term>Atlas A2训练系列产品</term>：支持
+- <term>Atlas A2训练系列产品</term>：不支持
 <!-- end id1361 -->
 <!-- npu="A3" id1362 -->
-- <term>Atlas A3训练系列产品</term>：支持
+- <term>Atlas A3训练系列产品</term>：不支持
 <!-- end id1362 -->
 <!-- npu="950" id1363 -->
 - <term>Ascend 950DT系列产品</term>：支持
