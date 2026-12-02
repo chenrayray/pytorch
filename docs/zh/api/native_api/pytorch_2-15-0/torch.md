@@ -7187,7 +7187,7 @@
 **限制与说明**：
 
 - `x1`、`x2`仅支持bf16，fp16，fp32
-- 当`p=2.0`时，`compute_mode`仅支持"donot_use_mm_for_euclid_dist"模式，传入其他值时，会自动修改为此模式
+- 当`p=2.0`时，`compute_mode`仅支持“donot_use_mm_for_euclid_dist”模式，传入其他值时，会自动修改为此模式
 
 <!-- npu="950,A3,910b" id854 -->
 - 针对<term>Ascend 950DT系列产品</term>，输入为fp16时，精度可能和<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>存在差异
@@ -9528,7 +9528,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1094 -->
 
-**限制与说明**： `backend`可支持npugraphs，整体功能与`backend`="cudagraphs"一致
+**限制与说明**： `backend`可支持npugraphs，整体功能与`backend="cudagraphs"`一致
 
 </div>
 

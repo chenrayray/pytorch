@@ -4794,7 +4794,7 @@
 <!-- end id572 -->
 
 <!-- npu="910b,A3" id1027 -->
-**限制与说明**： 接口暂不支持`jit_compile=False`，如需在该模式下使用，请将"DynamicGRUV2"添加至"NPU_FUZZY_COMPILE_BLACKLIST"选项内，具体操作可参考[添加二进制黑名单示例](../appendixes/example_of_adding_a_binary_blocklist.md)
+**限制与说明**： 接口暂不支持`jit_compile=False`，如需在该模式下使用，请将“DynamicGRUV2”添加至“NPU_FUZZY_COMPILE_BLACKLIST”选项内，具体操作可参考[添加二进制黑名单示例](../appendixes/example_of_adding_a_binary_blocklist.md)
 <!-- end id1027 -->
 
 </div>
