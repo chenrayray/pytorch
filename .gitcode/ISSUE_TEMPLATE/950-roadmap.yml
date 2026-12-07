@@ -6,6 +6,8 @@ labels: ["roadmap"]
 body:
 - type: textarea
   attributes:
+    label: Roadmap规划
+    description: 请填写发布周期、重点方向及各模块的工作项。
     value: |
       ```
       # <项目名称> Roadmap <时间范围>

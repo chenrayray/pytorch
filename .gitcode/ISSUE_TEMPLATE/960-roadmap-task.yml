@@ -6,6 +6,8 @@ labels: ["roadmap"]
 body:
 - type: textarea
   attributes:
+    label: Roadmap任务详情
+    description: 请填写任务背景、设计方案和分阶段工作项。
     value: |
       ```
       ## Background
