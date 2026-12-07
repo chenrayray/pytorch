@@ -201,7 +201,7 @@ gcc --version
 
 **Solution**
 
-If the GCC version is lower than 8, see the [Installing GCC](https://ubuntu.com/developers/docs/howto/gcc-setup/) documentation to install GCC 8 or later.
+Select the GCC version for your PyTorch version and system architecture using [Table 1 in the source build guide](building_from_source.md#gcc_cmake). Follow the [official GCC installation guide](https://gcc.gnu.org/install/) and the instructions included with the selected source release.
 
 ## Installation Issues
 

@@ -203,10 +203,14 @@ The following steps use the installation of PyTorch 2.14.0 and Python 3.10.0 as 
                     |2.13.0|AArch64|13.3.0|4.3.2|
                     |2.14.0|X86_64|13.3.0|3.18.4|
                     |2.14.0|AArch64|13.3.0|4.4.3|
+                    |2.15.0|X86_64|13.3.1|3.18.4.post1|
+                    |2.15.0|AArch64|13.3.1|4.4.5|
 
                     > [!NOTE]
                     >
-                    > For installation guidance, see [Installing gcc](https://ubuntu.com/developers/docs/howto/gcc-setup/) and [Installing cmake](https://cmake.org/download/).
+                    > Use Table 1 to select the GCC and CMake versions for your PyTorch version and system architecture. For GCC, follow the [official installation guide](https://gcc.gnu.org/install/) and the instructions included with the selected source release. Get the required CMake version from the [official release archive](https://cmake.org/files/).
+                    >
+                    > Before building, run `gcc --version`, `g++ --version`, and `cmake --version` to verify the installed tools.
 
         2. Install the environment dependencies.
     
