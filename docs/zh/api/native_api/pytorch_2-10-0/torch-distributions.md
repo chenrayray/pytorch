@@ -9645,7 +9645,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.Uniform](https://docs.pytorch.org/docs/2.10/distributions.html#torch.distributions.uniform.Uniform)
+**原生文档**：[torch.distributions.uniform.Uniform](https://docs.pytorch.org/docs/2.10/distributions.html#torch.distributions.uniform.Uniform)
 
 **产品支持情况**：
 

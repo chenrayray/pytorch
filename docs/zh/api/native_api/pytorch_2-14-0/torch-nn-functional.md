@@ -338,7 +338,7 @@
   torch_npu.npu.use_compatible_impl(True)
   ```
 
-- `return_indices`为True时，返回的`argmax`的数据类型为int32
+- `return_indices`为True时，返回的`indices`的数据类型为int32
 
 </div>
 
@@ -371,7 +371,7 @@
   torch_npu.npu.use_compatible_impl(True)
   ```
 
-- `return_indices`为True时，返回的`argmax`的数据类型为int32
+- `return_indices`为True时，返回的`indices`的数据类型为int32
 
 <!-- npu="950" id313 -->
 - 在<term>Ascend 950DT系列产品</term>上，返回的`indices`与上游PyTorch对齐，与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>的结果可能不完全一致。
@@ -401,7 +401,7 @@
 
 - `input`仅支持bf16，fp16，fp32
 - `dilation`的值目前在NPU上仅支持设置为1或(1,1,1)
-- `return_indices`为True时，返回的`argmax`的数据类型为int32
+- `return_indices`为True时，返回的`indices`的数据类型为int32
 
 </div>
 

@@ -748,7 +748,7 @@
 
 - 与原接口除了规格限制之外差异点：
   - NPU的随机算法部分用DSA硬件实现，算法在DSA引擎固化与GPU算法实现存在差异，导致dropout功能和GPU结果不一致
-  - 当前接口支持输入`query`的head num和`key`/`value`的head num不等长，而原生PyTorch接口不支持
+  - 当前接口支持`query`与`key`、`value`的注意力头数不同。原生PyTorch接口的分组查询注意力用法见上方原生文档
   - 当前接口传入符合类型要求（`attn_mask`必须为bool或与`query`同dtype，否则直接报错）的非bool类型`attn_mask`时，不会命中融合算子实现路径，而是静默回退到小算子拼接实现，性能存在下降。原生CUDA SDPA支持符合接口要求的浮点加性mask，是否使用融合实现取决于所选后端及其他输入条件。
 
 </div>
@@ -2549,7 +2549,7 @@
 - 属性`mode`为constant时，`input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool
 - 属性`mode`非constant时，`input`仅支持fp16，fp32，fp64
 - <term>Atlas A2训练系列产品</term>和<term>Atlas A3训练系列产品</term>：当 `mode="replicate"` 时，`pad` 中的各项必须为非负数。
-- 在输入`x`为六维以上时可能会出现性能下降
+- 在输入`input`为六维以上时可能会出现性能下降
 
 </div>
 

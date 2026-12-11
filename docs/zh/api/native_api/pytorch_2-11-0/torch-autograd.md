@@ -1462,7 +1462,7 @@ print(prof.key_averages().table())
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id240 -->
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_clear"></a>
 
 > <font size="3">clear()</font>
 
@@ -1483,6 +1483,8 @@ print(prof.key_averages().table())
 <!-- end id268 -->
 
 </div>
+
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
 
 > <font size="3">values()</font>
 

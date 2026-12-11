@@ -113,6 +113,8 @@
 
 </div>
 
+<a class="method_anchor" id="torch_optim_Optimizer_register_step_pre_hook"></a>
+
 > <font size="3">register_step_pre_hook()</font>
 
 <div style="margin-left: 2em">
@@ -1338,7 +1340,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id162 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：清除优化器所管理参数的梯度。通过`set_to_none`选择将梯度设为`None`或清零。
 
 </div>
 
@@ -3788,7 +3790,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id480 -->
 
-**限制与说明**：`params`仅支持fp16、fp32
+**限制与说明**：清除优化器所管理参数的梯度。通过`set_to_none`选择将梯度设为`None`或清零。
 
 </div>
 

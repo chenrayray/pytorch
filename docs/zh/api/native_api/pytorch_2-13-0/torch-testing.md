@@ -31,7 +31,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-**限制与说明**：`input`仅支持fp32
+**限制与说明**：通过`actual`和`expected`传入待比较的对象。张量的数据类型检查由`check_dtype`控制。
 
 </div>
 

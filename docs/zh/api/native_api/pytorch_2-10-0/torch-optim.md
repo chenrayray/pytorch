@@ -1314,7 +1314,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id159 -->
 
-**限制与说明**：`params`仅支持fp16，fp32
+**限制与说明**：待更新参数的数据类型参见AdamW的`params`说明。
 
 </div>
 
