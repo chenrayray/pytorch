@@ -234,7 +234,7 @@
               self.assertRtolEqual(y_grad.cpu(), alpha * grad_output)
 
       if __name__ == "__main__":
-         run_tests()
+          run_tests()
        ```
 
    2. 执行命令如下验证新增算子功能是否正常：

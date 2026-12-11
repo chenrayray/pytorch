@@ -730,7 +730,7 @@
   - `query`的目标序列长度`L`的取值范围为1~512K。
   - `key`和`value`的源序列长度`S`的取值范围为1~512K。
   - `query`和`key`的嵌入维度`E`的取值范围为1~512。
-  - 输入`value`的Ev：Embedding dimension of the value，必须与E相等
+  - 输入`value`的嵌入维度`Ev`必须与`E`相等。
   - 输入`attn_mask`：当前支持[N, 1, L, S]、[N, head_num, L, S]、[1, 1, L, S]、[L, S]，以及可广播到[N, head_num, L, S]的bool类型mask，例如[L, 1]、[1, S]、[1, 1]等排布方式
   - `is_causal=True`时，`attn_mask`必须为`None`。`is_causal=False`时，若传入`attn_mask`，其数据类型须为`bool`或与`query`一致的浮点类型。
   - 输入`query`、`key`、`value`的数据类型为bf16、fp16、fp32

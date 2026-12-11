@@ -367,7 +367,7 @@
 
 </div>
 
-> <font size="3">to_string</font>
+> <font size="3">to_string()</font>
 
 <div style="margin-left: 2em">
 
