@@ -3967,7 +3967,7 @@
 
 - `input`仅支持uint8，int8，int16，int32，int64
 
-- 只能保证shiftBits的数值小于self数据类型位宽时，精度无误差
+- 仅当`other`的数值小于`input`的数据类型位宽时，无精度误差
 
 </div>
 
@@ -3993,7 +3993,7 @@
 
 - `input`仅支持uint8，int8，int16，int32，int64
 
-- 只能保证shiftBits的数值小于self数据类型位宽时，精度无误差
+- 仅当`other`的数值小于`input`的数据类型位宽时，无精度误差
 
 </div>
 

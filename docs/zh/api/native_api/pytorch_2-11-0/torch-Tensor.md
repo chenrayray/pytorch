@@ -11613,7 +11613,7 @@
 **限制与说明**：
 
 - `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
-- 由于硬件差异，NPU `topk`索引结果与GPU/CPU不一致。当前NPU仅支持返回`sorted`为true的计算结果。
+- 由于硬件差异，NPU `topk`索引结果与GPU/CPU不一致。当前NPU仅支持返回`sorted`为`True`的计算结果。
 - 不支持标量`tensor`
 
 </div>

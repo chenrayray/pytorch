@@ -2930,7 +2930,7 @@
 **限制与说明**：
 
 - `input`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64
-- 遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：如果需要输出全True，可以采用`torch.bernoulli(input, 1)`。如果需要输出均匀分布的bool类型，则采用`torch.bernoulli(input, 0.5)`
+- 遵循PyTorch社区规范，不再支持对bool类型数据进行处理。针对存量bool类型数据可以通过如下方案进行替换：对于浮点输入，需要输出全`True`时可使用`torch.bernoulli(input, 1.0).bool()`。需要以相同概率输出`True`和`False`时，可使用`torch.bernoulli(input, 0.5).bool()`。
 
 <!-- npu="950" id1116 -->
 - 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同。
