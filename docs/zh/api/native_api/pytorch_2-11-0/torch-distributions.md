@@ -10813,11 +10813,11 @@
 </div>
 <!-- end id1571 -->
 
-### <code><i>class</i></code> torch.distributions.CumulativeDistributionTransform
+### <code><i>class</i></code> torch.distributions.transforms.CumulativeDistributionTransform
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.distributions.CumulativeDistributionTransform](https://docs.pytorch.org/docs/2.11/distributions.html#torch.distributions.transforms.CumulativeDistributionTransform)
+**原生文档**：[torch.distributions.transforms.CumulativeDistributionTransform](https://docs.pytorch.org/docs/2.11/distributions.html#torch.distributions.transforms.CumulativeDistributionTransform)
 
 **产品支持情况**：
 
