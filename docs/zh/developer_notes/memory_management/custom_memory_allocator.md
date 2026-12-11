@@ -34,7 +34,9 @@ torch_npu.npu.NPUPluggableAllocator(path_to_so_file, alloc_fn_name, free_fn_name
 #include <sys/types.h>
 #include <acl/acl_rt.h>
 
-extern "C" void* my_malloc(ssize_t size, int, aclrtStream) {
+// size为申请的字节数，设备编号和流由框架传入。
+extern "C" void* my_malloc(ssize_t size, int /*device*/, aclrtStream /*stream*/) {
+    // 仅申请普通页内存，申请失败时返回空指针。
     void* ptr = nullptr;
     if (aclrtMalloc(&ptr, size, ACL_MEM_MALLOC_NORMAL_ONLY) != ACL_SUCCESS) {
         return nullptr;
@@ -42,7 +44,8 @@ extern "C" void* my_malloc(ssize_t size, int, aclrtStream) {
     return ptr;
 }
 
-extern "C" void my_free(void* ptr, ssize_t, int, aclrtStream) {
+// 释放设备指针。本示例直接调用aclrtFree，无需使用大小、设备编号和流。
+extern "C" void my_free(void* ptr, ssize_t /*size*/, int /*device*/, aclrtStream /*stream*/) {
     aclrtFree(ptr);
 }
 ```
