@@ -2,7 +2,7 @@
 
 ## 功能描述
 
-在TorchNPU训练场景中，通过此环境变量可指定TorchNPU Profiler动态采集功能读取的`profiler_config.json`配置文件所在目录。
+在TorchNPU训练场景中，通过此环境变量可指定TorchNPU Profiler动态采集功能读取的`profiler_config.json`配置文件所在目录。默认未配置，此时不启用基于该配置文件的动态采集方式。
 
 ## 配置示例
 

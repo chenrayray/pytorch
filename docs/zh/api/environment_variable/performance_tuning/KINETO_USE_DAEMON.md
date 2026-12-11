@@ -4,6 +4,8 @@
 
 该环境变量用于在训练场景中设置是否通过msMonitor nputrace方式开启dynamic\_profile采集功能。
 
+未配置`MSMONITOR_USE_DAEMON`时，`KINETO_USE_DAEMON`设为“1”可启用此采集方式。设为“0”或未配置时，此变量不启用该采集方式。
+
 ## 配置示例
 
 ```bash
