@@ -2242,7 +2242,7 @@
 <!-- npu="910b,A3" id408 -->
 <a class="method_anchor" id="torch_QUInt8Storage_dtype"></a>
 
-> <font size="3">dtype()</font>
+> <font size="3">dtype</font>
 
 <div style="margin-left: 2em">
 
@@ -2259,10 +2259,10 @@
 <!-- end id206 -->
 
 <!-- npu="910b,A3" id409 -->
+**限制与说明**：`QUInt8Storage`的逻辑数据类型为`torch.quint8`。
+
 </div>
 <!-- end id409 -->
-
-**限制与说明**： 支持uint8
 
 </div>
 <!-- end id433 -->

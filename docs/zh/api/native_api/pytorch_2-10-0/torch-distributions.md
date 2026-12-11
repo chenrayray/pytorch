@@ -7031,7 +7031,7 @@
 
 <a class="method_anchor" id="torch_distributions_multivariate_normal_MultivariateNormal_covariance_matrix"></a>
 
-> <font size="3">covariance_matrix()</font>
+> <font size="3">covariance_matrix</font>
 
 <div style="margin-left: 2em">
 
@@ -7049,7 +7049,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id867 -->
 
-**限制与说明**： `dim`需小于等于8192
+**限制与说明**：分布的事件维度（`loc`最后一维的大小）需小于等于8192。
 
 </div>
 

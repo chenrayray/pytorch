@@ -62,14 +62,14 @@
 export TASK_QUEUE_ENABLE=0
 ```
 
-- 开启task_queue算子下发队列优化
+- 开启TaskQueue算子下发队列优化
 
 ```shell
 # 开启TaskQueue
 export TASK_QUEUE_ENABLE=1
 ```
 
-- 开启task_queue机制，进一步优化算子下发流程
+- 开启TaskQueue机制，进一步优化算子下发流程
 
 ```shell
 # 开启TaskQueue，进一步优化算子下发流程

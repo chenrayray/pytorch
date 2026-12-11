@@ -595,6 +595,50 @@
 
 </div>
 
+<a class="method_anchor" id="torch_autograd_function_InplaceFunction_save_for_forward"></a>
+
+> <font size="3">save_for_forward()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.autograd.function.InplaceFunction.save_for_forward](https://pytorch.org/docs/2.11/generated/torch.autograd.function.InplaceFunction.html#torch.autograd.function.InplaceFunction.save_for_forward)
+
+**产品支持情况**：
+
+<!-- npu="910b" id247 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id247 -->
+<!-- npu="A3" id248 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id248 -->
+<!-- npu="950" id249 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id249 -->
+
+</div>
+
+<a class="method_anchor" id="torch_autograd_function_InplaceFunction_mark_dirty"></a>
+
+> <font size="3">mark_dirty()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.autograd.function.InplaceFunction.mark_dirty](https://pytorch.org/docs/2.11/generated/torch.autograd.function.InplaceFunction.html#torch.autograd.function.InplaceFunction.mark_dirty)
+
+**产品支持情况**：
+
+<!-- npu="910b" id275 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id275 -->
+<!-- npu="A3" id276 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id276 -->
+<!-- npu="950" id277 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id277 -->
+
+</div>
+
 </div>
 
 ## Context method mixins
@@ -710,56 +754,6 @@
 <!-- npu="950" id228 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id228 -->
-
-</div>
-
-### <code><i>class</i></code> torch.autograd.function.InplaceFunction
-
-<div style="margin-left: 2em">
-
-<a class="method_anchor" id="torch_autograd_function_InplaceFunction_save_for_forward"></a>
-
-> <font size="3">save_for_forward()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.function.InplaceFunction.save_for_forward](https://pytorch.org/docs/2.11/generated/torch.autograd.function.InplaceFunction.html#torch.autograd.function.InplaceFunction.save_for_forward)
-
-**产品支持情况**：
-
-<!-- npu="910b" id247 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id247 -->
-<!-- npu="A3" id248 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id248 -->
-<!-- npu="950" id249 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id249 -->
-
-</div>
-
-<a class="method_anchor" id="torch_autograd_function_InplaceFunction_mark_dirty"></a>
-
-> <font size="3">mark_dirty()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.function.InplaceFunction.mark_dirty](https://pytorch.org/docs/2.11/generated/torch.autograd.function.InplaceFunction.html#torch.autograd.function.InplaceFunction.mark_dirty)
-
-**产品支持情况**：
-
-<!-- npu="910b" id275 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id275 -->
-<!-- npu="A3" id276 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id276 -->
-<!-- npu="950" id277 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id277 -->
-
-</div>
 
 </div>
 

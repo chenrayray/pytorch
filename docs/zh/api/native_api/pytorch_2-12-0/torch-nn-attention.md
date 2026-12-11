@@ -415,34 +415,6 @@
 
 </div>
 
-</div>
-
-### torch.nn.attention.bias
-
-#### torch.nn.attention.bias.causal_lower_right
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.nn.attention.bias.causal_lower_right](https://pytorch.org/docs/2.12/generated/torch.nn.attention.bias.causal_lower_right.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id1029 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id1029 -->
-<!-- npu="A3" id1030 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id1030 -->
-<!-- npu="950" id1031 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id1031 -->
-
-</div>
-
-### <code><i>class</i></code> torch.nn.attention.flex\_attention.BlockMask
-
-<div style="margin-left: 2em">
-
 <a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_from_kv_blocks"></a>
 
 > <font size="3">from_kv_blocks()</font>
@@ -464,5 +436,27 @@
 <!-- end id1034 -->
 
 </div>
+
+</div>
+
+### torch.nn.attention.bias
+
+#### torch.nn.attention.bias.causal_lower_right
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.attention.bias.causal_lower_right](https://pytorch.org/docs/2.12/generated/torch.nn.attention.bias.causal_lower_right.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1029 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1029 -->
+<!-- npu="A3" id1030 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1030 -->
+<!-- npu="950" id1031 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1031 -->
 
 </div>
