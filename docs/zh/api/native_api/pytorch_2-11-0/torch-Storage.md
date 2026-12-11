@@ -2496,7 +2496,7 @@
 <!-- npu="910b,A3" id416 -->
 <a class="method_anchor" id="torch_QUInt4x2Storage_dtype"></a>
 
-> <font size="3">dtype()</font>
+> <font size="3">dtype</font>
 
 <div style="margin-left: 2em">
 
@@ -2513,7 +2513,7 @@
 <!-- end id224 -->
 
 <!-- npu="910b,A3" id417 -->
-**限制与说明**： `self`仅支持uint8
+**限制与说明**：`QUInt4x2Storage`的逻辑数据类型为`torch.quint4x2`。
 
 </div>
 <!-- end id417 -->

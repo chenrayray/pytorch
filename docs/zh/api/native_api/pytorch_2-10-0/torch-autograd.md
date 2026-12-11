@@ -1418,7 +1418,7 @@ with torch.autograd.profiler.profile(use_device="npu", use_kineto=False) as prof
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id231 -->
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_clear"></a>
 
 > <font size="3">clear()</font>
 
@@ -1439,6 +1439,8 @@ with torch.autograd.profiler.profile(use_device="npu", use_kineto=False) as prof
 <!-- end id268 -->
 
 </div>
+
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
 
 > <font size="3">values()</font>
 

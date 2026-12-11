@@ -635,7 +635,7 @@
 
 <a class="method_anchor" id="torch_fx_Graph_nodes"></a>
 
-> <font size="3">nodes()</font>
+> <font size="3">nodes</font>
 
 <div style="margin-left: 2em">
 
@@ -653,7 +653,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id81 -->
 
-**限制与说明**： `input`仅支持fp32
+**限制与说明**：`nodes`是一个可迭代属性，按图中的顺序遍历节点。
 
 </div>
 

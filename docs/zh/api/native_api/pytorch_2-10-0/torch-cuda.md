@@ -2160,7 +2160,7 @@
 
 <div style="margin-left: 2em">
 
-**原生文档**：[torch.cuda.MemPool](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.MemPool.html#torch.cuda.memory.MemPool)
+**原生文档**：[torch.cuda.memory.MemPool](https://docs.pytorch.org/docs/2.10/generated/torch.cuda.memory.MemPool.html#torch.cuda.memory.MemPool)
 
 **NPU 形式名称**：torch.npu.memory.MemPool
 
