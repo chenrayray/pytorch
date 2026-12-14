@@ -652,7 +652,7 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id88 -->
 
-**限制与说明**： `input`仅支持fp32
+**限制与说明**： 无参查询，返回`opt_einsum`模块是否可用。
 
 </div>
 
