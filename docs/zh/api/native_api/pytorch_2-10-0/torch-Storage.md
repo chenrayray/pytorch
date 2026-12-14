@@ -625,17 +625,15 @@
 </div>
 <!-- end id385 -->
 
-<!-- npu="910b,A3" id386 -->
 <a class="method_anchor" id="torch_UntypedStorage_is_sparse"></a>
 
-> <font size="3">is_sparse()</font>
+> <font size="3">is_sparse</font>
 
 <div style="margin-left: 2em">
 
 **原生文档**：[torch.UntypedStorage.is_sparse](https://pytorch.org/docs/2.10/storage.html#torch.UntypedStorage.is_sparse)
 
 **产品支持情况**：
-<!-- end id386 -->
 
 <!-- npu="910b" id100 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -643,10 +641,11 @@
 <!-- npu="A3" id101 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id101 -->
+<!-- npu="950" id102 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id102 -->
 
-<!-- npu="910b,A3" id387 -->
 </div>
-<!-- end id387 -->
 
 <!-- npu="910b,A3" id388 -->
 <a class="method_anchor" id="torch_UntypedStorage_is_sparse_csr"></a>
@@ -2307,7 +2306,7 @@
 <!-- end id212 -->
 
 <!-- npu="910b,A3" id413 -->
-**限制与说明**： `self`仅支持int8
+**限制与说明**： `self`仅支持int8。
 
 </div>
 <!-- end id413 -->
@@ -2468,7 +2467,7 @@
 <!-- end id218 -->
 
 <!-- npu="910b,A3" id415 -->
-**限制与说明**： `self`仅支持int32
+**限制与说明**： `self`仅支持int32。
 
 </div>
 <!-- end id415 -->
@@ -2559,7 +2558,7 @@
 <!-- end id230 -->
 
 <!-- npu="910b,A3" id419 -->
-**限制与说明**： `self`仅支持uint8
+**限制与说明**： `self`仅支持uint8。
 
 </div>
 <!-- end id419 -->
