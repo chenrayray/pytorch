@@ -33,7 +33,7 @@
 </div>
 
 <!-- npu="910b,A3" id1175 -->
-### _`class`_ torch.classes.torchvision.GPUDecoder
+### <code><i>class</i></code> torch.classes.torchvision.GPUDecoder
 
 <div style="margin-left: 2em">
 
