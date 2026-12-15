@@ -1411,7 +1411,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id98 -->
 
+<!-- npu="910b,A3" id1637 -->
 **限制与说明**： `self`仅支持fp16，fp32
+<!-- end id1637 -->
 
 </div>
 
@@ -9358,7 +9360,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1014 -->
 
+<!-- npu="910b,A3" id1636 -->
 **限制与说明**： `self`仅支持fp16，fp32，int32，int64
+<!-- end id1636 -->
 
 </div>
 
@@ -9797,7 +9801,7 @@
 
 - `self`仅支持fp16，fp32，int16，int32，bool
 
-<!-- npu="950,A3,910b" id1066 -->
+<!-- npu="950" id1066 -->
 - 在<term>Ascend 950DT系列产品</term>上，输入包含重复索引时，计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。
 <!-- end id1066 -->
 
@@ -10997,7 +11001,9 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1201 -->
 
-**限制与说明**：在<term>Atlas A2训练系列产品</term>和<term>Atlas A3训练系列产品</term>上，该接口可读取张量实际的存储步长。部分算子处理非连续输入时，输出步长可能与原生PyTorch不同。
+<!-- npu="910b,A3" id1635 -->
+**限制与说明**：在<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>上，该接口可读取张量实际的存储步长。部分算子处理非连续输入时，输出步长可能与原生PyTorch不同。
+<!-- end id1635 -->
 
 </div>
 

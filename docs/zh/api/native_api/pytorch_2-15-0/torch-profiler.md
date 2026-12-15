@@ -204,9 +204,7 @@
 </div>
 <!-- end id51 -->
 
-<!-- npu="910b,A3" id58 -->
 ### <code><i>class</i></code> torch.profiler.ProfilerActivity
-<!-- end id58 -->
 
 <div style="margin-left: 2em">
 

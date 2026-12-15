@@ -2879,13 +2879,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id311 -->
 
-**限制与说明**：
-
-- `input`仅支持fp16，fp32，int64
-
-<!-- npu="950" id1124 -->
-- 在<term>Ascend 950DT系列产品</term>上，随机数生成行为与GPU实现一致，生成结果与<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>不同。
-<!-- end id1124 -->
+<!-- npu="910b,A3" id1553 -->
+**限制与说明**： `input`仅支持fp16，fp32，int64
+<!-- end id1553 -->
 
 </div>
 
@@ -7611,13 +7607,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id896 -->
 
-**限制与说明**：
-
-- `operands`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
-
-<!-- npu="950" id1139 -->
-- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`或`complex64`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
-<!-- end id1139 -->
+<!-- npu="910b,A3" id1552 -->
+**限制与说明**： `operands`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
+<!-- end id1552 -->
 
 </div>
 
@@ -8415,13 +8407,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id974 -->
 
-**限制与说明**：
-
-- `input`仅支持bf16，fp16，fp32
-
-<!-- npu="950" id1141 -->
-- 在<term>Ascend 950DT系列产品</term>上，使用默认高性能实现时，`fp32`输入的计算结果与GPU实现及<term>Atlas A2训练系列产品</term>/<term>Atlas A3训练系列产品</term>可能存在精度差异。可将`cube_math_type`设为`4`，切换至高精度模式以对齐精度，但性能会降低。
-<!-- end id1141 -->
+<!-- npu="910b,A3" id1551 -->
+**限制与说明**： `input`仅支持bf16，fp16，fp32
+<!-- end id1551 -->
 
 </div>
 
@@ -8862,7 +8850,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1001 -->
 
+<!-- npu="910b,A3" id1550 -->
 **限制与说明**： `y`、`x`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64
+<!-- end id1550 -->
 
 </div>
 

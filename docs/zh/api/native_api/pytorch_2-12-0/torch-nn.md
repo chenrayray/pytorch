@@ -4655,10 +4655,12 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id566 -->
 
+<!-- npu="910b,A3" id1160 -->
 **限制与说明**：
 
 - 不支持`dropout`参数
 - 不支持变长序列输入
+<!-- end id1160 -->
 
 </div>
 
@@ -5040,7 +5042,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id611 -->
 
+<!-- npu="910b,A3" id1159 -->
 **限制与说明**： `input`仅支持fp16，fp32
+<!-- end id1159 -->
 
 <a class="method_anchor" id="torch_nn_LazyLinear_cls_to_become"></a>
 

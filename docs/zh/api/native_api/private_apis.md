@@ -43,9 +43,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id6 -->
 
-**限制与说明**：
-
-- 支持bf16，fp16，fp32，int32
+<!-- npu="910b,A3" id113 -->
+**限制与说明**： 支持bf16，fp16，fp32，int32
+<!-- end id113 -->
 
 </div>
 
@@ -65,9 +65,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id9 -->
 
-**限制与说明**：
-
-- 支持bf16，fp16，fp32，int32
+<!-- npu="910b,A3" id112 -->
+**限制与说明**： 支持bf16，fp16，fp32，int32
+<!-- end id112 -->
 
 </div>
 
