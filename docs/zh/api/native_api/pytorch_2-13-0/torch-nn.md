@@ -3507,7 +3507,6 @@
 
 </div>
 
-<!-- npu="910b,A3" id1030 -->
 ### <code><i>class</i></code> torch.nn.RReLU
 
 <div style="margin-left: 2em">
@@ -3527,7 +3526,6 @@
 <!-- end id452 -->
 
 </div>
-<!-- end id1030 -->
 
 ### <code><i>class</i></code> torch.nn.SELU
 
@@ -4650,7 +4648,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id565 -->
 <!-- npu="950" id566 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id566 -->
 
 **限制与说明**：
@@ -4695,7 +4693,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id571 -->
 <!-- npu="950" id572 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id572 -->
 
 <!-- npu="910b,A3" id1027 -->
@@ -5037,7 +5035,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id610 -->
 <!-- npu="950" id611 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id611 -->
 
 **限制与说明**： `input`仅支持fp16，fp32
@@ -6861,7 +6859,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id820 -->
 <!-- npu="950" id821 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id821 -->
 
 </div>
@@ -6883,7 +6881,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id823 -->
 <!-- npu="950" id824 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id824 -->
 
 </div>
@@ -6905,7 +6903,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id826 -->
 <!-- npu="950" id827 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id827 -->
 
 </div>

@@ -10,7 +10,7 @@
 
 ## 版本继承与兼容性说明
 
-本清单以PyTorch 2.7.1版本的产品支持情况和限制说明为基础，按目标版本修正文档链接，并移除已由上游删除的接口。未收录的新接口不表示已完成昇腾NPU验证。
+本清单以PyTorch 2.7.1版本的产品支持情况和限制说明为基础，根据PyTorch 2.10.0的测试结果更新产品支持情况，按目标版本修正文档链接，并移除已由上游删除的接口。未收录的新接口不表示已完成昇腾NPU验证。
 
 - PyTorch 2.9已移除旧版ONNX导出接口`torch.onnx.dynamo_export`、`ExportOptions`、`enable_fake_mode`、`OnnxRegistry`、`DiagnosticOptions`和`is_onnxrt_backend_supported`，以及`torch.onnx.verification`中的旧验证接口。本清单不再列出这些接口；导出请使用`torch.onnx.export`，验证请使用`torch.onnx.verification.verify_onnx_program`。
 - `torch.onnx.export`从2.9起默认使用`dynamo=True`；需要沿用旧TorchScript导出行为时应显式设置`dynamo=False`。

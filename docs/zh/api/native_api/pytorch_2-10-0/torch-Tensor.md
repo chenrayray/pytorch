@@ -41,7 +41,6 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id2 -->
 
-<!-- npu="910b,A3" id1418 -->
 <a class="method_anchor" id="torch_Tensor_T"></a>
 
 > <font size="3">T</font>
@@ -51,7 +50,6 @@
 **原生文档**：[Tensor.T](https://pytorch.org/docs/2.10/tensors.html#torch.Tensor.T)
 
 **产品支持情况**：
-<!-- end id1418 -->
 
 <!-- npu="910b" id4 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -59,12 +57,13 @@
 <!-- npu="A3" id5 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
+<!-- npu="950" id1630 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1630 -->
 
-<!-- npu="910b,A3" id1419 -->
 **限制与说明**：`self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，bool，complex64，complex128
 
 </div>
-<!-- end id1419 -->
 
 <a class="method_anchor" id="torch_Tensor_H"></a>
 
@@ -1409,7 +1408,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id97 -->
 <!-- npu="950" id98 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id98 -->
 
 **限制与说明**： `self`仅支持fp16，fp32
@@ -9341,7 +9340,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1013 -->
 <!-- npu="950" id1014 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1014 -->
 
 **限制与说明**： `self`仅支持fp16，fp32，int32，int64
@@ -10972,13 +10971,13 @@
 **产品支持情况**：
 
 <!-- npu="910b" id1202 -->
-- <term>Atlas A2训练系列产品</term>：不支持
+- <term>Atlas A2训练系列产品</term>：支持
 <!-- end id1202 -->
 <!-- npu="A3" id1203 -->
-- <term>Atlas A3训练系列产品</term>：不支持
+- <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1203 -->
 <!-- npu="950" id1204 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1204 -->
 
 **限制与说明**：
@@ -11155,7 +11154,6 @@
 
 </div>
 
-<!-- npu="910b,A3" id1428 -->
 <a class="method_anchor" id="torch_Tensor_t"></a>
 
 > <font size="3">t()</font>
@@ -11165,7 +11163,6 @@
 **原生文档**：[Tensor.t](https://pytorch.org/docs/2.10/generated/torch.Tensor.t.html)
 
 **产品支持情况**：
-<!-- end id1428 -->
 
 <!-- npu="910b" id1226 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -11173,12 +11170,13 @@
 <!-- npu="A3" id1227 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1227 -->
+<!-- npu="950" id1631 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1631 -->
 
-<!-- npu="910b,A3" id1429 -->
 **限制与说明**： `self`仅支持bf16，fp16，fp32，fp64，uint8，int8，int16，int32，int64，complex64，complex128
 
 </div>
-<!-- end id1429 -->
 
 <a class="method_anchor" id="torch_Tensor_t_"></a>
 
