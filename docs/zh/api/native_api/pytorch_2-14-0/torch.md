@@ -359,7 +359,6 @@
 
 </div>
 
-<!-- npu="910b,A3" id1149 -->
 ### torch.tensor
 
 <div style="margin-left: 2em">
@@ -367,7 +366,6 @@
 **原生文档**：[torch.tensor](https://pytorch.org/docs/2.14/generated/torch.tensor.html)
 
 **产品支持情况**：
-<!-- end id1149 -->
 
 <!-- npu="910b" id40 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -375,10 +373,11 @@
 <!-- npu="A3" id41 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id41 -->
+<!-- npu="950" id1536 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1536 -->
 
-<!-- npu="910b,A3" id1150 -->
 </div>
-<!-- end id1150 -->
 
 ### torch.sparse_coo_tensor
 
@@ -2838,7 +2837,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id307 -->
 <!-- npu="950" id308 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id308 -->
 
 **限制与说明**：
@@ -7550,7 +7549,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id892 -->
 <!-- npu="950" id893 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id893 -->
 
 **限制与说明**：
@@ -8354,7 +8353,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id970 -->
 <!-- npu="950" id971 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id971 -->
 
 **限制与说明**：
@@ -8781,7 +8780,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id994 -->
 <!-- npu="950" id995 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id995 -->
 
 **限制与说明**： `y`、`x`仅支持fp16，fp32，fp64，uint8，int8，int16，int32，int64
@@ -9071,7 +9070,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1398 -->
 <!-- npu="950" id1399 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1399 -->
 
 </div>
@@ -9191,7 +9190,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1416 -->
 <!-- npu="950" id1417 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1417 -->
 
 </div>
@@ -9211,7 +9210,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1419 -->
 <!-- npu="950" id1420 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1420 -->
 
 </div>
@@ -9231,7 +9230,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1422 -->
 <!-- npu="950" id1423 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1423 -->
 
 </div>
@@ -9251,7 +9250,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1425 -->
 <!-- npu="950" id1426 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1426 -->
 
 </div>
@@ -9513,7 +9512,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1461 -->
 <!-- npu="950" id1462 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1462 -->
 
 </div>
@@ -9593,7 +9592,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1473 -->
 <!-- npu="950" id1474 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1474 -->
 
 </div>
@@ -9613,7 +9612,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1476 -->
 <!-- npu="950" id1477 -->
-- <term>Ascend 950DT系列产品</term>：支持
+- <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id1477 -->
 
 </div>
