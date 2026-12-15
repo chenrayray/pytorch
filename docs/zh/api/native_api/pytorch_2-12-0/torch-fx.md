@@ -653,8 +653,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id81 -->
 
-**限制与说明**：`nodes`是一个可迭代属性，按图中的顺序遍历节点。
-
 </div>
 
 <a class="method_anchor" id="torch_fx_Graph_on_generate_code"></a>
@@ -1472,8 +1470,6 @@
 <!-- npu="950" id138 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id138 -->
-
-**限制与说明**： 该方法接收待追踪的`obj`，在追踪期间处理其键访问。
 
 </div>
 

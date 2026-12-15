@@ -371,8 +371,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id48 -->
 
-**限制与说明**：该接口无需传入参数，返回布尔值，表示cuDNN后端是否可用。
-
 </div>
 
 ### torch.backends.cudnn.enabled
@@ -393,8 +391,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id51 -->
 
-**限制与说明**： 布尔属性，用于查询或配置是否启用cuDNN。
-
 </div>
 
 ### torch.backends.cudnn.allow_tf32
@@ -414,8 +410,6 @@
 <!-- npu="950" id54 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id54 -->
-
-**限制与说明**： 布尔属性，用于查询或配置cuDNN是否允许使用TF32。
 
 </div>
 
@@ -456,8 +450,6 @@
 <!-- npu="950" id60 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id60 -->
-
-**限制与说明**： 布尔属性，用于查询或配置cuDNN是否通过基准测试选择卷积算法。
 
 </div>
 
@@ -628,8 +620,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id85 -->
 
-**限制与说明**： 无参查询，返回当前PyTorch构建是否支持OpenMP。
-
 </div>
 
 ## torch.backends.opt_einsum
@@ -652,8 +642,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id88 -->
 
-**限制与说明**： 无参查询，返回`opt_einsum`模块是否可用。
-
 </div>
 
 ### torch.backends.opt_einsum.get_opt_einsum
@@ -673,8 +661,6 @@
 <!-- npu="950" id91 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id91 -->
-
-**限制与说明**： 无参查询。`opt_einsum`可用时返回该模块，否则返回`None`。
 
 </div>
 

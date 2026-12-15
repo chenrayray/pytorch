@@ -87,8 +87,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
-**限制与说明**： 该方法无入参，返回梯度桶的梯度缓冲区。
-
 </div>
 
 <a class="method_anchor" id="torch_distributed_GradBucket_gradients"></a>

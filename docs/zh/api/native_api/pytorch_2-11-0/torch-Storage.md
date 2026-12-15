@@ -2257,8 +2257,6 @@
 <!-- end id206 -->
 
 <!-- npu="910b,A3" id409 -->
-**限制与说明**：`QUInt8Storage`的逻辑数据类型为`torch.quint8`。
-
 </div>
 <!-- end id409 -->
 
@@ -2512,8 +2510,6 @@
 <!-- end id224 -->
 
 <!-- npu="910b,A3" id417 -->
-**限制与说明**：`QUInt4x2Storage`的逻辑数据类型为`torch.quint4x2`。
-
 </div>
 <!-- end id417 -->
 
@@ -2557,8 +2553,6 @@
 <!-- end id230 -->
 
 <!-- npu="910b,A3" id419 -->
-**限制与说明**： 返回的量化数据类型为`torch.quint2x4`。
-
 </div>
 <!-- end id419 -->
 

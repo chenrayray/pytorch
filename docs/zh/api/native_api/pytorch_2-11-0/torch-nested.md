@@ -40,8 +40,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id3 -->
 
-**限制与说明**：创建嵌套张量后，其他操作的产品支持情况请参见本页对应接口的说明。
-
 </div>
 
 ### torch.nested.nested_tensor_from_jagged
@@ -81,8 +79,6 @@
 <!-- npu="950" id6 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
-
-**限制与说明**：创建嵌套张量后，其他操作的产品支持情况请参见本页对应接口的说明。
 
 </div>
 

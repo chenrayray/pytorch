@@ -63,8 +63,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
 
-**限制与说明**：该方法无需传入参数，返回此梯度桶的整数索引。
-
 </div>
 
 <a class="method_anchor" id="torch_distributed_GradBucket_buffer"></a>

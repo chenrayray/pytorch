@@ -628,8 +628,6 @@
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id85 -->
 
-**限制与说明**：该接口无需传入参数，返回表示OpenMP后端可用性的布尔值。
-
 </div>
 
 ## torch.backends.opt_einsum
@@ -651,8 +649,6 @@
 <!-- npu="950" id88 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id88 -->
-
-**限制与说明**： 无参查询，返回`opt_einsum`模块是否可用。
 
 </div>
 

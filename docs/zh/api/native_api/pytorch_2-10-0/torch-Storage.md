@@ -2258,8 +2258,6 @@
 <!-- end id206 -->
 
 <!-- npu="910b,A3" id409 -->
-**限制与说明**：`QUInt8Storage`的逻辑数据类型为`torch.quint8`。
-
 </div>
 <!-- end id409 -->
 
