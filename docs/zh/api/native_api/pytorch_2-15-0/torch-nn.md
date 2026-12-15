@@ -5039,7 +5039,9 @@
 - <term>Ascend 950DT系列产品</term>：不支持
 <!-- end id611 -->
 
+<!-- npu="910b,A3" id1154 -->
 **限制与说明**： `input`仅支持fp16，fp32
+<!-- end id1154 -->
 
 <a class="method_anchor" id="torch_nn_LazyLinear_cls_to_become"></a>
 
