@@ -117,6 +117,7 @@ def filter_runtime_state_guards(entries):
 
 model = MyModel().npu()  # 注意：此处MyModel仅为示例占位类，实际使用时需要替换为自定义的真实模型类
 compiled = torch.compile(model, options={"guard_filter_fn": filter_runtime_state_guards})
+x = torch.randn(2, 8, device="npu")  # 根据模型的输入要求调整形状和数据类型
 
 # 切换grad mode不会触发重编译
 with torch.no_grad():
