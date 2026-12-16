@@ -402,6 +402,8 @@
 <!-- end id198 -->
 </div>
 
+<a class="method_anchor" id="torch_autograd_function_BackwardCFunction_save_for_backward"></a>
+
 > <font size="3">save_for_backward()</font>
 
 <div style="margin-left: 2em">
@@ -552,6 +554,8 @@
 <!-- npu="950" id330 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id330 -->
+
+<a class="method_anchor" id="torch_autograd_function_InplaceFunction_backward"></a>
 
 > <font size="3">backward()</font>
 
@@ -894,6 +898,8 @@
 <!-- end id117 -->
 
 </div>
+
+<a class="method_anchor" id="torch_autograd_function_NestedIOFunction_set_materialize_grads"></a>
 
 > <font size="3">set_materialize_grads()</font>
 
@@ -1372,7 +1378,7 @@ print(prof.key_averages().table())
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id240 -->
 
-<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_clear"></a>
 
 > <font size="3">clear()</font>
 
@@ -1393,6 +1399,8 @@ print(prof.key_averages().table())
 <!-- end id268 -->
 
 </div>
+
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_values"></a>
 
 > <font size="3">values()</font>
 
@@ -1500,6 +1508,8 @@ print(prof.key_averages().table())
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id213 -->
 
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_items"></a>
+
 > <font size="3">items()</font>
 
 <div style="margin-left: 2em">
@@ -1519,6 +1529,8 @@ print(prof.key_averages().table())
 <!-- end id252 -->
 
 </div>
+
+<a class="method_anchor" id="torch_autograd_profiler_util_StringTable_copy"></a>
 
 > <font size="3">copy()</font>
 
