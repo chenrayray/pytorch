@@ -9147,7 +9147,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1400 -->
 <!-- npu="950" id1401 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1401 -->
 
 </div>
@@ -9167,7 +9167,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1403 -->
 <!-- npu="950" id1404 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1404 -->
 
 </div>
@@ -9187,7 +9187,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1406 -->
 <!-- npu="950" id1407 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1407 -->
 
 </div>
@@ -9207,7 +9207,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1409 -->
 <!-- npu="950" id1410 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1410 -->
 
 </div>
@@ -9549,7 +9549,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1457 -->
 <!-- npu="950" id1458 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1458 -->
 
 </div>
@@ -9569,7 +9569,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1460 -->
 <!-- npu="950" id1461 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1461 -->
 
 </div>
