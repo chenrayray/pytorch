@@ -9362,12 +9362,10 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id1013 -->
 <!-- npu="950" id1014 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1014 -->
 
-<!-- npu="910b,A3" id1636 -->
 **限制与说明**： `self`仅支持fp16，fp32，int32，int64
-<!-- end id1636 -->
 
 </div>
 
