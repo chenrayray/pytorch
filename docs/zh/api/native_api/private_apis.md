@@ -40,12 +40,12 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id5 -->
 <!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id6 -->
 
-<!-- npu="910b,A3" id113 -->
-**限制与说明**： 支持bf16，fp16，fp32，int32
-<!-- end id113 -->
+**限制与说明**：
+
+- 支持bf16，fp16，fp32，int32
 
 </div>
 
@@ -62,12 +62,12 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id8 -->
 <!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id9 -->
 
-<!-- npu="910b,A3" id112 -->
-**限制与说明**： 支持bf16，fp16，fp32，int32
-<!-- end id112 -->
+**限制与说明**：
+
+- 支持bf16，fp16，fp32，int32
 
 </div>
 
