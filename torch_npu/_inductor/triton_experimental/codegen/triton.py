@@ -56,6 +56,7 @@ from torch._inductor.codegen.triton import (
     TritonKernelOverrides,
     TritonScheduling,
     TritonSymbols,
+    get_bounds_index_expr,
     is_sympy_integer_like,
     is_welford_reduction,
     log,
@@ -79,6 +80,11 @@ except ImportError:
     # use_scalar_accumulators gate short-circuits first).
     ARG_REDUCTION_TYPES = ("argmax", "argmin")
     PLAIN_REDUCTION_TYPES = ()
+try:
+    from torch._inductor.codegen.triton import _materialize_trunc_to_float_expr
+except ImportError:
+    def _materialize_trunc_to_float_expr(expr, dtype):
+        return expr
 from torch._inductor.codegen.wrapper import SymbolicCallArg
 from torch._inductor.runtime.hints import DeviceProperties, ReductionHint
 from torch._inductor.utils import (
@@ -115,6 +121,19 @@ from ..reduction_index_alias import (
 
 _original_check_shape = None
 _original_check_dtype = None
+
+
+def _npu_native_i64_admitted(kernel) -> bool:
+    """Single source of truth for native-i64 admission.
+
+    The scheduling entry that stamps ``_npu_int64_exempt`` and the signature
+    emission that keeps ``*i64`` must agree: whenever they are expressed
+    separately they drift, and a kernel ends up with an i64 signature and an
+    int32 body. Reductions stay demoted, so the gate is pointwise-only. The
+    ``getattr`` keeps this usable before the flag exists, so the two sides can
+    land in either order.
+    """
+    return bool(getattr(ncfg, "enable_native_i64", False)) and not kernel.inside_reduction
 
 
 def _shape_assert_condition(name, shape):
@@ -1600,15 +1619,20 @@ def _npu_value_type_str(dtype):
     return _upstream_triton_type(dtype)
 
 
-def _npu_value_expr(cls, expr, dtype):
+def _npu_value_expr(cls, expr, dtype, type_fn=_npu_value_type_str):
     """Patched copy of upstream TritonSymbols.value_expr, kept in sync with
-    it; the ONLY change is the final cast routing through
-    _npu_value_type_str so int64 index values are not narrowed back to
-    tl.int32 by the demotion mapping.
+    it; the final cast routes through ``type_fn`` so int64-exempt kernels keep
+    ``tl.int64`` while non-exempt kernels use ``_upstream_triton_type``.
 
     Like :meth:`index_expr`, but honors ``dtype`` by setting the kernel
-    index dtype before emitting, and casting the result if needed.
+    index dtype before emitting, and casting the result if needed. Uses
+    ``DtypePropagationOpsHandler.value_expr`` so compute-type promotion stays
+    aligned across PyTorch versions (e.g. 2.13 preserves fp16/bf16 while
+    2.16+ applies ``upcast_compute_type``).
     """
+    from torch._inductor.dtype_propagation import DtypePropagationOpsHandler
+
+    dtype = DtypePropagationOpsHandler.value_expr(expr, dtype)
     real_index_dtype = V.kernel._index_dtype
     V.kernel._index_dtype = (
         dtype if dtype in (torch.int32, torch.int64) else torch.int64
@@ -1618,12 +1642,15 @@ def _npu_value_expr(cls, expr, dtype):
     finally:
         V.kernel._index_dtype = real_index_dtype
     if real_index_dtype != dtype or var.dtype != dtype:
+        dense_shape = getattr(var, "_npu_dense_broadcast_shape", None)
         var = V.kernel.cse.generate(
             V.kernel.compute,
-            f"({var}).to({_npu_value_type_str(dtype)})",
+            f"({var}).to({type_fn(dtype)})",
             dtype=dtype,
             shape=var.shape,
         )
+        if dense_shape is not None and isinstance(var, NPUTritonCSEVariable):
+            var._npu_dense_broadcast_shape = dense_shape
     return var
 
 
@@ -2383,6 +2410,7 @@ class NPUTritonCSEVariable(TritonCSEVariable):
         # variable can never wrongly drop a guard.
         self._npu_shape_op = None
         self._npu_load_index = None
+        self._npu_dense_broadcast_shape = None
         self._npu_reduction_shape = None
         self._npu_pad = _PAD_TOP
         # TOP until an op or load() proves otherwise; see the lattice above.
@@ -2790,16 +2818,54 @@ class NPUTritonKernelOverrides(TritonKernelOverrides):
 
     @classmethod
     def index_expr(cls, expr, dtype):
-        return cls._track_index_expr_shape(super().index_expr, expr, dtype)
+        return cls._track_index_expr_shape(cls._emit_index_expr, expr, dtype)
+
+    @classmethod
+    def _emit_index_expr(cls, expr, dtype):
+        expr = _materialize_trunc_to_float_expr(expr, dtype)
+        indexing = V.kernel.indexing(
+            expr, block_ptr=False, tma_compatibility_checker=None
+        )
+        if not isinstance(indexing, IndexingOptions):
+            raise AssertionError(f"expected IndexingOptions, got {type(indexing)}")
+
+        dense_shape = getattr(indexing, "_npu_dense_broadcast_shape", None)
+        if dense_shape is not None:
+            shape = dense_shape
+        elif indexing.expand_shape:
+            shape = indexing.expand_shape
+        else:
+            shape = TritonSymbols.get_block_shape(indexing.index)
+
+        index_dtype = V.kernel.get_index_dtype_as_torch_dtype()
+        if dtype in (torch.int32, torch.int64):
+            cast_dtype = index_dtype
+        else:
+            cast_dtype = dtype
+        output_dtype = upcast_compute_type(cast_dtype)
+        var = V.kernel.cse.generate(
+            V.kernel.compute,
+            cls.to_dtype(f"({indexing.index_str})", cast_dtype),
+            dtype=output_dtype,
+            bounds=get_bounds_index_expr(expr),
+            shape=shape,
+        )
+        if dense_shape is not None and isinstance(var, NPUTritonCSEVariable):
+            var._npu_dense_broadcast_shape = dense_shape
+        var.mask_vars = indexing.mask_vars
+        return var
 
     @classmethod
     def value_expr(cls, expr, dtype):
-        if not getattr(V.kernel, "_npu_int64_exempt", False):
-            return cls._track_index_expr_shape(TritonKernelOverrides.value_expr, expr, dtype)
-        # Same patch as _TritonSymbols.value_expr above: keep the honest
-        # tl.int64 in the final cast for int64-exempt kernels.
+        type_fn = (
+            _npu_value_type_str
+            if getattr(V.kernel, "_npu_int64_exempt", False)
+            else _upstream_triton_type
+        )
         return cls._track_index_expr_shape(
-            lambda value, value_dtype: _npu_value_expr(cls, value, value_dtype), expr, dtype
+            lambda value, value_dtype: _npu_value_expr(cls, value, value_dtype, type_fn=type_fn),
+            expr,
+            dtype,
         )
 
     @staticmethod
@@ -6086,6 +6152,7 @@ class NPUTritonKernel(TritonKernel):
         # when the mask's axis-masks ⊆ the index's own: load stays linear, OOB safety kept.
         new_index_str = normalized_index_str
         new_expand_str = expand_str
+        dense_broadcast_shape = None
         if (
             self._load_mask is not None
             and not is_sympy_integer_like(index)
@@ -6113,6 +6180,8 @@ class NPUTritonKernel(TritonKernel):
                 if new_expand_str != dense:
                     new_index_str = f"tl.broadcast_to({new_index_str}, {dense})"
                     new_expand_str = dense
+                    if all(hasattr(tree, "tensor_dim") for tree in self.range_trees):
+                        dense_broadcast_shape = tuple(self.dense_size_list())
 
         if _masked_index_needs_nonnegative_clamp(result, self):
             new_index_str = f"tl.maximum({new_index_str}, 0)"
@@ -6132,6 +6201,8 @@ class NPUTritonKernel(TritonKernel):
             result.index,
             expand_shape=expand_shape,
         )
+        if dense_broadcast_shape is not None:
+            emitted._npu_dense_broadcast_shape = dense_broadcast_shape
         if getattr(self, "_npu_capture_prepared_load_index", False):
             # The select-lane guards read the address facts off the captured
             # IndexingOptions, so keep the capture pointing at the object that
@@ -6387,8 +6458,10 @@ class NPUTritonKernel(TritonKernel):
         so a bf16/fp16 workspace rounds every partial before the combine sees it
         and the final result drifts up to 2 ulp from the single-kernel fp32
         reduction. Keep the workspace in fp32 for low-precision outputs; fp32
-        and integer outputs already are that dtype. Falls back to the rsplit
-        target dtype, then to float32.
+        and integer outputs already are that dtype.
+
+        Returns None if the dtype cannot be resolved cleanly (callers must
+        decline rsplit rather than assume float32).
         """
         try:
             target = getattr(self, "_npu_rsplit_target_out", None)
@@ -6399,12 +6472,12 @@ class NPUTritonKernel(TritonKernel):
                 rnode = feats.reduction_nodes()[0]
                 name = rnode.node.get_name()
                 out_dtype = V.graph.get_dtype(name)
-        except Exception:  # noqa: BLE001 - keep the workspace usable
+        except Exception:  # noqa: BLE001 - decline instead of guessing
             log.debug(
-                "rsplit workspace dtype probe failed; falling back to float32",
+                "rsplit workspace dtype probe failed; declining rsplit",
                 exc_info=True,
             )
-            return torch.float32
+            return None
         if ncfg.rsplit_fp32_partials and out_dtype in (
             torch.float16,
             torch.bfloat16,
@@ -6420,6 +6493,8 @@ class NPUTritonKernel(TritonKernel):
 
         total_cores = device_props.get_npu_vector_core_count()
         ws_dtype = self._npu_rsplit_out_dtype()
+        if _npu_rsplit_combine_acc_types(ws_dtype) is None:
+            return None
         x_total = self._npu_rsplit_x_total_numel()
         x_numel_expr = sympy.Integer(1)
         for tree in self.range_trees:
@@ -7930,6 +8005,74 @@ class NPUTritonKernel(TritonKernel):
                         arg_types.append(type(node.length))
 
 
+# Triton element types supported by the two-stage rsplit workspace and combine
+# template. This table is the single source of truth shared by pre-Pass-2
+# admission (_npu_rsplit_outer_applicable / _npu_rsplit_dtype_blocked) and
+# combine codegen (_npu_rsplit_combine_acc_types).
+#
+# Deliberately excluded:
+# - torch.int64 / torch.float64: the partial's ws_ptr is rewritten (*i64 ->
+#   *i32 / *fp64 -> *fp32) by the kernel-wide 64-bit pointer downcast in
+#   codegen_kernel, so a 64-bit workspace only works if the combine mirrors
+#   that rewrite exactly. Keeping the two stages in step would mean carrying a
+#   second, independent downcast path in this template (the earlier version
+#   carried one for *fp64 only, via downcast_args, and none for *i64, which is
+#   how the int64 width mismatch got through). This path keeps one workspace
+#   element type per dtype instead and declines 64-bit outputs outright; the
+#   ordinary single-kernel reduction keeps handling them.
+# - torch.bool: the combine template accumulates with arithmetic addition
+#   (_acc + tmp0, tl.sum(_acc, 0)); in tl.int1 modular arithmetic 1 + 1 wraps
+#   to 0 (False) instead of PyTorch's bool sum semantics (True).
+# - complex / float8 / other dtypes not expressible by the combine template.
+#
+# Deliberately avoids torch._inductor.utils.triton_type(), because TE patches
+# that table for ordinary kernels.
+_NPU_RSPLIT_TL_TYPE = {
+    torch.float32: "tl.float32",
+    torch.float16: "tl.float16",
+    torch.bfloat16: "tl.bfloat16",
+    torch.int32: "tl.int32",
+    torch.int16: "tl.int16",
+    torch.int8: "tl.int8",
+    torch.uint8: "tl.uint8",
+}
+
+
+def _npu_rsplit_dtype_blocked(buf_name) -> bool:
+    """True when a buffer's dtype is unsupported by the two-stage rsplit
+    workspace/combine path (64-bit pointer downcast mismatch, bool modular-add
+    mismatch, complex/unsupported dtypes, or unresolvable buffer dtype).
+
+    Checked again after ``_npu_rsplit_live_output_name`` resolves
+    ``target_out`` because ``_npu_rsplit_outer_applicable`` can only see the
+    reduction node's dtype; a homogeneous epilogue could retype the live
+    output.
+    """
+    try:
+        dtype = V.graph.get_dtype(buf_name)
+    except Exception:
+        return True
+    return _npu_rsplit_combine_acc_types(dtype) is None
+
+
+def _npu_rsplit_combine_acc_types(out_dtype):
+    """(accumulator tl type, stored-value tl type, zero literal) for the rsplit
+    combine kernel, or None for a dtype the two-stage rsplit path must decline.
+
+    Floating outputs accumulate in fp32 (upstream's reduction convention: an
+    fp16/bf16 output is summed in fp32 and narrowed on store). Supported
+    integer outputs accumulate natively -- fp32 cannot hold an int32 partial
+    sum exactly, and storing an fp32 block through an integer pointer relies on
+    an implicit conversion.
+    """
+    out_tl = _NPU_RSPLIT_TL_TYPE.get(out_dtype)
+    if out_tl is None:
+        return None
+    if out_dtype.is_floating_point:
+        return "tl.float32", out_tl, "0.0"
+    return out_tl, out_tl, "0"
+
+
 def _npu_rsplit_out_binding(kernel):
     from torch._inductor.codegen.common import RemovedArg
 
@@ -8129,6 +8272,17 @@ def _npu_rsplit_outer_applicable(kernel, *, require_output_binding: bool = True)
         return False
 
     if require_output_binding and _npu_rsplit_out_binding(kernel) is None:
+        return False
+
+    # Decline rsplit for any output dtype not supported by the workspace and
+    # combine template (e.g. int64/float64 whose ws_ptr is downcast in the
+    # partial kernel, bool where tl.int1 addition wraps 1+1 to 0, complex, or
+    # unresolvable dtypes). Let the ordinary single-kernel path run instead.
+    try:
+        rsplit_out_dtype = kernel._npu_rsplit_out_dtype()
+    except Exception:
+        return False
+    if _npu_rsplit_combine_acc_types(rsplit_out_dtype) is None:
         return False
 
     total_cores = device_props.get_npu_vector_core_count()
@@ -8895,13 +9049,28 @@ class NPUTritonScheduling(TritonScheduling):
         tiling = self.select_tiling(
             node_schedule, kernel_features.numel, kernel_features.reduction_numel
         )
-        kernels = self.create_kernel_choices(
-            kernel_features, [tiling], {"features": kernel_features}
-        )
-        for kernel in kernels:
-            kernel._npu_allow_rsplit = len(kernels) == 1
-            self.codegen_node_schedule_with_kernel(node_schedule, kernel)
 
+        def _codegen_kernels(allow_rsplit: bool):
+            ks = self.create_kernel_choices(
+                kernel_features, [tiling], {"features": kernel_features}
+            )
+            for k in ks:
+                k._npu_allow_rsplit = allow_rsplit and len(ks) == 1
+                self.codegen_node_schedule_with_kernel(node_schedule, k)
+            return ks
+
+        def _finalize_kernels(ks):
+            MultiKernel.merge_workspaces_inplace(ks)
+            for k in ks:
+                with V.set_kernel_handler(k):
+                    src_code = k.codegen_kernel()
+                kernel_name = self.define_kernel(src_code, node_schedule, k)
+                log.debug("Generating kernel code with kernel_name: %s", kernel_name)
+                k.kernel_name = kernel_name
+                from torch._inductor.codecache import code_hash
+                k.code_hash = code_hash(src_code)
+
+        kernels = _codegen_kernels(allow_rsplit=True)
         # r-axis cross-core split was decided before Pass 2 codegen so masks,
         # loops, and workspace stores were emitted natively without source
         # rewriting. Pair it with the combine kernel below.
@@ -8911,28 +9080,36 @@ class NPUTritonScheduling(TritonScheduling):
             else None
         )
 
-        MultiKernel.merge_workspaces_inplace(kernels)
-        for kernel in kernels:
-            with V.set_kernel_handler(kernel):
-                src_code = kernel.codegen_kernel()
-            kernel_name = self.define_kernel(src_code, node_schedule, kernel)
-            log.debug("Generating kernel code with kernel_name: %s", kernel_name)
-            kernel.kernel_name = kernel_name
-            from torch._inductor.codecache import code_hash
-            kernel.code_hash = code_hash(src_code)
-        del kernel
-
-        # Build + register the combine kernel (literal template) once the
-        # partial kernel has been emitted (so its workspace arg is finalized).
-        combine_info = None
-        if rsplit_kernel is not None and rsplit_kernel.npu_rsplit_ws is not None:
-            combine_info = self._npu_emit_rsplit_combine(rsplit_kernel, node_schedule)
-            if combine_info is None:
-                # Couldn't build combine — fall back to single-kernel path by
-                # clearing the flag would require re-codegen; instead error loud
-                # in debug, else just proceed (partial wrote workspace, but no
-                # combine — that would be wrong, so disable rsplit entirely).
+        # Combine source + launch info are PREPARED before any kernel is
+        # registered. _npu_prepare_rsplit_combine builds the template and the
+        # launch descriptor but registers nothing, so a bailout here leaves no
+        # partial kernel behind: a discarded partial never reaches
+        # define_kernel, hence never reaches the wrapper's compile path, and a
+        # compile or load failure of a kernel nobody launches can no longer
+        # break the single-kernel fallback.
+        prepared_combine = None
+        if rsplit_kernel is not None:
+            prepared_combine = self._npu_prepare_rsplit_combine(rsplit_kernel)
+            if prepared_combine is None:
+                # Never launch the partial kernel alone: it wrote only to
+                # ws_ptr and left the real output unwritten. Discard the
+                # unregistered partial and re-codegen a clean single-kernel
+                # choice with rsplit disabled.
+                log.debug(
+                    "[NPU] rsplit combine could not be prepared after Pass 2; "
+                    "re-codegening single-kernel path with rsplit disabled"
+                )
                 rsplit_kernel = None
+                kernels = _codegen_kernels(allow_rsplit=False)
+
+        # Registration order is unchanged: partial first, combine second.
+        _finalize_kernels(kernels)
+
+        combine_info = None
+        if rsplit_kernel is not None:
+            combine_info = self._npu_register_rsplit_combine(
+                prepared_combine, node_schedule, rsplit_kernel
+            )
 
         final_kernel: Any
         if len(kernels) > 1:
@@ -8977,17 +9154,27 @@ class NPUTritonScheduling(TritonScheduling):
 
         self.free_buffers_in_scheduler()
 
-    def _npu_emit_rsplit_combine(self, partial, node_schedule):
-        """Build + register the combine kernel for the r-axis split.
+    def _npu_prepare_rsplit_combine(self, partial):
+        """Build the combine kernel source + launch descriptor for the r-axis
+        split, WITHOUT registering anything.
 
         The combine reads the per-core partials workspace[total_thread, x_total]
         and sums over the total_thread axis into the real output[x_total]. This
-        is a tiny static OUTER reduction (reduce dim == total_thread == 40), so
+        is a tiny static OUTER reduction (reduce dim == total_thread == the vector
+        core count), so
         its loads are fully contiguous and it never hits the dynamic-mask
-        non-linearization. Emitted as a literal templated kernel (the shape is
-        fixed) and registered via define_kernel.
+        non-linearization. The shape is fixed, so it is a literal templated
+        kernel.
 
-        Returns a dict with the info needed to launch it, or None on failure.
+        This function must stay free of side effects on the wrapper: it is
+        called before the partial kernel is defined precisely so that a None
+        return can discard the partial before it enters the wrapper's compile
+        path. Registration happens afterwards in
+        ``_npu_register_rsplit_combine``.
+
+        Returns a dict carrying the source and the info needed to launch it, or
+        None when this split cannot be combined (missing workspace, no output
+        binding, or an output dtype the template does not support).
         """
         ws = getattr(partial, "npu_rsplit_ws", None)
         if ws is None:
@@ -9022,16 +9209,20 @@ class NPUTritonScheduling(TritonScheduling):
         from torch._inductor.codegen.triton_utils import _type_of
         ws_star = _type_of(ws_dtype)  # e.g. "*fp32"
         out_star = _type_of(out_dtype)  # e.g. "*bf16"
-        # This meta bypasses the signature downcast loop in codegen_kernel, so
-        # fp64 dtypes must downcast here for _wrap_launcher_with_downcast
-        # to handle it like every other fp64 kernel.
-        merge_downcast = {}
-        if ws_star == "*fp64":
-            merge_downcast["in_ptr0"] = "*fp64"
-            ws_star = "*fp32"
-        if out_star == "*fp64":
-            merge_downcast["out_ptr0"] = "*fp64"
-            out_star = "*fp32"
+        acc_types = _npu_rsplit_combine_acc_types(out_dtype)
+        if acc_types is None:
+            log.debug(
+                "[NPU] rsplit combine: unsupported output dtype %s", out_dtype
+            )
+            return None
+        acc_tl, store_tl, acc_zero = acc_types
+        # Narrow back to the output dtype on store when the accumulator is
+        # wider (fp32 accumulator for an fp16/bf16 output). 64-bit outputs are
+        # declined outright by the shared dtype allowlist before the combine is
+        # built: this meta bypasses the signature downcast loop in
+        # codegen_kernel, so a 64-bit pointer here could not be handled by
+        # _wrap_launcher_with_downcast and must never reach this template.
+        store_val = "tmp2" if store_tl == acc_tl else f"tmp2.to({store_tl})"
         # Build the combine-kernel attrs config directly (config_of() resolves alignment
         # via scheduler.name_to_buf, but our "in_ptr0"/"out_ptr0" aren't real graph buffers).
         # Mark pointers (0,1) and static xnumel (2) 16-divisible: workspace+output are
@@ -9060,7 +9251,6 @@ class NPUTritonScheduling(TritonScheduling):
                 "xnumel": "i32",
                 "r0_numel": "i32",
             },
-            **({"downcast_args": merge_downcast} if merge_downcast else {}),
             "device": DeviceProperties.create(V.graph.get_current_device_or_throw()),
             "constants": {"r0_numel": total_cores},
             "mix_mode": "aiv",
@@ -9134,19 +9324,18 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
         x0index = x0offset + tl.arange(0, real_block_x0)[None, :]
         x0 = x0index
         x0mask = x0index < x0numel
-        _acc = tl.full([R0_BLOCK, real_block_x0], 0, tl.float32)
+        _acc = tl.full([R0_BLOCK, real_block_x0], {acc_zero}, {acc_tl})
         for r0_offset in range(0, r0_numel, R0_BLOCK):
             r0_index = r0_offset + tl.arange(0, R0_BLOCK)[:, None]
             r0_mask = r0_index < r0_numel
-            tmp0 = tl.load(in_ptr0 + (x0 + {int(x_total_hint)}*r0_index), r0_mask & x0mask, eviction_policy='evict_first', other=0.0).to(tl.float32)  # noqa: B950
+            tmp0 = tl.load(in_ptr0 + (x0 + {int(x_total_hint)}*r0_index), r0_mask & x0mask, eviction_policy='evict_first', other={acc_zero}).to({acc_tl})  # noqa: B950
             tmp1 = _acc + tmp0
             _acc = tl.where(r0_mask & x0mask, tmp1, _acc)
         tmp2 = tl.sum(_acc, 0)[None, :]
-        tl.store(out_ptr0 + (x0), tmp2, x0mask)
+        tl.store(out_ptr0 + (x0), {store_val}, x0mask)
 '''
-        combine_kernel_name = self.define_kernel(src, node_schedule, partial)
         return {
-            "kernel_name": combine_kernel_name,
+            "src": src,
             "ws_name": ws_name,
             "ws_offset": ws_offset,
             "out_outer": out_outer,
@@ -9156,6 +9345,19 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
             "out_dtype": out_dtype,
             "triton_meta": triton_meta,
         }
+
+    def _npu_register_rsplit_combine(self, prepared, node_schedule, partial):
+        """Register the prepared combine kernel with the wrapper and return the
+        launch descriptor.
+
+        Called only after the partial kernel has been defined, so the two
+        kernels keep their original registration order (partial, then combine)
+        and the launch order in ``_npu_call_rsplit_kernels`` is unchanged.
+        """
+        combine_info = dict(prepared)
+        src = combine_info.pop("src")
+        combine_info["kernel_name"] = self.define_kernel(src, node_schedule, partial)
+        return combine_info
 
     def _npu_call_rsplit_kernels(self, partial, combine_info):
         """Emit the two-stage launch into the wrapper:
@@ -11210,6 +11412,8 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                                 shape = _npu_constant_index_assert_shape(
                                     var.shape, orig_ndim, real_ndim
                                 )
+                            elif getattr(var, "_npu_dense_broadcast_shape", None) is not None:
+                                shape = reduction_shape(var._npu_dense_broadcast_shape)
                             else:
                                 shape = index_shape(args[0])
                         elif opname == "constant":
@@ -11426,6 +11630,11 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
             ):
                 kernel._npu_int64_exempt = True
                 break
+        # Honor native-i64 admission before emitting values and dtype checks,
+        # through the same helper the signature emission uses.
+        if _npu_native_i64_admitted(kernel):
+            kernel._npu_int64_exempt = True
+
         if kernel._npu_linearize:
             kernel.var_ranges_per_node = []
             kernel.index_vars_per_node = []
@@ -11478,10 +11687,14 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                 and _npu_rsplit_outer_applicable(kernel, require_output_binding=False)
             ):
                 target_out = _npu_rsplit_live_output_name(kernel, node_schedule)
-                if target_out is not None:
-                    kernel.npu_rsplit_partial = True
+                if target_out is not None and not _npu_rsplit_dtype_blocked(
+                    target_out
+                ):
                     kernel._npu_rsplit_target_out = target_out
-                    kernel._npu_ensure_rsplit_workspace()
+                    if kernel._npu_ensure_rsplit_workspace() is not None:
+                        kernel.npu_rsplit_partial = True
+                    else:
+                        kernel._npu_rsplit_target_out = None
 
             # Second pass: actual codegen
             for node in node_schedule:
