@@ -27,50 +27,6 @@
 
 </div>
 
-### torch._foreach_pow
-
-<div style="margin-left: 2em">
-
-**产品支持情况**：
-
-<!-- npu="910b" id4 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id4 -->
-<!-- npu="A3" id5 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id5 -->
-<!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id6 -->
-
-**限制与说明**：
-
-- 支持bf16，fp16，fp32，int32
-
-</div>
-
-### torch.\_foreach_pow\_
-
-<div style="margin-left: 2em">
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id9 -->
-
-**限制与说明**：
-
-- 支持bf16，fp16，fp32，int32
-
-</div>
-
 ### torch._foreach_tanh
 
 <div style="margin-left: 2em">
@@ -326,12 +282,13 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id44 -->
 <!-- npu="950" id45 -->
-- <term>Ascend 950DT系列产品</term>：暂不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id45 -->
 
 **限制与说明**：
 
 - 支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（scale_a和scale_b详见约束说明）
+- 支持mxfp4模式：mat_a和mat_b需同时为Float4_e2m1fn_x2（不支持fp8与fp4混用），ScalingType为BlockWise1x32，scale_a和scale_b需为float8_e8m0fnu，遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求；该模式下bias仅支持None或float32，且bias长度按逻辑N校验
 - 仅支持PyTorch 2.7.1以上版本
 
 </div>
@@ -355,6 +312,7 @@
 **限制与说明**：
 
 - 支持fp8模式下ScalingType为tensorwise，rowwise和BlockWise1x128，mxfp8模式下ScalingType为BlockWise1x32的排布，mxfp8遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求（swizzle_a和swizzle_b必须为None，scale_a和scale_b详见约束说明）
+- 支持mxfp4模式：mat_a和mat_b需同时为Float4_e2m1fn_x2（不支持fp8与fp4混用），ScalingType为BlockWise1x32，scale_a和scale_b需为float8_e8m0fnu，遵循[aclnnQuantMatmulV5](https://gitcode.com/cann/ops-nn/blob/master/matmul/quant_batch_matmul_v4/docs/aclnnQuantMatmulV5.md)要求；该模式下bias仅支持None或float32，且bias长度按逻辑N校验
 - 仅支持PyTorch 2.10.0以上版本
 
 </div>
@@ -699,7 +657,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id92 -->
 <!-- npu="950" id93 -->
-- <term>Ascend 950DT系列产品</term>：暂不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id93 -->
 
 **限制与说明**：
@@ -722,7 +680,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id95 -->
 <!-- npu="950" id96 -->
-- <term>Ascend 950DT系列产品</term>：暂不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id96 -->
 
 **限制与说明**：
@@ -745,7 +703,7 @@
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id98 -->
 <!-- npu="950" id99 -->
-- <term>Ascend 950DT系列产品</term>：暂不支持
+- <term>Ascend 950DT系列产品</term>：支持
 <!-- end id99 -->
 
 **限制与说明**：

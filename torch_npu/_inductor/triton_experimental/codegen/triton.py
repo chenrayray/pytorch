@@ -56,6 +56,7 @@ from torch._inductor.codegen.triton import (
     TritonKernelOverrides,
     TritonScheduling,
     TritonSymbols,
+    get_bounds_index_expr,
     is_sympy_integer_like,
     is_welford_reduction,
     log,
@@ -79,6 +80,11 @@ except ImportError:
     # use_scalar_accumulators gate short-circuits first).
     ARG_REDUCTION_TYPES = ("argmax", "argmin")
     PLAIN_REDUCTION_TYPES = ()
+try:
+    from torch._inductor.codegen.triton import _materialize_trunc_to_float_expr
+except ImportError:
+    def _materialize_trunc_to_float_expr(expr, dtype):
+        return expr
 from torch._inductor.codegen.wrapper import SymbolicCallArg
 from torch._inductor.runtime.hints import DeviceProperties, ReductionHint
 from torch._inductor.utils import (
@@ -113,9 +119,21 @@ from ..reduction_index_alias import (
 )
 
 
-
-
 _original_check_shape = None
+_original_check_dtype = None
+
+
+def _npu_native_i64_admitted(kernel) -> bool:
+    """Single source of truth for native-i64 admission.
+
+    The scheduling entry that stamps ``_npu_int64_exempt`` and the signature
+    emission that keeps ``*i64`` must agree: whenever they are expressed
+    separately they drift, and a kernel ends up with an i64 signature and an
+    int32 body. Reductions stay demoted, so the gate is pointwise-only. The
+    ``getattr`` keeps this usable before the flag exists, so the two sides can
+    land in either order.
+    """
+    return bool(getattr(ncfg, "enable_native_i64", False)) and not kernel.inside_reduction
 
 
 def _shape_assert_condition(name, shape):
@@ -145,6 +163,38 @@ def _patch_npu_shape_assert():
     if _original_check_shape is None:
         _original_check_shape = common.check_shape
         common.check_shape = _npu_check_shape
+
+
+def _npu_check_dtype(buffer, var, dtype):
+    if dtype == torch.float64 and isinstance(V.kernel, NPUTritonKernel):
+        dtype = torch.float32
+    if (
+        dtype == torch.int64
+        and config.test_configs.runtime_triton_dtype_assert
+        and isinstance(V.kernel, NPUTritonKernel)
+        and V.kernel._npu_int64_exempt
+    ):
+        # The global Triton type map still demotes int64 for ordinary kernels,
+        # so upstream would emit `== tl.int32` here and let a wrongly demoted
+        # variable pass. Deliberately NOT filtered on ``var.dtype``: upstream
+        # sets ``var.dtype`` from the same ``dtype`` argument via
+        # ``CSE.generate`` -> ``newvar``, so the two can only disagree when
+        # ``CSEProxy._default`` re-cse's an operand that an override already
+        # materialized with a demoted dtype -- exactly the wrong demotion this
+        # assertion is meant to catch. Asserting unconditionally in an exempt
+        # kernel is what makes the check honest.
+        buffer.writeline(f"tl.static_assert({var}.dtype == tl.int64)")
+    else:
+        _original_check_dtype(buffer, var, dtype)
+
+
+def _patch_npu_dtype_assert():
+    from torch._inductor.codegen import common
+
+    global _original_check_dtype
+    if _original_check_dtype is None:
+        _original_check_dtype = common.check_dtype
+        common.check_dtype = _npu_check_dtype
 
 
 def _npu_parse_generated_line(line: str):
@@ -1569,15 +1619,20 @@ def _npu_value_type_str(dtype):
     return _upstream_triton_type(dtype)
 
 
-def _npu_value_expr(cls, expr, dtype):
+def _npu_value_expr(cls, expr, dtype, type_fn=_npu_value_type_str):
     """Patched copy of upstream TritonSymbols.value_expr, kept in sync with
-    it; the ONLY change is the final cast routing through
-    _npu_value_type_str so int64 index values are not narrowed back to
-    tl.int32 by the demotion mapping.
+    it; the final cast routes through ``type_fn`` so int64-exempt kernels keep
+    ``tl.int64`` while non-exempt kernels use ``_upstream_triton_type``.
 
     Like :meth:`index_expr`, but honors ``dtype`` by setting the kernel
-    index dtype before emitting, and casting the result if needed.
+    index dtype before emitting, and casting the result if needed. Uses
+    ``DtypePropagationOpsHandler.value_expr`` so compute-type promotion stays
+    aligned across PyTorch versions (e.g. 2.13 preserves fp16/bf16 while
+    2.16+ applies ``upcast_compute_type``).
     """
+    from torch._inductor.dtype_propagation import DtypePropagationOpsHandler
+
+    dtype = DtypePropagationOpsHandler.value_expr(expr, dtype)
     real_index_dtype = V.kernel._index_dtype
     V.kernel._index_dtype = (
         dtype if dtype in (torch.int32, torch.int64) else torch.int64
@@ -1587,12 +1642,15 @@ def _npu_value_expr(cls, expr, dtype):
     finally:
         V.kernel._index_dtype = real_index_dtype
     if real_index_dtype != dtype or var.dtype != dtype:
+        dense_shape = getattr(var, "_npu_dense_broadcast_shape", None)
         var = V.kernel.cse.generate(
             V.kernel.compute,
-            f"({var}).to({_npu_value_type_str(dtype)})",
+            f"({var}).to({type_fn(dtype)})",
             dtype=dtype,
             shape=var.shape,
         )
+        if dense_shape is not None and isinstance(var, NPUTritonCSEVariable):
+            var._npu_dense_broadcast_shape = dense_shape
     return var
 
 
@@ -1891,6 +1949,38 @@ _PAD_FINITE_TOTAL = frozenset(
 )
 
 
+# int64 bitwise/shift packets whose presence exempts a kernel from the
+# boundary i64 -> i32 demotion (issue #6295). Only the ops that actually
+# lower to a Triton kernel exercise the exemption today: bitwise_and/or/not
+# (pointwise) and any int64 arithmetic fused into the same kernel. The rest
+# (xor, dunder shift, in-place variants, prims.bitwise_*) sit in the TE
+# fallback lists and always compile to an extern eager call, which never hits
+# the demotion; they are kept so the exemption is already armed if a future
+# fallback-list change lets them reach Triton. (prims.shift_left /
+# shift_right_arithmetic have no lowering at all and are out of scope.)
+# This set is built at module scope (never per-kernel): the packets are core
+# aten/prims ops available as soon as ``torch`` imports, unlike
+# rng_i64_exempt_ops which resolves at scheduling time.
+_I64_BITWISE_PACKETS = frozenset(
+    {
+        torch.ops.aten.bitwise_and, torch.ops.aten.bitwise_or,
+        torch.ops.aten.bitwise_xor, torch.ops.aten.bitwise_not,
+        torch.ops.aten.bitwise_and_, torch.ops.aten.bitwise_or_,
+        torch.ops.aten.bitwise_xor_, torch.ops.aten.bitwise_not_,
+        torch.ops.aten.bitwise_left_shift_, torch.ops.aten.bitwise_right_shift_,
+        torch.ops.aten.__and__, torch.ops.aten.__or__, torch.ops.aten.__xor__,
+        torch.ops.aten.__iand__, torch.ops.aten.__ior__, torch.ops.aten.__ixor__,
+        torch.ops.aten.__lshift__, torch.ops.aten.__rshift__,
+        torch.ops.aten.__ilshift__, torch.ops.aten.__irshift__,
+        torch.ops.aten.bitwise_left_shift, torch.ops.aten.bitwise_right_shift,
+        torch.ops.prims.bitwise_and, torch.ops.prims.bitwise_or,
+        torch.ops.prims.bitwise_xor, torch.ops.prims.bitwise_not,
+        torch.ops.prims.shift_left, torch.ops.prims.shift_right_arithmetic,
+        torch.ops.prims.xor_sum,
+    }
+)
+
+
 def _pad_transform(name, arg_facts):
     if name == "constant":
         # constant(value, dtype): the exact literal is the pad value (it is
@@ -2162,6 +2252,147 @@ def _npu_solve_reduction_fill(kernel, load_node):
     return None
 
 
+# --- select-lane axis-symbol dataflow --------------------------------------
+#
+# ``NPUTritonCSEVariable._npu_axis_syms`` is the set of free (non-reduction)
+# range-tree axis names a value actually varies over:
+#
+#   frozenset()      loop-invariant scalar -- occupies extent 1 in every slot
+#   {"x0", "x1"}     varies along those axes
+#   None             unknown (TOP); every consumer must fail safe
+#
+# It is computed as each op is emitted, from the operands upstream already
+# hands to ``update_on_args``, so it is exact SSA dataflow over the IR -- the
+# select-lane rewrite reads it instead of re-deriving extents by parsing the
+# generated kernel body.
+#
+# Ops that do not preserve the operand-union rule (reductions, scans, anything
+# that reshapes or takes its value from memory) are listed below and yield TOP;
+# loads and ``masked`` are seeded explicitly where their address and mask facts
+# are known. Everything else is pointwise: the union of its operands.
+_NPU_AXIS_SYMS_OPAQUE = frozenset({
+    "reduction",
+    "scan",
+    "sort",
+    "welford_reduce",
+    "welford_combine",
+    "masked",
+    "load",
+    "load_seed",
+    "store",
+    "store_reduction",
+    "indirect_indexing",
+    "bucketize",
+    "frexp",
+    "inline_asm_elementwise",
+    "check_bounds",
+    "device_assert",
+    "output",
+})
+
+
+def _npu_axis_syms_of(value):
+    """The axis-sym fact of one operand, or TOP when it cannot be known."""
+    if isinstance(value, NPUTritonCSEVariable):
+        return value._npu_axis_syms
+    if isinstance(value, CSEVariable):
+        # A plain upstream CSE variable carries no fact.
+        return None
+    if isinstance(value, (int, float, bool, str, torch.dtype, type(None))):
+        # Literals and non-value operands (dtype, mode strings) are invariant.
+        return frozenset()
+    if isinstance(value, sympy.Expr):
+        return _npu_axis_syms_from_sympy(value)
+    return None
+
+
+def _npu_axis_syms_from_sympy(expr):
+    """Axis names a sympy index/value expression varies over, or None.
+
+    A size/stride symbol (``ks0``, ``s0``) is loop-invariant and contributes no
+    axis. A ``tmp`` symbol stands for an earlier CSE variable, so its own fact
+    is inherited. A reduction leaf yields TOP: this dataflow only reasons about
+    the free slots the select-lane rewrite can widen.
+    """
+    kernel = V.kernel
+    nodes = getattr(kernel, "range_tree_nodes", None)
+    if nodes is None or not isinstance(expr, sympy.Expr):
+        return None
+    syms = set()
+    for sym in expr.free_symbols:
+        node = nodes.get(sym)
+        if node is not None:
+            if node.root.is_reduction:
+                return None
+            syms.add(node.name)
+            continue
+        if symbol_is_type(sym, _DIM_SYMT):
+            continue
+        var = kernel.cse.varname_map.get(getattr(sym, "name", ""))
+        if var is None:
+            return None
+        inherited = getattr(var, "_npu_axis_syms", None)
+        if inherited is None:
+            return None
+        syms |= inherited
+    return frozenset(syms)
+
+
+def _npu_axis_syms_transform(name, args, kwargs):
+    """The axis-sym fact an op produces from its operands."""
+    if name == "constant":
+        return frozenset()
+    if name in ("index_expr", "value_expr"):
+        return _npu_axis_syms_from_sympy(args[0]) if args else None
+    if name in _NPU_AXIS_SYMS_OPAQUE:
+        return None
+    syms = set()
+    for value in list(args) + list((kwargs or {}).values()):
+        fact = _npu_axis_syms_of(value)
+        if fact is None:
+            return None
+        syms |= fact
+    return frozenset(syms)
+
+
+def _npu_axis_syms_of_mask_term(kernel, term):
+    """The axis-sym fact of one ``mask_vars`` entry, or None when unknown.
+
+    A mask term is one of three structural things, in this order:
+
+      * a CSE temporary (``tmp3`` from ``ops.lt`` etc.) -- inherit its fact;
+      * a per-node mask ``<node>mask`` -- that single axis;
+      * a coarse tree mask ``<prefix>mask`` -- every axis of that tree that
+        owns a free tensor slot.
+
+    A reduction tree/node yields TOP, matching ``_npu_axis_syms_from_sympy``:
+    this dataflow only reasons about the free slots the select-lane rewrite
+    can widen.
+    """
+    if not isinstance(term, str):
+        return None
+    var = getattr(kernel, "cse", None)
+    var = var.varname_map.get(term) if var is not None else None
+    if var is not None:
+        return getattr(var, "_npu_axis_syms", None)
+    if not term.endswith("mask"):
+        return None
+    stem = term[:-4]
+    for node in (getattr(kernel, "range_tree_nodes", None) or {}).values():
+        if getattr(node, "name", None) == stem:
+            if node.root.is_reduction:
+                return None
+            return frozenset({node.name})
+    for tree in getattr(kernel, "range_trees", ()) or ():
+        if getattr(tree, "prefix", None) != stem:
+            continue
+        if tree.is_reduction:
+            return None
+        dims = getattr(tree, "var_tensor_dims", {}) or {}
+        return frozenset(dims.keys())
+    return None
+
+
 class NPUTritonCSEVariable(TritonCSEVariable):
     """A Triton CSE variable that also carries its reduction pad-lane fact.
 
@@ -2179,8 +2410,11 @@ class NPUTritonCSEVariable(TritonCSEVariable):
         # variable can never wrongly drop a guard.
         self._npu_shape_op = None
         self._npu_load_index = None
+        self._npu_dense_broadcast_shape = None
         self._npu_reduction_shape = None
         self._npu_pad = _PAD_TOP
+        # TOP until an op or load() proves otherwise; see the lattice above.
+        self._npu_axis_syms = None
         # Linearize layout state this variable was born bound to (stamped by
         # create_cse_var only inside an armed scalar-accumulator reduction;
         # None otherwise).  The accumulator-init and resize lines this
@@ -2190,6 +2424,14 @@ class NPUTritonCSEVariable(TritonCSEVariable):
 
     def update_on_args(self, name, args, kwargs):
         super().update_on_args(name, args, kwargs)
+        # ``masked`` runs an inner graph and ``NPUTritonKernelOverrides.masked``
+        # seeds ``_npu_axis_syms`` immediately before ``CSEProxy._default``
+        # calls ``update_on_args("masked", ...)``; skip overwriting it with TOP.
+        if name != "masked":
+            try:
+                self._npu_axis_syms = _npu_axis_syms_transform(name, args, kwargs)
+            except Exception:
+                self._npu_axis_syms = None
         if (
             config.test_configs.runtime_triton_shape_assert
             and self._npu_shape_op is None
@@ -2230,6 +2472,36 @@ def _npu_int_fits_int32(value) -> bool:
         return -(2**31) <= int(value) <= 2**31 - 1
     except (TypeError, ValueError):
         return False
+
+
+def _npu_constant_node_value_dtype(op):
+    """The (value, dtype) of an ``ops.constant`` FX node, positional or keyword.
+
+    ``OpsHandler.constant(self, value, dtype)`` is normally traced with both
+    operands positional (args = (handler, value, dtype)), but a caller building
+    the node with ``ops.constant(v, dtype=torch.int64)`` puts dtype in kwargs;
+    matching positional-only silently misses those nodes.
+    """
+    if op.op != "call_method" or op.target != "constant":
+        return None
+    args = op.args[1:]  # args[0] is the ops handler
+    kwargs = op.kwargs or {}
+    value = args[0] if len(args) >= 1 else kwargs.get("value", kwargs.get("val"))
+    dtype = args[1] if len(args) >= 2 else kwargs.get("dtype")
+    if value is None or dtype is None:
+        return None
+    return value, dtype
+
+
+def _npu_body_has_wide_int64_constant(body):
+    for op in body.get_nodes():
+        parsed = _npu_constant_node_value_dtype(op)
+        if parsed is None:
+            continue
+        value, dtype = parsed
+        if dtype == torch.int64 and not _npu_int_fits_int32(value):
+            return True
+    return False
 
 
 def _npu_wide_int_constant(value):
@@ -2322,15 +2594,65 @@ def _npu_kernel_is_degenerate(kernel):
     )
 
 
+def _npu_masked_scalar_load_shape(var_shape, reduction_shape):
+    """Expected shape of a constant-index load whose value upstream masked.
+
+    A constant index makes the load itself a scalar, but upstream's ``load()``
+    may broadcast it to the expand shape and then mask it against the load's
+    mask vars (``tl.broadcast_to`` + ``tl.where``). The var it returns is that
+    masked value, whose rank comes from the mask, not from the index. Upstream
+    recorded that shape correctly, so map the recorded shape into the
+    linearized layout instead of using the index's rank 0.
+
+    ``var_shape == (1,)`` keeps the pre-existing singleton answer verbatim.
+    Otherwise ``reduction_shape`` does the mapping, and a ``None`` from it means
+    **give up on the assertion** (fail-open): the caller stores ``None``, which
+    marks this var -- and its whole consumer chain -- unknown and emits no
+    assertion for it. That is deliberately NOT the semantics of the sibling
+    ``promoted_rtree`` branch at the call site, which already holds a known
+    per-axis index shape and only merges the recorded full-block shape into its
+    singleton axes, so an unmappable recorded shape there leaves the known
+    shape (and its assertion) in place. Here there is no known shape to fall
+    back to -- the index says rank 0, which we have just established is wrong
+    -- so the only truthful answer is "unknown".
+    """
+    if tuple(var_shape) == (1,):
+        return (1,)
+    return reduction_shape(tuple(var_shape))
+
+
 class NPUTritonKernelOverrides(TritonKernelOverrides):
     @staticmethod
     def masked(mask, body, other):
-        if not config.test_configs.runtime_triton_shape_assert:
-            return TritonKernelOverrides.masked(mask, body, other)
+        """``ops.masked`` with the two NPU-side facts its result needs.
 
+        ``masked`` runs an inner graph, so ``update_on_args`` cannot derive the
+        result from its operands and lists it as opaque (TOP). Both facts are
+        seeded here, where the body's own result is in hand: the shape op (only
+        under the strict shape asserts) and the axis-sym fact, which is the
+        union of the mask's, the body result's and the fill's -- exactly the
+        operand-union rule the opaque list suppressed.
+
+        The body instrumentation is skipped entirely -- upstream is called
+        with the raw body -- when both of its consumers are off: the strict
+        shape asserts and the select-lane rewrite (``select_extract_slice``,
+        on by default). ``test_linearize_shape.py`` pins that contract from
+        both sides: ``test_disabled_delegates_to_upstream`` (both off ->
+        parent sees the raw body) and ``test_select_lane_enabled_wraps_body``
+        (rewrite on -> parent sees the wrapper).
+        """
+        if not (
+            config.test_configs.runtime_triton_shape_assert
+            or ncfg.select_extract_slice
+        ):
+            return TritonKernelOverrides.masked(mask, body, other)
         tracked_body = _ShapeTrackedMaskedBody(body)
         result = TritonKernelOverrides.masked(mask, tracked_body, other)
-        if isinstance(result, NPUTritonCSEVariable) and result is not tracked_body.result:
+        if (
+            config.test_configs.runtime_triton_shape_assert
+            and isinstance(result, NPUTritonCSEVariable)
+            and result is not tracked_body.result
+        ):
             op = result._npu_shape_op
             if op is not None:
                 name, args, _ = op
@@ -2338,6 +2660,15 @@ class NPUTritonKernelOverrides(TritonKernelOverrides):
                     fill = args[2]
                     if isinstance(fill, NPUTritonCSEVariable) and fill._npu_shape_op is None:
                         fill._npu_shape_op = ("identity", (tracked_body.result,), {})
+        if isinstance(result, NPUTritonCSEVariable):
+            syms = set()
+            for operand in (mask, tracked_body.result, other):
+                fact = _npu_axis_syms_of(operand)
+                if fact is None:
+                    syms = None
+                    break
+                syms |= fact
+            result._npu_axis_syms = None if syms is None else frozenset(syms)
         return result
 
 
@@ -2459,13 +2790,83 @@ class NPUTritonKernelOverrides(TritonKernelOverrides):
             )
         return super().constant(value, dtype)
 
+    @staticmethod
+    def _track_index_expr_shape(emit, expr, dtype):
+        kernel = V.kernel
+        if not (kernel._npu_linearize and config.test_configs.runtime_triton_shape_assert):
+            return emit(expr, dtype)
+
+        # The prepared index can drop axes that still appear in the original
+        # expression. Record the expression used to emit the value.
+        previous = getattr(kernel, "_npu_index_expr_capture", None)
+        prepared = []
+        kernel._npu_index_expr_capture = prepared
+        try:
+            result = emit(expr, dtype)
+        finally:
+            kernel._npu_index_expr_capture = previous
+            if previous is not None:
+                previous.extend(prepared)
+        if (
+            len(prepared) == 1
+            and prepared[0] != expr
+            and isinstance(result, NPUTritonCSEVariable)
+            and result._npu_shape_op is None
+        ):
+            result._npu_shape_op = ("index_expr", (prepared[0],), {})
+        return result
+
+    @classmethod
+    def index_expr(cls, expr, dtype):
+        return cls._track_index_expr_shape(cls._emit_index_expr, expr, dtype)
+
+    @classmethod
+    def _emit_index_expr(cls, expr, dtype):
+        expr = _materialize_trunc_to_float_expr(expr, dtype)
+        indexing = V.kernel.indexing(
+            expr, block_ptr=False, tma_compatibility_checker=None
+        )
+        if not isinstance(indexing, IndexingOptions):
+            raise AssertionError(f"expected IndexingOptions, got {type(indexing)}")
+
+        dense_shape = getattr(indexing, "_npu_dense_broadcast_shape", None)
+        if dense_shape is not None:
+            shape = dense_shape
+        elif indexing.expand_shape:
+            shape = indexing.expand_shape
+        else:
+            shape = TritonSymbols.get_block_shape(indexing.index)
+
+        index_dtype = V.kernel.get_index_dtype_as_torch_dtype()
+        if dtype in (torch.int32, torch.int64):
+            cast_dtype = index_dtype
+        else:
+            cast_dtype = dtype
+        output_dtype = upcast_compute_type(cast_dtype)
+        var = V.kernel.cse.generate(
+            V.kernel.compute,
+            cls.to_dtype(f"({indexing.index_str})", cast_dtype),
+            dtype=output_dtype,
+            bounds=get_bounds_index_expr(expr),
+            shape=shape,
+        )
+        if dense_shape is not None and isinstance(var, NPUTritonCSEVariable):
+            var._npu_dense_broadcast_shape = dense_shape
+        var.mask_vars = indexing.mask_vars
+        return var
+
     @classmethod
     def value_expr(cls, expr, dtype):
-        if not getattr(V.kernel, "_npu_int64_exempt", False):
-            return TritonKernelOverrides.value_expr(expr, dtype)
-        # Same patch as _TritonSymbols.value_expr above: keep the honest
-        # tl.int64 in the final cast for int64-exempt kernels.
-        return _npu_value_expr(cls, expr, dtype)
+        type_fn = (
+            _npu_value_type_str
+            if getattr(V.kernel, "_npu_int64_exempt", False)
+            else _upstream_triton_type
+        )
+        return cls._track_index_expr_shape(
+            lambda value, value_dtype: _npu_value_expr(cls, value, value_dtype, type_fn=type_fn),
+            expr,
+            dtype,
+        )
 
     @staticmethod
     def extract_slice(x, offsets, sizes, strides):
@@ -2758,6 +3159,7 @@ class _NPUEmissionProxy:
 
 class NPUTritonKernel(TritonKernel):
     overrides = NPUTritonKernelOverrides  # type: ignore[assignment]
+    _npu_disable_linearize = False
 
     @functools.cached_property
     # Mirrors upstream TritonKernel.use_scalar_accumulators
@@ -3034,7 +3436,10 @@ class NPUTritonKernel(TritonKernel):
             "pointwise_coarsen_factor": ncfg.pointwise_coarsen_factor,
             "enable_persistent_reduction": ncfg.enable_persistent_reduction,
             "persistent_reduction_max_rnumel": ncfg.persistent_reduction_max_rnumel,
+            "mix_order_xblock": ncfg.mix_order_xblock,
+            "mix_order_num_warps": ncfg.mix_order_num_warps,
             "elide_divisible_xmask": ncfg.elide_divisible_xmask,
+            "te_combo_allow_autotune": ncfg.te_combo_allow_autotune,
         }
         return inductor_meta
 
@@ -3630,11 +4035,14 @@ class NPUTritonKernel(TritonKernel):
                     self.outside_loop_vars.add(result_var)
             if config.test_configs.runtime_triton_shape_assert:
                 result_var._npu_load_index = self._npu_prepared_load_index
-            # Seed the pad-lane fact while the chosen ``other`` fill is still
-            # live on self._load_other (the seeding reads it).
+            # Seed the pad-lane and axis-sym facts while the chosen ``other``
+            # fill is still live on self._load_other (both seedings read it).
+            mask_term_syms = self._seed_load_axis_syms(
+                result_var, index, self._npu_prepared_load_index
+            )
             self._maybe_record_select_lane_load(
                 name, result_var, index, self._npu_prepared_load_index,
-                self._npu_prepared_load_options,
+                self._npu_prepared_load_options, mask_term_syms,
             )
             self._record_reduction_load_padinfo(result_var, index)
             self._npu_pg_record(result_var, name, index)
@@ -3787,6 +4195,44 @@ class NPUTritonKernel(TritonKernel):
         # Masked pad lanes → exact ``other`` fill; else (OOB / non-float other) unknown.
         result_var._npu_pad = ("c", other_val) if covered and other_val is not None else _PAD_TOP
 
+    def _seed_load_axis_syms(self, result_var, index, prepared_index):
+        """Seed a loaded var's axis-sym fact and return the mask-term facts.
+
+        ``load`` is opaque to ``update_on_args`` (its value comes from memory),
+        so the fact is seeded here, where the three structural sources are all
+        live:
+
+          * the *address* -- the prepared sympy index, whose range-tree leaves
+            name the axes the loaded value varies over;
+          * the *mask* -- ``result_var.mask_vars``, each term resolved by
+            ``_npu_axis_syms_of_mask_term`` (a 2-D loaded mask therefore hands
+            ``{x0, x1}`` straight to its consumer);
+          * the ``other`` *fill* -- ``self._load_other``, the value upstream is
+            about to splice in on masked-off lanes.
+
+        Any unknown source yields TOP, so a consumer can never read a narrower
+        extent than the value really has. Returns the per-term mask facts so
+        the caller can record them without resolving the names twice.
+        """
+        if not isinstance(prepared_index, sympy.Expr):
+            prepared_index = index
+        mask_terms = tuple(getattr(result_var, "mask_vars", ()) or ())
+        mask_term_syms = {
+            term: _npu_axis_syms_of_mask_term(self, term) for term in mask_terms
+        }
+        if not isinstance(result_var, NPUTritonCSEVariable):
+            return mask_term_syms
+        syms = _npu_axis_syms_from_sympy(prepared_index)
+        for fact in list(mask_term_syms.values()) + [
+            _npu_axis_syms_of(self._load_other)
+        ]:
+            if syms is None or fact is None:
+                syms = None
+                break
+            syms = syms | fact
+        result_var._npu_axis_syms = syms
+        return mask_term_syms
+
     def _maybe_record_select_lane_load(
         self,
         name: str,
@@ -3794,6 +4240,7 @@ class NPUTritonKernel(TritonKernel):
         index: sympy.Expr,
         prepared_index: sympy.Expr | None = None,
         options=None,
+        mask_term_syms=None,
     ):
         """Structurally flag a stride-k select-lane load for the extract_slice
         rewrite, keyed by its result-var name.
@@ -3814,10 +4261,13 @@ class NPUTritonKernel(TritonKernel):
         rewrite, so no text classification is needed there. Gated on
         NPU_SELECT_EXTRACT_SLICE and only in linearize mode.
 
-        Alongside the lane/index, record the two shape facts the rewrite needs
-        (address inner extent, mask block shapes). They are read off the load's
-        IndexingOptions and the CSEProxy-maintained CSE shapes while both are
-        live, so the rewrite never has to scan the generated body.
+        Alongside the lane/index, record every shape fact the rewrite needs:
+        the address's inner extent, the mask block shapes, the axis-sym fact of
+        the loaded value, the per-term mask facts, and whether ``indexing()``
+        put a ``tl.broadcast_to`` on the pointer (with the shape it broadcast
+        to). They are read off the load's IndexingOptions, ``mask_vars`` and
+        the CSEProxy-maintained CSE metadata while all of them are live, so the
+        rewrite never has to parse or scan the generated body.
         """
         if not ncfg.select_extract_slice:
             return
@@ -3865,6 +4315,18 @@ class NPUTritonKernel(TritonKernel):
                 options, prepared_index
             ),
             "mask_terms": list(getattr(result_var, "mask_vars", ()) or ()),
+            # Axis-sym dataflow facts: which free axes the loaded value varies
+            # over, and the same per mask term (the rewrite needs the terms
+            # apart to tell the replaced inner mask from the rest).
+            "value_axis_syms": getattr(result_var, "_npu_axis_syms", None),
+            "mask_term_syms": dict(mask_term_syms or {}),
+            # ``append_broadcast``: indexing() widened the address to
+            # ``expand_shape``, so every non-1 entry of it is a slot the
+            # emitted pointer really spans, on top of the index's own axes.
+            "has_ptr_broadcast": bool(getattr(options, "expand_str", None)),
+            "ptr_expand_shape": tuple(
+                str(e) for e in (getattr(options, "expand_shape", None) or ())
+            ),
         }
 
     @staticmethod
@@ -3903,6 +4365,140 @@ class NPUTritonKernel(TritonKernel):
             if var is not None and not self._shape_inner_extent_is_one(
                 getattr(var, "shape", None)
             ):
+                return True
+        return False
+
+    def _select_lane_axis_slots(self, axis_name, slot_of_name, _seen=None):
+        """Tensor slots one range-tree axis name occupies, or None.
+
+        A free axis normally owns exactly one slot (``var_tensor_dims``). In
+        linearize mode a fused axis is decomposed into ``outer*c + inner`` and
+        recorded in ``tree_node_mapping``; such a name owns no slot of its own,
+        so it expands to the slots of the split children it maps to. A name
+        that is neither -- a foreign axis, or a reduction leaf -- yields None
+        and every caller fails safe.
+        """
+        slot = slot_of_name.get(axis_name)
+        if slot is not None:
+            return frozenset((slot,))
+        if _seen is None:
+            _seen = set()
+        if axis_name in _seen:
+            return None
+        _seen.add(axis_name)
+        for tree in self.range_trees:
+            mapped = (getattr(tree, "tree_node_mapping", {}) or {}).get(axis_name)
+            if mapped is None:
+                continue
+            slots = set()
+            for sym in getattr(mapped, "free_symbols", ()) or ():
+                part = self._select_lane_axis_slots(
+                    getattr(sym, "name", str(sym)), slot_of_name, _seen
+                )
+                if part is None:
+                    return None
+                slots |= part
+            return frozenset(slots)
+        return None
+
+    def _select_lane_syms_slots(self, syms, slot_of_name):
+        """Slots a set of axis names spans, or None if any cannot be placed."""
+        if syms is None:
+            return None
+        slots = set()
+        for name in syms:
+            part = self._select_lane_axis_slots(name, slot_of_name)
+            if part is None:
+                return None
+            slots |= part
+        return frozenset(slots)
+
+    def _select_lane_spanned_slots(self, target, ndim, slot_of_name):
+        """Exact set of tensor slots the loaded value spans, or None.
+
+        ``extract_slice`` sizes must describe the VALUE being sliced, not the
+        kernel tile. Both contributions are facts recorded at load() time, so
+        nothing here reads the generated body:
+
+          * ``value_axis_syms`` -- the axes the value varies over (address,
+            mask terms and ``other`` fill, unioned by ``_seed_load_axis_syms``
+            over the CSEProxy dataflow), mapped to slots here;
+          * ``has_ptr_broadcast`` -- ``indexing()`` emitted
+            ``tl.broadcast_to(addr, expand_shape)``, which gives the pointer a
+            real extent at every non-1 slot of that shape even where the
+            address itself does not vary.
+
+        None means some operand's placement could not be proven, so the caller
+        must leave the load untouched rather than guess a width of 1.
+        """
+        slots = self._select_lane_syms_slots(
+            target.get("value_axis_syms"), slot_of_name
+        )
+        if slots is None:
+            return None
+        if not target.get("has_ptr_broadcast"):
+            return slots
+        shape = target.get("ptr_expand_shape") or ()
+        if len(shape) != ndim:
+            return None
+        return slots | {s for s, extent in enumerate(shape) if extent != "1"}
+
+    def _select_lane_extract_sizes(
+        self,
+        target,
+        ndim,
+        inner_slot,
+        slot_to_name,
+        name_to_token,
+        inner_size,
+        *,
+        require_inner_unspanned=False,
+    ):
+        """Per-slot ``extract_slice`` sizes for one select-lane load.
+
+        The inner slot takes ``inner_size`` (caller's geometry); every other
+        slot takes its tile token when the loaded value spans that slot and
+        ``1`` when it does not. Returns ``None`` if the value's spanned slots
+        cannot be proven, if ``require_inner_unspanned`` is set and the value
+        already spans ``inner_slot``, or if a needed tile token is missing.
+        """
+        slot_of_name = {name: slot for slot, name in slot_to_name.items()}
+        spanned_slots = self._select_lane_spanned_slots(target, ndim, slot_of_name)
+        if spanned_slots is None:
+            return None
+        if require_inner_unspanned and inner_slot in spanned_slots:
+            return None
+        sizes = []
+        for s in range(ndim):
+            if s == inner_slot:
+                sizes.append(inner_size)
+                continue
+            axis = slot_to_name.get(s)
+            tok = name_to_token.get(axis)
+            if tok is None:
+                return None
+            sizes.append(tok if s in spanned_slots else "1")
+        return sizes
+
+    def _select_lane_other_mask_spans_inner(
+        self, target, inner_slot, inner_mask_tok, slot_of_name
+    ):
+        """True iff a mask term other than the replaced inner one spans the
+        inner slot -- or cannot be placed at all.
+
+        Case B swaps only the inner mask TOKEN for the widened-tail mask. Every
+        other term keeps its original extent, so one that carries the inner
+        slot (a coarse ``xmask``, or a derived predicate over the inner axis)
+        would be ANDed against the k*-wide lane mask and collide there
+        ("incompatible dimensions at index N"). The per-term axis-sym facts are
+        recorded at load() time, so this is a dataflow query, not a walk over
+        the emitted mask expression.
+        """
+        for term, syms in (target.get("mask_term_syms") or {}).items():
+            if term == inner_mask_tok:
+                continue
+            slots = self._select_lane_syms_slots(syms, slot_of_name)
+            if slots is None or inner_slot in slots:
                 return True
         return False
 
@@ -4041,7 +4637,36 @@ class NPUTritonKernel(TritonKernel):
         # loop and _npu_triton_compute_type. Non-RNG kernels keep the legacy
         # demoted-to-i32 behavior unchanged.
         self._npu_int64_exempt: bool = False
-        self._npu_linearize: bool = bool(ncfg.codegen_linearize) or force_linearize
+        # mix-order kernels keep the upstream body structure (xoffset =
+        # pid * RSPLIT_SIZE + tl.range(0, split_size, XBLOCK) pipeline):
+        # the NPU group-dispatch x-axis stepping is incompatible with it.
+        mix_order = bool(kwargs.get("mix_order_reduction", False))
+        if mix_order and force_linearize:
+            # The int64 safety net forces the group-dispatch linearize
+            # structure, which the upstream mix-order body (xoffset =
+            # pid * RSPLIT_SIZE + tl.range(...)) cannot run under. Refuse the
+            # kernel instead of silently dropping the >2^31 safety net.
+            raise NotImplementedError(
+                "mix-order reduction cannot be codegen'd with the int64 "
+                "force_linearize path; use an in-range index dtype or "
+                "disable mix_order_reduction for this graph"
+            )
+        # PyTorch < 2.15 lacks SIMDScheduling._build_combo_kernel and
+        # ComboKernel._codegen_sub_kernel_bodies, so upstream generic
+        # ComboKernel (e.g. during benchmark_combo_kernel) cannot inject the
+        # NPU linearize preamble; keep such sub-kernels on upstream headers.
+        disable_linearize = (
+            self._npu_disable_linearize
+            or mix_order
+            or (
+                bool(kwargs.get("is_combo_kernel", False))
+                and not getattr(self, "_npu_is_te_combo_subkernel", False)
+                and not _has_upstream_combo_hooks()
+            )
+        )
+        self._npu_linearize: bool = not disable_linearize and (
+            force_linearize or bool(ncfg.codegen_linearize)
+        )
         self._npu_assert_shapes = {}
         # Armed accumulator-init emission context (see _NPURowStateEmission);
         # set by reduction() for the duration of one upstream call, None
@@ -4066,8 +4691,8 @@ class NPUTritonKernel(TritonKernel):
         ).writeline
         # Set by TEComboSubKernel after construction; ordinary kernels leave
         # these unset and keep the existing dispatch behavior.
-        self._combo_num: Optional[int] = None
-        self._combo_local_tile: Optional[str] = None
+        self._combo_num: int | None = None
+        self._combo_local_tile: str | None = None
         self._axis_split_subs: Dict[sympy.Symbol, sympy.Expr] = {}
         # A reduction pass is created at the same boundary where codegen_body()
         # flushes a reduction loop.  Alias expressions are attached later, after
@@ -5381,6 +6006,16 @@ class NPUTritonKernel(TritonKernel):
             mask_constant_index=mask_constant_index,
             **kwargs,
         )
+        # Capture the prepared expression before tail rewrites. Broadcast or
+        # masked-load indices no longer describe the expression actually emitted.
+        index_expr_capture = getattr(self, "_npu_index_expr_capture", None)
+        if (
+            index_expr_capture is not None
+            and isinstance(result, IndexingOptions)
+            and result.expand_str is None
+            and self._load_mask is None
+        ):
+            index_expr_capture.append(result.index)
         if getattr(self, "_npu_capture_prepared_load_index", False):
             self._npu_prepared_load_index = (
                 result.index if isinstance(result, IndexingOptions) else None
@@ -5517,6 +6152,7 @@ class NPUTritonKernel(TritonKernel):
         # when the mask's axis-masks ⊆ the index's own: load stays linear, OOB safety kept.
         new_index_str = normalized_index_str
         new_expand_str = expand_str
+        dense_broadcast_shape = None
         if (
             self._load_mask is not None
             and not is_sympy_integer_like(index)
@@ -5544,6 +6180,8 @@ class NPUTritonKernel(TritonKernel):
                 if new_expand_str != dense:
                     new_index_str = f"tl.broadcast_to({new_index_str}, {dense})"
                     new_expand_str = dense
+                    if all(hasattr(tree, "tensor_dim") for tree in self.range_trees):
+                        dense_broadcast_shape = tuple(self.dense_size_list())
 
         if _masked_index_needs_nonnegative_clamp(result, self):
             new_index_str = f"tl.maximum({new_index_str}, 0)"
@@ -5563,6 +6201,8 @@ class NPUTritonKernel(TritonKernel):
             result.index,
             expand_shape=expand_shape,
         )
+        if dense_broadcast_shape is not None:
+            emitted._npu_dense_broadcast_shape = dense_broadcast_shape
         if getattr(self, "_npu_capture_prepared_load_index", False):
             # The select-lane guards read the address facts off the captured
             # IndexingOptions, so keep the capture pointing at the object that
@@ -5811,18 +6451,39 @@ class NPUTritonKernel(TritonKernel):
         return " * ".join(parts)
 
     def _npu_rsplit_out_dtype(self):
-        """Output dtype of the rsplit target output — the workspace element dtype.
-        Falls back to the single reduction node's dtype or float32."""
+        """Element dtype of the per-core partial workspace.
+
+        The workspace is the only place the r-axis split loses precision: the
+        partial kernel accumulates in fp32 and then stores one partial per core,
+        so a bf16/fp16 workspace rounds every partial before the combine sees it
+        and the final result drifts up to 2 ulp from the single-kernel fp32
+        reduction. Keep the workspace in fp32 for low-precision outputs; fp32
+        and integer outputs already are that dtype.
+
+        Returns None if the dtype cannot be resolved cleanly (callers must
+        decline rsplit rather than assume float32).
+        """
         try:
             target = getattr(self, "_npu_rsplit_target_out", None)
             if target is not None:
-                return V.graph.get_dtype(target)
-            feats = self.features
-            rnode = feats.reduction_nodes()[0]
-            name = rnode.node.get_name()
-            return V.graph.get_dtype(name)
-        except Exception:
+                out_dtype = V.graph.get_dtype(target)
+            else:
+                feats = self.features
+                rnode = feats.reduction_nodes()[0]
+                name = rnode.node.get_name()
+                out_dtype = V.graph.get_dtype(name)
+        except Exception:  # noqa: BLE001 - decline instead of guessing
+            log.debug(
+                "rsplit workspace dtype probe failed; declining rsplit",
+                exc_info=True,
+            )
+            return None
+        if ncfg.rsplit_fp32_partials and out_dtype in (
+            torch.float16,
+            torch.bfloat16,
+        ):
             return torch.float32
+        return out_dtype
 
     def _npu_ensure_rsplit_workspace(self):
         """Idempotently allocate the per-core partial workspace arg."""
@@ -5831,7 +6492,9 @@ class NPUTritonKernel(TritonKernel):
         from torch._inductor.codegen.common import WorkspaceArg, WorkspaceZeroMode
 
         total_cores = device_props.get_npu_vector_core_count()
-        out_dtype = self._npu_rsplit_out_dtype()
+        ws_dtype = self._npu_rsplit_out_dtype()
+        if _npu_rsplit_combine_acc_types(ws_dtype) is None:
+            return None
         x_total = self._npu_rsplit_x_total_numel()
         x_numel_expr = sympy.Integer(1)
         for tree in self.range_trees:
@@ -5841,14 +6504,24 @@ class NPUTritonKernel(TritonKernel):
         count = total_cores * x_numel_expr
         ws_arg = WorkspaceArg(
             count=count,
+            # UNINITIALIZED, not ZERO_ON_CALL: every rsplit-partial program
+            # unconditionally stores its (possibly zero) accumulator to its own
+            # workspace slot -- ``_acc = tl.full([R0_BLOCK, real_block_x0], 0,
+            # ...)`` is written to ``ws_ptr`` even when its [r0_lo, r0_hi)
+            # window is empty and the loop runs zero times. So no slot is left
+            # holding stale memory, and the combine kernel's full-core sum is
+            # correct without an extra workspace zeroing pass. ZERO_ON_CALL
+            # would launch an extra aclnnInplaceZero before every rsplit call
+            # for no correctness benefit and a measurable steady-state
+            # slowdown.
             zero_mode=WorkspaceZeroMode.UNINITIALIZED,
             device=V.graph.get_current_device_or_throw(),
             outer_name=WorkspaceArg.unique_name(),
             inner_name="ws_ptr",
-            dtype=out_dtype,
+            dtype=ws_dtype,
         )
         self.args.workspace_args.append(ws_arg)
-        self.npu_rsplit_ws = (ws_arg.inner_name, 0, x_total, out_dtype)
+        self.npu_rsplit_ws = (ws_arg.inner_name, 0, x_total, ws_dtype)
         return self.npu_rsplit_ws
 
     def iteration_ranges_codegen_header(
@@ -5880,9 +6553,20 @@ class NPUTritonKernel(TritonKernel):
         ):
             value_shape = ", ".join(map(str, value.shape))
             indexing_str += f".broadcast_to({value_shape})"
+        # Bound the partial store: only lanes with rsplit_id < rsplit_nsplit
+        # may write, otherwise an out-of-range program id writes past its
+        # workspace row into the next core's live data (issue #5371). Guard the
+        # WHOLE mask expression in parentheses so an existing "|" in the mask
+        # cannot let the bound bind only to the last operand (a | b & bound).
+        mask_str = indexing.mask_str
+        bound = "rsplit_id < rsplit_nsplit"
+        if mask_str and mask_str != "None":
+            store_mask = f"({mask_str}) & ({bound})"
+        else:
+            store_mask = bound
         return DeferredLine(
             name,
-            f"tl.store({ws_name} + (rsplit_id * ({x_total})) + ({indexing_str}), {value}, {indexing.mask_str})",
+            f"tl.store({ws_name} + (rsplit_id * ({x_total})) + ({indexing_str}), {value}, {store_mask})",
         )
 
     def store_reduction(self, name: str, index: sympy.Expr, value: CSEVariable):
@@ -6212,9 +6896,10 @@ class NPUTritonKernel(TritonKernel):
 
         # r-axis cross-core split: allocate the per-core partial workspace BEFORE
         # python_argdefs() so ws_ptr shows up in the signature. It holds total_thread *
-        # x_total partials (each core writes its own row), allocated with the OUTPUT dtype
-        # so ws_ptr is already typed — NPU rejects the bitwidth-changing cast a uint8
-        # workspace needs. zero_fill=False: every element is fully written, not accumulated.
+        # x_total partials (each core writes its own row), allocated in the workspace
+        # dtype (fp32 for fp16/bf16 outputs, see _npu_rsplit_out_dtype) so ws_ptr is
+        # already typed — NPU rejects the bitwidth-changing cast a uint8 workspace
+        # needs. zero_fill=False: every element is fully written, not accumulated.
         if self.npu_rsplit_partial and self.npu_rsplit_ws is None:
             self._npu_ensure_rsplit_workspace()
 
@@ -6375,9 +7060,26 @@ class NPUTritonKernel(TritonKernel):
                     free_nodes = [n for n in tree.nodes.values()
                                   if n.name not in tree_node_mapping]
                     npu_num_x_nodes += len(free_nodes)
-        inductor_meta = {
+        # inductor_meta_per_kernel() / inductor_meta_common() come from the tree
+        # that introduced upstream mix-order support; guard for older trees so a
+        # missing helper degrades to the explicit keys below instead of an
+        # AttributeError during codegen.
+        per_kernel_meta = getattr(self, "inductor_meta_per_kernel", None)
+        # Merge the upstream per-kernel keys first so the NPU-only entries
+        # below cannot be silently overwritten by a later update.
+        inductor_meta = (
+            dict(per_kernel_meta())
+            if per_kernel_meta is not None
+            else {}
+        )
+        inductor_meta.update({
             "grid_type": self._get_grid_type().__name__,
-            "autotune_hints": set(self.autotune_hints),
+            # Sorted like upstream inductor_meta_per_kernel: enum-set
+            # iteration order is identity based, so a raw set would make the
+            # generated source non-deterministic across processes.
+            "autotune_hints": tuple(
+                sorted(self.autotune_hints, key=lambda hint: hint.value)
+            ),
             "kernel_name": str(Placeholder.DESCRIPTIVE_NAME),
             "mutated_arg_names": mutated_args,
             "optimize_mem": optimize_mem,
@@ -6388,8 +7090,8 @@ class NPUTritonKernel(TritonKernel):
             "atomic_add_found": self.atomic_add_found,
             "npu_num_x_nodes": npu_num_x_nodes,
             "npu_rsplit_partial": self.npu_rsplit_partial,
-            **self.inductor_meta_common(),
-        }
+        })
+        inductor_meta.update(self.inductor_meta_common())
         # 2.13: upstream codegen_kernel stores inductor_meta on self so that
         # call_kernel (TritonKernel.call_kernel) can pass it to
         # generate_kernel_call. Mirror that here.
@@ -6413,11 +7115,20 @@ class NPUTritonKernel(TritonKernel):
             argdefs.append(ArgName(arg_name, is_constexpr=True))  # pre-3.6: constexprs stay out of signature
 
         for tree in self.range_trees:
+            if tree.is_reduction and self.persistent_reduction:
+                # Rn_BLOCK for persistent_reduction is defined in
+                # codegen_static_numels (mirrors upstream); adding it as a
+                # constexpr arg here would collide with that definition.
+                continue
             if tree.tensor_dim is None:
                 continue
             if tree.is_reduction and self.persistent_reduction:
                 continue
             add_constexpr_arg(f"{tree.prefix.upper()}BLOCK")
+
+        if getattr(self, "mix_order_reduction", False):
+            add_constexpr_arg("RSPLIT_SIZE")
+            add_constexpr_arg("NUM_STAGES")
 
         self.codegen_body()
         if self._npu_hoisted_1d_load_names:
@@ -6955,7 +7666,10 @@ class NPUTritonKernel(TritonKernel):
         if not targets:
             return
 
-        # slot -> node-name across all free (non-reduction) trees.
+        # slot -> node-name and node-name -> tile token across all free
+        # (non-reduction) trees. These two tables are the whole vocabulary the
+        # rewrite needs: the per-load extents come from the axis-sym facts
+        # recorded at load() time, not from the generated text.
         slot_to_name = {}
         name_to_token = {}
         for tree in self.range_trees:
@@ -6963,27 +7677,22 @@ class NPUTritonKernel(TritonKernel):
                 continue
             for nm, slot in (getattr(tree, "var_tensor_dims", {}) or {}).items():
                 slot_to_name[slot] = nm
-            name_to_token.update(
-                getattr(tree, "node_block_constexpr", {}) or {}
-            )
+            name_to_token.update(getattr(tree, "node_block_constexpr", {}) or {})
         if not slot_to_name:
             return
+
         ndim = self.triton_tensor_ndim()
         inner_slot = ndim - 1
         inner_name = slot_to_name.get(inner_slot)
         if inner_name is None:
             return
 
-        # Build extract sizes once (real per-slot tile tokens; inner slot -> 1).
-        sizes = []
+        # Every non-inner slot needs its tile token; the per-load sizes below
+        # pick between that token and 1. A missing token means this layout
+        # cannot be sliced at all → leave every load untouched.
         for s in range(ndim):
-            if s == inner_slot:
-                sizes.append("1")
-                continue
-            tok = name_to_token.get(slot_to_name.get(s))
-            if tok is None:
-                return  # a needed tile token is missing → leave loads untouched
-            sizes.append(tok)
+            if s != inner_slot and name_to_token.get(slot_to_name.get(s)) is None:
+                return
         offsets = ", ".join(["0"] * ndim)
         strides = ", ".join(["1"] * ndim)
         bcast = self.indexing_size_str(inner_slot)
@@ -7052,6 +7761,19 @@ class NPUTritonKernel(TritonKernel):
                 new_lines.append(line)
                 continue
 
+            # Size the non-inner slots from THIS load's value, not from the
+            # kernel tile: every slot the value's axis-sym fact places (address
+            # axes, mask terms, ``other`` fill) plus any slot the pointer's
+            # tl.broadcast_to widened keeps its tile token; unplaced slots take
+            # 1. An unknown fact or a real inner extent fails safe (None).
+            load_sizes = self._select_lane_extract_sizes(
+                target, ndim, inner_slot, slot_to_name, name_to_token, "1",
+                require_inner_unspanned=True,
+            )
+            if load_sizes is None:
+                new_lines.append(line)
+                continue
+
             lane_var = f"_es_lane{counter}"
             full_var = f"_es_full{counter}"
             counter += 1
@@ -7067,7 +7789,7 @@ class NPUTritonKernel(TritonKernel):
             slice_expr = self.overrides.extract_slice(
                 full_var,
                 "[" + offsets + "]",
-                "[" + ", ".join(sizes) + "]",
+                "[" + ", ".join(load_sizes) + "]",
                 "[" + strides + "]",
             )
             new_lines.append(f"{indent}{lhs} = {slice_expr}")
@@ -7135,28 +7857,41 @@ class NPUTritonKernel(TritonKernel):
             return None
         base_addr = self.index_to_str(base_index)
 
-        # The inner mask token (e.g. ``x1mask``) must be present in ``rest`` so we
-        # can replace it with a widened-tail mask. Without it we cannot safely
+        # Case B reconstructs the pointer directly from base_addr + lane, so it
+        # would silently drop the address broadcast indexing() asked for. The
+        # fact is the load's own ``append_broadcast`` (recorded at load() time
+        # as has_ptr_broadcast), not a scan of the emitted pointer.
+        if target.get("has_ptr_broadcast"):
+            return None
+
+        # The inner mask token (e.g. ``x1mask``) must be present so we can
+        # replace it with a widened-tail mask. Without it we cannot safely
         # bound the extra lanes the k*-wide load pulls in.
+        # Positional form only, exactly as upstream's load emission builds it
+        # (``tl.load(ptr, mask, other=...)``; see CSEPython / codegen_loader:
+        # the mask is always the second positional argument). Inductor never
+        # emits ``mask=`` as a keyword for its own loads, so a keyword form is
+        # a shape this rewrite did not generate and cannot vouch for:
+        # recognizing and rewriting it would be a post-generation AST edit of
+        # an unknown shape. Leave such a line untouched (fail safe, no
+        # rewrite) instead of extending the parse-and-rewrite chain to it.
         inner_mask_tok = f"{inner_name}mask"
-        if len(load_ast.args) < 2 or not _npu_ast_has_name(
-            load_ast.args[1], inner_mask_tok
-        ):
+        if len(load_ast.args) < 2:
+            return None
+        mask_ast = load_ast.args[1]
+        if not _npu_ast_has_name(mask_ast, inner_mask_tok):
             return None
 
         # Widening the inner lane also widens its mask, but every OTHER mask
-        # operand keeps its original shape. A per-tree ``<name>mask`` broadcasts
-        # against the widened lane; a *derived* predicate on the inner index
-        # (e.g. ``tmp2 = ge(x0, 4)``, still ``real_block`` wide) does not, and
-        # the emitted ``tl.load(..., tmp2 & _es_smask0 & x1mask)`` dies with
-        # "ValueError: Cannot make_shape_compatible: incompatible dimensions".
-        for _node in ast.walk(load_ast.args[1]):
-            if (
-                isinstance(_node, ast.Name)
-                and _node.id != inner_mask_tok
-                and not _node.id.endswith("mask")
-            ):
-                return None
+        # operand keeps its original shape. A per-node outer ``<name>mask``
+        # broadcasts against the widened lane; a derived predicate or coarse
+        # mask spanning the inner slot (e.g. ``tmp2 = ge(x0, 4)``, ``xmask``,
+        # or ``tmp0mask``) does not and collides with the k*-wide lane mask.
+        slot_of_name = {nm: slot for slot, nm in slot_to_name.items()}
+        if self._select_lane_other_mask_spans_inner(
+            target, inner_slot, inner_mask_tok, slot_of_name
+        ):
+            return None
 
         # Transitive inner-index guard: the widened mask swap below replaces
         # only the inner mask TOKEN. Any other mask term that carries a real
@@ -7173,19 +7908,17 @@ class NPUTritonKernel(TritonKernel):
             return None
 
         # extract_slice geometry: inner slot keeps its real tile block but with
-        # stride k; every other slot is identity (size = its tile token, stride 1).
-        sizes = []
-        strides = []
-        for s in range(ndim):
-            if s == inner_slot:
-                sizes.append(inner_tok)
-                strides.append(str(k))
-                continue
-            tok = name_to_token.get(slot_to_name.get(s))
-            if tok is None:
-                return None
-            sizes.append(tok)
-            strides.append("1")
+        # stride k; every other slot is identity stride 1, sized from THIS
+        # load's value — its tile token when the value's axis-sym fact places
+        # it on that slot and 1 when it does not (see
+        # _select_lane_spanned_slots).
+        sizes = self._select_lane_extract_sizes(
+            target, ndim, inner_slot, slot_to_name, name_to_token, inner_tok,
+            require_inner_unspanned=False,
+        )
+        if sizes is None:
+            return None
+        strides = [str(k) if s == inner_slot else "1" for s in range(ndim)]
 
         lane_var = f"_es_slane{counter}"
         full_var = f"_es_sfull{counter}"
@@ -7198,9 +7931,8 @@ class NPUTritonKernel(TritonKernel):
         inner_off = f"{inner_name}offset"
         inner_numel = f"{inner_name}numel"
         widened_mask = f"({k}*{inner_off} + {lane_var}) < {k}*{inner_numel}"
-        load_ast.args[1] = _npu_ast_replace_name(
-            load_ast.args[1], inner_mask_tok, fmask_var
-        )
+        replaced_mask = _npu_ast_replace_name(mask_ast, inner_mask_tok, fmask_var)
+        load_ast.args[1] = replaced_mask
         pointer = target["pointer"]
         load_ast.args[0] = ast.parse(
             f"{pointer} + ({base_addr} + {k}*{inner_off} + {lane_var})",
@@ -7271,6 +8003,74 @@ class NPUTritonKernel(TritonKernel):
                             )
                         call_args.append(SymbolicCallArg(var_name, node.length))
                         arg_types.append(type(node.length))
+
+
+# Triton element types supported by the two-stage rsplit workspace and combine
+# template. This table is the single source of truth shared by pre-Pass-2
+# admission (_npu_rsplit_outer_applicable / _npu_rsplit_dtype_blocked) and
+# combine codegen (_npu_rsplit_combine_acc_types).
+#
+# Deliberately excluded:
+# - torch.int64 / torch.float64: the partial's ws_ptr is rewritten (*i64 ->
+#   *i32 / *fp64 -> *fp32) by the kernel-wide 64-bit pointer downcast in
+#   codegen_kernel, so a 64-bit workspace only works if the combine mirrors
+#   that rewrite exactly. Keeping the two stages in step would mean carrying a
+#   second, independent downcast path in this template (the earlier version
+#   carried one for *fp64 only, via downcast_args, and none for *i64, which is
+#   how the int64 width mismatch got through). This path keeps one workspace
+#   element type per dtype instead and declines 64-bit outputs outright; the
+#   ordinary single-kernel reduction keeps handling them.
+# - torch.bool: the combine template accumulates with arithmetic addition
+#   (_acc + tmp0, tl.sum(_acc, 0)); in tl.int1 modular arithmetic 1 + 1 wraps
+#   to 0 (False) instead of PyTorch's bool sum semantics (True).
+# - complex / float8 / other dtypes not expressible by the combine template.
+#
+# Deliberately avoids torch._inductor.utils.triton_type(), because TE patches
+# that table for ordinary kernels.
+_NPU_RSPLIT_TL_TYPE = {
+    torch.float32: "tl.float32",
+    torch.float16: "tl.float16",
+    torch.bfloat16: "tl.bfloat16",
+    torch.int32: "tl.int32",
+    torch.int16: "tl.int16",
+    torch.int8: "tl.int8",
+    torch.uint8: "tl.uint8",
+}
+
+
+def _npu_rsplit_dtype_blocked(buf_name) -> bool:
+    """True when a buffer's dtype is unsupported by the two-stage rsplit
+    workspace/combine path (64-bit pointer downcast mismatch, bool modular-add
+    mismatch, complex/unsupported dtypes, or unresolvable buffer dtype).
+
+    Checked again after ``_npu_rsplit_live_output_name`` resolves
+    ``target_out`` because ``_npu_rsplit_outer_applicable`` can only see the
+    reduction node's dtype; a homogeneous epilogue could retype the live
+    output.
+    """
+    try:
+        dtype = V.graph.get_dtype(buf_name)
+    except Exception:
+        return True
+    return _npu_rsplit_combine_acc_types(dtype) is None
+
+
+def _npu_rsplit_combine_acc_types(out_dtype):
+    """(accumulator tl type, stored-value tl type, zero literal) for the rsplit
+    combine kernel, or None for a dtype the two-stage rsplit path must decline.
+
+    Floating outputs accumulate in fp32 (upstream's reduction convention: an
+    fp16/bf16 output is summed in fp32 and narrowed on store). Supported
+    integer outputs accumulate natively -- fp32 cannot hold an int32 partial
+    sum exactly, and storing an fp32 block through an integer pointer relies on
+    an implicit conversion.
+    """
+    out_tl = _NPU_RSPLIT_TL_TYPE.get(out_dtype)
+    if out_tl is None:
+        return None
+    if out_dtype.is_floating_point:
+        return "tl.float32", out_tl, "0.0"
+    return out_tl, out_tl, "0"
 
 
 def _npu_rsplit_out_binding(kernel):
@@ -7474,6 +8274,17 @@ def _npu_rsplit_outer_applicable(kernel, *, require_output_binding: bool = True)
     if require_output_binding and _npu_rsplit_out_binding(kernel) is None:
         return False
 
+    # Decline rsplit for any output dtype not supported by the workspace and
+    # combine template (e.g. int64/float64 whose ws_ptr is downcast in the
+    # partial kernel, bool where tl.int1 addition wraps 1+1 to 0, complex, or
+    # unresolvable dtypes). Let the ordinary single-kernel path run instead.
+    try:
+        rsplit_out_dtype = kernel._npu_rsplit_out_dtype()
+    except Exception:
+        return False
+    if _npu_rsplit_combine_acc_types(rsplit_out_dtype) is None:
+        return False
+
     total_cores = device_props.get_npu_vector_core_count()
     # x (output) size hint: product of all non-reduction tree numels (invariant
     # before and after _apply_linearize / tree_node_mapping).
@@ -7517,6 +8328,53 @@ def _npu_rsplit_outer_applicable(kernel, *, require_output_binding: bool = True)
         return False
 
     return True
+
+
+def _has_upstream_combo_hooks() -> bool:
+    """Whether upstream Inductor exposes the 2.15+ ComboKernel extension hooks."""
+    from torch._inductor.codegen.triton_combo_kernel import ComboKernel
+
+    return hasattr(TritonScheduling, "_build_combo_kernel") and hasattr(
+        ComboKernel, "_codegen_sub_kernel_bodies"
+    )
+
+
+# Dtypes whose pointer argument a noinline device function can legalize below
+# Ascend950. Measured on triton-ascend 3.6.0 (910B2): float32, float16, bfloat16,
+# int64, int32, int16, int8, uint8, bool all compile; float64 fails MLIR
+# compilation. Only float64 is rejected. (rmch P0: the old empty set rejected
+# float32 too, contradicting test_generic_static_float_noinline_linearized_dispatch.)
+# On Ascend950 (soc >= 260) noinline pointers fail for every dtype;
+# _triton_supports_noinline_pointers() gates that SoC out before this table.
+_NOINLINE_PTR_OK_DTYPES = (
+    torch.float32,
+    torch.float16,
+    torch.bfloat16,
+    torch.int64,
+    torch.int32,
+    torch.int16,
+    torch.int8,
+    torch.uint8,
+    torch.bool,
+)
+
+
+def _npu_noinline_ptr_unsupported(dtype) -> bool:
+    return dtype not in _NOINLINE_PTR_OK_DTYPES
+
+
+def _dep_is_unsupported_noinline_ptr(dep) -> bool:
+    """True when a dependency has a pointer dtype CANN noinline cannot legalize."""
+    try:
+        return _npu_noinline_ptr_unsupported(V.graph.get_dtype(dep.name))
+    except (AttributeError, RuntimeError, KeyError):
+        return False
+
+
+class NPUNonLinearizedComboKernel(NPUTritonKernel):
+    """Emit upstream range headers from construction for generic combo members."""
+
+    _npu_disable_linearize = True
 
 
 _INT32_MIN, _INT32_MAX = -(2**31), 2**31 - 1
@@ -7621,6 +8479,245 @@ class NPUTritonScheduling(TritonScheduling):
                 return "estimated UB use exceeds capacity"
         return None
 
+    def _build_combo_kernel(
+        self,
+        fusion_pns,
+        node_schedule_map,
+        enable_autotune,
+        mixed_sizes,
+        per_subkernel_blocks,
+        only_gen_src_code,
+    ):
+        """Build upstream generic combos with the NPU linearize preamble."""
+        from .triton_combo_kernel import (
+            NPUComboKernel,
+            _triton_supports_noinline_pointers,
+        )
+
+        if per_subkernel_blocks and not _triton_supports_noinline_pointers():
+            # Keep the combo on inline dispatch instead of emitting a device
+            # function the backend cannot compile. Demote before constructing
+            # NPUComboKernel and its sub-kernels so outer dispatch, higher-dim
+            # fallback, and pid_cache agree.
+            per_subkernel_blocks = False
+
+        dynamic_numel_nodes = {
+            pn: any(
+                not isinstance(numel, (int, sympy.Integer))
+                for prefix, numel in node_schedule_map[pn].tiling.items()
+                if not prefix_is_reduction(prefix)
+            )
+            for pn in fusion_pns
+        }
+        if per_subkernel_blocks and any(dynamic_numel_nodes.values()):
+            # The current CANN noinline path rejects dynamic generic combos in
+            # MLIR. Keep the generic combo, but use its working inline dispatch.
+            per_subkernel_blocks = False
+
+        if per_subkernel_blocks and any(
+            _dep_is_unsupported_noinline_ptr(dep)
+            for pn in fusion_pns
+            for dep in pn.read_writes.reads | pn.read_writes.writes
+        ):
+            # Below Ascend950, CANN legalizes pointer args for float32/float16/
+            # bfloat16/int64/int32/int16/int8/uint8/bool on noinline device calls;
+            # only float64 fails MLIR compilation (Ascend950 is already demoted
+            # by _triton_supports_noinline_pointers above). Keep the generic combo,
+            # but use its inline dispatch when any dependency is float64.
+            per_subkernel_blocks = False
+
+        kernel = NPUComboKernel(
+            triton_kernel_cls=self.kernel_type,
+            enable_autotune=enable_autotune,
+            mixed_sizes=mixed_sizes,
+            per_subkernel_blocks=per_subkernel_blocks,
+        )
+        for pn in fusion_pns:
+            node_info = node_schedule_map[pn]
+            free_numels = [
+                (prefix, numel)
+                for prefix, numel in node_info.tiling.items()
+                if not prefix_is_reduction(prefix)
+            ]
+            has_dynamic_numel = dynamic_numel_nodes[pn]
+            has_higher_grid_dim = any(
+                prefix in ("y", "z") for prefix, _ in free_numels
+            )
+            use_upstream_codegen = has_dynamic_numel or (
+                not per_subkernel_blocks and has_higher_grid_dim
+            )
+            if use_upstream_codegen:
+                # Generic combos do not yet plumb per-node dynamic numel args
+                # through the NPU preamble. Inline dispatch is also x-only,
+                # whereas linearized NPU indexing expects a flattened x/y tile.
+                # Select the class before construction: range headers are emitted
+                # by NPUTritonKernel.__init__, so toggling the flag later is too late.
+                triton_kernel_cls = NPUNonLinearizedComboKernel
+            else:
+                triton_kernel_cls = self.kernel_type
+            subkernel = NPUComboKernel.create_triton_kernel(
+                node_info.tiling,
+                features=node_info.features,
+                optimize_mask=not mixed_sizes,
+                triton_kernel_cls=triton_kernel_cls,
+                tiling_scores=node_info.tiling_scores,
+                per_subkernel_blocks=per_subkernel_blocks,
+            )
+            self.process_kernel(
+                kernel.create_sub_kernel(subkernel),
+                node_info.node_schedule,
+                only_gen_src_code,
+            )
+        return kernel
+
+    @staticmethod
+    def _npu_has_64bit_non_linearizable_member(nodes, effective_per_subkernel_blocks):
+        """True if any member both requires 64-bit indexing and cannot linearize
+        inside generic ``NPUComboKernel`` (dynamic numel or 2D+ inline dispatch).
+
+        Past 2**31 elements (or unbacked dynamic shapes), non-linearized NPU
+        indexing upcasts tile aranges to int64 and doubles UB / miscomputes,
+        while generic combos cannot yet linearize dynamic or 2D+ inline
+        members. Fall back to standalone ``NPUTritonKernel`` where
+        ``force_linearize`` runs safely.
+        """
+        for pn in nodes:
+            members = pn.get_nodes()
+            if not members:
+                continue
+            _, (numel, rnumel) = max(
+                members, key=lambda n: int(n.is_reduction())
+            ).group
+            is_dynamic = not isinstance(numel, (int, sympy.Integer))
+            buffer_names = OrderedSet()
+            for node in members:
+                buffer_names.update(node.get_buffer_names())
+                buffer_names.update(node.used_buffer_names())
+            try:
+                buffers = [V.graph.get_buffer(name) for name in buffer_names]
+                needs_64bit = not TritonScheduling.can_use_32bit_indexing(
+                    numel * rnumel, buffers
+                )
+            except Exception:
+                needs_64bit = True
+                buffers = []
+            if not needs_64bit:
+                # ``force_linearize`` keys off ``select_index_dtype``, which
+                # returns ``tl.int64`` for a 64-bit *element* dtype just as it
+                # does past 2**31 elements. Such a member has the linearize
+                # structure forced back on after construction, so it cannot be
+                # linearized inside the generic combo either and needs the same
+                # fallback even though the numel gate says int32 suffices.
+                if not any(
+                    buf.get_dtype() in (torch.int64, torch.float64)
+                    for buf in buffers
+                ):
+                    continue
+                needs_64bit = True
+            if is_dynamic:
+                return True
+            if not effective_per_subkernel_blocks:
+                # 1D static tensors stay linearized on NPUTritonKernel (single x
+                # axis); multi-dim tensors may tile onto y/z and would require
+                # NPUNonLinearizedComboKernel.
+                for buf in buffers:
+                    try:
+                        non_unit_dims = sum(
+                            1
+                            for s in buf.get_size()
+                            if not V.graph.sizevars.statically_known_equals(s, 1)
+                        )
+                        if non_unit_dims > 1:
+                            return True
+                    except Exception:
+                        return True
+        return False
+
+    @classmethod
+    def _npu_should_fallback(cls, nodes, per_subkernel_blocks):
+        """Keep the NPU fallback when upstream generic combo cannot safely fuse.
+
+        Falls back on:
+          1. PyTorch < 2.15 lacking upstream ``_build_combo_kernel`` /
+             ``_codegen_sub_kernel_bodies`` hooks (needed by ``NPUComboKernel``).
+          2. Members that simultaneously need 64-bit indexing (requiring
+             linearize on NPU) and non-linearized upstream combo codegen
+             (dynamic shapes or 2D+ inline dispatch).
+          3. Mismatched ``max``/``min`` arg-reduction r-axes under effective
+             inline dispatch (single shared ``R0_BLOCK`` clamps indices).
+        """
+        from .triton_combo_kernel import _triton_supports_noinline_pointers
+
+        if not _has_upstream_combo_hooks():
+            return True
+
+        effective_per_subkernel_blocks = (
+            bool(per_subkernel_blocks) and _triton_supports_noinline_pointers()
+        )
+        if effective_per_subkernel_blocks:
+            for pn in nodes:
+                members = pn.get_nodes()
+                if members:
+                    _, (numel, _) = max(
+                        members, key=lambda n: int(n.is_reduction())
+                    ).group
+                    if not isinstance(numel, (int, sympy.Integer)):
+                        effective_per_subkernel_blocks = False
+                        break
+                if any(
+                    _dep_is_unsupported_noinline_ptr(dep)
+                    for dep in pn.read_writes.reads | pn.read_writes.writes
+                ):
+                    effective_per_subkernel_blocks = False
+                    break
+
+        if cls._npu_has_64bit_non_linearizable_member(
+            nodes, effective_per_subkernel_blocks
+        ):
+            return True
+        if effective_per_subkernel_blocks:
+            return False
+        return cls._npu_reduction_rnumels_disagree(nodes)
+
+    @staticmethod
+    def _npu_reduction_rnumels_disagree(nodes):
+        """Whether arg-reduction combo members' r-axes differ in length.
+
+        Handing these combos to upstream ``ComboKernel`` produces one
+        ``size_hints`` entry and one shared ``R0_BLOCK`` for the whole kernel:
+        ``ComboKernel.select_combo_heuristics`` only keeps the hints of the
+        reduction member with the largest x hint. When two reduction members
+        have different r-axes, one of them then runs its reduction loop with the
+        other's block width, and the index accumulator of ``max``/``min`` is
+        clamped to the shorter r-axis. ``values`` stay correct, so only
+        ``indices`` are wrong -- silently, with no error.
+
+        Such combos keep using the NPU fallback until per-subkernel block
+        arguments are wired up; everything else still delegates upstream, so the
+        kernel-count semantics this MR restores are unaffected.
+        """
+        rnumels = []
+        needs_index = False
+        for pn in nodes:
+            members = pn.get_nodes()
+            if not any(n.is_reduction() for n in members):
+                continue
+            red = max(members, key=lambda n: int(n.is_reduction()))
+            _, (_, rnumel) = red.group
+            rnumels.append(V.graph.sizevars.simplify(rnumel))
+            # ``max``/``min`` go through ArgReduction and also produce in-axis
+            # indices (``argmax_with_value`` at the IR level); ``sum``/``mean``
+            # only fold to a scalar.
+            buf = getattr(getattr(red, "node", None), "data", None)
+            if "arg" in str(getattr(buf, "reduction_type", "")):
+                needs_index = True
+        if len(rnumels) < 2:
+            return False
+        first = rnumels[0]
+        if not any(r != first for r in rnumels[1:]):
+            return False
+        return needs_index
+
     def codegen_combo_kernel(self, combo_kernel_node):
         from .triton_combo_kernel import (
             TEComboKernel,
@@ -7635,7 +8732,11 @@ class NPUTritonScheduling(TritonScheduling):
         reason = self._te_combo_reject_reason(nodes)
         if reason is not None:
             log.debug("TE combo rejected: %s", reason)
-            self._codegen_combo_fallback(nodes)
+            if self._npu_should_fallback(nodes, combo_kernel_node.per_subkernel_blocks):
+                log.debug("combo has mismatched reduction r-axes, keep NPU fallback")
+                self._codegen_combo_fallback(nodes)
+            else:
+                super().codegen_combo_kernel(combo_kernel_node)
             return
 
         infos = {}
@@ -7726,7 +8827,11 @@ class NPUTritonScheduling(TritonScheduling):
             )
         ):
             log.debug("TE combo rejected: unsupported tiling or partition")
-            self._codegen_combo_fallback(nodes)
+            if self._npu_should_fallback(nodes, combo_kernel_node.per_subkernel_blocks):
+                log.debug("combo has mismatched reduction r-axes, keep NPU fallback")
+                self._codegen_combo_fallback(nodes)
+            else:
+                super().codegen_combo_kernel(combo_kernel_node)
             return
 
         generated = []
@@ -7750,12 +8855,12 @@ class NPUTritonScheduling(TritonScheduling):
                 sub.set_combo_slot(slot, f"local_tile_{slot}")
                 combo.create_sub_kernel(sub)
                 schedules.append(info.node_schedule)
-            for sub in combo.sub_kernels:
-                self._npu_repermute_tensor_dims(sub, sub.features)
             for sub, schedule in zip(combo.sub_kernels, schedules):
+                # re-permute + linearize preamble is emitted inside
+                # codegen_node_schedule_with_kernel, which is the single entry
+                # point shared by this path, codegen_node_schedule and upstream's
+                # benchmark codegen.
                 self.codegen_node_schedule_with_kernel(schedule, sub)
-            for sub, schedule in zip(combo.sub_kernels, schedules):
-                self._apply_linearize(sub, schedule)
 
             with V.set_kernel_handler(combo):
                 src = combo.codegen_kernel()
@@ -7789,6 +8894,11 @@ class NPUTritonScheduling(TritonScheduling):
             self.scheduler.buffer_names_to_free.update(pending_frees)
         self.free_buffers_in_scheduler()
 
+    # NOTE: ``benchmark_combo_kernel`` is deliberately NOT overridden.  The
+    # upstream benchmark and (after #47844) the TE-reject final codegen both
+    # reach ``_build_combo_kernel``; using one construction path keeps their
+    # dispatch semantics aligned.  The benchmark's generic ComboKernel needs
+    # the NPU preamble independently of the final TE-reject routing.
     def create_kernel_choices(self, kernel_features, kernel_args, kernel_kwargs):
         """Override to always use NPUTritonKernel."""
         return [self.kernel_type(*kernel_args, **kernel_kwargs)]
@@ -7939,27 +9049,28 @@ class NPUTritonScheduling(TritonScheduling):
         tiling = self.select_tiling(
             node_schedule, kernel_features.numel, kernel_features.reduction_numel
         )
-        kernels = self.create_kernel_choices(
-            kernel_features, [tiling], {"features": kernel_features}
-        )
-        # Pre-permute tensor_dim per range_tree from the actual memory strides of
-        # node_schedule reads/writes. Must run BEFORE codegen_node_schedule_with_kernel:
-        # that pass emits body lines (tl.full, tl.broadcast_to, tl.sum) by stringifying
-        # dense_size_str() at emit time, so a later tensor_dim change leaves stale shapes.
-        # See _npu_repermute_tensor_dims.
-        for kernel in kernels:
-            self._npu_repermute_tensor_dims(kernel, kernel_features)
-            # Issue #5017: single-kernel batches run the linearize pass inside
-            # codegen_node_schedule_with_kernel (covers the benchmarking entry);
-            # multi-kernel batches keep the skip via the len(kernels) == 1 gate.
-            kernel._npu_multi_kernel = len(kernels) > 1
-            kernel._npu_allow_rsplit = len(kernels) == 1
-        for kernel in kernels:
-            self.codegen_node_schedule_with_kernel(node_schedule, kernel)
 
-        if kernels and kernels[0]._npu_linearize:
-            self._apply_linearize(kernels[0] if len(kernels) == 1 else None, node_schedule)
+        def _codegen_kernels(allow_rsplit: bool):
+            ks = self.create_kernel_choices(
+                kernel_features, [tiling], {"features": kernel_features}
+            )
+            for k in ks:
+                k._npu_allow_rsplit = allow_rsplit and len(ks) == 1
+                self.codegen_node_schedule_with_kernel(node_schedule, k)
+            return ks
 
+        def _finalize_kernels(ks):
+            MultiKernel.merge_workspaces_inplace(ks)
+            for k in ks:
+                with V.set_kernel_handler(k):
+                    src_code = k.codegen_kernel()
+                kernel_name = self.define_kernel(src_code, node_schedule, k)
+                log.debug("Generating kernel code with kernel_name: %s", kernel_name)
+                k.kernel_name = kernel_name
+                from torch._inductor.codecache import code_hash
+                k.code_hash = code_hash(src_code)
+
+        kernels = _codegen_kernels(allow_rsplit=True)
         # r-axis cross-core split was decided before Pass 2 codegen so masks,
         # loops, and workspace stores were emitted natively without source
         # rewriting. Pair it with the combine kernel below.
@@ -7969,28 +9080,36 @@ class NPUTritonScheduling(TritonScheduling):
             else None
         )
 
-        MultiKernel.merge_workspaces_inplace(kernels)
-        for kernel in kernels:
-            with V.set_kernel_handler(kernel):
-                src_code = kernel.codegen_kernel()
-            kernel_name = self.define_kernel(src_code, node_schedule, kernel)
-            log.debug("Generating kernel code with kernel_name: %s", kernel_name)
-            kernel.kernel_name = kernel_name
-            from torch._inductor.codecache import code_hash
-            kernel.code_hash = code_hash(src_code)
-        del kernel
-
-        # Build + register the combine kernel (literal template) once the
-        # partial kernel has been emitted (so its workspace arg is finalized).
-        combine_info = None
-        if rsplit_kernel is not None and rsplit_kernel.npu_rsplit_ws is not None:
-            combine_info = self._npu_emit_rsplit_combine(rsplit_kernel, node_schedule)
-            if combine_info is None:
-                # Couldn't build combine — fall back to single-kernel path by
-                # clearing the flag would require re-codegen; instead error loud
-                # in debug, else just proceed (partial wrote workspace, but no
-                # combine — that would be wrong, so disable rsplit entirely).
+        # Combine source + launch info are PREPARED before any kernel is
+        # registered. _npu_prepare_rsplit_combine builds the template and the
+        # launch descriptor but registers nothing, so a bailout here leaves no
+        # partial kernel behind: a discarded partial never reaches
+        # define_kernel, hence never reaches the wrapper's compile path, and a
+        # compile or load failure of a kernel nobody launches can no longer
+        # break the single-kernel fallback.
+        prepared_combine = None
+        if rsplit_kernel is not None:
+            prepared_combine = self._npu_prepare_rsplit_combine(rsplit_kernel)
+            if prepared_combine is None:
+                # Never launch the partial kernel alone: it wrote only to
+                # ws_ptr and left the real output unwritten. Discard the
+                # unregistered partial and re-codegen a clean single-kernel
+                # choice with rsplit disabled.
+                log.debug(
+                    "[NPU] rsplit combine could not be prepared after Pass 2; "
+                    "re-codegening single-kernel path with rsplit disabled"
+                )
                 rsplit_kernel = None
+                kernels = _codegen_kernels(allow_rsplit=False)
+
+        # Registration order is unchanged: partial first, combine second.
+        _finalize_kernels(kernels)
+
+        combine_info = None
+        if rsplit_kernel is not None:
+            combine_info = self._npu_register_rsplit_combine(
+                prepared_combine, node_schedule, rsplit_kernel
+            )
 
         final_kernel: Any
         if len(kernels) > 1:
@@ -8035,22 +9154,32 @@ class NPUTritonScheduling(TritonScheduling):
 
         self.free_buffers_in_scheduler()
 
-    def _npu_emit_rsplit_combine(self, partial, node_schedule):
-        """Build + register the combine kernel for the r-axis split.
+    def _npu_prepare_rsplit_combine(self, partial):
+        """Build the combine kernel source + launch descriptor for the r-axis
+        split, WITHOUT registering anything.
 
         The combine reads the per-core partials workspace[total_thread, x_total]
         and sums over the total_thread axis into the real output[x_total]. This
-        is a tiny static OUTER reduction (reduce dim == total_thread == 40), so
+        is a tiny static OUTER reduction (reduce dim == total_thread == the vector
+        core count), so
         its loads are fully contiguous and it never hits the dynamic-mask
-        non-linearization. Emitted as a literal templated kernel (the shape is
-        fixed) and registered via define_kernel.
+        non-linearization. The shape is fixed, so it is a literal templated
+        kernel.
 
-        Returns a dict with the info needed to launch it, or None on failure.
+        This function must stay free of side effects on the wrapper: it is
+        called before the partial kernel is defined precisely so that a None
+        return can discard the partial before it enters the wrapper's compile
+        path. Registration happens afterwards in
+        ``_npu_register_rsplit_combine``.
+
+        Returns a dict carrying the source and the info needed to launch it, or
+        None when this split cannot be combined (missing workspace, no output
+        binding, or an output dtype the template does not support).
         """
         ws = getattr(partial, "npu_rsplit_ws", None)
         if ws is None:
             return None
-        ws_name, ws_offset, x_total, out_dtype = ws
+        ws_name, ws_offset, x_total, ws_dtype = ws
         total_cores = device_props.get_npu_vector_core_count()
 
         # Real output buffer (outer graph name) + its inner arg name.
@@ -8058,6 +9187,12 @@ class NPUTritonScheduling(TritonScheduling):
         if binding is None:
             return None
         out_outer = binding[0]
+        # The combine loads the (possibly fp32) workspace and stores the real
+        # output, whose dtype follows the graph buffer, not the workspace.
+        try:
+            out_dtype = V.graph.get_dtype(out_outer)
+        except Exception:
+            out_dtype = ws_dtype
 
         # x_total as an int when static (the common case); else symbolic name.
         x_numel_expr = sympy.Integer(1)
@@ -8072,14 +9207,22 @@ class NPUTritonScheduling(TritonScheduling):
         # x size hint for the heuristic; r is the static core count.
         size_hints = {"x": int(x_total_hint), "r0_": total_cores}
         from torch._inductor.codegen.triton_utils import _type_of
-        dt_star = _type_of(out_dtype)  # e.g. "*fp32"
-        # This meta bypasses the signature downcast loop in codegen_kernel, so
-        # fp64 out_dtype must downcast here for _wrap_launcher_with_downcast
-        # to handle it like every other fp64 kernel.
-        merge_downcast = {}
-        if dt_star == "*fp64":
-            merge_downcast = {"in_ptr0": "*fp64", "out_ptr0": "*fp64"}
-            dt_star = "*fp32"
+        ws_star = _type_of(ws_dtype)  # e.g. "*fp32"
+        out_star = _type_of(out_dtype)  # e.g. "*bf16"
+        acc_types = _npu_rsplit_combine_acc_types(out_dtype)
+        if acc_types is None:
+            log.debug(
+                "[NPU] rsplit combine: unsupported output dtype %s", out_dtype
+            )
+            return None
+        acc_tl, store_tl, acc_zero = acc_types
+        # Narrow back to the output dtype on store when the accumulator is
+        # wider (fp32 accumulator for an fp16/bf16 output). 64-bit outputs are
+        # declined outright by the shared dtype allowlist before the combine is
+        # built: this meta bypasses the signature downcast loop in
+        # codegen_kernel, so a 64-bit pointer here could not be handled by
+        # _wrap_launcher_with_downcast and must never reach this template.
+        store_val = "tmp2" if store_tl == acc_tl else f"tmp2.to({store_tl})"
         # Build the combine-kernel attrs config directly (config_of() resolves alignment
         # via scheduler.name_to_buf, but our "in_ptr0"/"out_ptr0" aren't real graph buffers).
         # Mark pointers (0,1) and static xnumel (2) 16-divisible: workspace+output are
@@ -8103,12 +9246,11 @@ class NPUTritonScheduling(TritonScheduling):
             })
         triton_meta = {
             "signature": {
-                "in_ptr0": dt_star,
-                "out_ptr0": dt_star,
+                "in_ptr0": ws_star,
+                "out_ptr0": out_star,
                 "xnumel": "i32",
                 "r0_numel": "i32",
             },
-            **({"downcast_args": merge_downcast} if merge_downcast else {}),
             "device": DeviceProperties.create(V.graph.get_current_device_or_throw()),
             "constants": {"r0_numel": total_cores},
             "mix_mode": "aiv",
@@ -8182,27 +9324,40 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
         x0index = x0offset + tl.arange(0, real_block_x0)[None, :]
         x0 = x0index
         x0mask = x0index < x0numel
-        _acc = tl.full([R0_BLOCK, real_block_x0], 0, tl.float32)
+        _acc = tl.full([R0_BLOCK, real_block_x0], {acc_zero}, {acc_tl})
         for r0_offset in range(0, r0_numel, R0_BLOCK):
             r0_index = r0_offset + tl.arange(0, R0_BLOCK)[:, None]
             r0_mask = r0_index < r0_numel
-            tmp0 = tl.load(in_ptr0 + (x0 + {int(x_total_hint)}*r0_index), r0_mask & x0mask, eviction_policy='evict_first', other=0.0).to(tl.float32)  # noqa: B950
+            tmp0 = tl.load(in_ptr0 + (x0 + {int(x_total_hint)}*r0_index), r0_mask & x0mask, eviction_policy='evict_first', other={acc_zero}).to({acc_tl})  # noqa: B950
             tmp1 = _acc + tmp0
             _acc = tl.where(r0_mask & x0mask, tmp1, _acc)
         tmp2 = tl.sum(_acc, 0)[None, :]
-        tl.store(out_ptr0 + (x0), tmp2, x0mask)
+        tl.store(out_ptr0 + (x0), {store_val}, x0mask)
 '''
-        combine_kernel_name = self.define_kernel(src, node_schedule, partial)
         return {
-            "kernel_name": combine_kernel_name,
+            "src": src,
             "ws_name": ws_name,
             "ws_offset": ws_offset,
             "out_outer": out_outer,
             "x_total_hint": int(x_total_hint),
             "total_cores": total_cores,
+            "ws_dtype": ws_dtype,
             "out_dtype": out_dtype,
             "triton_meta": triton_meta,
         }
+
+    def _npu_register_rsplit_combine(self, prepared, node_schedule, partial):
+        """Register the prepared combine kernel with the wrapper and return the
+        launch descriptor.
+
+        Called only after the partial kernel has been defined, so the two
+        kernels keep their original registration order (partial, then combine)
+        and the launch order in ``_npu_call_rsplit_kernels`` is unchanged.
+        """
+        combine_info = dict(prepared)
+        src = combine_info.pop("src")
+        combine_info["kernel_name"] = self.define_kernel(src, node_schedule, partial)
+        return combine_info
 
     def _npu_call_rsplit_kernels(self, partial, combine_info):
         """Emit the two-stage launch into the wrapper:
@@ -8248,7 +9403,7 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
             combine_info["total_cores"],
         ]
         c_arg_types = [
-            combine_info["out_dtype"],
+            combine_info["ws_dtype"],
             combine_info["out_dtype"],
             int,
             int,
@@ -9254,6 +10409,7 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                     # Lengths must be a permutation of the basis lengths.
                     used = [False] * len(basis_ranges)
                     pairing = {}  # this-node index_var -> basis index_var
+                    pairing_syms = {}  # same pairing, keyed by sympy symbol
                     ok = len(var_range) == len(basis_ranges)
                     for index_i, size_i in zip(index_var, var_range):
                         match_j = None
@@ -9271,10 +10427,30 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                             break
                         used[match_j] = True
                         pairing[str(index_i)] = basis_vars[match_j]
+                        pairing_syms[index_i] = basis_vars[match_j]
                     if ok and str(index_var) != str(basis_vars):
-                        for name, basis_sym in pairing.items():
-                            tree_node_mapping[name] = basis_sym
-                            matcher[f"{name} = {name}index"] = f"{name} = {basis_sym}"
+                        # Equal lengths do NOT make the pairing an alias: it preserves
+                        # each axis' EXTENT, not the flat index of the iteration point.
+                        # Two views of one tree can hold equal-length axes at DIFFERENT
+                        # divisors — gradient backward over dim=(0,-1) on (3,3,3) carries
+                        # x0=xindex%3 / x1=xindex//3 alongside x2=xindex%9 / x3=xindex//9,
+                        # lengths 3 and 9 either way. Aliasing x3->x0 and x2->x1 there
+                        # re-points that view's loads and the shared accumulating store at
+                        # a different element (the two per-dim contributions collapse onto
+                        # the diagonal: real wrong values, not precision). So take the
+                        # cheap alias only when the substitution provably leaves the flat
+                        # index unchanged; a non-identity second view is folded EXACTLY,
+                        # as div/mod of the basis flat index, by the dual-decomposition
+                        # pass (_fold_redundant_range_tree_decomposition) below, which
+                        # keeps the single flat tile space this branch exists to protect.
+                        folded_flat = sympy_subs(
+                            indexer(list(index_var), list(var_range)), pairing_syms
+                        )
+                        basis_flat = indexer(list(basis_vars), list(basis_ranges))
+                        if sympy.expand(folded_flat - basis_flat) == 0:
+                            for name, basis_sym in pairing.items():
+                                tree_node_mapping[name] = basis_sym
+                                matcher[f"{name} = {name}index"] = f"{name} = {basis_sym}"
 
             # Second pass: detect flattened auxiliary nodes.
             # Pattern: one node has divisor=1 and length==tree.numel (the flat
@@ -10204,12 +11380,17 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                             shape == ()
                             and not _npu_kernel_is_degenerate(kernel)
                             and var.shape is not None
-                            and tuple(var.shape) == (1,)
+                            and tuple(var.shape) != ()
                         ):
                             # codegen_kernel strips scalar broadcasts only for
                             # degenerate kernels. Use the same predicate here so
                             # assertions match the emitted value, including casts.
-                            shape = (1,)
+                            # NOTE: a None out of this helper is fail-open
+                            # (assertion dropped), unlike the promoted_rtree
+                            # branch below; see _npu_masked_scalar_load_shape.
+                            shape = _npu_masked_scalar_load_shape(
+                                var.shape, reduction_shape
+                            )
                         elif promoted_rtree and shape is not None:
                             # Partial indices understate the broadcast load's
                             # rank. Fill only its singleton axes from the recorded
@@ -10231,6 +11412,8 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                                 shape = _npu_constant_index_assert_shape(
                                     var.shape, orig_ndim, real_ndim
                                 )
+                            elif getattr(var, "_npu_dense_broadcast_shape", None) is not None:
+                                shape = reduction_shape(var._npu_dense_broadcast_shape)
                             else:
                                 shape = index_shape(args[0])
                         elif opname == "constant":
@@ -10394,7 +11577,24 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
     def codegen_node_schedule_with_kernel(self, node_schedule, kernel):
         """
         Override to track index_vars and var_ranges per node (needed for linearize mode).
+
+        The linearize preamble is emitted here rather than in codegen_node_schedule
+        so that every entry point gets it: upstream's
+        generate_kernel_code_from_nodes (benchmark codegen) and process_kernel
+        (combo sub-kernels) call this method directly. Without the pre-body
+        re-permute + post-body linearize those paths emit a body that reads
+        x0/x0mask/x0_blocks without ever defining them, so the kernel fails to
+        compile.
         """
+        # Wide constants already keep the kernel's i64 pointers at emission.
+        # Make the same decision before emitting values, reduction identities and checks.
+        if any(
+            _npu_body_has_wide_int64_constant(body)
+            for node in node_schedule
+            if (body := getattr(node, "_body", None)) is not None
+        ):
+            kernel._npu_int64_exempt = True
+
         # Kernel-level int64 exemption: kernels containing
         # inductor_randint need true i64 semantics end to end. The
         # randint64 lowering evaluates low/high through ops.value_expr(int64)
@@ -10406,6 +11606,9 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
         # with torch._inductor, which is not guaranteed to be loaded when
         # this module imports. Identity match is stable under alias/rename.
         rng_i64_exempt_ops = (torch.ops.prims.inductor_randint.default,)
+        # int64 bitwise/shift ops (issue #6295): see _I64_BITWISE_PACKETS at
+        # module scope (built once, not per kernel).
+        i64_bitwise_packets = _I64_BITWISE_PACKETS
         for node in node_schedule:
             if node is DisableReduction or node is EnableReduction:
                 continue
@@ -10418,13 +11621,29 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                     )
                     and fx_node.meta["val"].dtype == torch.int64
                 )
+                or (
+                    isinstance(fx_node.target, torch._ops.OpOverload)
+                    and fx_node.target.overloadpacket in i64_bitwise_packets
+                    and getattr(fx_node.meta.get("val"), "dtype", None) == torch.int64
+                )
                 for fx_node in node.node.get_origins()
             ):
                 kernel._npu_int64_exempt = True
                 break
+        # Honor native-i64 admission before emitting values and dtype checks,
+        # through the same helper the signature emission uses.
+        if _npu_native_i64_admitted(kernel):
+            kernel._npu_int64_exempt = True
+
         if kernel._npu_linearize:
             kernel.var_ranges_per_node = []
             kernel.index_vars_per_node = []
+            # Pre-permute tensor_dim per range_tree from the actual memory strides
+            # of node_schedule reads/writes. Must run BEFORE the body codegen:
+            # that pass emits body lines (tl.full, tl.broadcast_to, tl.sum) by
+            # stringifying dense_size_str() at emit time, so a later tensor_dim
+            # change leaves stale shapes. See _npu_repermute_tensor_dims.
+            self._npu_repermute_tensor_dims(kernel, kernel.features)
 
         with kernel:
             stack = contextlib.ExitStack()
@@ -10437,7 +11656,19 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                 elif node is EnableReduction:
                     stack.close()
                 else:
-                    node.decide_inplace_update()
+                    # FusedMixOrderReductions keeps two reduction orders (inner
+                    # and outer sub-node) in one kernel, so a buffer can be read
+                    # through one index map and written through the other.
+                    # SchedulerNode.decide_inplace_update only checks for a
+                    # single index map in the fused node and would let the
+                    # epilogue bind its output in place over an input; the
+                    # RSPLIT chunk that stores first then overwrites data the
+                    # remaining chunks still load (test_max_reads_limits_fusion
+                    # gradients inflated ~4x). Skip donation for mix-order
+                    # kernels only. This is scoped to the NPU scheduling pass,
+                    # not a global monkeypatch on SchedulerNode.
+                    if not getattr(kernel, "mix_order_reduction", False):
+                        node.decide_inplace_update()
                     index_vars = kernel.split_and_set_ranges(node.get_ranges())
                     all_indexing.update(
                         dict.fromkeys(
@@ -10456,10 +11687,14 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
                 and _npu_rsplit_outer_applicable(kernel, require_output_binding=False)
             ):
                 target_out = _npu_rsplit_live_output_name(kernel, node_schedule)
-                if target_out is not None:
-                    kernel.npu_rsplit_partial = True
+                if target_out is not None and not _npu_rsplit_dtype_blocked(
+                    target_out
+                ):
                     kernel._npu_rsplit_target_out = target_out
-                    kernel._npu_ensure_rsplit_workspace()
+                    if kernel._npu_ensure_rsplit_workspace() is not None:
+                        kernel.npu_rsplit_partial = True
+                    else:
+                        kernel._npu_rsplit_target_out = None
 
             # Second pass: actual codegen
             for node in node_schedule:
@@ -10480,15 +11715,13 @@ def {combine_name}(in_ptr0, out_ptr0, xnumel, r0_numel, XBLOCK : tl.constexpr, R
 
                     node.codegen(index_vars)
 
-        # Issue #5017: speedup_by_fusion benchmarking generates candidates via
-        # SIMDScheduling.generate_kernel_code_from_nodes, which calls this method
-        # directly without going through codegen_node_schedule, so the header
-        # state built by _apply_linearize (var_tensor_dims slots, {node}_blocks
-        # preloop defs) is missing. Multi-kernel batches keep upstream semantics
-        # (linearize skipped); _npu_multi_kernel is only set for len(kernels) > 1.
+        # Issue #5017: every entry point that reached the body above --
+        # including upstream's benchmark codegen and combo sub-kernels -- needs
+        # the post-body re-anchor of var_tensor_dims, group-based dispatch and
+        # the NPU range-tree header. Must run exactly once (it rewrites
+        # kernel.body and sets _linearize_applied).
         if (
             kernel._npu_linearize
-            and not getattr(kernel, "_npu_multi_kernel", False)
             and not getattr(kernel, "_linearize_applied", False)
         ):
             self._apply_linearize(kernel, node_schedule)
@@ -10571,15 +11804,140 @@ def _patch_zero_dim_cpu_tensor_for_npu():
     Scheduler.update_zero_dim_cpu_tensor = _npu_update_zero_dim_cpu_tensor
 
 
+def _npu_check_config(
+    cfg, *, xnumel=None, ynumel=None, znumel=None, z0_numel=None
+):
+    # Older Ascend callers use znumel/ZBLOCK; newer upstream callers use
+    # z0_numel and may provide Z0_BLOCK.
+    if z0_numel is not None:
+        znumel = z0_numel
+    for numel, label in zip((xnumel, ynumel, znumel), "XYZ"):
+        if numel is None:
+            continue
+        block_name = f"{label}BLOCK"
+        if label == "Z" and z0_numel is not None and "Z0_BLOCK" in cfg:
+            block_name = "Z0_BLOCK"
+        block = cfg[block_name]
+        if numel == 1 and block != 1:
+            raise AssertionError(
+                "[triton_experimental] TritonKernel.indexing assumes numel == 1 => BLOCK == 1"
+                f" but {label.lower()}numel=={numel} and {block_name}={block} (cfg={cfg})."
+            )
+        # Do not restore upstream's max_block % block check: NPU allows
+        # non-power-of-2 YBLOCK (e.g. 48) and XBLOCK > 4096 (e.g. 8192/16384/960).
+
+
+def _npu_nested_reduction_hint(node):
+    """Recover the ``INNER`` hint that torch_npu's ``num_splits`` drops.
+
+    torch_npu replaces ``Reduction.num_splits`` (torch_npu/_inductor/ir.py) and
+    returns ``ReductionHint.DEFAULT`` for every reduction with more than one
+    output element.  ``NestedReduction._max_min_block_group_size`` only raises
+    the block-local group cap when every parent reduction looks like an inner
+    reduction, so on NPU a wide group (for example 512) is rejected even when
+    the reduction walks the innermost axis contiguously.  Re-derive the hint
+    from the reads' strides, which is the decision upstream ``num_splits``
+    would have made.
+
+    Only reads are inspected: a reduction's write runs over the output axes, so
+    its contiguity says nothing about the reduction axis.  Every read must be
+    provable; an opaque dependency (``StarDep``/``WeakDep``/an indirect read)
+    or a node with no read at all keeps the conservative upstream hint instead
+    of guessing ``INNER``.
+    """
+    from torch._inductor.codegen.simd_kernel_features import SIMDKernelFeatures
+    from torch._inductor.dependencies import MemoryDep
+
+    hint = SIMDKernelFeatures.reduction_hint(node)
+    if hint is not ReductionHint.DEFAULT:
+        return hint
+    reads = list(node.read_writes.reads)
+    if not reads:
+        return hint
+    for dep in reads:
+        if not isinstance(dep, MemoryDep) or dep.is_indirect():
+            return hint
+        if dep.is_contiguous() or isinstance(dep.index, (sympy.Integer, int)):
+            continue
+        # ``result_for_complex_expression=False``: only a literal unit stride
+        # on the innermost loop variable proves an inner reduction.  The
+        # default ``True`` would accept a dynamic/complex index such as
+        # ``c0 + s0 * c1`` (and a broadcast read with no last-axis term).
+        if dep.stride1_for_last_dim(result_for_complex_expression=False):
+            continue
+        return hint
+    return ReductionHint.INNER
+
+
+def _patch_npu_nested_reduction_min_block_group():
+    """Let the staged-reduction planner use its full block-local group size."""
+    from torch._inductor.ir import ComputedBuffer
+    from torch._inductor.scheduler import NestedReduction, SchedulerNode
+
+    # Cross-version defence: the planner hook may not exist in an older tree.
+    orig = getattr(NestedReduction, "_max_min_block_group_size", None)
+    if orig is None:
+        return
+    orig_func = getattr(orig, "__func__", orig)
+    # Idempotent: ``apply_npu_codegen_patches`` may be re-entered (backend
+    # switch); wrapping again would nest the wrappers.
+    if getattr(orig_func, "_npu_nested_group_patch", False):
+        return
+
+    def _npu_backend_is_triton():
+        try:
+            from torch_npu._inductor import _get_backend
+
+            return _get_backend() in ("default", "triton_experimental")
+        except Exception:
+            return False
+
+    def _npu_max_min_block_group_size(cls, node_schedule, grouped_axis):
+        if grouped_axis is not cls.GroupedAxis.R:
+            return orig_func(cls, node_schedule, grouped_axis)
+        # ``restore_inductor_baseline`` cannot undo a module-global patch, so
+        # gate on the live backend and the nodes' devices: a later mlir/dvm
+        # switch or a non-NPU node in the same process must see the stock cap.
+        if not _npu_backend_is_triton():
+            return orig_func(cls, node_schedule, grouped_axis)
+        nodes = [
+            node
+            for node in node_schedule
+            if isinstance(node, SchedulerNode)
+            and node.is_reduction()
+            and isinstance(node.node, ComputedBuffer)
+        ]
+        if not nodes:
+            return orig_func(cls, node_schedule, grouped_axis)
+        for node in nodes:
+            device = node.get_device()
+            if device is None or device.type != "npu":
+                return orig_func(cls, node_schedule, grouped_axis)
+        hints = [_npu_nested_reduction_hint(node) for node in nodes]
+        if all(hint is ReductionHint.INNER for hint in hints):
+            return cls.MAX_INNER_R_GROUP_SIZE
+        return orig_func(cls, node_schedule, grouped_axis)
+
+    _npu_max_min_block_group_size._npu_nested_group_patch = True
+    NestedReduction._max_min_block_group_size = classmethod(
+        _npu_max_min_block_group_size
+    )
+
+
 def apply_npu_codegen_patches():
     """Install the NPU codegen/scheduler monkeypatches (called from overrides.py)."""
     _patch_npu_shape_assert()
+    _patch_npu_dtype_assert()
     # codegen_range_tree / iteration_ranges_* are real methods on
     # NPUTritonKernel. The helper is only called when the current kernel's live
     # codegen_linearize setting enabled linearization.
     IterationRangesRoot.get_block_hint = _npu_get_block_hint
 
     _patch_zero_dim_cpu_tensor_for_npu()
+
+    # The nested-reduction planner re-derives the INNER hint itself, see
+    # _npu_nested_reduction_hint.
+    _patch_npu_nested_reduction_min_block_group()
 
     # NPU AI Vector Core does not natively support int64 arithmetic — demote to int32.
     # Mapping ownership (R7 audit): this entry is process-global and shared
@@ -10612,27 +11970,4 @@ def apply_npu_codegen_patches():
 
     import torch._inductor.runtime.triton_heuristics as _triton_heuristics
 
-    def _npu_check_config(cfg, *, xnumel=None, ynumel=None, znumel=None):
-        for numel, label in zip((xnumel, ynumel, znumel), "XYZ"):
-            if numel is None:
-                continue
-            block = cfg[f"{label}BLOCK"]
-            if numel == 1 and block != 1:
-                raise RuntimeError(
-                    "[triton_experimental] TritonKernel.indexing assumes numel == 1 => BLOCK == 1"
-                    f" but {label.lower()}numel=={numel} and {label}BLOCK={block} (cfg={cfg})."
-                )
-
     _triton_heuristics.check_config = _npu_check_config
-
-    # f64 runs as f32; assert the emulated dtype (triton_type() lacks fp64).
-    import torch._inductor.codegen.common as _cg_common
-
-    _check_dtype_orig = _cg_common.check_dtype
-
-    def _npu_check_dtype(buffer, var, dtype):
-        if dtype == torch.float64 and isinstance(V.kernel, NPUTritonKernel):
-            dtype = torch.float32
-        return _check_dtype_orig(buffer, var, dtype)
-
-    _cg_common.check_dtype = _npu_check_dtype

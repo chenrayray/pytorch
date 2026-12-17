@@ -538,7 +538,6 @@
 
 ## torch.backends.mkl
 
-<!-- npu="910b,A3" id108 -->
 ### torch.backends.mkl.is_available
 
 <div style="margin-left: 2em">
@@ -546,7 +545,6 @@
 **原生文档**：[torch.backends.mkl.is_available](https://pytorch.org/docs/2.12/backends.html#torch.backends.mkl.is_available)
 
 **产品支持情况**：
-<!-- end id108 -->
 
 <!-- npu="910b" id70 -->
 - <term>Atlas A2训练系列产品</term>：支持
@@ -554,10 +552,11 @@
 <!-- npu="A3" id71 -->
 - <term>Atlas A3训练系列产品</term>：支持
 <!-- end id71 -->
+<!-- npu="950" id112 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id112 -->
 
-<!-- npu="910b,A3" id109 -->
 </div>
-<!-- end id109 -->
 
 ### torch.backends.mkl.verbose
 

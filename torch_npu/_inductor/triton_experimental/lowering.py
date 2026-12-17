@@ -27,6 +27,7 @@ from .lowering_fallback_list import (
     is_precision_fallback,
 )
 import torch
+from torch._decomp import get_decompositions
 from torch._inductor.lowering import (
     lowerings,
     make_fallback,
@@ -46,6 +47,11 @@ from torch._inductor.utils import (
 from torch._inductor.decomposition import decompositions
 from torch._prims_common import get_computation_dtype
 from torch._inductor.virtualized import ops, V
+from .. import _get_backend
+from ..lowering_patch import (
+    capture_lowering_baseline,
+    install_device_lowering_dispatch,
+)
 
 import torch._ops
 from torch.utils._pytree import tree_leaves
@@ -80,7 +86,8 @@ def _register_softmax_aclnn_fallback():
         ):
             decompositions.pop(ov, None)
             lowerings.pop(ov, None)
-            make_fallback(ov)
+            # This policy explicitly removed the active decomposition.
+            _make_fallback_for_npu_policy(ov)
 
     if ncfg.log_softmax_aclnn_fallback:
         _fallback(aten.log_softmax)
@@ -108,32 +115,50 @@ def _register_npu_inductor_fallbacks():
         if hop is not None
     }
 
-    packet_overloads_handled = set()
+    registered_overloads = set()
     for op in list(lowerings):
-        if op in packet_overloads_handled:
-            continue
         if op in keep_upstream:
             continue
-        if op in decompositions or not isinstance(
-            op, (torch._ops.OpOverloadPacket, torch._ops.OpOverload,
-                 torch._ops.HigherOrderOperator)
-        ):
+        if op in decompositions:
             continue
-        if is_lowering_fallback(op):
-            make_fallback(op)
-            FALLBACK_LIST.append(op)
-        elif isinstance(op, torch._ops.OpOverloadPacket):
-            # A concrete blacklist entry must not replace its unlisted siblings.
-            # It may have no separate key in lowerings before registration.
-            for name in op.overloads():
-                overload = getattr(op, name)
-                if overload not in decompositions and is_lowering_fallback(overload):
-                    make_fallback(overload)
-                    FALLBACK_LIST.append(overload)
-                    packet_overloads_handled.add(overload)
+        if isinstance(op, torch._ops.OpOverloadPacket):
+            # True selects every overload in the packet. False requires
+            # each overload to match the blacklist on its own.
+            packet_fallback = is_lowering_fallback(op)
+            overloads = op.op_overloads()
+        elif isinstance(op, (torch._ops.OpOverload, torch._ops.HigherOrderOperator)):
+            packet_fallback = False
+            overloads = (op,)
+        else:
+            continue
+
+        # A packet yields all its concrete overloads. A standalone key
+        # yields one concrete overload or one higher-order operator.
+        for overload in overloads:
+            if overload in registered_overloads:
+                continue
+            has_active_decomposition = overload in decompositions
+            # A whole-packet entry skips this filter. Otherwise, keep
+            # active decompositions and skip unlisted operators.
+            if not packet_fallback and (
+                has_active_decomposition or not is_lowering_fallback(overload)
+            ):
+                continue
+
+            if has_active_decomposition:
+                # Only whole-packet entries reach here with an active
+                # decomposition. Register the native fallback as the old
+                # packet call did, leaving the decomposition in the table.
+                make_fallback(overload, override_decomp=True)
+            else:
+                # With no active decomposition, bypass the CI check only
+                # if the global registry has a decomposition for this op.
+                _make_fallback_for_npu_policy(overload)
+            FALLBACK_LIST.append(overload)
+            registered_overloads.add(overload)
 
     for op in EXPLICIT_FALLBACK_LIST:
-        make_fallback(op)
+        _make_fallback_for_npu_policy(op)
         FALLBACK_LIST.append(op)
 
     # Bernoulli's NPU op-api still consumes host-side seed/offset values via
@@ -169,6 +194,15 @@ def _register_npu_inductor_fallbacks():
             return _original(*args, **kwargs)
 
         lowerings[op] = lowering_without_npugraph
+
+
+def _make_fallback_for_npu_policy(op):
+    # A global decomposition may exist without being enabled in Inductor.
+    # Keep the NPU fallback in that case and retain the active-table check.
+    if get_decompositions([op]):
+        make_fallback(op, warn=False)
+    else:
+        make_fallback(op)
 
 
 def overwrite_lowering(aten_fn, decomp_fn, *args, **kwargs):
@@ -326,7 +360,95 @@ def npu_round(x):
 overwrite_lowering(aten.round.default, npu_round, type_promotion_kind=None)
 
 
+_NPU_CAT_RECOMBINE_MAX_HOPS = 8
+_NPU_CAT_RECOMBINE_MAX_INPUTS = 16
+
+
+def _npu_cat_reduction_ancestors(node, hops=0, visited=None):
+    """Reduction IR nodes a pointwise chain transitively reads.
+
+    Returns a set of ``(id(reduction_ir_node))`` identities.  Identity is
+    stable because the buffers live in ``V.graph`` for the duration of the
+    lowering call.  ``visited`` bounds diamond DAGs to one visit per node, so
+    the walk is linear in the number of buffers instead of ``O(k ** hops)``.
+    """
+    if node is None:
+        return set()
+    if visited is None:
+        visited = set()
+    for _ in range(32):  # unwrap containers/views without spending the hop budget
+        if isinstance(node, (ir.TensorBox, ir.StorageBox)):
+            node = node.data
+        elif isinstance(node, ir.BaseView):
+            node = node.unwrap_view()
+        elif isinstance(node, ir.ComputedBuffer):
+            node = node.data
+        else:
+            break
+    if isinstance(node, ir.Reduction):
+        return {("reduction", id(node))}
+    key = id(node)
+    if key in visited or hops > _NPU_CAT_RECOMBINE_MAX_HOPS:
+        return set()
+    visited.add(key)
+    if isinstance(node, ir.Pointwise):
+        ancestors = set()
+        for name in node.get_read_names():
+            ancestors |= _npu_cat_reduction_ancestors(
+                V.graph.get_buffer(name), hops + 1, visited
+            )
+        return ancestors
+    return set()
+
+
+def _npu_cat_should_recombine(inputs):
+    """True when every cat input descends from one shared reduction.
+
+    Routing *any* reduction-descended input to the upstream lowering is too
+    wide: unrelated branches would also take it and upstream can then pick a
+    multi-input ``ConcatKernel`` copy.  The epilogue recombination this exists
+    for is the stack/pack of branches that all read the same reduction
+    output, so require a non-empty common ancestor (and a sane input count).
+    """
+    if not inputs or len(inputs) > _NPU_CAT_RECOMBINE_MAX_INPUTS:
+        return False
+    common = None
+    for tensor in inputs:
+        ancestors = _npu_cat_reduction_ancestors(tensor)
+        if not ancestors:
+            return False
+        common = ancestors if common is None else common & ancestors
+        if not common:
+            return False
+    return bool(common)
+
+
 def npu_cat(inputs, dim=0):
+    # A cat that reassembles reduction-epilogue branches (stack/pack of epilogue
+    # outputs) must stay a pointwise kernel. As an eager extern it breaks the
+    # epilogue fallback contract: every branch is materialized before the
+    # recombination and the reader turns into wrapper-level aclnn work, so the
+    # nested epilogue can no longer be scheduled as producer + separate reader
+    # (test_*_rejects_*_output_fullres_reader, mxfp6 pack). General cats keep
+    # the aclnn fallback, which is this backend's profiled-fast path.
+    try:
+        recombine = _npu_cat_should_recombine(inputs)
+    except Exception:  # noqa: BLE001
+        # Deliberate defence, not a swallowed bug: the ancestor walk touches
+        # arbitrary IR shapes, and a node we cannot introspect only means
+        # "cannot prove recombination".  Failing the whole compile over a missed
+        # optimization is worse than the aclnn fallback, so any exception falls
+        # back; log it (with the traceback) so a probe regression stays visible.
+        log.debug(
+            "npu_cat: recombine probe failed, keeping the aclnn fallback",
+            exc_info=True,
+        )
+        recombine = False
+    if recombine:
+        # Bind the upstream implementation directly (like ``_upstream_slice_`` /
+        # ``_upstream_permute`` below) instead of caching whatever
+        # ``lowerings.get`` held at import time.
+        return torch._inductor.lowering.cat(inputs, dim)
     return fallback_handler(aten.cat.default)(inputs, dim)
 
 
@@ -555,6 +677,31 @@ def _elemsize_of(x):
         return 4
 
 
+def _permute_below_realize_floor(result) -> bool:
+    """Whether ``result`` is under ``permute_realize_min_elems`` (keep the view).
+
+    ``get_numel`` can return a statically-simplifiable SymPy expression even
+    when the shape is known; ``sizevars.simplify`` collapses it before the
+    integer test.  A genuinely symbolic numel, a failed query, or a disabled
+    floor (``0``) all fall through to the realize path.
+    """
+    floor = ncfg.permute_realize_min_elems
+    if floor <= 0:
+        return False
+    try:
+        numel = result.get_numel()
+    except Exception:
+        return False
+    if isinstance(numel, sympy.Expr):
+        try:
+            numel = V.graph.sizevars.simplify(numel)
+        except Exception:
+            return False
+    if not isinstance(numel, (int, sympy.Integer)):
+        return False
+    return int(numel) < floor
+
+
 def npu_permute(x, dims):
     """NPU permute: realize a permute that pushes a NON-UNIT stride onto the inner
     axis into a contiguous buffer, instead of folding it into the consumer's loads
@@ -562,7 +709,15 @@ def npu_permute(x, dims):
     fwd softmax pos_bias 279us->30us). OFF by default (realize_permute_gather): a
     non-unit inner stride is often fine (transpose-for-matmul). When on: inner
     stride statically != 1, inner length statically > 1, input an unrealized
-    producer or plain buffer; else delegate to upstream permute."""
+    producer or plain buffer; else delegate to upstream permute.
+
+    A launch floor sits on top of those gates: a permute with fewer than
+    ``config.permute_realize_min_elems`` elements keeps the zero-copy view.  At
+    that size the committed copy kernel is pure launch overhead (a [16, 16]
+    reduction-output transpose measured 3 kernels / 0.270 ms realized versus
+    2 kernels / 0.206 ms as a strided read), so the consumer reads the view
+    instead.  A symbolic ``numel`` (or ``permute_realize_min_elems == 0``) falls
+    back to the realize path."""
     result = _upstream_permute(x, dims)
     # enable_permute_gather keeps the permute as a zero-copy logical view: the
     # consumer's reduction load is rewritten (codegen) into a contiguous DMA +
@@ -640,6 +795,12 @@ def npu_permute(x, dims):
         and not isinstance(inner, ir.InputBuffer)
     )
     if not is_realizable:
+        return result
+
+    # Launch floor: a tiny permuted buffer is cheaper read strided from the
+    # consumer kernel than materialized in a kernel of its own (see
+    # config.permute_realize_min_elems for the measurement).
+    if _permute_below_realize_floor(result):
         return result
 
     try:
@@ -879,6 +1040,89 @@ overwrite_lowering(aten.contiguous, npu_contiguous, type_promotion_kind=None)
 # fallback.
 
 
+# Reuse the original 65536 index-numel calibration bar for non-A5
+# single-index admission (where upstream Triton indirect tl.load scales
+# linearly with L, unlike A5's flat ~38 us gather). On Ascend910B4 this is a
+# bounded trade-off rather than a strict win at every point: p > 0 standalone
+# wins at 65536 (305 vs 576 us), while p == 0 at 65536 is ~300 vs ~260 us
+# (~40 us slower) before winning from 131072 onward (1.4x at 131K,
+# 2.6-3.1x at 262K, 5.2x at 1M).
+_WRAP_OWN_KERNEL_MIN_NUMEL = 65536
+
+
+def _wrap_needs_own_kernel(idx):
+    """True when wrapping idx cannot fuse into a producer loop."""
+    import torch._inductor.ir as _ir
+    data = getattr(idx, "data", None)
+    while isinstance(data, (_ir.StorageBox, _ir.BaseView)):
+        data = data.data
+    return not isinstance(data, _ir.Pointwise)
+
+
+def _index_numel_below_min(idx):
+    """True only when idx's element count is statically below the threshold."""
+    numel = sympy.Integer(1)
+    for dim in idx.get_size():
+        numel = numel * dim
+    return V.graph.sizevars.statically_known_lt(
+        numel, sympy.Integer(_WRAP_OWN_KERNEL_MIN_NUMEL)
+    )
+
+
+def _should_use_wrapped_index_select(p, idxs):
+    """Decide whether wrapping + index_select beats _index_tail.
+
+    For a separable 2-index outer product ((M, 1) + (L,)), _index_tail falls
+    back to 2D-broadcast AICPU aclnnIndex, so keep the chained index_select
+    rewrite regardless of index length.
+
+    For a single leading-dim tensor index (p == 0), _index_tail routes to
+    upstream Triton index_impl (single fused kernel with native negative-index
+    wrapping). On A5, that gather stays flat through L=1M and beats
+    wrap + extern index_select across all sizes; on non-A5 (e.g. 910B4),
+    indirect tl.load scales linearly with L, so switch to wrapped index_select
+    once index numel reaches _WRAP_OWN_KERNEL_MIN_NUMEL.
+
+    For a single non-leading-dim index (p > 0), _index_tail is a single-index
+    aclnnIndex extern: take the rewrite when the wrap fuses into an unrealized
+    pointwise producer (zero extra launch). When a standalone wrap kernel is
+    needed, A5 conservatively keeps _up (aclnnIndex), while non-A5 switches to
+    wrapped index_select once index numel reaches _WRAP_OWN_KERNEL_MIN_NUMEL.
+    """
+    if len(idxs) == 2:
+        return True
+    idx = idxs[0]
+    if p == 0:
+        if _device_props.is_a5():
+            return False
+        return not _index_numel_below_min(idx)
+    if not _wrap_needs_own_kernel(idx):
+        return True
+    if _device_props.is_a5():
+        return False
+    return not _index_numel_below_min(idx)
+
+
+def _wrap_negative_index(idx, size):
+    """idx with ATen's negative-index wrap applied, or None if unavailable.
+
+    aten.index accepts negative indices and wraps them (-1 is the last
+    element); aten.index_select does NOT -- upstream treats a negative
+    index as out of range. Rewriting the former into the latter therefore
+    narrows the accepted input, and on NPU an out-of-range index reaches
+    GatherV3 without an eager error. Wrap once on the index tensor itself,
+    outside the gather.
+    """
+    from torch._inductor.lowering import lowerings as _lowerings
+    try:
+        _lt = _lowerings[torch.ops.aten.lt.Scalar]
+        _add = _lowerings[torch.ops.aten.add.Tensor]
+        _where = _lowerings[torch.ops.aten.where.self]
+    except KeyError:
+        return None
+    return _where(_lt(idx, 0), _add(idx, size), idx)
+
+
 def _index_select_rewrite(x, indices, _up):
     import torch._inductor.ir as _ir
     # Accepted pattern: len(indices) == x.ndim; exactly one run of 1-2
@@ -919,13 +1163,36 @@ def _index_select_rewrite(x, indices, _up):
             return _up(x, indices)
     elif len(idxs[0].get_size()) != 2 or len(idxs[1].get_size()) != 1:
         return _up(x, indices)
+    if not _should_use_wrapped_index_select(p, idxs):
+        return _up(x, indices)
+    # Require concrete static dim sizes for every indexed dimension before
+    # emitting any IR so symbolic/unbacked dims conservatively keep _up
+    # without constructing throwaway buffers or forcing symbolic guards.
+    dim_sizes = []
+    for k in range(len(idxs)):
+        dim_size = x.get_size()[p + k]
+        if not isinstance(dim_size, (int, sympy.Integer)):
+            return _up(x, indices)
+        dim_sizes.append(int(dim_size))
     from torch._inductor.lowering import lowerings as _lowerings
+    if not all(
+        op in _lowerings
+        for op in (
+            torch.ops.aten.lt.Scalar,
+            torch.ops.aten.add.Tensor,
+            torch.ops.aten.where.self,
+        )
+    ):
+        return _up(x, indices)
     _up_reshape = _lowerings[torch.ops.aten.reshape.default]
     _aclnn_index_select = fallback_handler(torch.ops.aten.index_select.default)
     out = x
     for k, t in enumerate(idxs):
         flat = _up_reshape(t, [-1]) if len(t.get_size()) == 2 else t
-        out = _aclnn_index_select(out, p + k, flat)
+        wrapped = _wrap_negative_index(flat, dim_sizes[k])
+        if wrapped is None:
+            return _up(x, indices)
+        out = _aclnn_index_select(out, p + k, wrapped)
     return out
 
 
@@ -1080,6 +1347,71 @@ def _wrap_scan_safe_domain_guard():
 _orig_npu_inductor_fallbacks = _register_npu_inductor_fallbacks
 
 
+def _register_scatter_src_lowering():
+    scatter_src_op = getattr(aten.scatter, "src", None)
+    if scatter_src_op is None:
+        return
+    upstream_scatter_src = capture_lowering_baseline().lowerings_copy.get(
+        scatter_src_op
+    )
+    if upstream_scatter_src is None:
+        return
+
+    def _npu_scatter_src(x, dim, index, src):
+        if any(
+            (
+                arg.get_dtype() in LOWERING_PRECISION_FALLBACK_DTYPES
+                if hasattr(arg, "get_dtype")
+                else isinstance(arg, complex)
+            )
+            for arg in (x, src)
+        ):
+            out = fallback_handler(aten.clone.default)(x)
+            ir.ScatterFallback(aten.scatter_.src, out, dim, index, src)
+            return out
+        return upstream_scatter_src(x, dim, index, src)
+
+    overwrite_lowering(scatter_src_op, _npu_scatter_src, type_promotion_kind=None)
+    install_device_lowering_dispatch((scatter_src_op,))
+
+
+def _register_mm_dtype_lowering():
+    mm_dtype_op = getattr(aten.mm, "dtype", None)
+    if mm_dtype_op is None:
+        return
+    upstream_decomp = decompositions.get(mm_dtype_op)
+    if upstream_decomp is not None and not getattr(
+        upstream_decomp, "_npu_mm_dtype_guarded", False
+    ):
+        def _decompose_mm_dtype(self, *args, **kwargs):
+            if self.device.type == "npu" and _get_backend() == "triton_experimental":
+                return NotImplemented
+            return upstream_decomp(self, *args, **kwargs)
+
+        _decompose_mm_dtype._npu_mm_dtype_guarded = True
+        decompositions[mm_dtype_op] = _decompose_mm_dtype
+
+    import torch._inductor.kernel.mm as inductor_mm
+    from torch._inductor.kernel.mm_common import mm_args
+
+    aten_mm_dtype = getattr(inductor_mm, "aten_mm_dtype", None)
+    if aten_mm_dtype is not None:
+        def _npu_mm_dtype(mat1, mat2, out_dtype, *, layout=None):
+            _, _, _, layout, mat1, mat2 = mm_args(
+                mat1, mat2, layout=layout, out_dtype=out_dtype
+            )
+            return aten_mm_dtype.bind(
+                (mat1, mat2), layout, out_dtype=out_dtype
+            ).output_node()
+
+        mm_dtype_lowering = _npu_mm_dtype
+    else:
+        mm_dtype_lowering = fallback_handler(mm_dtype_op, add_to_fallback_set=False)
+
+    overwrite_lowering(mm_dtype_op, mm_dtype_lowering, type_promotion_kind=None)
+    install_device_lowering_dispatch((mm_dtype_op,))
+
+
 def _register_npu_inductor_fallbacks():  # noqa: F811
     _orig_npu_inductor_fallbacks()
     overwrite_lowering(torch.ops.aten._unsafe_index, npu_unsafe_index,
@@ -1087,8 +1419,11 @@ def _register_npu_inductor_fallbacks():  # noqa: F811
     overwrite_lowering(torch.ops.aten.index.Tensor, npu_index,
                        type_promotion_kind=None)
     _register_value_only_max_min_dim_lowerings()
+    _register_scatter_src_lowering()
+    _register_mm_dtype_lowering()
     _register_dtype_aware_triton_routing()
     _wrap_scan_safe_domain_guard()
+    _register_convolution_bias_routing()
     _register_precision_fallbacks()
 
 
@@ -1114,12 +1449,224 @@ def _register_value_only_max_min_dim_lowerings():
         overwrite_lowering(op, _lowering, type_promotion_kind=None)
 
 
+def _extract_conv_args(args, kwargs, expected_len):
+    names = (
+        "x",
+        "weight",
+        "bias",
+        "stride",
+        "padding",
+        "dilation",
+        "transposed",
+        "output_padding",
+        "groups",
+    )
+    if len(args) >= 9:
+        return args[:9]
+    if len(args) + len(kwargs) < expected_len:
+        return None
+    values = list(args)
+    for name in names[len(values):]:
+        if name in kwargs:
+            values.append(kwargs[name])
+        elif name == "x" and "input" in kwargs:
+            values.append(kwargs["input"])
+        else:
+            return None
+    return tuple(values[:9])
+
+
+def _npu_convolution_with_bias(
+    x,
+    weight,
+    bias,
+    stride,
+    padding,
+    dilation,
+    transposed,
+    output_padding,
+    groups,
+):
+    """Lower NPU bias-ful convolution via upstream ExternKernelChoice without bias peeling."""
+    from torch._inductor import config
+    from torch._inductor.kernel import conv as upstream_conv
+    from torch._inductor.utils import pad_listlike, sympy_product
+
+    stride = tuple(stride)
+    padding = tuple(padding)
+    dilation = tuple(dilation)
+    output_padding = tuple(output_padding)
+    if not isinstance(groups, int):
+        groups = V.graph.sizevars.guard_int(groups)
+    if not isinstance(groups, int):
+        raise AssertionError(f"Expected int for groups, got {type(groups)}")
+
+    stride = tuple(V.graph.sizevars.guard_int_seq(stride))
+    padding = tuple(V.graph.sizevars.guard_int_seq(padding))
+    if transposed:
+        dilation = tuple(V.graph.sizevars.guard_int_seq(dilation))
+
+    if len(x.get_size()) == len(weight.get_size()) - 1:
+        return lowerings[aten.squeeze](
+            _npu_convolution_with_bias(
+                lowerings[aten.expand](x, [1, *x.get_size()]),
+                weight,
+                bias,
+                stride,
+                padding,
+                dilation,
+                transposed,
+                output_padding,
+                groups,
+            ),
+            dim=0,
+        )
+
+    _, _, *kernel_shape = V.graph.sizevars.guard_int_seq(weight.get_size())
+    ndim = len(kernel_shape)
+    stride = pad_listlike(stride, ndim)
+    padding = pad_listlike(padding, ndim)
+    dilation = pad_listlike(dilation, ndim)
+    output_padding = pad_listlike(output_padding, ndim)
+    conv_kwargs = {
+        "stride": stride,
+        "padding": padding,
+        "dilation": dilation,
+        "transposed": transposed,
+        "output_padding": output_padding,
+        "groups": groups,
+    }
+
+    hints_fn = getattr(V.graph.sizevars, "guarding_hints_or_throw", None)
+    if hints_fn is None:
+        hints_fn = V.graph.sizevars.size_hints
+
+    def channels_last_conv():
+        if V.graph.layout_opt and ndim == 2:
+            return True
+        layout = upstream_conv.conv_layout(x, weight, None, **conv_kwargs)
+        req_stride_order = ir.get_stride_order(hints_fn(layout.stride))
+        return req_stride_order == ir.NHWC_STRIDE_ORDER
+
+    autotuning_gemm = config.max_autotune or config.max_autotune_gemm
+    if (
+        (config.conv_1x1_as_mm or (autotuning_gemm and channels_last_conv()))
+        and upstream_conv.is_ones(kernel_shape)
+        and upstream_conv.is_ones(stride)
+        and upstream_conv.is_zeros(padding)
+        and upstream_conv.is_ones(dilation)
+        and not transposed
+        and upstream_conv.is_zeros(output_padding)
+        and groups == 1
+        and V.graph.sizevars.statically_known_gt(sympy_product(x.get_size()), 0)
+    ):
+        return upstream_conv.convert_1x1_conv_to_mm(x, weight, bias)
+
+    x.realize()
+    weight.realize()
+    if V.graph.layout_opt and ndim == 2:
+        V.graph.num_channels_last_conv += 1
+        x = ir.ExternKernel.require_channels_last(x)
+        weight = ir.ExternKernel.require_channels_last(weight)
+        layout = upstream_conv.conv_layout(x, weight, None, **conv_kwargs)
+    else:
+        layout = upstream_conv.conv_layout(x, weight, None, **conv_kwargs)
+        req_stride_order = ir.get_stride_order(hints_fn(layout.stride))
+        x = ir.ExternKernel.require_stride_order(x, req_stride_order)
+        weight = ir.ExternKernel.require_stride_order(weight, req_stride_order)
+
+    ordered_kwargs = [
+        "stride",
+        "padding",
+        "dilation",
+        "transposed",
+        "output_padding",
+        "groups",
+    ]
+    bias = ir.ExternKernel.realize_input(bias)
+    if bias is None:
+        raise AssertionError("bias must not be None after realize_input")
+    bias.freeze_layout()
+    V.graph.sizevars.guard_int_seq(bias.get_size())
+    args = [x, weight, bias]
+    choices = [
+        upstream_conv.aten_convolution.bind(
+            args, layout, ordered_kwargs, **conv_kwargs
+        )
+    ]
+    selected = upstream_conv.autotune_select_algorithm(
+        "convolution", choices, args, layout
+    )
+    return selected[0] if isinstance(selected, tuple) else selected
+
+
+def _register_convolution_bias_routing():
+    """Keep bias inside NPU convolution via ExternKernelChoice, without FallbackKernel.
+
+    The upstream lowering peels the bias off for every non-CPU device
+    (torch/_inductor/kernel/conv.py: "peel off the bias, cudnn is slower with
+    it") and adds it back as a separate pointwise op, which rounds the
+    convolution output to the tensor dtype before the bias is applied. CANN's
+    convolution adds bias inside the kernel, off the fp32 accumulator, so the
+    peeled form rounds twice and diverges from NPU eager by one ulp of the
+    pre-bias magnitude -- far above the opinfo tolerances once the output
+    cancels (nn.functional.conv3d f32, nn.functional.conv_transpose{1,2}d f16).
+
+    For NPU convolutions with ``bias is not None``, route to
+    ``_npu_convolution_with_bias`` which keeps upstream's unbatched handling,
+    ``convert_1x1_conv_to_mm`` (``addmm``), ``conv_layout`` / stride ordering,
+    and ``ExternKernelChoice(aten_convolution)`` while skipping only the cuDNN
+    bias-peel branch. Bias-less and non-NPU (e.g. CPU) convolutions delegate
+    directly to upstream. Both ``aten.convolution`` and ``aten._convolution``
+    are wrapped because upstream ``_convolution`` invokes Python
+    ``convolution(...)`` directly instead of ``lowerings[aten.convolution]``.
+    """
+    routed_specs = (
+        (aten.convolution, 9),
+        (aten.convolution.default, 9),
+        (aten._convolution, 13),
+        (aten._convolution.default, 13),
+    )
+    for key, expected_len in routed_specs:
+        upstream = lowerings.get(key)
+        if (
+            upstream is None
+            or getattr(upstream, "_is_fallback_handler", False)
+            or getattr(upstream, "_npu_conv_bias_routing", False)
+        ):
+            continue
+
+        def routed(*args, _upstream=upstream, _expected_len=expected_len, **kwargs):
+            conv_args = _extract_conv_args(args, kwargs, _expected_len)
+            if conv_args is None:
+                return _upstream(*args, **kwargs)
+            x, _, bias = conv_args[0], conv_args[1], conv_args[2]
+            if bias is None or ir.get_device_type(x) != "npu":
+                return _upstream(*args, **kwargs)
+            return _npu_convolution_with_bias(*conv_args)
+
+        routed._npu_conv_bias_routing = True
+        lowerings[key] = routed
+
+
 def _register_precision_fallbacks():
     """Guard full-width values after fallback and dtype routing registration."""
     for op, upstream in list(lowerings.items()):
         if not isinstance(op, torch._ops.OpOverload):
             continue
         if is_lowering_fallback(op) or not is_precision_fallback(op):
+            continue
+        # An op that is also on EXPLICIT_FALLBACK_LIST is already served by a
+        # fallback handler. Wrapping it replaces that handler with an untagged
+        # closure, so lowerings[op] no longer looks like a fallback to consumers
+        # that check ``_is_fallback_handler`` (e.g. the black-list sync tests).
+        # The guard is a no-op for pure precision entries: only the fallback
+        # branch below is skipped, and the fallback handler is what the wrapped
+        # ``_upstream`` call would have reached anyway.
+        qualname = getattr(upstream, "__qualname__", "")
+        if getattr(upstream, "_is_fallback_handler", False) is True or (
+            isinstance(qualname, str) and "fallback_handler" in qualname
+        ):
             continue
         native = fallback_handler(op, add_to_fallback_set=False)
 
@@ -1132,6 +1679,8 @@ def _register_precision_fallbacks():
                     return _native(*args, **kwargs)
             return _upstream(*args, **kwargs)
 
+        if getattr(upstream, "_npu_conv_bias_routing", False):
+            guarded._npu_conv_bias_routing = True
         lowerings[op] = guarded
 
 

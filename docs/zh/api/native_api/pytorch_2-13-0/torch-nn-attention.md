@@ -91,6 +91,27 @@
 
 #### BlockMask Utilities
 
+##### torch.nn.attention.flex_attention.create_block_mask
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.attention.flex_attention.create_block_mask](https://docs.pytorch.org/docs/2.13/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.create_block_mask)
+
+**产品支持情况**：
+
+<!-- npu="910b" id2009 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id2009 -->
+<!-- npu="A3" id2010 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id2010 -->
+<!-- npu="950" id2011 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id2011 -->
+
+</div>
+
+
 ##### torch.nn.attention.flex_attention.create_mask
 
 <div style="margin-left: 2em">
@@ -413,6 +434,28 @@
 
 </div>
 
+<a class="method_anchor" id="torch_nn_attention_flex_attention_BlockMask_as_tuple"></a>
+
+> <font size="3">as_tuple()</font>
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.attention.flex_attention.BlockMask.as_tuple](https://docs.pytorch.org/docs/2.13/nn.attention.flex_attention.html#torch.nn.attention.flex_attention.BlockMask.as_tuple)
+
+**产品支持情况**：
+
+<!-- npu="910b" id9001 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id9001 -->
+<!-- npu="A3" id9002 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id9002 -->
+<!-- npu="950" id9003 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id9003 -->
+
+</div>
+
 </div>
 
 ### torch.nn.attention.bias
@@ -434,6 +477,30 @@
 <!-- npu="950" id1028 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1028 -->
+
+</div>
+
+#### <code><i>class</i></code> torch.nn.attention.bias.CausalBias
+
+<div style="margin-left: 2em">
+
+**原生文档**：[torch.nn.attention.bias.CausalBias](https://docs.pytorch.org/docs/2.13/generated/torch.nn.attention.bias.CausalBias.html)
+
+**产品支持情况**：
+
+<!-- npu="910b" id1041 -->
+- <term>Atlas A2训练系列产品</term>：支持
+<!-- end id1041 -->
+<!-- npu="A3" id1042 -->
+- <term>Atlas A3训练系列产品</term>：支持
+<!-- end id1042 -->
+<!-- npu="950" id1043 -->
+- <term>Ascend 950DT系列产品</term>：支持
+<!-- end id1043 -->
+
+**限制与说明**：
+
+- 使用`LOWER_RIGHT`时，若query和key的序列长度不同，反向传播得到的`value`梯度与CPU计算结果相比可能存在误差。
 
 </div>
 

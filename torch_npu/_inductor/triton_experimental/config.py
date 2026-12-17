@@ -28,6 +28,12 @@ from torch.utils._config_module import install_config_module
 # Cross-core r-axis split for OUTER reductions (40-core partial + combine).
 rsplit_outer: bool = True
 
+# Keep the rsplit per-core partial workspace in fp32 for fp16/bf16 outputs.
+# The partial kernel accumulates in fp32 and stores one partial per core, so a
+# low-precision workspace rounds every partial before the combine and the final
+# result drifts up to 2 ulp from the single-kernel fp32 reduction.
+rsplit_fp32_partials: bool = True
+
 # Rewrite ``.to(tl.int1)`` load casts as ``!= 0`` (the packed-i1 trunc path can
 # UB-OOB on Ascend).
 rewrite_int1_cast_as_ne: bool = True
@@ -75,6 +81,13 @@ scalar_odo_in_reduction: bool = True
 
 # Reduction-tree real-block autotile (dynamic-shape r0_ path).
 rtree_real_block_autotune: bool = True
+
+# Mix-order reduction: pinned tile for the vectorized rsplit kernel (see
+# npu_triton_heuristics.persistent_reduction). mix_order_xblock=0 derives
+# XBLOCK from the device UB budget and the reduction block size; XBLOCK=1
+# deadlocks back-to-back launches, so the derived value never goes below 2.
+mix_order_xblock: int = 0
+mix_order_num_warps: int = 8
 
 # Redirect a root-modulo axis split onto the stride-1 leaf.
 split_root_modulo: bool = True
@@ -207,6 +220,14 @@ refactor_clamp_stride: bool = False
 # guards that keep transpose-for-matmul (harmless non-unit inner stride) on the fast
 # no-realize path.
 realize_permute_gather: bool = True
+
+# Launch floor for the realize path above, in elements. Below this the permuted
+# buffer is so small that a separate copy kernel is pure launch overhead: the
+# consumer's strided read of the tiny table is cheap, while materializing it adds
+# a whole kernel. Measured on a [16, 16] f32 reduction-output transpose feeding a
+# pointwise epilogue (nested reduction test): realize 0.270ms / 3 kernels vs
+# zero-copy view 0.206ms / 2 kernels, identical values. 0 disables the floor.
+permute_realize_min_elems: int = 1024
 
 # Codegen a contiguous-DMA + tl.gather for a permute that pushes a non-unit stride
 # onto the reduction axis, instead of the strided tl.load (scalar gather on Ascend).
@@ -472,7 +493,9 @@ te_combo_allow_dynamic_shapes: bool = False
 # 预留配置；当前准入逻辑始终拒绝 A5。
 te_combo_allow_a5: bool = False
 
-# 预留配置；当前组合 kernel 只使用一套固定配置。
+# 开启后，TE 组合 kernel 会在 codegen 默认 XBLOCK 的相邻档位（减半/加倍）上
+# 实测选优；关闭时仅使用 codegen 默认配置。该开关通过 inductor_meta 的
+# npu_backend_config 快照传递，多进程异步编译下也能读到生产端取值。
 te_combo_allow_autotune: bool = False
 
 # 默认关闭；开启后准入检查允许静态同构 reduction 成员进组合。

@@ -11,6 +11,7 @@ import torch
 from . import device_props
 
 aten = torch.ops.aten
+prims = torch.ops.prims
 npu = torch.ops.npu
 
 EXPLICIT_FALLBACK_LIST = [
@@ -46,7 +47,9 @@ EXPLICIT_FALLBACK_LIST = [
     # histogram/histogramdd: upstream makes only the bin-count overloads
     # (histogram.bin_ct, _histogramdd_bin_edges, _histogramdd_from_bin_cts)
     # fallbacks; the bins-as-tensor overloads the opinfo samples use have
-    # neither a lowering nor a decomposition.
+    # neither a lowering nor a decomposition. Both are therefore registered
+    # here explicitly: removing them would break implicit_fallbacks=False
+    # compilation with MissingOperatorWithoutDecomp.
     aten.histogram.bins_tensor,
     aten._histogramdd_from_bin_tensors.default,
     # pad(mode="replicate") on a 5D input: upstream decomposes the forward and
@@ -84,9 +87,29 @@ EXPLICIT_FALLBACK_LIST = [
     # repeat_interleave's eager autograd formula produces this private backward op,
     # so no upstream lowering or decomposition can ever cover it.
     npu.repeat_interleave_backward_int.default,
+    # Black-list sync (2026-11-17): ops that the default backend black-list
+    # (`_inductor/lowering_fallback_list.py`) covers but whose upstream lowering
+    # table has no entry -- the bulk fallback pass walks `lowerings`, so it
+    # cannot discover them and strict-mode compilation raises
+    # MissingOperatorWithoutDecomp. Torch's own decompositions never emit these
+    # two primitives, but a graph that builds them directly does not compile in
+    # strict mode without these entries.
+    # The default list's `aten.bucketize.Scalar_out` / `Tensor_out` are NOT
+    # carried over: `out=` calls are functionalized to the non-out form before
+    # inductor, so those overloads never reach the lowering pass and the entries
+    # would be inert (`aten.embedding_dense_backward.default` is covered by
+    # PR #49467, so it is intentionally not duplicated here). `while_loop` /
+    # `associative_scan` in the default list are plain Python functions, not
+    # ops -- dead entries, intentionally not carried over.
+    prims.remainder.default,
+    prims.signbit.default,
     # KLDiv's private backward ops are decomposed instead (decomposition.py,
     # _override_kl_div_backward_decomp); also listing them here breaks backend init.
 ]
+
+# The matrix square root backward is only defined by newer op-plugin builds.
+if hasattr(npu, "npu_linalg_matrix_sqrth_backward"):
+    EXPLICIT_FALLBACK_LIST.append(npu.npu_linalg_matrix_sqrth_backward.default)
 
 # A5 keeps the upstream decomposition; only other devices need a native fallback.
 if not device_props.is_a5():
@@ -110,32 +133,16 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "_c10d_functional.reduce_scatter_tensor",
         "_c10d_functional.reduce_scatter_tensor_out",
 
-        # _dtensor
-        "_dtensor.shard_dim_alltoall",
-
-        # _quantized
-        "_quantized.wrapped_fbgemm_linear_fp16_weight.default",
-        "_quantized.wrapped_fbgemm_pack_gemm_matrix_fp16.default",
-
         # aten
-        "aten.__and__.Scalar",
-        "aten.__and__.Tensor",
         "aten.__and__.bool",
         "aten.__and__.int",
-        "aten.__iand__.Scalar",
-        "aten.__iand__.Tensor",
         "aten.__ilshift__.Scalar",
         "aten.__ilshift__.Tensor",
-        "aten.__ior__.Scalar",
-        "aten.__ior__.Tensor",
         "aten.__irshift__",
         "aten.__ixor__",
-        "aten.__lshift__.Scalar_out",
         "aten.__lshift__.Tensor",
         "aten.__lshift__.Tensor_out",
         "aten.__lshift__.int",
-        "aten.__or__.Scalar",
-        "aten.__or__.Tensor",
         "aten.__or__.bool",
         "aten.__or__.int",
         "aten.__rshift__",
@@ -164,7 +171,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten._embedding_bag_forward_only.out",
         "aten._embedding_bag_per_sample_weights_backward.default",
         "aten._embedding_bag_per_sample_weights_backward.out",
-        "aten._fft_r2c.out",
         "aten._flash_attention_backward.default",
         "aten._flash_attention_forward.default",
         "aten._flash_attention_forward.quantized",
@@ -180,9 +186,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten._foreach_pow.List",
         "aten._foreach_rsqrt",
         "aten._foreach_sub.Scalar",
-        "aten._fused_moving_avg_obs_fq_helper.default",
-        "aten._fused_moving_avg_obs_fq_helper.out",
-        "aten._fused_moving_avg_obs_fq_helper_functional.default",
         "aten._grouped_mm.default",
         "aten._histogramdd_bin_edges.default",
         "aten._histogramdd_from_bin_cts.default",
@@ -192,7 +195,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten._linalg_eigh.eigenvalues",
         "aten._linalg_slogdet.sign",
         "aten._linalg_solve_ex.result",
-        "aten._neg_view",
         "aten._padded_dense_to_jagged_forward",
         "aten._pdist_backward.default",
         "aten._pdist_backward.out",
@@ -214,7 +216,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten._segment_reduce_backward.default",
         "aten._sparse_coo_tensor_with_dims_and_tensors.default",
         "aten._sparse_coo_tensor_with_dims_and_tensors.out",
-        "aten._sparse_semi_structured_mm",
         "aten._thnn_fused_lstm_cell.default",
         "aten._thnn_fused_lstm_cell.out",
         "aten._to_sparse.default",
@@ -231,7 +232,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten._unsafe_view.out",
         "aten._weight_int4pack_mm_for_cpu",
         "aten._weight_int8pack_mm",
-        "aten._weight_norm_interface_backward.default",
         "aten.adaptive_max_pool2d",
         "aten.adaptive_max_pool3d_backward.grad_input",
         "aten.add_.Scalar",
@@ -240,11 +240,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.addbmm.default",
         "aten.addbmm.out",
         "aten.addcdiv",
-        "aten.addcmul.out",
-        "aten.angle.Scalar",
-        "aten.angle.complex",
-        "aten.angle.float",
-        "aten.angle.int",
         "aten.any.all_out",
         "aten.any.bool",
         "aten.any.float",
@@ -258,17 +253,12 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.bernoulli.p",
         "aten.bernoulli_.Tensor",
         "aten.bernoulli_.float",
-        "aten.bitwise_and_.Scalar",
-        "aten.bitwise_and_.Tensor",
         "aten.bitwise_left_shift.Scalar_Tensor_out",
         "aten.bitwise_left_shift.Tensor",
-        "aten.bitwise_left_shift.Tensor_Scalar_out",
         "aten.bitwise_left_shift.Tensor_out",
         "aten.bitwise_left_shift_.Tensor",
         "aten.bitwise_left_shift_.Tensor_Scalar",
         "aten.bitwise_not_.default",
-        "aten.bitwise_or_.Scalar",
-        "aten.bitwise_or_.Tensor",
         "aten.bitwise_right_shift",
         "aten.bitwise_right_shift_",
         "aten.bitwise_xor",
@@ -278,6 +268,10 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.cholesky_inverse.out",
         "aten.cholesky_solve.out",
         "aten.constant_pad_nd.out",
+        # aten.convolution is deliberately NOT listed here. NPU bias-ful
+        # convolutions keep bias inside ExternKernelChoice(aten_convolution) /
+        # convert_1x1_conv_to_mm via lowering._register_convolution_bias_routing(),
+        # avoiding both bias peeling and FallbackKernel overhead.
         "aten.cummax",
         "aten.cummin",
         "aten.cumprod",
@@ -289,7 +283,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.div_.Tensor",
         "aten.embedding",
         "aten.empty_like.default",
-        "aten.empty_like.out",
         "aten.empty_strided.default",
         "aten.empty_strided.out",
         "aten.erfc.Scalar",
@@ -334,7 +327,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.ldexp.default",
         "aten.ldexp.out",
         "aten.lift.default",
-        "aten.lift.out",
         "aten.lift_fresh.default",
         "aten.linalg_cholesky_ex.L",
         "aten.linalg_householder_product.out",
@@ -349,7 +341,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.linalg_matrix_exp.out",
         "aten.linalg_solve_triangular.out",
         "aten.logcumsumexp",
-        "aten.logical_and_.default",
         "aten.logical_not_.default",
         "aten.logical_or.default",
         "aten.logical_or.out",
@@ -368,7 +359,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.miopen_rnn.out",
         "aten.miopen_rnn_backward.default",
         "aten.miopen_rnn_backward.out",
-        "aten.mkldnn_rnn_layer.default",
         "aten.mode.default",
         "aten.mul_.Tensor",
         "aten.mul_.t",
@@ -376,8 +366,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.nanmedian.out",
         "aten.native_dropout.out",
         "aten.new_empty.default",
-        "aten.new_empty.out",
-        "aten.new_empty_strided",
         "aten.nonzero.default",
         "aten.ormqr.out",
         "aten.polygamma.default",
@@ -415,8 +403,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.replication_pad1d_backward.grad_input",
         "aten.replication_pad2d_backward.default",
         "aten.replication_pad2d_backward.grad_input",
-        "aten.resize.default",
-        "aten.resize.out",
         "aten.resize_.default",
         "aten.resize_as_.default",
         "aten.scatter.reduce",
@@ -438,8 +424,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.segment_reduce.default",
         "aten.set_.source_Tensor",
         "aten.sigmoid_",
-        "aten.sign.out",
-        "aten.signbit.out",
         "aten.sort.default",
         "aten.sort.stable",
         "aten.special_airy_ai.default",
@@ -452,64 +436,16 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.special_bessel_y0.out",
         "aten.special_bessel_y1.default",
         "aten.special_bessel_y1.out",
-        "aten.special_chebyshev_polynomial_t.default",
-        "aten.special_chebyshev_polynomial_t.n_scalar",
-        "aten.special_chebyshev_polynomial_t.n_scalar_out",
-        "aten.special_chebyshev_polynomial_t.out",
-        "aten.special_chebyshev_polynomial_t.x_scalar",
-        "aten.special_chebyshev_polynomial_t.x_scalar_out",
-        "aten.special_chebyshev_polynomial_u.default",
-        "aten.special_chebyshev_polynomial_u.n_scalar",
-        "aten.special_chebyshev_polynomial_u.n_scalar_out",
-        "aten.special_chebyshev_polynomial_u.out",
-        "aten.special_chebyshev_polynomial_u.x_scalar",
-        "aten.special_chebyshev_polynomial_u.x_scalar_out",
-        "aten.special_chebyshev_polynomial_v.default",
-        "aten.special_chebyshev_polynomial_v.n_scalar",
-        "aten.special_chebyshev_polynomial_v.n_scalar_out",
-        "aten.special_chebyshev_polynomial_v.out",
-        "aten.special_chebyshev_polynomial_v.x_scalar",
-        "aten.special_chebyshev_polynomial_v.x_scalar_out",
-        "aten.special_chebyshev_polynomial_w.default",
-        "aten.special_chebyshev_polynomial_w.n_scalar",
-        "aten.special_chebyshev_polynomial_w.n_scalar_out",
-        "aten.special_chebyshev_polynomial_w.out",
-        "aten.special_chebyshev_polynomial_w.x_scalar",
-        "aten.special_chebyshev_polynomial_w.x_scalar_out",
         "aten.special_erfcx.default",
         "aten.special_erfcx.out",
         "aten.special_gammainc.out",
         "aten.special_gammaincc.out",
-        "aten.special_hermite_polynomial_h.default",
-        "aten.special_hermite_polynomial_h.n_scalar",
-        "aten.special_hermite_polynomial_h.n_scalar_out",
-        "aten.special_hermite_polynomial_h.out",
-        "aten.special_hermite_polynomial_h.x_scalar",
-        "aten.special_hermite_polynomial_h.x_scalar_out",
-        "aten.special_hermite_polynomial_he.default",
-        "aten.special_hermite_polynomial_he.n_scalar",
-        "aten.special_hermite_polynomial_he.n_scalar_out",
-        "aten.special_hermite_polynomial_he.out",
-        "aten.special_hermite_polynomial_he.x_scalar",
-        "aten.special_hermite_polynomial_he.x_scalar_out",
         "aten.special_i0e.default",
         "aten.special_i0e.out",
         "aten.special_i1.default",
         "aten.special_i1.out",
         "aten.special_i1e.default",
         "aten.special_i1e.out",
-        "aten.special_laguerre_polynomial_l.default",
-        "aten.special_laguerre_polynomial_l.n_scalar",
-        "aten.special_laguerre_polynomial_l.n_scalar_out",
-        "aten.special_laguerre_polynomial_l.out",
-        "aten.special_laguerre_polynomial_l.x_scalar",
-        "aten.special_laguerre_polynomial_l.x_scalar_out",
-        "aten.special_legendre_polynomial_p.default",
-        "aten.special_legendre_polynomial_p.n_scalar",
-        "aten.special_legendre_polynomial_p.n_scalar_out",
-        "aten.special_legendre_polynomial_p.out",
-        "aten.special_legendre_polynomial_p.x_scalar",
-        "aten.special_legendre_polynomial_p.x_scalar_out",
         "aten.special_modified_bessel_i0.default",
         "aten.special_modified_bessel_i0.out",
         "aten.special_modified_bessel_i1.default",
@@ -524,30 +460,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.special_scaled_modified_bessel_k0.out",
         "aten.special_scaled_modified_bessel_k1.default",
         "aten.special_scaled_modified_bessel_k1.out",
-        "aten.special_shifted_chebyshev_polynomial_t.default",
-        "aten.special_shifted_chebyshev_polynomial_t.n_scalar",
-        "aten.special_shifted_chebyshev_polynomial_t.n_scalar_out",
-        "aten.special_shifted_chebyshev_polynomial_t.out",
-        "aten.special_shifted_chebyshev_polynomial_t.x_scalar",
-        "aten.special_shifted_chebyshev_polynomial_t.x_scalar_out",
-        "aten.special_shifted_chebyshev_polynomial_u.default",
-        "aten.special_shifted_chebyshev_polynomial_u.n_scalar",
-        "aten.special_shifted_chebyshev_polynomial_u.n_scalar_out",
-        "aten.special_shifted_chebyshev_polynomial_u.out",
-        "aten.special_shifted_chebyshev_polynomial_u.x_scalar",
-        "aten.special_shifted_chebyshev_polynomial_u.x_scalar_out",
-        "aten.special_shifted_chebyshev_polynomial_v.default",
-        "aten.special_shifted_chebyshev_polynomial_v.n_scalar",
-        "aten.special_shifted_chebyshev_polynomial_v.n_scalar_out",
-        "aten.special_shifted_chebyshev_polynomial_v.out",
-        "aten.special_shifted_chebyshev_polynomial_v.x_scalar",
-        "aten.special_shifted_chebyshev_polynomial_v.x_scalar_out",
-        "aten.special_shifted_chebyshev_polynomial_w.default",
-        "aten.special_shifted_chebyshev_polynomial_w.n_scalar",
-        "aten.special_shifted_chebyshev_polynomial_w.n_scalar_out",
-        "aten.special_shifted_chebyshev_polynomial_w.out",
-        "aten.special_shifted_chebyshev_polynomial_w.x_scalar",
-        "aten.special_shifted_chebyshev_polynomial_w.x_scalar_out",
         "aten.special_spherical_bessel_j0.default",
         "aten.special_spherical_bessel_j0.out",
         "aten.special_zeta.default",
@@ -556,8 +468,6 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.special_zeta.out",
         "aten.special_zeta.self_scalar",
         "aten.special_zeta.self_scalar_out",
-        "aten.square.default",
-        "aten.square.out",
         "aten.squeeze_.default",
         "aten.squeeze_.dim",
         "aten.squeeze_.dims",
@@ -569,65 +479,35 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "aten.squeeze_copy.out",
         "aten.sub_.Scalar",
         "aten.sub_.Tensor",
-        "aten.sym_constrain_range.default",
-        "aten.sym_numel",
         "aten.topk.default",
         "aten.triangular_solve.X",
-        "aten.true_divide.Tensor",
-        "aten.true_divide.out",
         "aten.unfold.default",
         "aten.uniform.out",
         "aten.unique_consecutive.default",
         "aten.unique_dim_consecutive.default",
-        "aten.unsqueeze_",
         "aten.upsample_linear1d_backward.grad_input",
         "aten.view_as_complex.default",
 
-        # fsdp
-        "fsdp.copy_.default",
-
         # higher_order
         "higher_order.auto_functionalized",
-        "higher_order.cond",
-        "higher_order.foreach_map",
         "higher_order.graphsafe_run_with_rng_state",
         "higher_order.inline_asm_elementwise",
-        "higher_order.invoke_quant",
-        "higher_order.invoke_subgraph",
         "higher_order.run_and_save_rng_state",
         "higher_order.run_dtensor_rng_op",
         "higher_order.run_with_rng_state",
-        "higher_order.while_loop",
-        "higher_order.while_loop_stack_output",
-        "higher_order.with_effects",
 
         # inductor
-        "inductor.resize_storage_bytes_",
-
-        # mkldnn
-        "mkldnn._convolution_pointwise",
-        "mkldnn._convolution_pointwise_.binary",
-        "mkldnn._convolution_transpose_pointwise",
-        "mkldnn._linear_pointwise",
-
-        # onednn
-        "onednn.qconv2d_pointwise.binary",
-        "onednn.qconv2d_pointwise.binary_tensor",
-        "onednn.qconv_pointwise",
-        "onednn.qlinear_pointwise",
 
         # prims
         "prims._low_memory_max_pool_offsets_to_indices",
         "prims._make_token.default",
         "prims._sink_tokens.default",
-        "prims._unsafe_index_put_.default",
         "prims.abs.default",
         "prims.add.default",
         "prims.atan2.default",
         "prims.bessel_j0.default",
         "prims.bessel_j1.default",
         "prims.bitwise_xor",
-        "prims.broadcast_in_dim",
         "prims.ceil.default",
         "prims.digamma.default",
         "prims.div.default",
@@ -664,39 +544,14 @@ LOWERING_FALLBACK_NAMES = frozenset(
         "prims.sqrt.default",
         "prims.sub.default",
         "prims.var",
-        "prims.view_of",
         "prims.xor_sum",
         "prims.zeta",
-
-        # quantized
-        "quantized.max_pool2d.default",
 
         # rngprims
         "rngprims.philox_rand",
 
-        # symm_mem
-        "symm_mem._low_contention_all_gather",
-        "symm_mem._low_contention_reduce_scatter",
-        "symm_mem.all_to_all_vdev",
-        "symm_mem.all_to_all_vdev_2d",
-        "symm_mem.all_to_all_vdev_2d_offset",
-        "symm_mem.multi_root_tile_reduce",
-        "symm_mem.multimem_all_gather_out",
-        "symm_mem.multimem_all_reduce_",
-        "symm_mem.multimem_one_shot_all_reduce",
-        "symm_mem.multimem_one_shot_all_reduce_out",
-        "symm_mem.multimem_one_shot_reduce_out",
-        "symm_mem.one_shot_all_reduce",
-        "symm_mem.one_shot_all_reduce_copy",
-        "symm_mem.one_shot_all_reduce_copy_out",
-        "symm_mem.one_shot_all_reduce_out",
-        "symm_mem.reduce_scatter_out",
-        "symm_mem.tile_reduce",
-        "symm_mem.two_shot_all_reduce_",
-        "symm_mem.two_shot_all_reduce_out",
     }
 )
-
 
 # The launcher remaps full-width buffers to 32-bit storage. These newly
 # enabled lowerings retain native semantics for values that cannot be narrowed.
@@ -756,7 +611,6 @@ LOWERING_PRECISION_FALLBACK_NAMES = frozenset(
         "aten.bitwise_left_shift.Tensor_Scalar",
         "aten.constant_pad_nd.default",
         "aten.ldexp.Tensor",
-        "aten.scatter.src",
         "aten.scatter.value",
         "aten.scatter_add.default",
         "aten.sign.default",
