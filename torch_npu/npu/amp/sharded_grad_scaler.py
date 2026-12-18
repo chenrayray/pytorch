@@ -1,4 +1,3 @@
-import logging
 from collections import abc, defaultdict
 from typing import Dict, List, Optional, Union
 
@@ -13,15 +12,20 @@ from torch_npu.utils._error_code import ErrCode, pta_error
 __all__ = []
 
 
-log = logging.getLogger(__name__)
-
-
 def _refresh_per_optimizer_state():
     return {"stage": OptState.READY, "found_inf_per_device": {}}
 
 
 def _is_supported_device(tensor: torch.Tensor):
     return tensor.is_npu or tensor.device.type in ("cpu")
+
+
+def _infer_default_device() -> str:
+    # Let registration errors propagate. MPS does not support collectives.
+    accel = torch.accelerator.current_accelerator(check_available=True)
+    if accel is None or accel.type == "mps":
+        return "npu"
+    return accel.type
 
 
 class _GeneralMultiDeviceReplicator(_MultiDeviceReplicator):
@@ -35,6 +39,16 @@ class _GeneralMultiDeviceReplicator(_MultiDeviceReplicator):
             raise ValueError("Device type of master_tensor is not supported." + pta_error(ErrCode.VALUE))
         self.master = master_tensor
         self._per_device_tensors: Dict[torch.device, torch.Tensor] = {}
+
+    def get(self, device: torch.device) -> torch.Tensor:
+        replica = self._per_device_tensors.get(device)
+        if replica is None:
+            # CPU unscale reads inv_scale and updates found_inf immediately.
+            replica = self.master.to(
+                device=device, non_blocking=device.type != "cpu", copy=True
+            )
+            self._per_device_tensors[device] = replica
+        return replica
 
 
 class _ShardedGradScaler(GradScaler):
@@ -72,8 +86,10 @@ class _ShardedGradScaler(GradScaler):
     See :class:`GradScaler` for explanation of scaling/unscaling and more use cases.
 
     Args:
-        device (str, optional, default="npu"): target device used to synchronize CPU offloaded
-            inf/nan checks across ranks.
+        device (str, optional, default=None): target device used to synchronize CPU offloaded
+            inf/nan checks across ranks. If omitted or ``None``, use the available accelerator.
+            Fall back to ``"npu"`` if none is available, the accelerator is MPS, or scaling
+            is disabled. Disabled scalers do not probe the accelerator.
         init_scale (float, optional, default=2.**16):  Initial scale factor.
         growth_factor (float, optional, default=2.0):  Factor by which the scale is multiplied during
             :meth:`update` if no inf/NaN gradients occur for ``growth_interval`` consecutive iterations.
@@ -90,7 +106,7 @@ class _ShardedGradScaler(GradScaler):
 
     def __init__(
             self,
-            device: str = "npu",
+            device: Optional[str] = None,
             init_scale: float = 2.0 ** 16,
             backoff_factor: float = 0.5,
             growth_factor: float = 2.0,
@@ -98,6 +114,8 @@ class _ShardedGradScaler(GradScaler):
             enabled: bool = True,
             process_group: Optional[ProcessGroup] = dist.group.WORLD,
     ):
+        if device is None:
+            device = _infer_default_device() if enabled else "npu"
         super().__init__(
             init_scale=init_scale,
             backoff_factor=backoff_factor,
@@ -161,34 +179,6 @@ class _ShardedGradScaler(GradScaler):
 
         return apply_scale(outputs)  # type: ignore[return-value]
 
-    def _foreach_non_finite_check_and_unscale_cpu_(
-            self, grads: List, found_inf: torch.Tensor, inv_scale: torch.Tensor
-    ) -> None:
-        if len(grads) == 0:
-            return
-        if inv_scale.numel() != 1:
-            raise ValueError("inv_scale must be a 1-element tensor." + pta_error(ErrCode.VALUE))
-        if found_inf.numel() != 1:
-            raise ValueError("found_inf must be a 1-element tensor." + pta_error(ErrCode.VALUE))
-
-        for grad in grads:
-            if grad.device.type != "cpu":
-                log.error(
-                    "tensor device is %s but was expected to be ``cpu``",
-                    grad.device,
-                )
-                raise ValueError(
-                    "Gradients were found on a non-CPU device when"
-                    " expected to be on CPU." + pta_error(ErrCode.VALUE)
-                )
-            # Grad here were offloaded from npu, so we need to check overflow on npu
-            # NB: We don't use torch.isnan or torch.isinf here because it maybe not supported on npu.
-            if npu_check_overflow(grad) is True:
-                found_inf.data = torch.tensor([1.0])
-                break
-            else:
-                grad.data *= inv_scale.item()
-
     def _unscale_grads_(
             self,
             optimizer: SGD,
@@ -231,18 +221,21 @@ class _ShardedGradScaler(GradScaler):
 
             for device, per_dtype_grads in per_device_and_dtype_grads.items():
                 for grads in per_dtype_grads.values():
+                    device_found_inf = per_device_found_inf.get(device)
+                    # Upstream CPU AMP cannot detect an NPU overflow that saturates
+                    # to a finite value. Keep the NPU overflow check after CPU offload.
                     if grads[0].device.type == "cpu":
-                        self._foreach_non_finite_check_and_unscale_cpu_(
-                            grads,
-                            per_device_found_inf.get(device),
-                            per_device_inv_scale.get(device),
-                        )
-                    else:
-                        torch._amp_foreach_non_finite_check_and_unscale_(
-                            grads,
-                            per_device_found_inf.get(device),
-                            per_device_inv_scale.get(device),
-                        )
+                        for grad in grads:
+                            if npu_check_overflow(grad):
+                                device_found_inf.fill_(1.0)
+                                break
+
+                    # Always unscale the full group, even after detecting overflow.
+                    torch._amp_foreach_non_finite_check_and_unscale_(
+                        grads,
+                        device_found_inf,
+                        per_device_inv_scale.get(device),
+                    )
         # There exist contexts (e.g. w/ `use_orig_params=True`) wherein some
         # ranks may have no (non-zero sized) parameter shards, necessitating the
         # initialization of `per_device_found_inf._per_device_tensors` here
