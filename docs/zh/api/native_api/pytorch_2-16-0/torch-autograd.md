@@ -1058,26 +1058,6 @@ with torch.autograd.profiler.profile(use_device="npu", use_kineto=False) as prof
 
 </div>
 
-### torch.autograd.profiler.parse_nvprof_trace
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.autograd.profiler.parse_nvprof_trace](https://docs.pytorch.org/docs/2.16/generated/torch.autograd.profiler.parse_nvprof_trace.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id142 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id142 -->
-<!-- npu="A3" id143 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id143 -->
-<!-- npu="950" id144 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id144 -->
-
-</div>
-
 ### <code><i>class</i></code> torch.autograd.profiler.KinetoStepTracker
 
 <div style="margin-left: 2em">

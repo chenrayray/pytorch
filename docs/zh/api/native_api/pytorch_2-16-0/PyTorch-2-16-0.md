@@ -66,8 +66,6 @@
 
 - **[DDP Communication Hooks](DDP-Communication-Hooks.md)**
 
-- **[Distributed RPC Framework](Distributed-RPC-Framework.md)**
-
 - **[torch.distributions](torch-distributions.md)**
 
 - **[torch.compiler](torch-compiler.md)**

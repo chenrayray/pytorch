@@ -158,29 +158,6 @@
 </div>
 <!-- end id47 -->
 
-<!-- npu="910b,A3" id48 -->
-### torch.profiler.profile.export_memory_timeline
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.profiler.profile.export_memory_timeline](https://docs.pytorch.org/docs/2.16/profiler.html#torch.profiler.profile.export_memory_timeline)
-
-**NPU 形式名称**：torch_npu.profiler._KinetoProfile.export_memory_timeline
-
-**产品支持情况**：
-<!-- end id48 -->
-
-<!-- npu="910b" id13 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id13 -->
-<!-- npu="A3" id14 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id14 -->
-
-<!-- npu="910b,A3" id49 -->
-</div>
-<!-- end id49 -->
-
 <!-- npu="910b,A3" id50 -->
 ### torch.profiler.profile.export_stacks
 

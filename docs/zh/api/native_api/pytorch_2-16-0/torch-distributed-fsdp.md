@@ -102,25 +102,6 @@
 
 </div>
 
-<!-- npu="950" id169 -->
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_flatten_sharded_optim_state_dict"></a>
-
-> <font size="3">flatten_sharded_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.flatten\_sharded\_optim\_state\_dict](https://docs.pytorch.org/docs/2.16/distributed/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.flatten_sharded_optim_state_dict)
-
-**产品支持情况**：
-
-<!-- npu="950" id168 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id168 -->
-
-</div>
-
-<!-- end id169 -->
-
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_forward"></a>
 
 > <font size="3">forward()</font>
@@ -162,28 +143,6 @@
 <!-- npu="950" id140 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id140 -->
-
-</div>
-
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_full_optim_state_dict"></a>
-
-> <font size="3">full_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.full_optim_state_dict](https://docs.pytorch.org/docs/2.16/distributed/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.full_optim_state_dict)
-
-**产品支持情况**：
-
-<!-- npu="910b" id22 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id22 -->
-<!-- npu="A3" id23 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id23 -->
-<!-- npu="950" id141 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id141 -->
 
 </div>
 
@@ -372,104 +331,6 @@
 </div>
 
 <!-- end id159 -->
-
-<!-- npu="950" id161 -->
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_scatter_full_optim_state_dict"></a>
-
-> <font size="3">scatter_full_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.scatter\_full\_optim\_state\_dict](https://docs.pytorch.org/docs/2.16/distributed/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.scatter_full_optim_state_dict)
-
-**产品支持情况**：
-
-<!-- npu="950" id160 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id160 -->
-
-</div>
-
-<!-- end id161 -->
-
-<!-- npu="950" id163 -->
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_set_state_dict_type"></a>
-
-> <font size="3">set_state_dict_type()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.set\_state\_dict\_type](https://docs.pytorch.org/docs/2.16/distributed/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.set_state_dict_type)
-
-**产品支持情况**：
-
-<!-- npu="950" id162 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id162 -->
-
-</div>
-
-<!-- end id163 -->
-
-<!-- npu="950" id165 -->
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_shard_full_optim_state_dict"></a>
-
-> <font size="3">shard_full_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.shard\_full\_optim\_state\_dict](https://docs.pytorch.org/docs/2.16/distributed/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.shard_full_optim_state_dict)
-
-**产品支持情况**：
-
-<!-- npu="950" id164 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id164 -->
-
-</div>
-
-<!-- end id165 -->
-
-<!-- npu="950" id173 -->
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_sharded_optim_state_dict"></a>
-
-> <font size="3">sharded_optim_state_dict()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.sharded\_optim\_state\_dict](https://docs.pytorch.org/docs/2.16/distributed/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.sharded_optim_state_dict)
-
-**产品支持情况**：
-
-<!-- npu="950" id172 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id172 -->
-
-</div>
-
-<!-- end id173 -->
-
-<a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_state_dict_type"></a>
-
-> <font size="3">state_dict_type()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.fsdp.FullyShardedDataParallel.state_dict_type](https://docs.pytorch.org/docs/2.16/distributed/fsdp.html#torch.distributed.fsdp.FullyShardedDataParallel.state_dict_type)
-
-**产品支持情况**：
-
-<!-- npu="910b" id64 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id64 -->
-<!-- npu="A3" id65 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id65 -->
-<!-- npu="950" id143 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id143 -->
-
-</div>
 
 <!-- npu="950" id167 -->
 <a class="method_anchor" id="torch_distributed_fsdp_FullyShardedDataParallel_summon_full_params"></a>

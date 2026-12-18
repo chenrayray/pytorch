@@ -1416,28 +1416,6 @@
 
 </div>
 
-### torch.distributed.reduce_op
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.reduce_op](https://docs.pytorch.org/docs/2.16/distributed.html#torch.distributed.reduce_op)
-
-**产品支持情况**：
-
-<!-- npu="910b" id100 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id100 -->
-<!-- npu="A3" id101 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id101 -->
-<!-- npu="950" id102 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id102 -->
-
-**限制与说明**： `input`仅支持bf16、fp16、fp32、uint8、int8、int32、int64
-
-</div>
-
 ## Distributed Key-Value Store
 
 ### <code><i>class</i></code> torch.distributed.PrefixStore

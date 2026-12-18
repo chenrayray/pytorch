@@ -1989,50 +1989,6 @@
 </div>
 <!-- end id252 -->
 
-### torch.cuda.memory_cached
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.memory_cached](https://docs.pytorch.org/docs/2.16/generated/torch.cuda.memory.memory_cached.html)
-
-**NPU 形式名称**：torch_npu.npu.memory_cached
-
-**产品支持情况**：
-
-<!-- npu="910b" id193 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id193 -->
-<!-- npu="A3" id194 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id194 -->
-<!-- npu="950" id195 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id195 -->
-
-</div>
-
-### torch.cuda.max_memory_cached
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.cuda.max_memory_cached](https://docs.pytorch.org/docs/2.16/generated/torch.cuda.memory.max_memory_cached.html)
-
-**NPU 形式名称**：torch_npu.npu.max_memory_cached
-
-**产品支持情况**：
-
-<!-- npu="910b" id196 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id196 -->
-<!-- npu="A3" id197 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id197 -->
-<!-- npu="950" id198 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id198 -->
-
-</div>
-
 ### torch.cuda.reset_max_memory_cached
 
 <div style="margin-left: 2em">

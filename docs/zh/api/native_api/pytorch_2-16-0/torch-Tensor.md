@@ -7806,30 +7806,6 @@
 
 </div>
 
-<a class="method_anchor" id="torch_Tensor_matrix_power"></a>
-
-> <font size="3">matrix_power()</font>
-
-<div style="margin-left: 2em">
-
-**原生文档**：[Tensor.matrix_power](https://docs.pytorch.org/docs/2.16/generated/torch.Tensor.matrix_power.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id836 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id836 -->
-<!-- npu="A3" id837 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id837 -->
-<!-- npu="950" id838 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id838 -->
-
-**限制与说明**： `self`仅支持fp16，fp32
-
-</div>
-
 <a class="method_anchor" id="torch_Tensor_max"></a>
 
 > <font size="3">max()</font>

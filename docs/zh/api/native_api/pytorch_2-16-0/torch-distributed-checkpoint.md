@@ -100,26 +100,6 @@
 
 </div>
 
-### torch.distributed.checkpoint.state_dict_saver.save_state_dict
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.checkpoint.state_dict_saver.save_state_dict](https://docs.pytorch.org/docs/2.16/distributed/checkpoint.html#torch.distributed.checkpoint.state_dict_saver.save_state_dict)
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id9 -->
-
-</div>
-
 ### <code><i>class</i></code> torch.distributed.checkpoint.stateful.Stateful
 
 <div style="margin-left: 2em">
@@ -200,26 +180,6 @@
 <!-- npu="950" id320 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id320 -->
-
-</div>
-
-### torch.distributed.checkpoint.state_dict_loader.load_state_dict
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.distributed.checkpoint.state_dict_loader.load_state_dict](https://docs.pytorch.org/docs/2.16/distributed/checkpoint.html#torch.distributed.checkpoint.state_dict_loader.load_state_dict)
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
 
 </div>
 

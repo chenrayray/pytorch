@@ -276,29 +276,6 @@
 
 </div>
 
-<!-- npu="910b,A3" id1147 -->
-### torch.set_default_tensor_type
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.set_default_tensor_type](https://docs.pytorch.org/docs/2.16/generated/torch.set_default_tensor_type.html)
-
-**产品支持情况**：
-<!-- end id1147 -->
-
-<!-- npu="910b" id28 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id28 -->
-<!-- npu="A3" id29 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id29 -->
-
-<!-- npu="910b,A3" id1148 -->
-**限制与说明**：不支持将NPU张量类型设为默认张量类型。
-
-</div>
-<!-- end id1148 -->
-
 ### torch.numel
 
 <div style="margin-left: 2em">
@@ -720,26 +697,6 @@
 <!-- end id90 -->
 
 **限制与说明**： `dtype`仅支持bf16，fp16，fp32，fp64，int32，int64
-
-</div>
-
-### torch.range
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.range](https://docs.pytorch.org/docs/2.16/generated/torch.range.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id91 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id91 -->
-<!-- npu="A3" id92 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id92 -->
-<!-- npu="950" id93 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id93 -->
 
 </div>
 
@@ -5863,31 +5820,6 @@
 <!-- npu="950" id1276 -->
 - <term>Ascend 950DT系列产品</term>：支持
 <!-- end id1276 -->
-
-</div>
-
-### torch.norm
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.norm](https://docs.pytorch.org/docs/2.16/generated/torch.norm.html)
-
-**产品支持情况**：
-
-<!-- npu="910b" id702 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id702 -->
-<!-- npu="A3" id703 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id703 -->
-<!-- npu="950" id704 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id704 -->
-
-**限制与说明**：
-
-- `input`仅支持bf16，fp16，fp32
-- 参数`dim`指定为输入`tensor`中shape维度值为1的轴时，计算结果可能存在精度误差
 
 </div>
 

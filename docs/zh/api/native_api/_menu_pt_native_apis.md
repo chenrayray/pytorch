@@ -36,7 +36,6 @@
   <!-- end id36 -->
   - [torch.distributed.checkpoint](./pytorch_2-16-0/torch-distributed-checkpoint.md)
   - [DDP Communication Hooks](./pytorch_2-16-0/DDP-Communication-Hooks.md)
-  - [Distributed RPC Framework](./pytorch_2-16-0/Distributed-RPC-Framework.md)
   - [torch.distributions](./pytorch_2-16-0/torch-distributions.md)
   - [torch.compiler](./pytorch_2-16-0/torch-compiler.md)
   - [torch.fft](./pytorch_2-16-0/torch-fft.md)

@@ -42,66 +42,6 @@
 
 </div>
 
-### torch.onnx.register_custom_op_symbolic
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.onnx.register_custom_op_symbolic](https://docs.pytorch.org/docs/2.16/onnx.html#torch.onnx.register_custom_op_symbolic)
-
-**产品支持情况**：
-
-<!-- npu="910b" id4 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id4 -->
-<!-- npu="A3" id5 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id5 -->
-<!-- npu="950" id6 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id6 -->
-
-</div>
-
-### torch.onnx.unregister_custom_op_symbolic
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.onnx.unregister_custom_op_symbolic](https://docs.pytorch.org/docs/2.16/onnx.html#torch.onnx.unregister_custom_op_symbolic)
-
-**产品支持情况**：
-
-<!-- npu="910b" id7 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id7 -->
-<!-- npu="A3" id8 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id8 -->
-<!-- npu="950" id9 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id9 -->
-
-</div>
-
-### torch.onnx.select_model_mode_for_export
-
-<div style="margin-left: 2em">
-
-**原生文档**：[torch.onnx.select_model_mode_for_export](https://docs.pytorch.org/docs/2.16/onnx.html#torch.onnx.select_model_mode_for_export)
-
-**产品支持情况**：
-
-<!-- npu="910b" id10 -->
-- <term>Atlas A2训练系列产品</term>：支持
-<!-- end id10 -->
-<!-- npu="A3" id11 -->
-- <term>Atlas A3训练系列产品</term>：支持
-<!-- end id11 -->
-<!-- npu="950" id12 -->
-- <term>Ascend 950DT系列产品</term>：支持
-<!-- end id12 -->
-
-</div>
-
 ### torch.onnx.is_in_onnx_export
 
 <div style="margin-left: 2em">
