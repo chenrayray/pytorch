@@ -6,15 +6,38 @@
 
 - 选择算子适配方式：优先选择aclnn算子（存于op_plugin/ops/opapi），兼容需求可选aclop算子（存于op_plugin/ops/aclops）。
 
-- OpPlugin算子适配前，需确保已完成如下环境准备：
-  
-   1. 安装PyTorch和TorchNPU，具体请参见[源码编译](../../../installation_guide/building_from_source.md)。
+## 环境准备
 
-   2. 适配前需执行如下命令拉取TorchNPU仓对应分支的代码并进入OpPlugin目录：
+1. 参考[源码编译](../../../installation_guide/building_from_source.md)获取目标分支的TorchNPU源码，准备配套的CANN和PyTorch环境。该分支可构建的TorchNPU版本见仓库根目录的`version.txt`。
 
-      ```bash
-      git clone https://gitcode.com/ascend/pytorch.git -b master --recursive
-      cd pytorch/third_party/op-plugin
-      ```
-    
-   3. 在OpPlugin算子适配前，请先确保CANN已有相关算子实现，具体可查询[CANN 算子库](https://gitcode.com/cann/docs/blob/9.2.0/docs/zh/ops-lib/0_README.md)。
+2. 在TorchNPU仓库根目录初始化该分支引用的OpPlugin子模块。若已获取配套源码，直接进入`third_party/op-plugin`目录。
+
+    ```bash
+    git submodule update --init third_party/op-plugin
+    cd third_party/op-plugin
+    ```
+
+3. 在编译环境中检查算子声明和前反向绑定配置是否都列出了目标PyTorch版本。以下命令输出用于YAML和JSON的版本标识`TARGET_TAG`以及对应的C++版本宏`TARGET_MACRO`。
+
+    ```bash
+    python - <<'PY'
+    from pathlib import Path
+
+    import torch
+    import yaml
+
+    major, minor = torch.__version__.split(".")[:2]
+    tag = f"v{major}.{minor}"
+    for name in ("op_plugin_functions.yaml", "derivatives.yaml"):
+        path = Path("op_plugin/config") / name
+        with path.open(encoding="utf-8") as f:
+            if tag not in yaml.safe_load(f)["all_version"]:
+                raise SystemExit(f"{path}: {tag} is missing from all_version")
+    print(f"TARGET_TAG={tag}")
+    print(f"TARGET_MACRO=V{major}R{minor}")
+    PY
+    ```
+
+    如果缺少该标识，请核对PyTorch安装环境、TorchNPU分支及其引用的OpPlugin提交。检查通过只表示配置中有该版本。每个算子的支持范围仍由其自身的配置和实现决定。
+
+4. 在[CANN算子库](https://gitcode.com/cann/docs/blob/master/docs/zh/ops-lib/0_README.md)中查找目标接口，确认所用CANN版本和产品型号支持该算子。

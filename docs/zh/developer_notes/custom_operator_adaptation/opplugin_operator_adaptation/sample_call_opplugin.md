@@ -1,135 +1,81 @@
 # 调用样例
 
-完成了PyTorch框架的适配插件开发后，即可实现从PyTorch框架调用Ascend C自定义算子。下文以自定义npu\_add\_custom算子为例，介绍PyTorch 2.7.1框架下的算子适配开发过程。
+本例演示如何适配`npu_add_custom`，调用`aclnnAdd`计算`x + alpha * y`。示例中的`x`和`y`为同一NPU上形状和数据类型相同的浮点张量，`alpha`为实数。
 
 ## 适配前准备
 
-1. 安装PyTorch和TorchNPU，具体请参见[源码编译](../../../installation_guide/building_from_source.md)。
-2. 适配前需执行如下命令拉取TorchNPU仓对应分支的代码并进入op-plugin目录：
+按[适配前准备](adaptation_preparation_opplugin.md)配置环境并进入`third_party/op-plugin`目录。确认已安装的CANN提供[aclnnAdd](https://gitcode.com/cann/ops-math/blob/master/math/add/docs/aclnnAdd&aclnnInplaceAdd.md)。
 
-    ```bash
-    git clone --branch v2.7.1 --recursive https://gitcode.com/Ascend/pytorch.git
-    cd pytorch/third_party/op-plugin
-    ```
-
-3. 在框架算子适配前，请先确保CANN已有相关算子实现，具体可查询[CANN 算子库](https://gitcode.com/cann/docs/blob/9.2.0/docs/zh/ops-lib/0_README.md)。
-
-    > [!NOTE]
-    >
-    > 本示例对应CANN算子为aclnnAdd，可参考《CANN 算子库》中的“[NN算子接口](https://gitcode.com/cann/ops-math/blob/9.2.0/math/add/docs/aclnnAdd&aclnnInplaceAdd.md)”章节。
+本例只为一个目标版本启用算子。将下文YAML和JSON中的`TARGET_TAG`、C++中的`TARGET_MACRO`分别替换为准备步骤输出的等号右侧值。它们是文档占位符，构建系统不会自动替换。切换环境或扩充仓库版本列表不会自动扩大已填写的范围。
 
 ## 适配开发
 
-1. 对自定义算子进行YAML配置。
-   1. 执行如下命令打开op\_plugin\_functions.yaml文件进行算子yaml配置。
+1. 在以下两个文件的已有节点中追加条目，保留原有的`all_version`和其他算子配置。
 
-        ```bash
-        vi op_plugin/config/op_plugin_functions.yaml
-        ```
+   - 在`op_plugin/config/op_plugin_functions.yaml`的`custom`下声明前向和反向接口。
 
-        将如下信息拷贝至op\_plugin\_functions.yaml中的custom节点下：
-
-        ```yaml
+      ```yaml
+      custom:
         - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-          op_api: v2.7
+          op_api: TARGET_TAG
         - func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)
-          op_api: v2.7
-        ```
+          op_api: TARGET_TAG
+      ```
 
-        拷贝后的示意代码如下：
+   - 在`op_plugin/config/derivatives.yaml`的`backward`下绑定前向和反向接口。
 
-        ```yaml
-        custom: 
-          - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-            op_api: v2.7
-          - func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)
-            op_api: v2.7
-        ```
+      ```yaml
+      backward:
+      - name: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
+        x, y: npu_add_custom_backward(grad, alpha)
+        version: TARGET_TAG
+      ```
 
-   2. 打开derivatives.yaml文件，进行自定义算子的前反向注册绑定。
+2. 选择一种方式实现前向接口。在`op_plugin/ops/opapi`下新建`AddCustomKernelNpuOpApi.cpp`。两种方式都需要在该文件中实现反向接口。
 
-        ```bash
-        vi op_plugin/config/derivatives.yaml
-        ```
+   - **结构化适配**。在上一步`npu_add_custom`的`op_api`同级添加`gen_opapi`，由代码生成器生成前向实现。修改后的前向条目如下。
 
-        将如下信息拷贝至derivatives.yaml文件的backward节点中：
+      ```yaml
+      - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
+        op_api: TARGET_TAG
+        gen_opapi:
+          out:
+            size: x
+            dtype: x
+          exec: aclnnAdd, x, y, alpha, out
+      ```
 
-        ```yaml
-        - name: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-          x, y: npu_add_custom_backward(grad, alpha)
-          version: v2.7
-        ```
+   - **通用适配**。保留第1步的配置，在C++文件中手写前向实现，使用`EXEC_NPU_CMD`调用`aclnnAdd`。
 
-        拷贝后的示意代码如下：
+   通用适配的完整文件如下。选择结构化适配时，删除`npu_add_custom`函数，保留版本判断、头文件、命名空间和`npu_add_custom_backward`函数。
 
-        ```yaml
-        backward: 
-        - name: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-          x, y: npu_add_custom_backward(grad, alpha)
-          version: v2.7
-        ```
+   ```cpp
+   #include "op_plugin/utils/Version.h"
 
-2. 正向接口可选择结构化或通用化适配。两种方式均需实现下文的反向接口。为简化示例，两个输入张量须具有相同形状。正向适配方法如下：
-   - 在op\_plugin\_functions.yaml中进行结构化算子适配。
+   #if defined(CURRENT_VERSION) && defined(TARGET_MACRO) && VERSION_BETWEEN(TARGET_MACRO, TARGET_MACRO)
+   #include <ATen/ops/mul.h>
+   #include "op_plugin/OpApiInterface.h"
+   #include "op_plugin/utils/op_api_common.h"
 
-      > [!NOTE]  
-      > npu\_add\_custom为正向接口，由于对应的适配代码结构简单，可用结构化适配自动生成适配代码。
+   namespace op_api {
+   at::Tensor npu_add_custom(const at::Tensor& x, const at::Tensor& y, const at::Scalar& alpha)
+   {
+       at::Tensor result = at_npu::native::OpPreparation::apply_tensor_without_format(x);
+       EXEC_NPU_CMD(aclnnAdd, x, y, alpha, result);
+       return result;
+   }
 
-        ```yaml
-        custom: 
-          - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-            op_api: v2.7
-            gen_opapi:
-              out:
-                size: x
-                dtype: x
-              exec: aclnnAdd, x, y, alpha, out
-          - func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)
-            op_api: v2.7
-        ```
-
-   - 通用化算子适配。
-      1. 在op_plugin/ops/opapi目录下，创建AddCustomKernelNpuOpApi.cpp文件并实现算子适配主体函数npu\_add\_custom和npu\_add\_custom\_backward。其核心逻辑为调用EXEC\_NPU\_CMD接口，完成输出结果的计算，EXEC\_NPU\_CMD第一个入参格式为aclnn+OpType（算子类型），之后的参数分别为输入输出。反向接口根据alpha计算第二个输入的梯度。
-
-          ```bash
-          vi op_plugin/ops/opapi/AddCustomKernelNpuOpApi.cpp
-          ```
-
-      2. 完成算子适配。选择结构化适配时，在AddCustomKernelNpuOpApi.cpp中仅保留反向接口及其所需的头文件和命名空间，正向接口由代码生成；选择通用化适配时，需同时实现正向接口与反向接口，完整文件如下：
-
-          ```cpp
-          #include <ATen/ops/mul.h>
-          #include "op_plugin/OpApiInterface.h"
-          #include "op_plugin/utils/op_api_common.h"
-          
-          namespace op_api { 
-          using npu_preparation = at_npu::native::OpPreparation;
-          
-          // 正向接口
-          at::Tensor npu_add_custom(const at::Tensor& x, const at::Tensor& y, const at::Scalar &alpha)
-          { 
-              // 构造输出tensor 
-              at::Tensor result = npu_preparation::apply_tensor_without_format(x);
-              // 计算输出结果
-              // 调用EXEC_NPU_CMD接口，完成输出结果的计算
-              // 第一个入参格式为aclnn+Optype，之后的参数分别为输入输出
-              EXEC_NPU_CMD(aclnnAdd, x, y, alpha, result); 
-              return result;
-          }
-          
-          // 反向接口
-          std::tuple<at::Tensor, at::Tensor> npu_add_custom_backward(const at::Tensor& grad, const at::Scalar& alpha)
-          {
-              return {grad, at::mul(grad, alpha)};
-          }
-          }  // namespace op_api
-          ```
+   std::tuple<at::Tensor, at::Tensor> npu_add_custom_backward(const at::Tensor& grad, const at::Scalar& alpha)
+   {
+       return {grad, at::mul(grad, alpha)};
+   }
+   }  // namespace op_api
+   #endif
+   ```
 
 3. 算子辅助适配实现。
 
-   1. 在如下文件中补充算子接口说明文档。
-
-      在codegen/templates/\_op\_plugin\_docs.py中补充如下内容：
+   1. 在`codegen/templates/_op_plugin_docs.py`中添加前向接口说明。
 
       ```python
       _add_torch_npu_docstr(
@@ -142,100 +88,120 @@
 
       参数说明
       x (Tensor) - 第一个输入张量。
-      y (Tensor) - 第二个输入张量，须与x形状相同。
+      y (Tensor) - 第二个输入张量，须与x的形状、数据类型和设备相同。
       alpha (float，默认值为1) - 应用于y的缩放系数，计算方式为x + alpha * y。
 
       示例
+      >>> import torch
+      >>> import torch_npu
       >>> x = torch.tensor([1.0, 2.0, 3.0]).npu()
       >>> y = torch.tensor([4.0, 5.0, 6.0]).npu()
       >>> result = torch_npu.npu_add_custom(x, y, alpha=0.5)
       >>> result
-      tensor([3.0, 4.5, 6.0], device='npu:0')
+      tensor([3.0000, 4.5000, 6.0000], device='npu:0')
       """
       )
       ```
 
-   2. 对外公开接口需在如下文件中进行配置：
+   2. 配置接口兼容性测试。以下JSON仅展示新增内容，请合并到已有配置中。
 
-      - 在test/allowlist\_for\_publicAPI.json中新增：
+      - 本例通过白名单检查两个接口。在`test/allowlist_for_publicAPI.json`的`torch_npu`下，将前向和反向接口名追加到目标版本的数组中。若该版本没有对应的键，则新增该键。
 
           ```json
           {
-          "torch_npu": 
-            {
-              "v2.7": ["npu_add_custom", "npu_add_custom_backward"]
+            "torch_npu": {
+              "TARGET_TAG": ["npu_add_custom", "npu_add_custom_backward"]
             }
           }
           ```
 
-      - 在test/core\_tests/torch\_npu\_OpApi\_schema\_all.json中新增：
+        如需将前向接口加入`torch_npu.__all__`，请在前向声明中添加`exposed: TARGET_TAG`。此时兼容性测试会自动检查前向接口，以上数组只需追加反向接口名。
+
+      - 在`test/core_tests/torch_npu_OpApi_schema_all.json`中添加以下算子schema。编译安装后，再按下文说明补充Python接口签名。
 
           ```json
           {
-            "op_api: torch_npu.npu_add_custom(*args, **kwargs)": {
-              "version": ["v2.7"]
-            },
             "func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor": {
-              "version": ["v2.7"]
-            },
-            "op_api: torch_npu.npu_add_custom_backward(*args, **kwargs)": {
-              "version": ["v2.7"]
+              "version": ["TARGET_TAG"]
             },
             "func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)": {
-              "version": ["v2.7"]
+              "version": ["TARGET_TAG"]
             }
           }
           ```
 
-   3. 在如下文件中注册算子接口的meta实现。
+   3. 在`op_plugin/python/meta/_meta_registrations.py`中为已注册的算子添加Meta实现，以支持FakeTensor模式。
 
-      在op\_plugin/python/meta/\_meta\_registrations.py中新增：
+      ```python
+      if hasattr(torch.ops.npu, "npu_add_custom"):
+          @impl(m, "npu_add_custom")
+          def npu_add_custom_meta(x, y, *, alpha=1):
+              return torch.empty_like(x)
 
-        ```python
-        @impl(m, "npu_add_custom")
-        def npu_add_custom_meta(x, y, *, alpha=1):
-            # 模拟自定义加法的计算逻辑，用于FakeTensor模式
-            output = x + alpha * y
-            return torch.empty_like(output, dtype=x.dtype)
-        ```
+          @impl(m, "npu_add_custom_backward")
+          def npu_add_custom_backward_meta(grad, alpha):
+              return torch.empty_like(grad), torch.empty_like(grad)
+      ```
 
 ## 编译验证
 
-1. 编译TorchNPU插件并安装，推荐使用容器场景进行编译，具体操作可参考[源码编译](../../../installation_guide/building_from_source.md)章节的“方式一（推荐）：容器场景”。
+1. 按[编译验证](adaptation_compile_opplugin.md)编译安装修改后的TorchNPU并安装测试依赖。回到OpPlugin子模块根目录，执行后续命令。
 
-2. 上述开发过程完成后，调用开发者测试脚本，验证基本功能是否正常。
+2. 用与兼容性测试相同的`inspect.signature`读取当前环境中的Python接口签名。
 
-   1. 在test/test\_custom\_ops目录下，新增开发者测试文件test\_npu\_add\_custom.py，新增如下内容：
+    ```bash
+    python - <<'PY'
+    import inspect
+    import json
+    import torch_npu
+
+    tag = "v" + ".".join(torch_npu.__version__.split(".")[:2])
+    entries = {}
+    for name in ("npu_add_custom", "npu_add_custom_backward"):
+        signature = inspect.signature(getattr(torch_npu, name))
+        entries[f"op_api: torch_npu.{name}{signature}"] = {"version": [tag]}
+    print(json.dumps(entries, indent=2))
+    PY
+    ```
+
+    确认输出中的版本标识与算子声明一致，核对签名后再将条目合并到`test/core_tests/torch_npu_OpApi_schema_all.json`。运行兼容性测试。
+
+    ```bash
+    python test/core_tests/test_compatibility.py -v
+    ```
+
+3. 在NPU上验证前向计算，并调用`backward`验证前反向绑定和两个输入的梯度。
+
+   1. 将以下代码保存为`test/test_custom_ops/test_npu_add_custom.py`。
 
       ```python
       import torch
       import torch_npu
       from torch_npu.testing.testcase import TestCase, run_tests
 
-      torch.npu.config.allow_internal_format = False
-      torch.npu.set_compile_mode(jit_compile=False)
 
       class TestCustomAdd(TestCase):
-
           def test_add_custom(self):
-              length = [8, 2048]
-              x = torch.rand(length, device='cpu', dtype=torch.float16)
-              y = torch.rand(length, device='cpu', dtype=torch.float16)
-
-              output = torch_npu.npu_add_custom(x.npu(), y.npu()).cpu()
-              self.assertRtolEqual(output, x + y)
+              x = torch.tensor([1.0, 2.0, 3.0])
+              y = torch.tensor([4.0, 5.0, 6.0])
+              for alpha in (1.0, 0.5):
+                  output = torch_npu.npu_add_custom(x.npu(), y.npu(), alpha=alpha)
+                  torch.testing.assert_close(output.cpu(), x + alpha * y)
 
           def test_add_custom_backward(self):
-              length = [8, 2048]
+              x = torch.randn(8, 2048, device="npu", requires_grad=True)
+              y = torch.randn_like(x, requires_grad=True)
+              grad = torch.randn_like(x)
               alpha = 0.5
-              grad_output = torch.rand(length, device='cpu', dtype=torch.float16)
-              x_grad, y_grad = torch_npu.npu_add_custom_backward(grad_output.npu(), alpha)
-              self.assertRtolEqual(x_grad.cpu(), grad_output)
-              self.assertRtolEqual(y_grad.cpu(), alpha * grad_output)
+              output = torch_npu.npu_add_custom(x, y, alpha=alpha)
+              output.backward(grad)
+              torch.testing.assert_close(x.grad, grad)
+              torch.testing.assert_close(y.grad, alpha * grad)
+
 
       if __name__ == "__main__":
           run_tests()
-       ```
+      ```
 
    2. 执行命令如下验证新增算子功能是否正常：
       > [!CAUTION]  
@@ -249,8 +215,8 @@
       若两个用例均显示`ok`，且最终输出`OK`，则验证通过。以下为输出片段。
 
       ```text
-      test_add_custom (__main__.TestCustomAdd) ... ok
-      test_add_custom_backward (__main__.TestCustomAdd) ... ok
+      test_add_custom (__main__.TestCustomAdd.test_add_custom) ... ok
+      test_add_custom_backward (__main__.TestCustomAdd.test_add_custom_backward) ... ok
 
       ...
       OK

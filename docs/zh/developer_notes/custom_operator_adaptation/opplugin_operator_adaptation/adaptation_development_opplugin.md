@@ -20,7 +20,7 @@
 │   │   └── meta
 │   │       └── _meta_registrations.py         # 算子meta实现注册文件
 │   ├── OpInterface.h                          # 编译自动生成OpPlugin对外接口的头文件，用于框架侧调用算子
-│   ├── OpInterface.cpp                        # 编译自动生成OpPlugin对外接口路由实现，内部实现不同类型算子分支选择代码
+│   ├── OpInterface_*.cpp                      # 编译自动生成OpPlugin对外接口路由实现，内部实现不同类型算子分支选择代码
 │   ├── AclOpsInterface.h                      # 编译自动生成aclop算子插件适配所对应头文件 
 │   ├── OpApiInterface.h                       # 编译自动生成aclnn算子插件适配所对应头文件
 │   └── ...
@@ -44,9 +44,12 @@ OpPlugin采用和原生PyTorch类似的逻辑在yaml中声明算子的各类信�
 
 ### yaml算子适配规则<a id="yaml算子适配规则"></a>
 
+以下片段省略了[op_plugin_functions.yaml](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/config/op_plugin_functions.yaml)和[derivatives.yaml](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/config/derivatives.yaml)顶部的`all_version`列表。请保留目标分支的原有列表和各算子的版本范围。
+
+示例中的`TARGET_TAG`和`FIRST_SUPPORTED`是占位符，写入配置前需替换。`TARGET_TAG`取[适配前准备](adaptation_preparation_opplugin.md)输出的单个目标版本标识。`FIRST_SUPPORTED`取当前分支中对应算子、对应字段的起始版本标识，各字段可能不同。
+
 ```yaml
 # op_plugin_functions.yaml
-all_version: [v2.1, v2.2, v2.3, v2.4, v2.5, v2.6, v2.7, v2.8, v2.9, v2.10]
 
 # 原生算子
 official:
@@ -59,36 +62,31 @@ official:
 # 自定义算子
 custom:
   - func: my_abs(Tensor self) -> Tensor
-    acl_op: all_version
-    op_api: all_version
-    exposed: all_version
-    internal_format_opapi: all_version
+    acl_op: TARGET_TAG
+    op_api: TARGET_TAG
+    exposed: TARGET_TAG
+    internal_format_opapi: TARGET_TAG
 
 # 入参带有symint的算子
 symint:
   - func: zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor
-    acl_op: [v2.1, newest]
+    acl_op: [FIRST_SUPPORTED, newest]
 ```
 
 参数说明：
 
-- all\_version：表示当前PyTorch支持的所有版本，版本列表会根据TorchNPU演进调整，具体以代码为准，可通过[]设置算子支持的版本范围，例如[v2.1, newest]代表该算子支持从v2.1到最新版本。
+- 仅为一个版本启用算子时，填写单个标识，如`op_api: TARGET_TAG`。前向、反向及对外公开的范围应与实际支持范围一致。
+- 连续区间包含起止两端。`[FIRST_SUPPORTED, newest]`保留支持下限，列表末尾新增版本时会自动覆盖新版本。若已知支持上限，请填写实际的结束标识。
+- `all_version`会选中该文件列表中的所有版本，包括以后加入的版本。仅当实现适用于整个列表时使用。不要用它替换已有的单版本或区间限制。
 - official和custom：分别表示该字段下的算子为PyTorch原生和自定义算子；symint字段表明该算子支持symint类型的入参，该种算子请参考[symint算子适配](#symint算子适配)。
 - func：表示定义算子的schema（算子描述规范），其内容完全遵循PyTorch原生Aten IR算子schema的定义规则，通过“算子名称+入参列表+返回参数”的结构化形式，完整描述算子的调用接口与语义约束。具体规则可参考[PyTorch schema规则](reference.md#section001)。
-- acl\_op：表示在该版本支持acl\_op调用，如果支持的版本与all\_version表示的版本一致，则可以用"all\_version"表示，可选字段。
-- op\_api：表示在该版本支持op\_api调用，如果支持的版本与all\_version表示的版本一致，则可以用"all\_version"表示，可选字段。
+- `acl_op`和`op_api`分别指定启用aclop和aclnn实现的版本，均为可选字段。
 - gen\_opapi：对于支持op\_api调用的算子，如果适配代码简单，可以直接调用底层算子，不需要额外的适配，则可以考虑用结构化适配的方式自动生成适配代码，详见章节[结构化适配介绍（可选）](#结构化适配介绍可选)。
-- exposed：表示商用算子支持的版本，一般只用设置正向算子接口。
+- `exposed`指定将接口加入`torch_npu.__all__`的版本，通常只为前向接口配置。
 - internal_format_opapi：表示支持昇腾亲和格式NZ数据分发到op_api算子调用的白名单机制。当前对于入参为昇腾亲和格式的数据默认被分发到acl_op调用；只有当算子显式添加internal_format_opapi字段并加入白名单后，才会将NZ格式数据分发到op_api调用路径。
 
 > [!NOTE]
-> 同一算子在不同版本的签名不同时，分别配置各签名及其版本范围。版本值须出现在本文所用仓库分支的`all_version`中。当前`std.correction`的配置为：
->
->```yaml
->  - func: std.correction(Tensor self, int[1]? dim=None, *, Scalar? correction=None, bool keepdim=False) -> Tensor
->    acl_op: [v2.1, newest]
->    op_api: [v2.1, newest]
->```
+> 同一算子的签名随版本变化时，为每个签名分别设置适用范围，避免同一版本匹配多个签名。可在当前分支的`op_plugin/config/op_plugin_functions.yaml`中搜索`newest`查看区间配置示例。
 
 ### 自动前反向绑定算子适配
 
@@ -103,17 +101,16 @@ symint:
 
 ```yaml
 # derivatives.yaml
-all_version: [v2.1, v2.2, v2.3, v2.4, v2.5, v2.6, v2.7, v2.8, v2.9, v2.10]
 backward:
 - name: l1_loss(Tensor self, Tensor target, int reduction=Mean) -> Tensor
   self: l1_loss_backward(grad, self, target, reduction)
   target: l1_loss_backward(grad, self, target, reduction) * -1
-  version: [v2.1, newest]
+  version: [FIRST_SUPPORTED, newest]
 
 - name: npu_add_layer_norm(Tensor x1, Tensor x2, Tensor gamma, Tensor beta, float epsilon=1e-05, bool additional_output=False) -> (Tensor, Tensor, Tensor, Tensor)
   output_differentiability: [true, false, false, true]
   x1, x2, gamma, beta: npu_add_layer_norm_backward(grads[0], x1, x2, result2, result1, gamma, grads[1])
-  version: [v2.1, newest]
+  version: [FIRST_SUPPORTED, newest]
 
 - name: gather(Tensor self, int dim, Tensor index, *, bool sparse_grad=False) -> Tensor
   self: npu_gather_backward(grad, self.sym_sizes(), dim, index, sparse_grad)
@@ -140,7 +137,7 @@ backward:
 > - symint类型算子需参考此部分进行适配。
 > - 以下yaml配置和适配文件为已有配置和文件，此处仅为示例，用户需根据实际场景更改。
 
-symint为PyTorch在v2.0及以上版本新增的数据类型，op\_plugin/config/op\_plugin\_functions.yaml配置中对应添加了symint类型。配置在symint字段下的函数表示底层函数实现支持了symint类型入参。对于底层不支持symint的函数，则无需在symint字段配置。当需要在symint字段配置时，用户进行如下操作进行算子适配：
+`SymInt`用于表示可为符号值的整数，例如动态形状中的维度大小。如果底层实现支持`SymInt`入参，请在`op_plugin/config/op_plugin_functions.yaml`的`symint`节点中配置对应的算子。
 
 1. 算子在配置yaml中除了在official或custom下声明函数外，还需要同时在symint下配置该算子。
 2. 算子实现函数名称在原有名称上添加_symint后缀，yaml配置中的func名称保持不变，如配置支持入参为symint类型的zeros算子，yaml配置如下所示：
@@ -149,21 +146,22 @@ symint为PyTorch在v2.0及以上版本新增的数据类型，op\_plugin/config/
     # 官方算子
     official:
      - func: zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor
-       acl_op: all_version
-    
+       acl_op: [FIRST_SUPPORTED, newest]
+       op_api: [FIRST_SUPPORTED, newest]
+
     symint:
      - func: zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor
-       acl_op: all_version
+       acl_op: [FIRST_SUPPORTED, newest]
     ```
 
-3. 算子实现在同一算子文件下，新增算子名称为zeros\_symint，且入参中第一个参数的类型为symint相关的类型c10::SymIntArrayRef。由于symint特性只在PyTorch 2.0以上支持，symint相关适配代码需要根据实际版本支持情况添加版本编译宏VERSION\_BETWEEN来控制编译。
+3. 在`op_plugin/ops/aclops/ZerosKernelNpu.cpp`中，`zeros_symint`的第一个参数类型为`c10::SymIntArrayRef`。该函数由各目标版本共用，注册范围以上述YAML配置为准。
 
     ```cpp
     #include "op_plugin/AclOpsInterface.h"
+    #include "op_plugin/utils/OpAdapter.h"
     #include "op_plugin/utils/custom_functions/aclops/inner_compute.h"
-    
+
     namespace acl_op {
-    #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
     at::Tensor zeros_symint(
         c10::SymIntArrayRef size,
         c10::optional<at::ScalarType> dtype_opt,
@@ -173,15 +171,13 @@ symint为PyTorch在v2.0及以上版本新增的数据类型，op\_plugin/config/
     {
         return zeros_common_nocheck(c10::asIntArrayRefUnchecked(size), dtype_opt, layout_opt, device_opt, pin_memory_opt);
     }
-    #endif
-    
     } // namespace acl_op
     ```
 
 ## 算子代码适配
 
 当前支持适配基于aclnn算子和aclop算子两类算子，aclnn算子是较新算子实现方式，推荐使用该方式，其适配文件位于op\_plugin/ops/opapi目录；aclop算子是早期的算子实现方式，不推荐使用，其适配文件位于op\_plugin/ops/aclops目录。
-一个算子所有版本的适配代码都在一个文件中，通过编译宏VERSION\_BETWEEN来区分不同版本。
+同一算子的适配代码放在同一个文件中。仅支持部分版本时，用[VERSION_BETWEEN](reference.md#section003)限定相关实现的编译范围，保持与YAML声明一致。
 新增自定义算子需要同步新增算子适配文件，并参考如下示例进行相关算子实现的开发。
 
 ### （推荐）aclnn算子适配
@@ -256,30 +252,7 @@ symint为PyTorch在v2.0及以上版本新增的数据类型，op\_plugin/config/
       }
       ```
 
-4. 不同版本间适配代码有差异的，所有代码均放在同一个文件中，用编译宏来区分。
-
-    ```cpp
-    #include "op_plugin/AclOpsInterface.h"
-    #include "op_plugin/OpApiInterface.h"
-    #include "op_plugin/utils/op_api_common.h"
-    namespace op_api {
-    using npu_preparation = at_npu::native::OpPreparation;
-    #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
-    at::Tensor embedding_symint(const at::Tensor& weight, const at::Tensor& indices, c10::SymInt padding_idx, bool scale_grad_by_freq, bool sparse)
-    {
-        DO_COMPATIBILITY(aclnnEmbedding, acl_op::embedding_symint(weight, indices, padding_idx, scale_grad_by_freq, sparse));
-        // 计算输出tensor的size
-        auto output_size = op_infer::array_to_small_vector(indices.sizes());
-        output_size.emplace_back(weight.size(weight.dim() - 1));
-        // 构造NPU输出tensor
-        at::Tensor result = npu_preparation::apply_tensor_without_format(output_size, weight.options());
-        // 计算NPU输出结果
-        EXEC_NPU_CMD(aclnnEmbedding, weight, indices, result);
-        return result;
-    }
-    #endif
-    } // namespace op_api
-    ```
+4. 当不同PyTorch版本的行为有差异时，用[VERSION_BETWEEN](reference.md#section003)限定有差异的代码。例如，[TopKKernelNpuOpApi.cpp](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/ops/opapi/TopKKernelNpuOpApi.cpp)根据目标版本选择数据类型检查的报错信息。
 
 #### （可选）结构化适配<a id="结构化适配介绍可选"></a>
 
@@ -289,13 +262,13 @@ symint为PyTorch在v2.0及以上版本新增的数据类型，op\_plugin/config/
 结构化适配指通过在op\_plugin\_functions.yaml中进行配置，自动完成算子适配实现，自动生成的适配文件位于`op_plugin/ops/opapi/StructKernelNpuOpApi_*.cpp`。
 判断是否可结构化依据：opapi对应的aclnn算子与Aten IR的语义对齐，适配层除申请output tensor，无其他适配逻辑。
 
-yaml配置有以下两种方式，可根据实际情况进行选择。每个结构化适配的函数必须在op\_plugin\_functions.yaml中配置，具体实现如下：
+以下两种结构化模板均以单个目标版本为例。将`TARGET_TAG`替换为[适配前准备](adaptation_preparation_opplugin.md)中查到的版本标识。修改已有算子时，保留原有的`op_api`范围。
 
 - 常规场景
 
     ```yaml
     - func: func_name(ArgType arg0[=default], ArgType arg1[=default], ...) -> Return
-      op_api: v2.7
+      op_api: TARGET_TAG
       gen_opapi:
         out:
           size: arg0
@@ -317,13 +290,13 @@ yaml配置有以下两种方式，可根据实际情况进行选择。每个结�
           size: arg0
 
         # 方式二：枚举每个维度的值
-          size: '{4, arg0.size(0), arg0.size(1), arg1.size(0)}'
+          # size: '{4, arg0.size(0), arg0.size(1), arg1.size(0)}'
 
         # 方式三：条件表达式
-          size: 'arg1 == 1? arg0.sizes(): at::ArrayRef<int64_t>()'
+          # size: 'arg1 == 1? arg0.sizes(): at::ArrayRef<int64_t>()'
 
         # 方式四：在KernelNpuOutputSize.h中自定义infershape函数，例如broadcast_ops_npu_output_size
-          size: broadcast_ops_npu_output_size(arg0, arg1)
+          # size: broadcast_ops_npu_output_size(arg0, arg1)
         ```
 
     - dtype：配置输出tensor的dtype大小，如果大小和schema中的某个参数相同，可以配置成输入参数的名字。也可配置成自定义inferdtype函数，inferdtype函数需在KernelNpuOutputDtype.h中实现。对于out类接口，如果输出dtype不需要check，可省略此字段。配置方式主要包含以下几种：
@@ -335,13 +308,13 @@ yaml配置有以下两种方式，可根据实际情况进行选择。每个结�
           dtype: arg0
 
         # 方式二：配置成已知的dtype类型
-          dtype: at::kFloat
+          # dtype: at::kFloat
 
         # 方式三：条件表达式
-          dtype: 'isIntegralType(arg0.scalar_type(), true) ? at::kFloat : arg0.scalar_type()'
+          # dtype: 'isIntegralType(arg0.scalar_type(), true) ? at::kFloat : arg0.scalar_type()'
 
         # 方式四：在KernelNpuOutputDtype.h中自定义inferdtype函数。
-          dtype: inferdtype(arg0, arg1)
+          # dtype: inferdtype(arg0, arg1)
         ```
 
     - name：输出结果涉及named tensor逻辑，可配置此字段，当前仅支持name和输入参数相同的配置，不涉及可忽略。
@@ -353,14 +326,14 @@ yaml配置有以下两种方式，可根据实际情况进行选择。每个结�
           exec: aclnnAbs, self, out
 
           # 方式二：
-          exec: aclnnAbs
+          # exec: aclnnAbs
         ```
 
 - 继承场景
 
     ```yaml
     - func: func_name(ArgType arg0[=default], ArgType arg1[=default], ...) -> Return
-      op_api: v2.7
+      op_api: TARGET_TAG
       gen_opapi:
         structured_inherit: func_name.out
     ```
@@ -466,25 +439,7 @@ aclop算子是早期的算子实现方式，不推荐使用。适配文件路径
       }
       ```
 
-4. 不同版本间适配代码有差异的，所有代码均放在同一个文件中，用编译宏来区分。
-
-    ```cpp
-    #include "op_plugin/AclOpsInterface.h"
-    #include "op_plugin/utils/custom_functions/aclops/inner_compute.h"
-    namespace acl_op {
-    #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
-    at::Tensor embedding_symint(
-        const at::Tensor& weight,
-        const at::Tensor& indices,
-        c10::SymInt padding_idx,
-        bool scale_grad_by_freq,
-        bool sparse)
-    {
-        return embedding_common_nocheck(weight, indices);
-    }
-    #endif
-    } // namespace acl_op
-    ```
+4. 若aclop实现在不同版本中有差异，可参考[IscloseKernelNpu.cpp](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/ops/aclops/IscloseKernelNpu.cpp)。该实现根据目标版本选择输出形状的计算方式，其他逻辑由各版本共用。
 
 <!-- end id3 -->
 
@@ -524,33 +479,18 @@ aclop算子是早期的算子实现方式，不推荐使用。适配文件路径
 
 ### 对外公开接口适配
 
-对外公开接口需在以下文件中新增接口配置：
+接口兼容性测试按PyTorch版本读取配置。以下示例展示`npu_transpose`已有的算子schema。新增接口时请合并配置，保留同一版本下的其他条目。
 
-  - test/allowlist\_for\_publicAPI.json
+- `test/allowlist_for_publicAPI.json`按版本列出需要额外检查的Python接口。已通过`exposed`加入`torch_npu.__all__`的接口也会被测试检查。
+- `test/core_tests/torch_npu_OpApi_schema_all.json`中，`op_api:`表示Python接口签名，`func:`表示算子schema。使用目标版本的实际签名，完整示例见[调用样例](sample_call_opplugin.md)。
 
     ```json
     {
-    "torch_npu": 
-      {
-        "all_version": ["npu_transpose"]
+      "func: npu_transpose(Tensor self, int[] perm, bool require_contiguous=True) -> Tensor": {
+        "version": ["all_version"]
       }
     }
     ```
-
-  - test/core\_tests/torch\_npu\_OpApi\_schema\_all.json
-    > [!NOTE]  
-    > 以"op_api:"开头的表示Python接口，以"func:"开头的接口表示C++接口。
-    
-      ```json
-      {
-        "op_api: torch_npu.npu_transpose(*args, **kwargs)": {
-          "version": ["all_version"]
-        },
-        "func: npu_transpose(Tensor self, int[] perm, bool require_contiguous=True) -> Tensor": {
-          "version": ["all_version"]
-        }
-      }
-      ```
 
 ### meta实现适配
 
