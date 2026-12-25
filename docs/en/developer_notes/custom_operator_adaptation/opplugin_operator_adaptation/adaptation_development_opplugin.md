@@ -20,7 +20,7 @@ This document describes OpPlugin operator adaptation development, covering the c
 │   │   └── meta
 │   │       └── _meta_registrations.py         # File for operator meta implementation registration
 │   ├── OpInterface.h                          # Header file of the OpPlugin external interfaces automatically generated during compilation, used by the framework to call operators
-│   ├── OpInterface_*.cpp                      # Routing implementation of OpPlugin external interfaces automatically generated during compilation, implementing branch selection code for different types of operators
+│   ├── OpInterface.cpp                        # Routing implementation of OpPlugin external interfaces automatically generated during compilation, implementing branch selection code for different types of operators
 │   ├── AclOpsInterface.h                      # Header file corresponding to aclop operator plugin adaptation, automatically generated during compilation 
 │   ├── OpApiInterface.h                       # Header file corresponding to aclnn operator plugin adaptation, automatically generated during compilation
 │   └── ...
@@ -44,12 +44,9 @@ OpPlugin uses logic similar to native PyTorch to declare various types of operat
 
 ### YAML Operator Adaptation Rules <a id="yaml-operator-adaptation-rules"></a>
 
-The examples omit the top-level `all_version` lists in [op_plugin_functions.yaml](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/config/op_plugin_functions.yaml) and [derivatives.yaml](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/config/derivatives.yaml). Preserve the lists and each operator's version constraints on your target branch.
-
-Replace the placeholders before applying the examples. Use the single tag from [Preparation Before Adaptation](adaptation_preparation_opplugin.md) for `TARGET_TAG`. For `FIRST_SUPPORTED`, use the lower bound recorded for that operator and field on your branch. Different fields can have different bounds.
-
 ```yaml
 # op_plugin_functions.yaml
+all_version: [v2.1, v2.2, v2.3, v2.4, v2.5, v2.6, v2.7, v2.8, v2.9, v2.10]
 
 # Native operators
 official:
@@ -62,31 +59,36 @@ official:
 # Custom operators
 custom:
   - func: my_abs(Tensor self) -> Tensor
-    acl_op: TARGET_TAG
-    op_api: TARGET_TAG
-    exposed: TARGET_TAG
-    internal_format_opapi: TARGET_TAG
+    acl_op: all_version
+    op_api: all_version
+    exposed: all_version
+    internal_format_opapi: all_version
 
 # Operators whose input parameters contain SymInt
 symint:
   - func: zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor
-    acl_op: [FIRST_SUPPORTED, newest]
+    acl_op: [v2.1, newest]
 ```
 
 Parameters
 
-- For one version, use a single tag, as in `op_api: TARGET_TAG`. Keep the forward, backward, and public API settings within the supported scope.
-- A range includes both endpoints. `[FIRST_SUPPORTED, newest]` keeps the lower bound and includes versions appended to the list later. Use an explicit upper bound if support ends at a specific version.
-- `all_version` selects every entry in the file's list, including future additions. Use it only for implementations that support the entire list. Preserve existing single-version and range constraints.
+- `all_version`: Indicates all versions supported by the current PyTorch. The version list will be adjusted as torch_npu evolves, and the actual code shall prevail. You can use `[]` to specify the version range supported by an operator. For example, `[v2.1, newest]` indicates that the operator supports versions from v2.1 to the latest.
 - `official` and `custom`: Respectively indicate that operators under these fields are PyTorch native operators and custom operators. The `symint` field indicates that the operator supports symint-type input parameters. For such operators, refer to [Symint Operator Adaptation](#symint-operator-adaptation).
 - `func`: Defines the operator schema (operator description specification). Its content fully follows the schema definition rules of PyTorch native Aten IR operators and completely describes the operator calling interface and semantic constraints through the structured form of "operator name + input parameter list + return parameter". For specific rules, refer to [PyTorch schema rules](reference.md#section001).
-- The optional `acl_op` and `op_api` fields select versions for the aclop and aclnn implementations, respectively.
+- `acl_op`: Indicates that acl_op calls are supported in this version. If the supported versions are the same as the versions indicated by `all_version`, you can use `all_version` instead. This is an optional field.
+- `op_api`: Indicates that op_api calls are supported in this version. If the supported versions are the same as the versions indicated by `all_version`, you can use `all_version` instead. This is an optional field.
 - `gen_opapi`: For operators that support op_api calls, if the adaptation code is simple and the underlying operator can be called directly without additional adaptation, you can consider using structured adaptation to automatically generate the adaptation code. For details, see [(Optional) Structured Adaptation](#optional-structured-adaptation).
-- `exposed` selects the versions that include the interface in `torch_npu.__all__`. Usually only the forward interface needs this field.
+- `exposed`: Indicates the versions supported by commercial operators. Generally, only the forward operator interface needs to be set.
 - internal_format_opapi: Indicates a whitelist mechanism that supports dispatching data in the Ascend-friendly NZ format to op_api operator calls. Currently, data whose input parameters are in the Ascend-friendly format is dispatched to acl_op calls by default; only when an operator explicitly adds the internal_format_opapi field and is added to the whitelist will NZ-format data be dispatched to the op_api call path.
 
 > [!NOTE]
-> If an operator's signature varies across versions, assign each signature a separate, non-overlapping range. Search for `newest` in `op_plugin/config/op_plugin_functions.yaml` on your branch for examples.
+> If an operator signature differs across versions, configure each signature with its own version range. Use versions from `all_version` in the target branch. The current `std.correction` configuration is:
+>
+>```yaml
+>  - func: std.correction(Tensor self, int[1]? dim=None, *, Scalar? correction=None, bool keepdim=False) -> Tensor
+>    acl_op: [v2.1, newest]
+>    op_api: [v2.1, newest]
+>```
 
 ### Automatic Forward-Backward Binding Operator Adaptation
 
@@ -101,16 +103,17 @@ For native operators, the official forward-backward binding logic already exists
 
 ```yaml
 # derivatives.yaml
+all_version: [v2.1, v2.2, v2.3, v2.4, v2.5, v2.6, v2.7, v2.8, v2.9, v2.10]
 backward:
 - name: l1_loss(Tensor self, Tensor target, int reduction=Mean) -> Tensor
   self: l1_loss_backward(grad, self, target, reduction)
   target: l1_loss_backward(grad, self, target, reduction) * -1
-  version: [FIRST_SUPPORTED, newest]
+  version: [v2.1, newest]
 
 - name: npu_add_layer_norm(Tensor x1, Tensor x2, Tensor gamma, Tensor beta, float epsilon=1e-05, bool additional_output=False) -> (Tensor, Tensor, Tensor, Tensor)
   output_differentiability: [true, false, false, true]
   x1, x2, gamma, beta: npu_add_layer_norm_backward(grads[0], x1, x2, result2, result1, gamma, grads[1])
-  version: [FIRST_SUPPORTED, newest]
+  version: [v2.1, newest]
 
 - name: gather(Tensor self, int dim, Tensor index, *, bool sparse_grad=False) -> Tensor
   self: npu_gather_backward(grad, self.sym_sizes(), dim, index, sparse_grad)
@@ -137,7 +140,7 @@ Parameters
 > - Operators of the symint type must be adapted by referring to this section.
 > - The following YAML configuration and adaptation files are existing configurations and files, provided as examples only. You need to modify them based on your actual scenarios.
 
-`SymInt` represents an integer that can be symbolic, such as a dimension in a dynamic shape. If the implementation accepts `SymInt` arguments, configure the operator under `symint` in `op_plugin/config/op_plugin_functions.yaml`.
+symint is a data type newly added in PyTorch v2.0 and later. Correspondingly, the `symint` type is added to the configuration in `op_plugin/config/op_plugin_functions.yaml`. Functions configured under the `symint` field indicate that the underlying function implementation supports symint-type input parameters. Functions whose underlying implementation does not support symint do not need to be configured under the `symint` field. When configuration under the `symint` field is required, you need to perform the following operations to adapt the operator:
 
 1. In the YAML configuration, in addition to declaring the function under `official` or `custom`, you also need to configure the operator under `symint`.
 2. Add the `_symint` suffix to the operator implementation function name, while the `func` name in the YAML configuration remains unchanged. For example, to configure a `zeros` operator that supports symint-type input parameters, the YAML configuration is as follows:
@@ -146,22 +149,21 @@ Parameters
     # Official operators
     official:
      - func: zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor
-       acl_op: [FIRST_SUPPORTED, newest]
-       op_api: [FIRST_SUPPORTED, newest]
-
+       acl_op: all_version
+    
     symint:
      - func: zeros(SymInt[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None) -> Tensor
-       acl_op: [FIRST_SUPPORTED, newest]
+       acl_op: all_version
     ```
 
-3. In `op_plugin/ops/aclops/ZerosKernelNpu.cpp`, the first argument of `zeros_symint` has type `c10::SymIntArrayRef`. The implementation is shared. The YAML settings above determine where it is registered.
+3. In the same file as the operator implementation, add an operator named `zeros_symint`, with the first input parameter being of the symint-related type `c10::SymIntArrayRef`. Because the symint feature is supported only in PyTorch 2.0 and later, the symint-related adaptation code needs to add the version compilation macro `VERSION_BETWEEN` to control compilation based on the actual version support.
 
     ```cpp
     #include "op_plugin/AclOpsInterface.h"
-    #include "op_plugin/utils/OpAdapter.h"
     #include "op_plugin/utils/custom_functions/aclops/inner_compute.h"
-
+    
     namespace acl_op {
+    #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
     at::Tensor zeros_symint(
         c10::SymIntArrayRef size,
         c10::optional<at::ScalarType> dtype_opt,
@@ -171,13 +173,15 @@ Parameters
     {
         return zeros_common_nocheck(c10::asIntArrayRefUnchecked(size), dtype_opt, layout_opt, device_opt, pin_memory_opt);
     }
+    #endif
+    
     } // namespace acl_op
     ```
 
 ## Operator Code Adaptation
 
 Currently, two types of operators are supported for adaptation: aclnn operators and aclop operators. aclnn operators are a newer operator implementation method and are recommended. Their adaptation files are located in the `op_plugin/ops/opapi` directory. aclop operators are an earlier operator implementation method and are not recommended. Their adaptation files are located in the `op_plugin/ops/aclops` directory.
-Keep each operator in one file. For version-specific code, use [VERSION_BETWEEN](reference.md#section003) to match the build range to the YAML declaration.
+The adaptation code of all versions of an operator is placed in the same file, with different versions distinguished by the compilation macro `VERSION_BETWEEN`.
 To add a custom operator, you need to create the corresponding operator adaptation file and develop the operator implementation by referring to the following examples.
 
 ### (Recommended) aclnn Operator Adaptation
@@ -252,7 +256,30 @@ The general aclnn adaptation file is placed in `op_plugin/ops/opapi/`. The `Addm
       }
       ```
 
-4. Use [VERSION_BETWEEN](reference.md#section003) around code that differs across PyTorch versions. For example, [TopKKernelNpuOpApi.cpp](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/ops/opapi/TopKKernelNpuOpApi.cpp) selects error messages for dtype checks based on the target version.
+4. If the adaptation code differs between versions, all the code is placed in the same file and distinguished by compilation macros.
+
+    ```cpp
+    #include "op_plugin/AclOpsInterface.h"
+    #include "op_plugin/OpApiInterface.h"
+    #include "op_plugin/utils/op_api_common.h"
+    namespace op_api {
+    using npu_preparation = at_npu::native::OpPreparation;
+    #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
+    at::Tensor embedding_symint(const at::Tensor& weight, const at::Tensor& indices, c10::SymInt padding_idx, bool scale_grad_by_freq, bool sparse)
+    {
+        DO_COMPATIBILITY(aclnnEmbedding, acl_op::embedding_symint(weight, indices, padding_idx, scale_grad_by_freq, sparse));
+        // Compute the size of the output tensor
+        auto output_size = op_infer::array_to_small_vector(indices.sizes());
+        output_size.emplace_back(weight.size(weight.dim() - 1));
+        // Construct the NPU output tensor
+        at::Tensor result = npu_preparation::apply_tensor_without_format(output_size, weight.options());
+        // Compute the NPU output result
+        EXEC_NPU_CMD(aclnnEmbedding, weight, indices, result);
+        return result;
+    }
+    #endif
+    } // namespace op_api
+    ```
 
 #### (Optional) Structured Adaptation <a id="optional-structured-adaptation"></a>
 
@@ -262,13 +289,13 @@ The general aclnn adaptation file is placed in `op_plugin/ops/opapi/`. The `Addm
 Structured adaptation refers to automatically completing the operator adaptation implementation through configuration in `op_plugin_functions.yaml`. The automatically generated adaptation file is located at `op_plugin/ops/opapi/StructKernelNpuOpApi_*.cpp`.
 The criterion for determining whether structured adaptation is applicable is that the aclnn operator corresponding to opapi is semantically aligned with the Aten IR, and the adaptation layer has no adaptation logic other than allocating the output tensor.
 
-Both structured templates target a single version. Replace `TARGET_TAG` with the tag from [Preparation Before Adaptation](adaptation_preparation_opplugin.md). For an existing operator, preserve its `op_api` range.
+There are two YAML configuration methods, and you can choose either based on the actual situation. Each function that requires structured adaptation must be configured in `op_plugin_functions.yaml`. The specific implementation is as follows:
 
 - Regular scenarios
 
     ```yaml
     - func: func_name(ArgType arg0[=default], ArgType arg1[=default], ...) -> Return
-      op_api: TARGET_TAG
+      op_api: v2.7
       gen_opapi:
         out:
           size: arg0
@@ -290,13 +317,13 @@ Both structured templates target a single version. Replace `TARGET_TAG` with the
           size: arg0
 
         # Method 2: Enumerate the value of each dimension
-          # size: '{4, arg0.size(0), arg0.size(1), arg1.size(0)}'
+          size: '{4, arg0.size(0), arg0.size(1), arg1.size(0)}'
 
         # Method 3: Conditional expression
-          # size: 'arg1 == 1? arg0.sizes(): at::ArrayRef<int64_t>()'
+          size: 'arg1 == 1? arg0.sizes(): at::ArrayRef<int64_t>()'
 
         # Method 4: Define a custom infershape function in KernelNpuOutputSize.h, for example, broadcast_ops_npu_output_size
-          # size: broadcast_ops_npu_output_size(arg0, arg1)
+          size: broadcast_ops_npu_output_size(arg0, arg1)
         ```
 
     - `dtype`: Configures the dtype of the output tensor. If the dtype is the same as a parameter in the schema, it can be configured as the name of that input parameter. You can also configure it as a custom inferdtype function, which must be implemented in `KernelNpuOutputDtype.h`. For out-type interfaces, if the output dtype does not need to be checked, this field can be omitted. The configuration methods mainly include the following:
@@ -308,13 +335,13 @@ Both structured templates target a single version. Replace `TARGET_TAG` with the
           dtype: arg0
 
         # Method 2: Configure a known dtype
-          # dtype: at::kFloat
+          dtype: at::kFloat
 
         # Method 3: Conditional expression
-          # dtype: 'isIntegralType(arg0.scalar_type(), true) ? at::kFloat : arg0.scalar_type()'
+          dtype: 'isIntegralType(arg0.scalar_type(), true) ? at::kFloat : arg0.scalar_type()'
 
         # Method 4: Define a custom inferdtype function in KernelNpuOutputDtype.h.
-          # dtype: inferdtype(arg0, arg1)
+          dtype: inferdtype(arg0, arg1)
         ```
 
     - `name`: When the output result involves named tensor logic, you can configure this field. Currently, only configurations where the name is the same as an input parameter are supported. You can ignore it if it is not involved.
@@ -326,14 +353,14 @@ Both structured templates target a single version. Replace `TARGET_TAG` with the
           exec: aclnnAbs, self, out
 
           # Method 2:
-          # exec: aclnnAbs
+          exec: aclnnAbs
         ```
 
 - Inheritance scenario
 
     ```yaml
     - func: func_name(ArgType arg0[=default], ArgType arg1[=default], ...) -> Return
-      op_api: TARGET_TAG
+      op_api: v2.7
       gen_opapi:
         structured_inherit: func_name.out
     ```
@@ -439,7 +466,25 @@ aclop operators are an earlier operator implementation method and are not recomm
       }
       ```
 
-4. For an aclop implementation that varies across versions, see [IscloseKernelNpu.cpp](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/ops/aclops/IscloseKernelNpu.cpp). It selects the output shape calculation for the target version and shares the remaining logic.
+4. If the adaptation code differs between versions, all the code is placed in the same file and distinguished by compilation macros.
+
+    ```cpp
+    #include "op_plugin/AclOpsInterface.h"
+    #include "op_plugin/utils/custom_functions/aclops/inner_compute.h"
+    namespace acl_op {
+    #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
+    at::Tensor embedding_symint(
+        const at::Tensor& weight,
+        const at::Tensor& indices,
+        c10::SymInt padding_idx,
+        bool scale_grad_by_freq,
+        bool sparse)
+    {
+        return embedding_common_nocheck(weight, indices);
+    }
+    #endif
+    } // namespace acl_op
+    ```
 
 <!-- end id3 -->
 
@@ -479,18 +524,33 @@ Add the documentation of the new interface in the `codegen/templates/_op_plugin_
 
 ### Public Interface Adaptation
 
-The compatibility tests read the configuration for the target PyTorch version. The example shows an existing schema for `npu_transpose`. When adding an interface, keep the other entries for that version.
+To expose a public interface, you need to add the interface configuration in the following files:
 
-- `test/allowlist_for_publicAPI.json` lists additional Python interfaces to check by version. The tests also check interfaces included in `torch_npu.__all__` through `exposed`.
-- In `test/core_tests/torch_npu_OpApi_schema_all.json`, `op_api:` identifies a Python signature and `func:` identifies an operator schema. Use the signature for the target version. See the [calling example](sample_call_opplugin.md) for both entries.
+  - test/allowlist\_for\_publicAPI.json
 
     ```json
     {
-      "func: npu_transpose(Tensor self, int[] perm, bool require_contiguous=True) -> Tensor": {
-        "version": ["all_version"]
+    "torch_npu": 
+      {
+        "all_version": ["npu_transpose"]
       }
     }
     ```
+
+  - test/core\_tests/torch\_npu\_OpApi\_schema\_all.json
+    > [!NOTE]  
+    > Entries prefixed with "op-api:" represent Python interfaces, while entries prefixed with "func:" represent C++ interfaces.
+    
+      ```json
+      {
+        "op_api: torch_npu.npu_transpose(*args, **kwargs)": {
+          "version": ["all_version"]
+        },
+        "func: npu_transpose(Tensor self, int[] perm, bool require_contiguous=True) -> Tensor": {
+          "version": ["all_version"]
+        }
+      }
+      ```
 
 ### Meta Implementation Adaptation
 
