@@ -6,12 +6,12 @@ This document describes the schema rules, common APIs, and common macro definiti
 
 For the official schema (operator description specification) guide, see the [PyTorch official ATen native README](https://github.com/pytorch/pytorch/blob/main/aten/src/ATen/native/README.md).
 
-Since PyTorch 2.1 uses the official torchgen for code generation, certain official generation specifications must be followed. Operators that do not meet the schema specification will cause compilation errors. The currently involved cases are:
+Operator schemas must follow the `torchgen` rules for the target PyTorch version. The following examples illustrate two common requirements.
 
 - Functions whose names start with "new_", end with "_like", or have `tensor_options` in their parameters but no tensor input parameter must have a `CompositeExplicitAutograd` dispatch.
 
     ```yaml
-    - func: empty_with_format(int[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, int acl_format=2) -> Tensor
+    - func: empty_with_format(int[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, int acl_format=2, int? base_addr_aligned_kb=None) -> Tensor
       dispatch:
         CompositeExplicitAutograd: empty_with_format
     ```
@@ -102,14 +102,8 @@ For operator adaptation macro definition interfaces, see the [op_api_common.h ma
      ```
 
 - **`VERSION_BETWEEN`**  
-   - Function: Performs conditional compilation based on the NPU version range, taking effect only within the specified version interval, adapting to feature differences across hardware versions (combined with CMake version judgment logic).  
-   - Example (reference logic):
-
-     ```cpp
-     #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
-     // Code that takes effect in specific versions
-     #endif
-     ```
+   - `VERSION_BETWEEN(start, end)` checks the build-time PyTorch version against an inclusive range. The build sets `CURRENT_VERSION`. `VERSION_NEWEST` is the highest version defined in [Version.h](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/utils/Version.h).
+   - Use version macros from the target branch for `start` and `end`. Use the same macro for both bounds to match one version. Set `end` to `VERSION_NEWEST` for an open-ended range. See [TopKKernelNpuOpApi.cpp](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/ops/opapi/TopKKernelNpuOpApi.cpp) for an example.
 
 - **`TORCH_NPU_FLOP_COUNT`**
    - Function: Counts the floating-point operations (FLOPs) of an operator, used for performance analysis and optimization.  

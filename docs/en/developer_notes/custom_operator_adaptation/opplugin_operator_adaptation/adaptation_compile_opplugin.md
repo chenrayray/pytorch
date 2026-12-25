@@ -2,15 +2,18 @@
 
 This document describes the compilation verification process after custom operator adaptation is complete, including compiling and installing the TorchNPU package and performing UT verification on newly added operator interfaces. It applies to developers performing custom operator adaptation.
 
-1. After operator adaptation is complete, the TorchNPU package must be compiled. It is recommended to compile and install in a container scenario. For details, see "Method 1 (Recommended): Container Scenario" in [Building from Source](../../../installation_guide/building_from_source.md).
-2. After TorchNPU is installed, install the test dependencies in the same Python environment where UT runs. Run the following command from any directory, replace the source code path, and select the test dependency file that matches the PyTorch version:
+1. Follow the container instructions in [Building from Source](../../../installation_guide/building_from_source.md) to build and install TorchNPU. Mount your modified TorchNPU checkout and use the PyTorch version targeted by the adaptation.
+2. In your test environment, go to the OpPlugin submodule root (`pytorch/third_party/op-plugin`). The commands below select the test requirements for the installed PyTorch version and use the default file if there is no version-specific file.
 
     ```bash
-    python -m pip install -r /path/to/pytorch/test/requirements.txt
+    torch_version=$(python -c "import torch; print('.'.join(torch.__version__.split('.')[:2]))") && {
+        requirements="../../test/requirements_${torch_version}.txt"
+        [ -f "$requirements" ] || requirements="../../test/requirements.txt"
+        python -m pip install -r "$requirements"
+    }
     ```
 
-3. Perform testing and verification on the newly added operator interfaces. Unit tests (UT) ensure that the operator implementation meets expectations through functional correctness verification and boundary condition coverage, reducing joint debugging costs. They also serve as a quality baseline for long-term maintenance, ensuring the stability of the operator adaptation throughout its lifecycle. The test directory for custom operator adaptation is `test/test_custom_ops`.
-  Take npu_reshape as an example. The following use cases need to be implemented:
+3. Add unit tests for the new interface under `test/test_custom_ops` in OpPlugin. The two `npu_reshape` tests below cover regular inputs and inputs with a zero-length dimension.
 
     ```python
     import torch
