@@ -6,12 +6,12 @@
 
 官方schema（算子描述规范）指导可参见[PyTorch官方ATen native README](https://github.com/pytorch/pytorch/blob/main/aten/src/ATen/native/README.md)。
 
-由于PyTorch 2.1版本使用官方的torchgen进行代码生成，因此要遵循官方的一些生成规范，未满足schema规范的算子会在编译时报错。当前涉及到的有：
+算子schema需符合目标PyTorch版本的`torchgen`代码生成规则，否则编译时可能报错。以下是两个常见示例。
 
 - 函数名以`new_`开头、`_like`结尾或入参中带有`tensor_options`但又没tensor入参的，需要有`CompositeExplicitAutograd`的dispatch。
 
     ```yaml
-    - func: empty_with_format(int[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, int acl_format=2) -> Tensor
+    - func: empty_with_format(int[] size, *, ScalarType? dtype=None, Layout? layout=None, Device? device=None, bool? pin_memory=None, int acl_format=2, int? base_addr_aligned_kb=None) -> Tensor
       dispatch:
         CompositeExplicitAutograd: empty_with_format
     ```
@@ -102,14 +102,8 @@ TorchNPU算子操作基础接口可参见[OpPreparation.h接口头文件](https:
      ```
 
 - **`VERSION_BETWEEN`**  
-   - 功能：根据NPU版本范围进行条件编译，仅在指定版本区间内生效，适配不同硬件版本特性差异（结合CMake版本判断逻辑）。  
-   - 示例（参考逻辑）：
-
-     ```cpp
-     #if VERSION_BETWEEN(V2R1, VERSION_NEWEST)
-     // 特定版本生效的代码
-     #endif
-     ```
+   - `VERSION_BETWEEN(start, end)`按编译时的PyTorch版本选择代码，包含起止版本。`CURRENT_VERSION`由构建系统设置，`VERSION_NEWEST`对应[Version.h](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/utils/Version.h)中定义的最高版本。
+   - `start`和`end`使用目标分支中定义的版本宏。仅匹配某一版本时，两端填写同一个宏。从某一版本起持续生效时，结束位置填写`VERSION_NEWEST`。用法见[TopKKernelNpuOpApi.cpp](https://gitcode.com/Ascend/op-plugin/blob/master/op_plugin/ops/opapi/TopKKernelNpuOpApi.cpp)。
 
 - **`TORCH_NPU_FLOP_COUNT`**
    - 功能：统计算子的浮点运算次数（FLOPs），用于性能分析和优化。  
