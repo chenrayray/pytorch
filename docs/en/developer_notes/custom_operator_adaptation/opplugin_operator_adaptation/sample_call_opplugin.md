@@ -1,81 +1,135 @@
 # Call Examples
 
-This example adapts `npu_add_custom` to compute `x + alpha * y` using `aclnnAdd`. Use floating-point tensors `x` and `y` of the same shape and dtype on the same NPU, and a real scalar `alpha`.
+After completing the development of the adaptation plugin for the PyTorch framework, you can call Ascend C custom operators from the PyTorch framework. The following uses the custom `npu_add_custom` operator as an example to describe the operator adaptation development process under the PyTorch 2.7.1 framework.
 
 ## Preparation Before Adaptation
 
-Follow [Preparation](adaptation_preparation_opplugin.md) to set up your environment and enter `third_party/op-plugin`. Check that your CANN installation provides [aclnnAdd](https://gitcode.com/cann/ops-math/blob/9.3.0/math/add/docs/aclnnAdd&aclnnInplaceAdd.md).
+1. Install PyTorch and TorchNPU. For details, see [Building from Source](../../../installation_guide/references/building_from_source.md).
+2. Before adaptation, run the following commands to pull the code of the corresponding branch from the TorchNPU repository and enter the OpPlugin directory.
 
-This example enables the operator for one target version. Replace `TARGET_TAG` in the YAML and JSON and `TARGET_MACRO` in the C++ code with the respective values printed after the equals signs in the preparation step. The build does not expand these placeholders. Once set, the scope stays fixed when the environment or version lists change.
+    ```bash
+    git clone --branch v2.7.1 --recursive https://gitcode.com/Ascend/pytorch.git
+    cd pytorch/third_party/op-plugin
+    ```
+
+3. Before adapting the framework operator, ensure that CANN already has the corresponding operator implementation. For details, see the [CANN Operator Library](https://gitcode.com/cann/docs/blob/9.3.0/docs/en/ops-lib/0_README.md).
+
+    > [!NOTE]
+    >
+    > The CANN operator corresponding to this example is `aclnnAdd`. For details, see the "[NN Operator Interface](https://gitcode.com/cann/ops-math/blob/9.3.0/math/add/docs/aclnnAdd&aclnnInplaceAdd.md)" section in the CANN Operator Library.
 
 ## Adaptation Development
 
-1. Append the entries below to the existing sections in the two files. Keep the original `all_version` lists and other operators.
+1. Configure the YAML file for the custom operator.
+   1. Run the following command to open the `op_plugin_functions.yaml` file for operator YAML configuration.
 
-   - Declare the forward and backward interfaces under `custom` in `op_plugin/config/op_plugin_functions.yaml`.
+        ```bash
+        vi op_plugin/config/op_plugin_functions.yaml
+        ```
 
-      ```yaml
-      custom:
+        Copy the following information to the `custom` node in `op_plugin_functions.yaml`.
+
+        ```yaml
         - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-          op_api: TARGET_TAG
+          op_api: v2.7
         - func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)
-          op_api: TARGET_TAG
-      ```
+          op_api: v2.7
+        ```
 
-   - Bind the forward and backward interfaces under `backward` in `op_plugin/config/derivatives.yaml`.
+        The copied sample code is as follows:
 
-      ```yaml
-      backward:
-      - name: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-        x, y: npu_add_custom_backward(grad, alpha)
-        version: TARGET_TAG
-      ```
+        ```yaml
+        custom: 
+          - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
+            op_api: v2.7
+          - func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)
+            op_api: v2.7
+        ```
 
-2. Choose one implementation for the forward pass. Create `AddCustomKernelNpuOpApi.cpp` under `op_plugin/ops/opapi`. Both approaches require a backward implementation in this file.
+   2. Open the `derivatives.yaml` file to register and bind the forward and backward passes of the custom operator.
 
-   - **Structured adaptation**. Add `gen_opapi` alongside `op_api` in the existing `npu_add_custom` entry to generate the forward implementation. The updated forward entry is shown below.
+        ```bash
+        vi op_plugin/config/derivatives.yaml
+        ```
 
-      ```yaml
-      - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
-        op_api: TARGET_TAG
-        gen_opapi:
-          out:
-            size: x
-            dtype: x
-          exec: aclnnAdd, x, y, alpha, out
-      ```
+        Copy the following information into the `backward` node of the `derivatives.yaml` file.
 
-   - **General adaptation**. Keep the configuration from step 1 and implement the forward pass in C++ using `EXEC_NPU_CMD` to call `aclnnAdd`.
+        ```yaml
+        - name: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
+          x, y: npu_add_custom_backward(grad, alpha)
+          version: v2.7
+        ```
 
-   The complete C++ file for general adaptation follows. For structured adaptation, omit the `npu_add_custom` function and keep the version guard, includes, namespace, and `npu_add_custom_backward` function.
+        The copied sample code is as follows:
 
-   ```cpp
-   #include "op_plugin/utils/Version.h"
+        ```yaml
+        backward: 
+        - name: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
+          x, y: npu_add_custom_backward(grad, alpha)
+          version: v2.7
+        ```
 
-   #if defined(CURRENT_VERSION) && defined(TARGET_MACRO) && VERSION_BETWEEN(TARGET_MACRO, TARGET_MACRO)
-   #include <ATen/ops/mul.h>
-   #include "op_plugin/OpApiInterface.h"
-   #include "op_plugin/utils/op_api_common.h"
+2. The forward interface can be adapted in either a structured or general way. Both methods require implementing the backward interface described below. To simplify the example, the two input tensors must have the same shape. The forward adaptation methods are as follows:
+   - Perform structured operator adaptation in `op_plugin_functions.yaml`.
 
-   namespace op_api {
-   at::Tensor npu_add_custom(const at::Tensor& x, const at::Tensor& y, const at::Scalar& alpha)
-   {
-       at::Tensor result = at_npu::native::OpPreparation::apply_tensor_without_format(x);
-       EXEC_NPU_CMD(aclnnAdd, x, y, alpha, result);
-       return result;
-   }
+      > [!NOTE]  
+      > `npu_add_custom` is a forward interface. Since the corresponding adaptation code has a simple structure, you can use structured adaptation to automatically generate the adaptation code.
 
-   std::tuple<at::Tensor, at::Tensor> npu_add_custom_backward(const at::Tensor& grad, const at::Scalar& alpha)
-   {
-       return {grad, at::mul(grad, alpha)};
-   }
-   }  // namespace op_api
-   #endif
-   ```
+        ```yaml
+        custom: 
+          - func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor
+            op_api: v2.7
+            gen_opapi:
+              out:
+                size: x
+                dtype: x
+              exec: aclnnAdd, x, y, alpha, out
+          - func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)
+            op_api: v2.7
+        ```
+
+   - General operator adaptation.
+      1. In the `op_plugin/ops/opapi` directory, create the `AddCustomKernelNpuOpApi.cpp` file and implement the main operator adaptation functions `npu_add_custom` and `npu_add_custom_backward`. The core logic is to call the `EXEC_NPU_CMD` interface to compute the output results. The first argument of `EXEC_NPU_CMD` follows the format `aclnn+Optype` (the operator type), and the subsequent arguments are the inputs and outputs. The backward interface computes the gradient of the second input based on alpha.
+
+          ```bash
+          vi op_plugin/ops/opapi/AddCustomKernelNpuOpApi.cpp
+          ```
+
+      2. After completing the operator adaptation, when structured adaptation is selected, retain the backward interface and the required header files and namespace in `AddCustomKernelNpuOpApi.cpp`; the forward interface is generated from code. The complete file is as follows:
+
+          ```cpp
+          #include <ATen/ops/mul.h>
+          #include "op_plugin/OpApiInterface.h"
+          #include "op_plugin/utils/op_api_common.h"
+          
+          namespace op_api { 
+          using npu_preparation = at_npu::native::OpPreparation;
+          
+          // Forward interface
+          at::Tensor npu_add_custom(const at::Tensor& x, const at::Tensor& y, const at::Scalar &alpha)
+          { 
+              // Construct the output tensor 
+              at::Tensor result = npu_preparation::apply_tensor_without_format(x);
+              // Compute the output result
+              // Call the EXEC_NPU_CMD interface to complete the computation of the output result
+              // The first input parameter format is aclnn+Optype, and the following parameters are the inputs and outputs respectively
+              EXEC_NPU_CMD(aclnnAdd, x, y, alpha, result); 
+              return result;
+          }
+          
+          // Backward interface
+          std::tuple<at::Tensor, at::Tensor> npu_add_custom_backward(const at::Tensor& grad, const at::Scalar& alpha)
+          {
+              return {grad, at::mul(grad, alpha)};
+          }
+          }  // namespace op_api
+          ```
 
 3. Implement auxiliary operator adaptation.
 
-   1. Document the forward interface in `codegen/templates/_op_plugin_docs.py`.
+   1. Add the operator interface documentation in the following file.
+
+      In `codegen/templates/_op_plugin_docs.py`, add the following content:
 
       ```python
       _add_torch_npu_docstr(
@@ -88,120 +142,100 @@ This example enables the operator for one target version. Replace `TARGET_TAG` i
 
       Parameters
       x (Tensor) - The first input tensor.
-      y (Tensor) - The second input tensor, with the same shape, dtype, and device as x.
+      y (Tensor) - The second input tensor, whose shape must be the same as that of x.
       alpha (float, default value is 1) - The scaling coefficient applied to y, computed as x + alpha * y.
 
       Example
-      >>> import torch
-      >>> import torch_npu
       >>> x = torch.tensor([1.0, 2.0, 3.0]).npu()
       >>> y = torch.tensor([4.0, 5.0, 6.0]).npu()
       >>> result = torch_npu.npu_add_custom(x, y, alpha=0.5)
       >>> result
-      tensor([3.0000, 4.5000, 6.0000], device='npu:0')
+      tensor([3.0, 4.5, 6.0], device='npu:0')
       """
       )
       ```
 
-   2. Configure the interface compatibility tests. Merge the additions shown below into the existing JSON files.
+   2. The public interfaces must be configured in the following documents.
 
-      - This example checks both interfaces through the allowlist. Under `torch_npu` in `test/allowlist_for_publicAPI.json`, append both names to the array for the target version. Add the key if it does not exist.
+      - Add the following entry to `test/allowlist_for_publicAPI.json`:
 
           ```json
           {
-            "torch_npu": {
-              "TARGET_TAG": ["npu_add_custom", "npu_add_custom_backward"]
+          "torch_npu": 
+            {
+              "v2.7": ["npu_add_custom", "npu_add_custom_backward"]
             }
           }
           ```
 
-        To include the forward interface in `torch_npu.__all__`, add `exposed: TARGET_TAG` to its declaration. The compatibility test then checks it automatically, so only the backward name needs to be added to the array above.
-
-      - Add the operator schemas below to `test/core_tests/torch_npu_OpApi_schema_all.json`. Add the Python signatures after building and installing TorchNPU as described below.
+      - Add the following entry to `test/core_tests/torch_npu_OpApi_schema_all.json`:
 
           ```json
           {
+            "op_api: torch_npu.npu_add_custom(*args, **kwargs)": {
+              "version": ["v2.7"]
+            },
             "func: npu_add_custom(Tensor x, Tensor y, *, Scalar alpha=1) -> Tensor": {
-              "version": ["TARGET_TAG"]
+              "version": ["v2.7"]
+            },
+            "op_api: torch_npu.npu_add_custom_backward(*args, **kwargs)": {
+              "version": ["v2.7"]
             },
             "func: npu_add_custom_backward(Tensor grad, Scalar alpha) -> (Tensor, Tensor)": {
-              "version": ["TARGET_TAG"]
+              "version": ["v2.7"]
             }
           }
           ```
 
-   3. Add Meta implementations for the registered operators in `op_plugin/python/meta/_meta_registrations.py` to support FakeTensor mode.
+   3. Register the meta implementation of the operator interface in the following file.
 
-      ```python
-      if hasattr(torch.ops.npu, "npu_add_custom"):
-          @impl(m, "npu_add_custom")
-          def npu_add_custom_meta(x, y, *, alpha=1):
-              return torch.empty_like(x)
+      Add the following entry to `op_plugin/python/meta/_meta_registrations.py`:
 
-          @impl(m, "npu_add_custom_backward")
-          def npu_add_custom_backward_meta(grad, alpha):
-              return torch.empty_like(grad), torch.empty_like(grad)
-      ```
+        ```python
+        @impl(m, "npu_add_custom")
+        def npu_add_custom_meta(x, y, *, alpha=1):
+            # Simulate the computation logic of the custom addition, used in FakeTensor mode
+            output = x + alpha * y
+            return torch.empty_like(output, dtype=x.dtype)
+        ```
 
 ## Compilation and Verification
 
-1. Follow [Compilation and Verification](adaptation_compile_opplugin.md) to build and install the modified TorchNPU and its test dependencies. Return to the OpPlugin submodule root for the remaining commands.
+1. Compile and install the TorchNPU plugin. It is recommended to compile in a container scenario. For details, see "Method 1 (Recommended): Container Scenario" in [Building from Source](../../../installation_guide/references/building_from_source.md).
 
-2. Read the Python signatures from the installed package using `inspect.signature`, as the compatibility test does.
+2. After the preceding development process is complete, run the developer test script to verify that the basic functions work normally.
 
-    ```bash
-    python - <<'PY'
-    import inspect
-    import json
-    import torch_npu
-
-    tag = "v" + ".".join(torch_npu.__version__.split(".")[:2])
-    entries = {}
-    for name in ("npu_add_custom", "npu_add_custom_backward"):
-        signature = inspect.signature(getattr(torch_npu, name))
-        entries[f"op_api: torch_npu.{name}{signature}"] = {"version": [tag]}
-    print(json.dumps(entries, indent=2))
-    PY
-    ```
-
-    Check that the printed tag matches the operator declaration and review the signatures. Merge the entries into `test/core_tests/torch_npu_OpApi_schema_all.json` and run the compatibility test.
-
-    ```bash
-    python test/core_tests/test_compatibility.py -v
-    ```
-
-3. Check the forward result on the NPU and call `backward` to verify the binding and both input gradients.
-
-   1. Save the following code as `test/test_custom_ops/test_npu_add_custom.py`.
+   1. In the `test/test_custom_ops` directory, create the developer test file `test_npu_add_custom.py` and add the following content:
 
       ```python
       import torch
       import torch_npu
       from torch_npu.testing.testcase import TestCase, run_tests
 
+      torch.npu.config.allow_internal_format = False
+      torch.npu.set_compile_mode(jit_compile=False)
 
       class TestCustomAdd(TestCase):
+
           def test_add_custom(self):
-              x = torch.tensor([1.0, 2.0, 3.0])
-              y = torch.tensor([4.0, 5.0, 6.0])
-              for alpha in (1.0, 0.5):
-                  output = torch_npu.npu_add_custom(x.npu(), y.npu(), alpha=alpha)
-                  torch.testing.assert_close(output.cpu(), x + alpha * y)
+              length = [8, 2048]
+              x = torch.rand(length, device='cpu', dtype=torch.float16)
+              y = torch.rand(length, device='cpu', dtype=torch.float16)
+
+              output = torch_npu.npu_add_custom(x.npu(), y.npu()).cpu()
+              self.assertRtolEqual(output, x + y)
 
           def test_add_custom_backward(self):
-              x = torch.randn(8, 2048, device="npu", requires_grad=True)
-              y = torch.randn_like(x, requires_grad=True)
-              grad = torch.randn_like(x)
+              length = [8, 2048]
               alpha = 0.5
-              output = torch_npu.npu_add_custom(x, y, alpha=alpha)
-              output.backward(grad)
-              torch.testing.assert_close(x.grad, grad)
-              torch.testing.assert_close(y.grad, alpha * grad)
-
+              grad_output = torch.rand(length, device='cpu', dtype=torch.float16)
+              x_grad, y_grad = torch_npu.npu_add_custom_backward(grad_output.npu(), alpha)
+              self.assertRtolEqual(x_grad.cpu(), grad_output)
+              self.assertRtolEqual(y_grad.cpu(), alpha * grad_output)
 
       if __name__ == "__main__":
-          run_tests()
-      ```
+         run_tests()
+       ```
 
    2. Run the following command to verify that the new operator functions correctly:
       > [!CAUTION]  
@@ -214,9 +248,9 @@ This example enables the operator for one target version. Replace `TARGET_TAG` i
 
       The following printed output indicates successful execution:
 
-      ```text
-      test_add_custom (__main__.TestCustomAdd.test_add_custom) ... ok
-      test_add_custom_backward (__main__.TestCustomAdd.test_add_custom_backward) ... ok
+      ```output
+      test_add_custom (__main__.TestCustomAdd) ... ok
+      test_add_custom_backward (__main__.TestCustomAdd) ... ok
 
       ----------------------------------------------------------------------
       Ran 2 test in 1.199s
