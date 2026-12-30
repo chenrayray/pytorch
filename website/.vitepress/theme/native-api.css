@@ -1,10 +1,10 @@
 /* Index pages have no section outline, so use the empty column for links. */
-.VPDoc:has(.vp-doc[class*="_api_native_api_"] > div > h1 + ul) .aside:not(:has(.has-outline)) {
+.VPDoc:has(.vp-doc:is([class*="_api_native_api_"], [class*="_api_custom_APIs_"]) > div > h1 + ul) .aside:not(:has(.has-outline)) {
   display: none;
 }
 
-/* VitePress gives the article a class derived from its route. */
-.vp-doc[class*="_api_native_api_"] {
+/* Common reference styles, scoped by the article's VitePress route class. */
+.vp-doc:is([class*="_api_native_api_"], [class*="_api_custom_APIs_"]) {
   --api-rule: 1px solid var(--vp-c-divider);
   --api-inset: clamp(12px, 1.4vw, 20px);
   --api-tint: color-mix(in srgb, var(--vp-c-brand-1) 5%, var(--vp-c-bg));
@@ -22,7 +22,9 @@
   & .note > ul { margin: 6px 0 0; }
   & .note li + li { margin-top: 4px; }
   & .note li::marker { color: var(--vp-c-brand-1); }
+}
 
+.vp-doc[class*="_api_native_api_"] {
   /* Version directory, individual version indexes and in-page module links. */
   &[class*="__menu_pt_native_apis"] > div > ul,
   &[class*="_PyTorch-"] > div > ul,

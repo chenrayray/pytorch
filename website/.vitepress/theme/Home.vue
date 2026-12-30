@@ -91,10 +91,10 @@ onUnmounted(() => clearTimeout(timer))
         </div>
       </div>
 
-      <section class="example" aria-label="安装后验证">
+      <section class="example" aria-label="PyTorch 在 NPU 上的示例">
         <div class="toolbar">
-          <span class="terminal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 6 6 6-6 6m9 0h7" /></svg>安装后验证</span>
-          <button type="button" title="复制代码" aria-label="复制验证代码" @click="copyCode">
+          <span class="terminal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 6 6 6-6 6m9 0h7" /></svg>PyTorch 在 NPU 上的示例</span>
+          <button type="button" title="复制代码" aria-label="复制示例代码" @click="copyCode">
             <span aria-live="polite">{{ feedback }}</span>
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <rect x="8" y="8" width="12" height="13" rx="2" /><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2" />
@@ -102,11 +102,11 @@ onUnmounted(() => clearTimeout(timer))
           </button>
         </div>
         <pre><code ref="snippet"><b>import</b> torch
-<b>import</b> torch_npu
 
-x = torch.<i>ones</i>(<em>2</em>, device=<span class="string">"npu:0"</span>)
-<i>print</i>((x + x).device)</code></pre>
-        <div class="result">预期输出 <code>npu:0</code></div>
+x = torch.<i>tensor</i>([<em>1.0</em>, <em>2.0</em>, <em>3.0</em>])
+y = x.<i>to</i>(<span class="string">"npu"</span>).<i>square</i>()
+<i>print</i>(y.<i>cpu</i>().<i>tolist</i>())</code></pre>
+        <div class="result">输出 <code>[1.0, 4.0, 9.0]</code></div>
       </section>
     </header>
 

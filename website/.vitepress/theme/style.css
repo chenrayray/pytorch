@@ -1,6 +1,8 @@
 @import './native-api.css';
+@import './custom-api.css';
 
 :root {
+  --vp-nav-logo-height: 30px;
   --vp-c-brand-1: #2e53fa;
   --vp-c-brand-2: #153bcf;
   --vp-c-brand-3: #2e53fa;
