@@ -109,8 +109,8 @@ async function copyCommand() {
   background-color: var(--vp-c-bg);
   border-color: var(--vp-c-divider);
 }
-.fields select:hover { border-color: var(--vp-c-brand-1, #c62538); }
-.installer :focus-visible { outline: 2px solid var(--vp-c-brand-1, #c62538); outline-offset: 2px; }
+.fields select:hover { border-color: var(--vp-c-brand-1); }
+.installer :focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 2px; }
 .terminal { background: #20232c; color: #f4f5fa; }
 .toolbar {
   display: flex;
@@ -131,7 +131,7 @@ async function copyCommand() {
   background: #3a3f4c;
   color: #fff;
 }
-.toolbar button:hover { background: #c62538; }
+.toolbar button:hover { background: var(--vp-c-brand-3); }
 .terminal pre {
   margin: 0;
   padding: 16px 18px;
@@ -140,7 +140,7 @@ async function copyCommand() {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
-.terminal :focus-visible { outline-color: #ff8794; outline-offset: -2px; }
+.terminal :focus-visible { outline-color: var(--terminal-accent); outline-offset: -2px; }
 @media (max-width: 560px) {
   .fields { padding: 14px; gap: 12px; }
   .terminal pre { padding: 14px; }

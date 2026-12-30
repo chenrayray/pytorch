@@ -138,13 +138,12 @@ x = torch.<i>ones</i>(<em>2</em>, device=<span class="string">"npu:0"</span>)
 
 <style scoped>
 .reader {
-  --accent: #c62538;
+  --accent: var(--vp-c-brand-1);
   max-width: 1216px;
   margin: 0 auto;
   padding: 0 40px 48px;
   line-height: 1.6;
 }
-.dark .reader { --accent: #ff8391; }
 .hero, .directory { display: grid; gap: 3vw; }
 .hero {
   grid-template-columns: 1.08fr 1fr;
@@ -174,8 +173,8 @@ h1 span, h2 svg, aside svg, aside a, .directory a:hover, .reference a:hover { co
 .summary { max-width: 29em; margin: 12px 0 24px; color: var(--vp-c-text-2); font-size: 16px; line-height: 1.8; }
 .actions a { min-height: 44px; padding: 0 22px; font-size: 15px; font-weight: 600; border: 1px solid var(--vp-c-divider); border-radius: 8px; }
 .actions a:hover { background: var(--vp-c-bg-soft); }
-.actions .install { background: #c62538; color: white; border-color: transparent; }
-.actions .install:hover { background: #a31c2c; }
+.actions .install { background: var(--vp-c-brand-3); color: white; border-color: transparent; }
+.actions .install:hover { background: var(--vp-button-brand-hover-bg); }
 .example {
   width: 100%;
   min-width: 0;
@@ -190,12 +189,12 @@ h1 span, h2 svg, aside svg, aside a, .directory a:hover, .reference a:hover { co
 }
 .toolbar, .result { padding: 0 24px; min-height: 52px; background: #242832; font-size: 14px; }
 .toolbar { justify-content: space-between; border-bottom: 1px solid #373a43; }
-.terminal svg { color: #ff8290; }
+.terminal svg { color: var(--terminal-accent); }
 button { min-height: 42px; padding: 0 5px; color: #bac1ce; }
 button:hover { color: #fff; }
 .example pre { overflow-x: auto; padding: 22px 24px; }
 .example code { color: #f2f4f8; font: 15px/1.8 var(--vp-font-family-mono); }
-b { color: #ff8999; font-weight: inherit; }
+b { color: #b9a7ff; font-weight: inherit; }
 i { color: #abc8ff; font-style: normal; }
 em { color: #ffce85; font-style: normal; }
 .string { color: #95e3c9; }
