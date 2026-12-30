@@ -1,0 +1,28 @@
+:root {
+  --vp-c-brand-1: #b01f32;
+  --vp-c-brand-2: #c62538;
+  --vp-c-brand-3: #c62538;
+  --vp-c-brand-soft: rgba(198, 37, 56, .1);
+  --vp-font-family-base: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.dark {
+  --vp-c-brand-1: #ff8793;
+  --vp-c-brand-2: #ff6b7e;
+  --vp-c-brand-3: #cd2c40;
+  --vp-c-brand-soft: rgba(255, 97, 123, .14);
+}
+.doc-edition, .doc-source { font-size: 13px; color: var(--vp-c-text-2); }
+.doc-edition { margin-bottom: 12px; color: var(--vp-c-brand-1); font-weight: 600; }
+.doc-source { margin-top: 36px; border-top: 1px solid var(--vp-c-divider); padding-top: 20px; }
+.doc-source a { color: var(--vp-c-brand-1); }
+.vp-doc, .VPSidebarItem .text { overflow-wrap: anywhere; }
+.vp-doc table { font-size: 14px; }
+.vp-doc th { white-space: nowrap; }
+.vp-doc td { min-width: 7em; }
+.vp-doc td code { white-space: normal; }
+.vp-doc .module-toc { background: var(--vp-c-bg-soft); border-radius: 8px; padding: 16px 22px; }
+.vp-doc .api-info { padding-left: 18px; border-left: 2px solid var(--vp-c-divider); }
+.vp-doc .katex-display { overflow-x: auto; padding: .4em 0; }
+.vp-doc img { height: auto; border-radius: 5px; }
+.vp-doc .method_anchor { scroll-margin-top: 84px; }
+.VPDoc.has-aside .content-container { max-width: 840px !important; }

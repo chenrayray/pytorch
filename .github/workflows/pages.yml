@@ -1,0 +1,93 @@
+name: Mirror GitCode and publish documentation
+
+on:
+  push:
+    branches: [docs/vitepress]
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: documentation-pages
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    if: github.repository == 'chenrayray/pytorch' && github.ref == 'refs/heads/docs/vitepress'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.sync.outputs.revision }}
+    steps:
+      - name: Fast-forward mirror branches and copy tags
+        id: sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          source_url=https://gitcode.com/chenrayray/pytorch.git
+          target_url="https://github.com/$GITHUB_REPOSITORY.git"
+          git ls-remote --refs --heads --tags "$source_url" | sort > source.refs
+          git ls-remote --refs --heads --tags "$target_url" | sort > target.refs
+          if cmp -s source.refs target.refs; then
+            revision=$(awk '$2 == "refs/heads/docs/vitepress" {print $1}' source.refs)
+            test -n "$revision"
+            echo "revision=$revision" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git clone --bare "$source_url" mirror.git
+          cd mirror.git
+          revision=$(git rev-parse refs/heads/docs/vitepress)
+          git -c credential.helper='!gh auth git-credential' push "$target_url" refs/heads/docs/vitepress
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          # A divergent development branch must not prevent a documentation update.
+          if ! git -c credential.helper='!gh auth git-credential' push "$target_url" \
+            'refs/heads/*:refs/heads/*' 'refs/tags/*:refs/tags/*'; then
+            echo "::warning::Some secondary refs could not fast-forward. Inspect the mirror log."
+          fi
+
+  build:
+    needs: mirror
+    if: github.event_name != 'schedule' || needs.mirror.outputs.revision != github.sha
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.mirror.outputs.revision }}
+          persist-credentials: false
+      - name: Fetch pinned operator API documentation
+        run: git submodule update --init --depth 1 -- third_party/op-plugin
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+      - run: npm ci
+        working-directory: website
+      - run: npm run build
+        working-directory: website
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: website/.vitepress/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

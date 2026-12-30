@@ -1,0 +1,18 @@
+{
+  "name": "torchnpu-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:docs": "node prepare.mjs",
+    "dev": "npm run prepare:docs && vitepress dev",
+    "build": "npm run prepare:docs && node --max-old-space-size=8192 node_modules/vitepress/bin/vitepress.js build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "github-slugger": "2.0.0",
+    "katex": "0.16.27",
+    "markdown-it": "14.1.1",
+    "vitepress": "1.6.4",
+    "vue": "^3.5.0"
+  }
+}
